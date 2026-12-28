@@ -1,0 +1,625 @@
+result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note,verified_at,source_url,created_at,updated_at
+1,1,1,1,2:33.0,,36.7,4-4-5-5,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T09:53:43+09:00,2026-12-28T11:59:40+09:00
+2,1,15,2,2:33.0,クビ,36.2,16-16-13-10,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T09:53:43+09:00,2026-12-28T11:59:40+09:00
+3,1,2,3,2:33.2,3/4,36.8,5-5-5-2,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T09:53:43+09:00,2026-12-28T11:59:40+09:00
+4,1,16,4,2:33.6,2 1/2,36.8,14-13-13-12,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T09:53:43+09:00,2026-12-28T11:59:40+09:00
+5,1,13,6,2:33.9,1,37.3,6-6-7-7,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T09:53:43+09:00,2026-12-28T11:59:40+09:00
+6,2,84,1,1:35.4,,35.2,10-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+7,2,39,2,1:35.5,1/2,35.7,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+8,2,152,3,1:35.6,1/2,36.0,6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+9,2,204,4,1:35.7,3/4,35.6,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+10,2,58,5,1:36.2,3,36.7,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+11,2,214,6,1:36.2,ハナ,36.9,3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+12,2,172,7,1:36.2,クビ,35.7,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+13,2,250,8,1:36.3,1/2,35.7,15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+14,2,106,9,1:36.4,3/4,37.2,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+15,2,215,10,1:36.6,3/4,36.8,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+16,2,283,11,1:36.7,3/4,37.5,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+17,2,103,12,1:37.2,3,36.5,15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+18,2,91,13,1:37.7,3 1/2,37.6,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+19,2,280,14,1:37.8,クビ,37.4,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+20,2,88,15,1:37.8,ハナ,37.8,7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+21,2,181,16,1:39.1,8,39.5,4-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+22,3,95,1,1:06.3,,32.4,10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+23,3,271,2,1:06.6,２,32.5,13-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+24,3,40,3,1:06.6,クビ,33.2,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+25,3,189,4,1:06.7,アタマ,33.2,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+26,3,267,5,1:07.0,２,33.4,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+27,3,173,6,1:07.1,１／２,32.7,14-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+28,3,151,7,1:07.2,クビ,33.0,14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+29,3,56,8,1:07.2,クビ,33.5,8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+30,3,231,9,1:07.3,３／４,32.8,16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+31,3,213,10,1:07.4,クビ,33.2,12-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+32,3,192,11,1:07.4,クビ,33.7,10-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+33,3,243,12,1:07.4,アタマ,33.9,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+34,3,195,13,1:07.7,１ 1/2,34.5,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+35,3,241,14,1:07.7,クビ,33.2,16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+36,3,38,15,1:07.9,１,35.4,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+37,3,252,16,1:08.2,２,33.5,18-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+38,3,127,17,1:08.6,２ 1/2,35.4,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+39,3,198,18,1:08.9,２,34.8,8-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+40,4,1,1,1:57.6,,34.9,8-8-6-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+41,4,8,2,1:57.7,3/4,35.6,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+42,4,2,3,1:57.9,1,34.9,6-6-6-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+43,4,145,4,1:57.9,クビ,34.8,13-13-12-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+44,4,139,5,1:58.0,クビ,35.3,3-4-3-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+45,4,275,6,1:58.1,3/4,35.2,11-11-11-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+46,4,244,7,1:58.1,クビ,35.0,8-8-9-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+47,4,162,8,1:58.3,1,35.4,6-6-6-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+48,4,219,9,1:58.6,1 1/2,35.1,15-14-14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+49,4,116,10,1:58.8,1 1/4,36.2,5-4-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+50,4,229,11,1:58.9,3/4,35.7,12-12-12-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+51,4,100,12,1:59.3,2 1/2,35.7,14-14-14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+52,4,197,13,2:00.6,8,38.2,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+53,4,45,14,2:00.8,1 1/4,37.9,8-8-9-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+54,4,3,15,2:08.4,大差,45.4,3-3-3-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+55,5,135,1,1:31.5,,33.7,9-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+56,5,75,2,1:31.9,２ 1/2,34.4,5-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+57,5,122,3,1:32.0,３／４,33.7,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+58,5,18,4,1:32.1,クビ,34.7,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+59,5,28,5,1:32.1,アタマ,33.8,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+60,5,174,6,1:32.1,クビ,34.1,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+61,5,99,7,1:32.2,クビ,34.5,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+62,5,53,8,1:32.3,１／２,34.3,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+63,5,168,9,1:32.3,クビ,34.4,11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+64,5,111,10,1:32.6,１ 1/2,35.1,5-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+65,5,259,11,1:32.6,クビ,34.4,16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+66,5,160,12,1:32.8,１,35.0,9-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+67,5,132,13,1:32.8,クビ,34.7,13-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+68,5,264,14,1:33.0,１,35.8,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+69,5,205,15,1:33.5,３,35.8,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+70,5,211,16,1:33.6,１／２,36.3,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+71,5,199,17,1:33.6,ハナ,35.7,11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+72,5,278,18,1:34.5,５,37.3,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+73,6,13,1,1:56.5,,34.2,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+74,6,255,2,1:56.7,3/4,34.4,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+75,6,245,3,1:56.8,3/4,33.8,10-9-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+76,6,24,4,1:56.8,クビ,34.2,5-5-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+77,6,201,5,1:57.0,1 1/4,33.4,17-16-15-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+78,6,89,6,1:57.0,ハナ,34.1,8-6-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+79,6,78,7,1:57.0,ハナ,33.6,13-14-13-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+80,6,254,8,1:57.1,1/2,34.2,6-6-7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+81,6,96,9,1:57.3,1 1/4,33.9,13-13-13-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+82,6,228,10,1:57.5,1,33.8,15-17-17-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+83,6,15,11,1:57.5,アタマ,33.6,18-18-18-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+84,6,143,12,1:57.5,クビ,34.0,15-14-15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+85,6,70,13,1:57.6,クビ,35.0,3-3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+86,6,190,14,1:57.8,1 1/4,34.5,12-12-11-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+87,6,25,15,1:57.9,1/2,35.4,3-3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+88,6,21,16,1:58.0,3/4,35.2,6-6-6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+89,6,284,17,1:58.0,ハナ,34.8,8-9-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+90,6,30,18,1:58.8,5,35.8,10-9-9-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+91,7,1,1,3:13.7,,34.9,6-5-5-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+92,7,6,2,3:13.7,ハナ,34.3,15-15-15-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+93,7,4,3,3:13.8,１／２,34.7,12-10-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+94,7,20,4,3:13.9,１／２,35.0,8-8-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+95,7,12,5,3:14.1,１ 1/4,35.1,9-9-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+96,7,145,6,3:14.5,２ 1/2,35.2,13-13-13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+97,7,120,7,3:14.6,３／４,35.5,10-10-9-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+98,7,233,8,3:14.8,１ 1/4,36.5,1-1-1-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+99,7,290,9,3:15.0,１ 1/4,36.1,6-7-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+100,7,224,10,3:15.3,２,36.6,4-5-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+101,7,102,11,3:15.6,１ 1/2,37.3,4-2-2-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+102,7,79,12,3:15.7,１／２,36.3,10-10-11-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+103,7,210,13,3:16.0,１ 3/4,36.6,13-13-13-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+104,7,218,14,3:16.1,１／２,37.4,2-2-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+105,7,48,15,3:16.3,１ 1/2,37.4,3-4-5-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+106,8,277,1,1:31.5,,33.3,14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+107,8,23,2,1:31.5,ハナ,33.5,11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+108,8,25,3,1:31.7,1 1/4,34.2,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+109,8,285,4,1:31.9,1 1/2,34.1,10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+110,8,148,5,1:32.0,1/2,34.8,4-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+111,8,268,6,1:32.0,クビ,35.0,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+112,8,101,7,1:32.1,アタマ,34.8,6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+113,8,32,8,1:32.2,1/2,34.2,13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+114,8,43,9,1:32.2,ハナ,33.7,15-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+115,8,185,10,1:32.3,3/4,33.5,16-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+116,8,76,11,1:32.3,アタマ,34.6,11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+117,8,70,12,1:32.4,クビ,35.0,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+118,8,131,13,1:32.4,クビ,34.9,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+119,8,59,14,1:32.5,クビ,34.2,17-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+120,8,202,15,1:33.1,3 1/2,34.3,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+121,8,258,16,1:33.4,2,36.3,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+122,8,242,17,1:33.5,1/2,36.6,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+123,8,180,18,1:33.7,1,36.7,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+124,9,55,1,1:30.9,,33.0,6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+125,9,67,2,1:31.1,1 1/4,33.1,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+126,9,77,3,1:31.4,1 1/2,33.1,8-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+127,9,50,4,1:31.4,ハナ,34.1,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+128,9,83,5,1:31.4,アタマ,32.9,11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+129,9,176,6,1:31.5,3/4,34.1,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+130,9,253,7,1:31.6,クビ,33.6,8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+131,9,128,8,1:31.6,アタマ,33.5,8-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+132,9,230,9,1:31.6,クビ,33.9,3-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+133,9,64,10,1:31.7,1/2,33.0,14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+134,9,220,11,1:31.7,ハナ,33.3,11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+135,9,188,12,1:31.8,クビ,33.2,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+136,9,17,13,1:31.8,クビ,32.9,16-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+137,9,80,14,1:31.9,3/4,32.8,16-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+138,9,286,15,1:32.0,クビ,33.2,14-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+139,9,153,16,1:32.0,アタマ,34.4,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+140,9,66,17,1:32.0,クビ,34.4,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+141,9,169,18,1:32.1,アタマ,32.9,18-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+142,10,14,1,2:25.6,,33.1,13-12-14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+143,10,168,2,2:25.6,クビ,34.3,4-4-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+144,10,247,3,2:25.6,クビ,33.3,10-12-12-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+145,10,256,4,2:25.7,クビ,34.6,10-10-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+146,10,132,5,2:25.7,アタマ,34.1,3-3-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+147,10,266,6,2:25.7,クビ,33.6,13-12-12-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+148,10,54,7,2:25.9,3/4,33.1,17-17-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+149,10,28,8,2:26.0,1/2,33.9,10-10-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+150,10,31,9,2:26.0,クビ,33.4,15-15-15-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+151,10,164,10,2:26.2,1 1/4,35.4,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+152,10,279,11,2:26.3,クビ,34.4,8-7-10-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+153,10,135,12,2:26.4,1,34.3,4-6-8-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+154,10,142,13,2:26.8,2,34.3,15-15-15-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+155,10,27,14,2:26.9,3/4,35.5,2-2-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+156,10,138,15,2:27.0,クビ,35.2,8-7-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+157,10,235,16,2:27.0,ハナ,33.9,18-18-18-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+158,10,278,17,2:27.9,5,36.3,4-4-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+159,10,134,18,2:28.0,クビ,36.4,7-7-5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+160,11,13,1,2:22.7,,33.2,9-10-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+161,11,190,2,2:22.7,アタマ,33.4,6-6-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+162,11,15,3,2:22.8,3/4,34.0,18-18-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+163,11,87,4,2:22.8,ハナ,32.8,15-14-15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+164,11,228,5,2:23.0,1,33.4,3-4-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+165,11,30,6,2:23.1,1/2,33.1,13-10-17-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+166,11,255,7,2:23.1,ハナ,34.6,2-2-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+167,11,245,8,2:23.1,ハナ,33.8,3-3-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+168,11,86,9,2:23.1,アタマ,33.6,6-9-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+169,11,24,10,2:23.2,3/4,33.9,3-4-4-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+170,11,19,11,2:23.3,1/2,33.2,17-17-15-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+171,11,201,12,2:23.6,2,33.8,11-13-12-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+172,11,239,13,2:23.7,クビ,34.9,1-1-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+173,11,49,14,2:23.7,クビ,34.7,6-6-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+174,11,81,15,2:24.2,2 1/2,34.4,9-6-9-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+175,11,78,16,2:24.2,ハナ,34.4,11-10-12-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+176,11,112,17,2:24.2,ハナ,34.1,15-14-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+177,11,124,18,2:24.6,2 1/2,34.7,13-14-12-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+178,12,106,1,1:32.1,,33.9,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+179,12,288,2,1:32.1,クビ,34.2,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+180,12,71,2,1:32.1,同着,33.0,8-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+181,12,139,4,1:32.1,クビ,33.7,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+182,12,189,5,1:32.2,クビ,33.4,6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+183,12,57,6,1:32.3,1/2,33.3,8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+184,12,275,7,1:32.6,2,33.9,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+185,12,167,8,1:32.7,クビ,33.4,11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+186,12,166,9,1:32.8,3/4,33.1,15-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+187,12,137,10,1:32.9,3/4,33.9,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+188,12,261,11,1:32.9,クビ,33.2,16-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+189,12,109,12,1:33.1,1,33.6,11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+190,12,41,13,1:33.1,クビ,33.1,16-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+191,12,117,14,1:33.2,クビ,33.6,13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+192,12,91,15,1:33.3,1,34.1,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+193,12,280,16,1:33.4,1/2,34.7,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+194,12,133,17,1:33.9,3,34.2,14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+195,13,8,1,2:12.1,,35.3,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+196,13,1,2,2:12.2,クビ,35.2,5-5-4-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+197,13,2,3,2:12.6,2 1/2,35.0,11-12-12-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+198,13,7,4,2:12.6,アタマ,36.1,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+199,13,145,5,2:13.5,5,35.2,18-18-17-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+200,13,5,6,2:13.5,ハナ,36.1,9-9-8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+201,13,11,7,2:13.7,1,35.9,11-12-10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+202,13,126,8,2:13.7,クビ,36.7,7-7-5-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+203,13,237,9,2:13.7,アタマ,36.5,6-6-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+204,13,223,10,2:13.8,クビ,36.9,3-3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+205,13,120,11,2:14.2,2 1/2,36.2,14-14-14-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+206,13,232,12,2:14.5,2,36.8,7-7-10-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+207,13,9,13,2:14.8,1 3/4,36.3,17-17-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+208,13,104,14,2:14.9,3/4,36.9,15-14-14-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+209,13,191,15,2:15.1,1 1/2,37.1,16-16-12-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+210,13,233,16,2:15.2,クビ,37.6,11-10-8-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+211,13,110,17,2:15.3,3/4,38.0,3-3-5-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+212,13,225,,,,,10-10-14-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+213,14,195,1,1:09.2,,35.6,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+214,14,288,2,1:09.2,クビ,35.3,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+215,14,90,3,1:09.2,ハナ,35.2,5-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+216,14,135,4,1:09.4,1 1/4,35.1,10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+217,14,271,5,1:09.6,1 1/4,35.0,14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+218,14,40,6,1:09.6,クビ,35.6,5-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+219,14,56,7,1:09.7,クビ,35.2,14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+220,14,127,8,1:09.7,アタマ,35.6,7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+221,14,213,8,1:09.7,同着,35.9,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+222,14,231,10,1:09.7,ハナ,35.6,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+223,14,17,11,1:09.8,3/4,35.5,10-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+224,14,203,12,1:09.9,3/4,36.2,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+225,14,267,13,1:10.6,4,36.0,14-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+226,14,260,14,1:10.8,1 1/4,36.5,10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+227,14,189,15,1:11.9,7,37.8,7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+228,14,205,16,1:12.6,4,38.2,13-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+229,15,240,1,1:56.1,,34.5,5-5-5-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+230,15,75,2,1:56.1,クビ,35.2,3-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+231,15,168,3,1:56.3,1 1/4,34.0,15-13-11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+232,15,54,4,1:56.4,1/2,34.5,7-7-6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+233,15,97,5,1:56.5,クビ,33.8,16-16-14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+234,15,249,6,1:56.7,1 1/4,34.6,9-9-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+235,15,199,7,1:56.8,1/2,33.8,17-17-17-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+236,15,227,8,1:57.0,1 1/4,34.9,11-9-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+237,15,183,9,1:57.3,2,35.0,12-12-11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+238,15,144,10,1:57.4,3/4,35.3,7-8-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+239,15,72,11,1:57.6,3/4,36.2,3-4-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+240,15,186,12,1:57.6,アタマ,35.1,13-13-13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+241,15,65,13,1:57.9,1 3/4,36.0,6-5-6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+242,15,157,14,1:58.0,3/4,37.3,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+243,15,276,15,1:58.8,5,35.7,13-13-16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+244,15,171,16,2:00.0,7,39.0,2-2-2-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+245,15,132,,,,,9-9-14-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+246,16,87,1,3:04.5,,35.4,9-9-7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+247,16,15,2,3:04.5,ハナ,34.9,16-16-16-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+248,16,150,3,3:04.6,1,35.6,6-7-4-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+249,16,96,4,3:04.7,1/2,35.0,12-12-14-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+250,16,121,5,3:04.8,3/4,36.0,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+251,16,114,6,3:04.9,クビ,35.1,17-17-18-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+252,16,226,7,3:04.9,クビ,35.7,8-7-8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+253,16,86,8,3:05.0,クビ,35.8,9-9-8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+254,16,19,9,3:05.2,1,36.1,14-14-8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+255,16,123,10,3:05.4,1,36.0,6-6-12-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+256,16,154,11,3:05.5,1/2,36.0,9-9-14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+257,16,254,12,3:05.6,3/4,36.6,5-5-4-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+258,16,49,13,3:05.7,1/2,35.9,18-17-16-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+259,16,13,14,3:05.8,1,36.7,12-12-8-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+260,16,74,15,3:06.1,1 1/2,39.8,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+261,16,175,16,3:08.0,大差,39.0,3-3-3-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+262,16,24,17,3:08.5,3,39.4,4-4-4-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+263,16,112,18,3:08.9,2 1/2,39.4,15-14-12-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+264,17,2,1,1:56.7,,32.9,14-16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+265,17,178,2,1:57.1,２ 1/2,33.7,12-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+266,17,11,3,1:57.2,３／４,33.8,10-9-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+267,17,145,4,1:57.4,１ 1/4,33.3,16-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+268,17,1,5,1:57.4,ハナ,34.2,6-6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+269,17,104,6,1:57.5,アタマ,34.0,12-12-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+270,17,125,7,1:57.7,１ 1/4,34.2,11-12-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+271,17,92,8,1:57.7,クビ,34.4,9-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+272,17,7,9,1:57.7,アタマ,34.7,3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+273,17,139,10,1:57.7,ハナ,34.5,6-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+274,17,10,11,1:57.8,クビ,34.2,14-14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+275,17,129,12,1:58.5,４,35.6,5-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+276,17,109,13,1:58.7,１ 1/4,35.0,16-14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+277,17,216,14,1:58.9,１ 1/4,35.9,3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+278,17,255,15,1:59.2,１ 1/2,36.5,2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+279,17,52,16,1:59.2,アタマ,35.9,6-7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+280,17,273,17,1:59.9,４,37.2,1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+281,18,247,1,2:14.7,,33.3,14-15-15-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+282,18,67,2,2:14.8,クビ,34.5,4-3-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+283,18,20,3,2:15.1,1 3/4,34.5,5-5-4-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+284,18,266,4,2:15.1,アタマ,34.2,6-6-8-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+285,18,140,5,2:15.1,クビ,35.0,2-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+286,18,291,6,2:15.2,クビ,34.8,1-2-2-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+287,18,128,7,2:15.3,1/2,34.5,8-8-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+288,18,77,8,2:15.3,ハナ,34.7,6-6-5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+289,18,108,9,2:15.3,ハナ,34.0,14-13-13-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+290,18,80,10,2:15.3,アタマ,34.3,8-9-8-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+291,18,14,11,2:15.3,クビ,33.6,16-16-16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+292,18,253,12,2:15.6,1 1/2,34.9,2-3-5-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+293,18,82,13,2:15.6,ハナ,34.4,11-13-12-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+294,18,153,14,2:15.8,1 1/4,34.7,11-12-10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+295,18,274,15,2:15.9,1,34.7,11-9-13-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+296,18,47,16,2:16.2,1 3/4,34.4,17-17-17-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+297,18,137,17,2:16.4,1 1/4,34.2,17-17-18-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+298,18,176,18,2:16.6,1,35.4,10-9-10-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+299,19,51,1,1:31.8,,33.2,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+300,19,55,2,1:31.9,3/4,33.6,3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+301,19,135,3,1:31.9,クビ,33.5,6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+302,19,57,4,1:31.9,アタマ,32.8,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+303,19,133,5,1:32.0,3/4,32.6,18-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+304,19,71,6,1:32.1,1/2,33.5,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+305,19,277,7,1:32.3,1,33.9,5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+306,19,41,8,1:32.3,ハナ,33.5,13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+307,19,126,9,1:32.4,1/2,33.6,12-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+308,19,268,10,1:32.4,クビ,33.6,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+309,19,167,11,1:32.4,ハナ,34.3,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+310,19,44,12,1:32.4,アタマ,33.8,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+311,19,83,13,1:32.6,1 1/4,33.6,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+312,19,194,14,1:32.7,クビ,34.1,7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+313,19,288,15,1:32.7,アタマ,34.4,3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+314,19,26,16,1:32.7,クビ,34.2,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+315,19,33,17,1:33.0,1 1/2,34.1,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+316,19,106,18,1:33.5,3 1/2,35.3,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+317,20,61,1,2:22.7,,34.4,7-7-7-7,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+318,20,68,2,2:23.0,1 1/2,34.2,11-11-11-11,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+319,20,2,3,2:23.1,1/2,34.0,11-13-13-13,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+320,20,10,4,2:23.2,1/2,35.1,6-6-6-5,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+321,20,1,5,2:23.2,1/2,35.4,3-3-3-3,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+322,20,16,6,2:23.3,1/2,34.8,9-9-9-9,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+323,20,145,7,2:23.5,3/4,35.2,7-7-7-7,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+324,20,12,8,2:23.5,アタマ,34.6,13-12-11-11,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+325,20,236,9,2:23.7,1 1/4,35.6,5-5-5-5,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+326,20,155,10,2:24.1,2 1/2,34.7,14-14-15-15,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+327,20,8,11,2:24.1,ハナ,36.4,2-2-2-2,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+328,20,196,12,2:24.2,クビ,35.1,15-14-13-13,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+329,20,46,13,2:24.5,1 1/2,34.9,17-17-17-18,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+330,20,6,14,2:24.8,2,35.4,18-18-17-15,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+331,20,7,15,2:24.9,1/2,38.1,1-1-1-1,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+332,20,104,16,2:25.1,1 1/2,36.5,9-10-9-9,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+333,20,42,17,2:26.4,8,38.5,3-3-3-3,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+334,20,34,18,2:28.7,大差,39.3,15-16-16-15,,2026-12-28,https://keiba.jp/db/race/202611290512/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+335,21,234,1,1:50.0,,35.8,5-3-3-6,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+336,21,39,2,1:50.0,アタマ,35.6,7-7-8-9,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+337,21,187,3,1:50.0,ハナ,36.1,1-1-1-1,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+338,21,250,4,1:50.3,1 1/2,36.0,11-11-5-3,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+339,21,283,5,1:50.3,ハナ,36.3,2-2-2-2,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+340,21,119,6,1:50.6,1 3/4,36.1,10-9-9-7,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+341,21,170,7,1:50.8,1 1/2,36.1,8-9-11-11,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+342,21,158,8,1:51.0,1 1/4,36.4,14-13-11-11,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+343,21,215,9,1:51.0,クビ,36.5,8-7-9-7,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+344,21,238,10,1:51.1,1/2,36.9,3-3-3-3,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+345,21,63,11,1:51.2,クビ,36.1,15-15-16-13,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+346,21,289,12,1:51.5,2,36.6,12-11-13-13,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+347,21,152,13,1:51.6,クビ,37.3,5-6-5-3,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+348,21,182,14,1:51.8,1 1/2,36.8,15-15-15-13,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+349,21,184,15,1:51.8,クビ,37.0,12-13-13-16,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+350,21,262,16,1:53.8,大差,39.5,3-3-5-9,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+351,22,130,1,1:33.3,,33.4,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+352,22,118,2,1:33.4,1/2,33.1,14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+353,22,209,3,1:33.7,1 1/2,33.9,5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+354,22,263,4,1:33.8,3/4,34.3,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+355,22,248,5,1:33.8,アタマ,33.5,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+356,22,37,6,1:33.8,クビ,33.3,16-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+357,22,265,7,1:34.0,3/4,34.0,7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+358,22,146,8,1:34.0,ハナ,33.5,15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+359,22,147,9,1:34.0,ハナ,34.3,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+360,22,257,10,1:34.0,クビ,33.8,11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+361,22,200,11,1:34.1,1/2,34.5,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+362,22,98,12,1:34.2,クビ,33.4,17-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+363,22,282,13,1:34.2,クビ,33.6,17-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+364,22,107,14,1:34.5,1 1/2,34.7,5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+365,22,193,15,1:34.8,1 3/4,34.7,11-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+366,22,85,16,1:35.0,1 1/2,35.1,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+367,22,287,17,1:35.2,1 1/4,35.2,7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+368,22,251,18,1:36.1,5,36.4,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+369,23,105,1,1:33.7,,35.1,7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+370,23,161,2,1:34.0,2,35.0,15-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+371,23,69,3,1:34.0,ハナ,35.3,7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+372,23,270,4,1:34.2,1,35.5,11-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+373,23,281,5,1:34.2,クビ,36.0,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+374,23,221,6,1:34.4,3/4,35.6,11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+375,23,163,7,1:34.4,クビ,35.2,16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+376,23,177,8,1:34.6,1 1/4,35.0,18-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+377,23,246,9,1:35.1,3,36.7,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+378,23,208,10,1:35.3,1 1/4,36.5,9-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+379,23,94,11,1:35.4,クビ,36.9,6-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+380,23,272,12,1:35.9,3,36.9,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+381,23,206,13,1:36.1,1,37.1,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+382,23,35,14,1:36.2,1/2,37.4,9-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+383,23,217,15,1:36.4,1,38.2,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+384,23,207,16,1:36.4,アタマ,38.3,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+385,23,156,17,1:36.5,3/4,37.2,16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+386,23,269,18,1:37.5,6,38.9,4-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+387,24,136,1,2:02.4,,36.1,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+388,24,22,2,2:02.5,クビ,35.2,11-11-13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+389,24,62,3,2:03.0,3 1/2,35.5,17-17-16-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+390,24,113,4,2:03.1,1/2,36.1,8-10-10-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+391,24,141,5,2:03.5,2 1/2,36.1,13-13-14-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+392,24,60,6,2:03.7,1,36.8,8-8-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+393,24,115,7,2:03.8,クビ,36.0,16-16-17-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+394,24,73,8,2:03.9,1/2,37.1,5-6-7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+395,24,179,9,2:03.9,ハナ,37.6,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+396,24,165,10,2:03.9,ハナ,36.7,12-11-11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+397,24,149,11,2:03.9,クビ,36.8,13-13-11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+398,24,36,12,2:04.0,クビ,36.6,15-15-14-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+399,24,29,13,2:04.1,1/2,37.5,5-6-4-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+400,24,159,14,2:04.3,1 1/4,37.8,5-5-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+401,24,93,15,2:04.4,クビ,38.1,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+402,24,212,16,2:04.6,1 1/2,37.8,10-8-7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+403,24,222,17,2:05.0,2 1/2,38.5,2-4-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+408,1,6,5,2:33.7,3/4,37.1,12-11-7-6,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+410,1,9,7,2:34.1,1,37.3,10-11-13-16,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+411,1,12,8,2:34.3,1,37.7,14-13-7-10,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+412,1,4,9,2:34.4,1,37.7,7-7-7-7,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+413,1,10,10,2:34.5,1/2,37.9,7-9-7-12,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+414,1,11,11,2:34.9,2 1/2,38.3,12-13-7-12,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+415,1,8,12,2:35.2,1 1/2,39.2,1-1-1-1,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+416,1,5,13,2:35.2,ハナ,38.3,7-7-13-12,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+417,1,3,14,2:35.6,2 1/2,39.5,3-3-2-2,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+418,1,14,15,2:36.4,5,40.4,10-9-2-2,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+419,1,7,16,2:38.5,大差,42.4,2-2-2-7,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T11:07:55+09:00,2026-12-28T11:59:40+09:00
+436,25,6,2,1:49.7,0.1,34.1,4-4-4-4,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+437,26,6,1,1:48.3,-0.2,35.7,5-6-7-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+438,27,6,3,2:00.7,0.2,35.4,9-8-7-8,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+439,28,6,12,2:02.5,1.0,34.8,16-14-15-15,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+440,29,16,1,2:49.49,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+441,30,7,12,1:39.4,4.6,36.4,12-12,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+442,31,16,1,2:34.70,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+443,32,6,2,2:11.6,0.1,35.1,8-8-7-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+444,33,11,1,1:49.8,-0.2,34.3,5-6-6-5,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+445,34,6,3,2:02.4,0.1,34.8,6-6-7-8,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+446,35,16,1,2:33.60,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+447,36,16,4,2:05.2,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+448,37,7,4,2:01.5,0.9,36.0,1-1-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+449,38,7,2,2:03.5,0.1,35.2,3-2-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+450,40,2,4,1:37.7,0.8,34.1,10-10,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+451,39,8,4,2:05.9,0.4,34.2,8-8-8-9,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+452,41,6,4,2:25.5,0.7,34.1,6-7-7-7,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+453,42,11,3,1:48.4,0.2,32.7,3-3-3,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+454,43,2,1,1:47.9,-0.2,35.0,2-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+455,43,8,5,1:48.3,0.4,35.1,5-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+456,44,7,1,2:03.8,-0.4,36.2,2-2-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+457,45,6,2,1:48.1,0.5,36.0,8-8-8-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+458,46,12,2,2:02.3,0.3,33.5,12-10-3,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+459,47,4,1,2:03.3,-0.3,34.2,3-3-2-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+460,48,7,8,2:00.4,0.6,35.9,13-12-7-10,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+461,48,2,4,1:59.9,0.1,35.2,11-10-9-10,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+462,50,6,6,2:01.3,0.4,34.5,11-12-9-8,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+463,51,8,1,2:00.6,-0.2,34.7,6-7-8-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+464,52,11,1,2:00.2,-0.1,35.0,14-14-11-10,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+465,54,4,1,2:02.8,-0.4,34.4,8-8-2-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+466,53,9,1,2:02.1,-0.1,35.3,8-6-5-4,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+467,55,7,2,1:59.9,0.1,34.9,10-10-10-9,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+468,56,12,1,2:00.2,-0.4,34.5,11-12-2-2,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+469,57,2,1,2:00.5,-0.1,34.1,4-5-5-5,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+470,58,5,8,2:06.3,1.5,36.7,11-10-10-10,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+471,59,8,,,,,,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+472,60,8,1,1:46.9,0.0,34.0,3-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+473,61,6,8,1:48.8,0.7,35.1,12-12-12-11,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+474,62,7,1,1:59.8,-0.2,34.9,9-7-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+475,63,12,1,2:01.9,-0.5,36.6,11-11-10-8,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+476,64,6,3,2:03.7,0.3,34.4,7-7-7-7,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+477,65,4,4,2:00.0,0.3,34.4,8-8-7-7,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+478,66,9,6,1:50.2,0.8,33.4,8-8-8-8,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+479,67,8,1,1:46.0,-1.0,34.4,1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+480,68,6,9,1:47.8,0.6,35.7,3-3,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+481,70,7,2,1:57.1,0.0,34.2,9-8-9-8,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+482,69,16,2,2:42.6,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+483,70,2,,,,,,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+484,70,8,17,1:59.3,2.2,38.0,1-1-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+485,70,11,6,1:57.6,0.5,33.9,14-15-14-13,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+486,71,12,8,2:24.8,0.6,33.7,15-16-15-15,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+487,73,4,4,2:11.7,0.5,34.3,10-11-8-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+488,72,5,3,2:13.3,0.3,34.5,3-3-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+489,74,16,1,2:51.36,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+490,75,5,6,2:13.5,0.7,35.5,2-2-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+491,76,7,6,2:25.1,0.8,34.3,16-13-5-4,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+492,76,2,1,2:24.3,-0.4,33.5,4-3-6-4,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+493,76,8,,,,,,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+494,76,11,5,2:25.0,0.7,33.2,10-11-14-13,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+495,77,16,4,2:33.4,0.5,35.0,7-7-7-7,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+496,78,6,2,2:00.6,0.0,34.9,12-12-12-9,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+497,79,1,1,1:46.7,-0.4,33.8,2-2-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+498,80,9,2,1:59.6,0.1,33.5,6-5-4,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+499,81,12,1,2:26.9,-0.3,33.6,6-2-2-2,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+500,82,16,2,2:32.8,0.7,36.5,3-3-3-3,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+501,83,6,4,1:47.9,0.4,34.9,9-9-10-10,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+502,84,6,4,2:02.6,0.4,36.4,10-10-9-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+503,85,16,1,2:27.43,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+504,86,4,2,2:41.0,0.1,36.0,8-7-8-6,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+505,87,10,1,1:35.8,-0.1,34.4,10-10,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+506,88,9,1,2:24.7,-0.8,35.3,4-4-3-3,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+507,89,12,1,2:12.4,-0.6,33.6,4-3-3-3,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+508,90,5,2,2:00.2,0.0,34.4,14-14-12-11,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+509,91,5,2,2:00.8,0.1,35.2,12-12-15-15,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+510,92,4,1,2:12.4,-0.3,34.3,5-3-5-5,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+511,93,11,5,2:00.3,0.4,33.1,15-15-15-15,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+512,94,7,2,2:11.9,0.3,34.2,9-10-7-3,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+513,94,9,5,2:12.7,1.1,34.6,13-13-9-9,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+514,95,8,1,2:11.8,-0.1,36.0,1-1-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+515,96,10,1,1:45.8,-0.2,33.4,3-3-3,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+516,98,4,3,3:04.5,0.4,36.3,15-12-2-1,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+517,98,7,14,3:08.4,4.3,39.4,16-16-11-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+518,97,16,1,2:28.65,-0.1,36.1,3-4-4-2,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+519,98,2,6,3:04.8,0.7,35.5,8-9-14-15,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+520,98,12,2,3:04.5,0.4,35.8,17-16-8-5,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+521,98,8,16,3:09.3,5.2,40.7,2-2-2-10,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+522,99,3,1,2:00.9,0.6,34.8,2-2-2-1,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+523,101,11,5,2:11.6,0.5,34.1,8-8-10-9,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+524,100,6,7,2:13.3,0.9,35.0,4-6-6-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+525,102,1,1,1:46.8,-0.1,33.3,3-3-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+526,104,16,6,2:26.0,0.5,33.5,9-3-4-4,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+527,103,6,13,1:47.5,0.6,33.8,18-15,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+528,106,7,6,1:59.1,0.7,35.6,14-13-5-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+529,105,5,1,2:11.8,-0.1,35.2,12-12-10-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+530,107,9,1,2:32.2,-0.3,35.7,8-8-7-5,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+531,108,2,3,2:32.0,0.2,35.4,1-1-1-1,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+532,108,11,1,2:31.8,0.0,34.9,6-5-5-3,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+533,109,1,1,2:00.5,-0.3,34.9,7-7-4-3,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+534,109,10,11,2:01.7,1.2,35.5,14-14-12-10,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+535,110,3,3,2:01.2,0.3,34.9,2-2-2-3,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+536,111,5,4,2:14.7,0.2,35.5,7-7-3-4,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+537,112,8,11,2:11.9,2.1,39.5,1-1-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+538,113,7,3,2:12.2,0.1,36.4,14-13-3-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+539,113,2,1,2:12.1,-0.1,36.0,7-7-7-5,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+540,114,6,5,2:01.9,0.2,35.7,12-12-13-12,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+541,115,10,1,1:46.0,-0.1,33.7,2-3-3,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+542,116,12,1,3:32.2,-0.7,34.9,5-5-5-1,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+543,117,5,2,2:28.2,0.4,34.3,5-5-9-9,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+544,118,6,1,1:48.0,-0.1,34.7,4-4-4-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+545,119,9,1,2:33.5,-0.4,37.0,5-7-7-3,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+546,120,5,1,2:15.1,-0.1,34.5,7-7-7-7,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+547,121,3,5,1:46.7,0.8,34.0,2-2,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+548,122,2,1,2:27.05,-0.2,,5-5-5-4,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+549,123,8,5,,,,,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+550,124,7,8,1:56.8,0.6,34.6,5-6-5-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+551,125,4,1,2:39.8,-0.1,34.9,3-3-4-3,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+552,126,1,2,1:57.3,0.3,34.7,4-4-6-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+553,126,10,3,1:57.3,0.3,33.9,11-10-14-13,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+554,127,6,1,1:59.9,-0.1,34.5,5-5-4-4,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+555,128,16,9,2:01.6,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+556,129,12,1,3:14.0,0.0,35.3,6-7-6-5,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+557,130,5,6,2:01.9,0.5,34.7,5-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+558,132,4,1,2:32.9,0.0,34.5,5-6-6-4,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+559,131,1,1,2:23.7,-0.1,34.2,4-3-2-3,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+560,132,9,11,2:33.9,1.0,35.2,7-9-9-9,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+561,131,10,2,2:23.8,0.1,33.7,8-8-7-7,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+562,133,6,8,1:59.2,0.6,35.3,13-13-12-13,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+563,134,16,1,2:08.62,-0.3,33.3,1-1-1-1,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+564,135,5,2,2:26.9,0.9,36.1,1-1-1-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+565,136,3,1,2:00.5,1.0,35.2,1-1-1-1,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+566,137,8,1,2:11.1,-0.5,36.0,1-1-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+567,137,11,11,2:12.6,1.5,37.0,8-8-6-5,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+568,138,6,1,2:12.0,-0.1,35.0,4-4-6-4,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+569,139,16,5,2:46.4,18.2,40.1,2-2-2-2,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+570,140,9,1,2:41.7,-0.1,35.1,6-7-8-8,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+571,141,16,2,2:05.7,0.0,33.8,2-2-2-2,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+572,142,7,10,2:02.6,1.1,36.1,12-13-13-13,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+573,143,2,5,,,,,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+574,144,5,1,2:13.2,-0.2,33.2,2-2-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+575,145,16,1,2:29.02,-0.2,,1-1-1-1,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+576,146,6,9,1:58.6,0.6,35.2,7-8-7-7,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+577,148,3,3,2:01.5,0.2,34.1,3-3-4-4,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+578,147,1,1,2:11.69,-0.1,33.8,4-4-4-3,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+579,149,7,8,2:11.0,0.8,35.2,5-5-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+580,150,5,1,2:14.8,-0.2,33.8,2-2-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+581,149,11,1,2:10.2,-0.2,34.0,8-8-6-6,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+582,151,14,1,1:54.8,-0.6,36.8,3-3-3-3,,2026-12-28,https://db.netkeiba.com/horse/result/2023102979/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+583,153,4,4,2:24.2,0.3,34.8,6-7-6-3,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+584,152,1,14,,,,,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+585,153,6,7,2:24.4,0.5,34.5,12-12-15-14,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+586,155,3,1,1:59.5,0.5,34.2,1-1-1-1,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+587,154,16,11,2:26.9,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+588,156,7,12,1:59.2,0.6,33.3,2-3-3,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+589,156,10,1,1:58.6,-0.1,32.3,9-6-8,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+590,156,8,6,1:58.8,0.2,33.1,1-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+591,157,14,7,1:56.5,1.0,39.7,10-9-9-6,,2026-12-28,https://db.netkeiba.com/horse/result/2023102979/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+592,159,9,2,2:30.3,0.1,34.2,14-9-9-8,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+593,158,13,1,2:04.5,-0.5,35.4,1-1-1-1,,2026-12-28,https://db.netkeiba.com/horse/result/2023107089/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+594,160,11,1,2:11.0,-0.3,34.2,9-10-10-8,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+595,162,4,,,,,,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+596,162,1,4,2:20.9,0.6,34.4,4-4-4-5,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+597,162,7,9,2:21.9,1.6,35.6,6-6-4-3,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+598,162,2,3,2:20.8,0.5,33.8,8-8-10-9,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+599,161,15,2,1:47.1,0.1,33.2,7-5-5,,2026-12-28,https://db.netkeiba.com/horse/result/2023107247/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+600,162,10,2,2:20.3,0.0,33.4,10-8-9-9,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+601,163,6,6,3:47.5,0.3,34.0,8-8-7-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+602,164,5,7,1:58.1,0.5,33.8,6-6-9-6,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+603,166,3,1,2:11.6,0.2,35.0,5-5-4-2,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+604,165,16,3,2:28.2,0.2,,6-5-5-4,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+605,168,14,7,1:55.0,2.4,37.2,9-10-10-10,,2026-12-28,https://db.netkeiba.com/horse/result/2023102979/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+606,167,15,1,2:00.7,-0.3,33.9,8-9-8-7,,2026-12-28,https://db.netkeiba.com/horse/result/2023107247/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+607,169,13,1,2:01.0,-0.1,34.5,6-7-7-7,,2026-12-28,https://db.netkeiba.com/horse/result/2023107089/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+608,170,4,11,2:32.4,0.9,36.1,4-4-4-4,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+609,170,7,2,2:31.6,0.1,35.5,2-3-2-2,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+610,170,2,3,2:31.6,0.1,35.0,9-9-8-7,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+611,170,8,13,2:32.6,1.1,36.7,2-2-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+612,170,11,4,2:31.7,0.2,34.6,14-14-15-12,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+613,171,14,1,2:00.9,-0.2,34.0,4-4-4-4,,2026-12-28,https://db.netkeiba.com/horse/result/2023102979/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+614,172,5,2,2:25.7,0.0,34.4,1-1-1-1,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+615,173,16,2,2:26.5,0.1,,1-1-1-1,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+616,174,3,3,2:13.0,0.3,34.0,3-3-3-3,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+617,174,12,8,2:13.6,0.9,33.6,11-11-11-11,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+618,175,13,3,1:45.5,0.0,33.4,4-4-4,,2026-12-28,https://db.netkeiba.com/horse/result/2023107089/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+619,176,9,1,3:32.0,-0.2,34.8,6-4-2-1,,2026-12-28,https://db.netkeiba.com/horse/result/2021105829/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+620,176,6,4,3:32.6,0.6,34.4,11-12-13-12,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+621,177,15,1,2:00.2,-0.1,34.9,9-9-8-8,,2026-12-28,https://db.netkeiba.com/horse/result/2023107247/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+622,178,4,1,3:02.0,-0.5,34.1,6-6-5-3,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+623,178,5,9,3:04.4,2.4,36.3,2-2-2-8,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+624,179,7,7,2:31.7,1.0,36.7,4-3-3-3,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+629,180,14,1,1:59.1,-0.4,35.2,14-14-13-9,,2026-12-28,https://db.netkeiba.com/horse/result/2023102979/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+632,181,10,2,2:00.8,0.2,,7-8-8-8,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+638,184,16,1,2:26.75,-0.3,,5-5-4-3,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+648,186,16,3,2:28.2,0.3,,11-11-11-6,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+649,187,3,9,1:58.3,0.6,35.4,4-4-4-2,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+650,188,16,5,2:29.5,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+651,188,10,7,2:30.1,2.4,,9-9-8,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+652,188,6,9,,,,,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+653,190,4,9,1:59.4,1.2,36.1,8-6-2-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+654,191,15,13,2:15.0,1.0,34.3,15-15-14-15,,2026-12-28,https://db.netkeiba.com/horse/result/2023107247/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+655,192,7,11,2:21.9,5.0,41.6,6-6-6-10,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+656,192,11,4,2:17.4,0.5,37.3,3-5-3-3,,2026-12-28,https://db.netkeiba.com/horse/result/2021105898/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+657,193,13,1,2:25.9,0.0,33.8,5-7-8-4,,2026-12-28,https://db.netkeiba.com/horse/result/2023107089/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+658,194,16,1,2:27.78,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+659,195,4,11,,,,,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+660,196,3,1,2:24.0,0.1,34.9,2-2-2-2,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+661,196,5,12,2:25.0,1.0,35.1,8-8-11-12,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+662,196,12,5,2:24.3,0.3,34.2,14-14-15-17,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+663,195,8,14,,,,,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+664,196,6,7,2:24.7,0.7,34.9,17-17-16-7,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+672,198,5,1,2:30.9,-0.1,33.9,4-4-4-4,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00

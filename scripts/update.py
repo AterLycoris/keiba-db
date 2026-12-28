@@ -115,6 +115,20 @@ def main() -> int:
     result["race_profiles"] = len(payload.get("race_profiles", []))
 
     keibadb.export_json()
+    # Pagesから直接取れる形: docs/export/ にJSONとCSVを置く
+    import csv as _csv
+    exp = ROOT / "docs" / "export"
+    exp.mkdir(parents=True, exist_ok=True)
+    for jf in (ROOT / "data-export").glob("*.json"):
+        shutil.copy(jf, exp / jf.name)
+        rows = json.loads(jf.read_text(encoding="utf-8"))
+        if isinstance(rows, list) and rows:
+            cols = list(rows[0].keys())
+            with open(exp / (jf.stem + ".csv"), "w", newline="", encoding="utf-8") as f:
+                w = _csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
+                w.writeheader()
+                for r in rows:
+                    w.writerow({k: ("" if r.get(k) is None else r.get(k)) for k in cols})
     for d in ["docs", "site"]:
         shutil.copy(ROOT / "data" / "keiba.sqlite3",
                     ROOT / d / "keiba.sqlite3")
