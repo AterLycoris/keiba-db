@@ -101,6 +101,7 @@ function render(){
 function fillRaces(){
  const gr='';
  const lg=loadGroups().races;
+ const today=new Date().toISOString().slice(0,10);
  const all=db.exec("SELECT race_id,race_date,racecourse,race_name,grade FROM races ORDER BY race_date DESC")[0].values;
  const races=all.filter(r=>!gr||(gr==='none'?!lg[r[0]]:String(lg[r[0]]||'')===gr));
  document.getElementById('race').innerHTML=races.map(r=>`<option value="${r[0]}">${esc(r[1])} ${esc(r[2])} ${esc(r[3])}（${esc(r[4])}${lg[r[0]]?'／G'+lg[r[0]]:''}）</option>`).join("");
@@ -146,6 +147,9 @@ async function load(){
  const buf=await (await fetch('keiba.sqlite3?v=1798445703')).arrayBuffer();
  db=new SQL.Database(new Uint8Array(buf));
  fillRaces();
+ const today=new Date().toISOString().slice(0,10);
+ const latest=db.exec(`SELECT race_id FROM races WHERE race_date<='${today}' ORDER BY race_date DESC LIMIT 1`);
+ if(latest.length&&latest[0].values.length)document.getElementById('race').value=String(latest[0].values[0][0]);
  render(); renderRace();
  fetch('export/meta.json').then(r=>r.json()).then(m=>{document.getElementById('exportUpdated').textContent='最終更新: '+m.exported_at+'（'+Object.entries(m.counts).map(([k,v])=>k+' '+v+'件').join(' / ')+'）';}).catch(()=>{document.getElementById('exportUpdated').textContent='更新日時を取得できませんでした';});
 }
@@ -165,7 +169,7 @@ function profileText(col){
  return `<div class="txt">${esc(v[0])}</div><div class="meta">${esc(v[1]||'')} ${esc((v[2]||'').slice(0,10))}</div>`;
 }
 function pastRacesHtml(){
- const q=`SELECT r.race_date,r.racecourse,r.race_name,r.grade,r.surface,r.distance_m,r.weather,r.going,res.finish,e.jockey,e.popularity,res.time_text,res.margin_text,res.last3f,res.passing_text,n.win_reason,n.lose_reason,n.special_note,n.lose_tags,n.running_style
+ const q=`SELECT r.race_id,r.race_date,r.racecourse,r.race_name,r.grade,r.surface,r.distance_m,r.weather,r.going,res.finish,e.jockey,e.popularity,res.time_text,res.margin_text,res.last3f,res.passing_text,n.win_reason,n.lose_reason,n.special_note,n.lose_tags,n.running_style
   FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id
   LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id
   LEFT JOIN horse_race_notes n ON n.horse_name=hh.name AND n.race_date=r.race_date AND n.racecourse=r.racecourse AND n.race_name=r.race_name
@@ -174,16 +178,16 @@ function pastRacesHtml(){
  if(!rows.length)return '<div class="meta">収録レースなし</div>';
  return `<table class="reason"><thead><tr><th>レース・状態</th><th>結果</th><th>理由・特記</th></tr></thead><tbody>`+
  rows.map(r=>{
-  const fin=r[8];
+  const fin=r[9];
   let reason='';
-  if(fin===1)reason=`<b>勝利理由</b>：${esc(r[15]||'未記入')}`;
-  else if(fin===2||fin===3)reason=`<b>勝利理由</b>：${esc(r[15]||'未記入')}<br><b>敗北理由</b>：${esc(r[16]||'未記入')}`;
-  else if(fin)reason=`<b>敗北理由</b>：${esc(r[16]||'未記入')}`;
-  else reason=esc(r[16]||'');
-  if(r[17])reason+=`<br><b>特記</b>：${esc(r[17])}`;
-  if(r[18])reason+='<br>'+r[18].split(',').map(x=>`<span style="display:inline-block;background:#3a2a1c;color:#f0c48a;border-radius:999px;padding:1px 7px;font-size:11px;margin:1px">${esc(x.trim())}</span>`).join('');
-  if(r[19])reason+=`<br><b>脚質</b>：${esc(r[19])}`;
-  return `<tr><td>${esc(r[0])} ${esc(r[2])}（${esc(r[3]||'')})<br>${esc(r[1])}${esc(r[4]||'')}${r[5]?esc(r[5])+'m':''}${r[7]?'・'+esc(r[7]):''}${r[6]?'・'+esc(r[6]):''}</td><td>${fin?esc(fin)+'着':''}${r[10]?'（'+esc(r[10])+'人気）':''}<br>${esc(r[9]||'')}${r[11]?'<br>'+esc(r[11]):''}${r[13]?'<br>上がり'+esc(r[13]):''}</td><td>${reason}</td></tr>`;
+  if(fin===1)reason=`<b>勝利理由</b>：${esc(r[16]||'未記入')}`;
+  else if(fin===2||fin===3)reason=`<b>勝利理由</b>：${esc(r[16]||'未記入')}<br><b>敗北理由</b>：${esc(r[17]||'未記入')}`;
+  else if(fin)reason=`<b>敗北理由</b>：${esc(r[17]||'未記入')}`;
+  else reason=esc(r[17]||'');
+  if(r[18])reason+=`<br><b>特記</b>：${esc(r[18])}`;
+  if(r[19])reason+='<br>'+r[19].split(',').map(x=>`<span style="display:inline-block;background:#3a2a1c;color:#f0c48a;border-radius:999px;padding:1px 7px;font-size:11px;margin:1px">${esc(x.trim())}</span>`).join('');
+  if(r[20])reason+=`<br><b>脚質</b>：${esc(r[20])}`;
+  return `<tr><td>${esc(r[1])} <a class="horse" onclick="showRace(${r[0]})">${esc(r[3])}</a>（${esc(r[4]||'')})<br>${esc(r[2])}${esc(r[5]||'')}${r[6]?esc(r[6])+'m':''}${r[8]?'・'+esc(r[8]):''}${r[7]?'・'+esc(r[7]):''}</td><td>${fin?esc(fin)+'着':''}${r[11]?'（'+esc(r[11])+'人気）':''}<br>${esc(r[10]||'')}${r[12]?'<br>'+esc(r[12]):''}${r[14]?'<br>上がり'+esc(r[14]):''}</td><td>${reason}</td></tr>`;
  }).join('')+'</tbody></table>';
 }
 
@@ -357,6 +361,7 @@ function showHorse(name){ curHorse=name; curDetailTab='profile'; document.getEle
  document.getElementById('tabHorse').hidden=false;
  window.scrollTo(0,0);
 }
+function showRace(id){ showTab('races'); document.getElementById('race').value=String(id); renderRace(); window.scrollTo(0,0); }
 function showTab(which){
  document.getElementById('footerMain').hidden=false; document.getElementById('footerDetail').hidden=true;
  document.getElementById('tabHorse').hidden=true;
