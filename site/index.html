@@ -108,7 +108,7 @@ function renderRace(){
    LEFT JOIN race_results r ON r.race_id=e.race_id AND r.horse_id=e.horse_id
    WHERE e.race_id=${Number(id)} ORDER BY (r.finish IS NULL), r.finish, e.horse_number`);
  const rows=res.length?res[0].values:[];
- document.getElementById('raceRows').innerHTML=rows.map(r=>`<tr><td>${esc(r[0]??"")}</td><td>${esc(r[1]??"")}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td></tr>`).join("");
+ document.getElementById('raceRows').innerHTML=rows.map(r=>`<tr><td>${esc(r[0]??"")}</td><td>${esc(r[1]??"")}</td><td><a class="horse" onclick="showHorse('${r[2]}')">${esc(r[2])}</a></td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td></tr>`).join("");
  const pay=db.exec(`SELECT bet_type,combination,payout_yen FROM payouts WHERE race_id=${Number(id)} ORDER BY payout_id`);
  document.getElementById('payouts').textContent=pay.length?("払戻: "+pay[0].values.map(p=>`${p[0]} ${p[1]} ${p[2].toLocaleString()}円`).join("／")):"";
 }
