@@ -518,5 +518,55 @@
   "is_primary": 0,
   "captured_at": "2026-12-28T13:05:50+09:00",
   "note": null
+ },
+ {
+  "source_id": 53,
+  "url": "https://www.sanspo.com/race/article/general/20261227-JCNPHR27XNH35E3DZTPBTXQQRQ/",
+  "title": "中山金杯 登録・出走予定",
+  "target_type": "race",
+  "target_ref": "中山金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認"
+ },
+ {
+  "source_id": 54,
+  "url": "https://www.sanspo.com/race/article/general/20261227-CSBMXUFG5VDC5BY4A6LBFGE5LM/",
+  "title": "京都金杯 登録・出走予定",
+  "target_type": "race",
+  "target_ref": "京都金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認"
+ },
+ {
+  "source_id": 55,
+  "url": "https://www.keibanomiryoku.com/article/fairy-stakes-2027-entry.html",
+  "title": "フェアリーステークス 登録・出走予定",
+  "target_type": "race",
+  "target_ref": "フェアリーステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認"
+ },
+ {
+  "source_id": 56,
+  "url": "https://www.keibanomiryoku.com/%e3%82%b7%e3%83%b3%e3%82%b6%e3%83%b3%e8%a8%98%e5%bf%b5",
+  "title": "シンザン記念 登録・出走予定",
+  "target_type": "race",
+  "target_ref": "シンザン記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認"
+ },
+ {
+  "source_id": 57,
+  "url": "https://jra.jp/datafile/seiseki/replay/jyusyo.html",
+  "title": "JRA 重賞レース一覧 2027年",
+  "target_type": "race",
+  "target_ref": "2027年重賞日程",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "対象レースの日程・距離確認"
  }
 ]
