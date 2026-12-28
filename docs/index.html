@@ -57,6 +57,7 @@ footer.detail button{font-size:13px;padding:14px 2px}
 <div class="meta" id="meta">読み込み中…</div>
 </section>
 <section id="tabHorse" hidden><div id="horseDetail"></div></section>
+<section id="tabPedigree" hidden><div id="pedigreeMain"></div></section>
 <section id="tabRaces" hidden>
 <div class="controls"><select id="raceGroup"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option><option value="none">未設定</option></select><select id="race"></select></div>
 <div class="meta" id="raceInfo"></div>
@@ -67,7 +68,7 @@ footer.detail button{font-size:13px;padding:14px 2px}
 <div class="meta" id="payouts"></div>
 </section>
 </main>
-<footer id="footerMain"><button id="btnHorses" class="active">馬から見る</button><button id="btnRaces">レースから見る</button></footer>
+<footer id="footerMain"><button id="btnHorses" class="active">馬から見る</button><button id="btnRaces">レースから見る</button><button id="btnPedigree">血統</button></footer>
 <footer id="footerDetail" class="detail" hidden></footer>
 <script>
 let db=null;
@@ -123,7 +124,7 @@ document.getElementById('race').addEventListener('change',renderRace);
 document.getElementById('raceGroup').addEventListener('change',()=>{fillRaces();renderRace();});
 
 let curHorse=null, curDetailTab='profile';
-const DETAIL_TABS=[['profile','個別ページ'],['past','過去レース'],['strengths','得意不得意'],['analysis','分析'],['remarks','備考'],['pedigree','血統']];
+const DETAIL_TABS=[['profile','個別ページ'],['past','過去レース'],['strengths','得意不得意'],['analysis','分析'],['remarks','備考']];
 function renderDetailFooter(){
  const f=document.getElementById('footerDetail');
  f.innerHTML=DETAIL_TABS.map(([k,label])=>`<button class="${curDetailTab===k?'active':''}" onclick="showDetailTab('${k}')">${label}</button>`).join('');
@@ -167,7 +168,7 @@ function pedigreeHtml(){
 祖父・祖母：父・母の行をたどって当たる馬
 子供：父または母がキーワードの馬
 系譜：キーワードの馬の父母・祖父母と、子供・孫までをたどって表示</div></div></details>
- <div class="controls"><input id="pedQ" type="search" placeholder="馬名" value="${esc(curHorse)}" size="24">
+ <div class="controls"><input id="pedQ" type="search" placeholder="馬名" value="${esc(curHorse||'')}" size="24">
  <select id="pedRel"><option value="name">名前</option><option value="sire">父</option><option value="dam">母</option><option value="grandfather">祖父</option><option value="grandmother">祖母</option><option value="children">子供</option><option value="lineage">系譜</option></select>
  <button onclick="renderPedigree()" style="padding:10px 16px;border-radius:8px;border:1px solid #33404d;background:#22303e;color:#fff;cursor:pointer">検索</button></div>
  <div id="pedResult"></div>`;
@@ -244,7 +245,6 @@ function renderHorseDetail(){
  else if(curDetailTab==='strengths'){ body='<h3>得意不得意</h3>'+profileText('strengths'); }
  else if(curDetailTab==='analysis'){ body='<h3>分析</h3>'+profileText('analysis'); }
  else if(curDetailTab==='remarks'){ body='<h3>備考</h3>'+profileText('remarks'); }
- else if(curDetailTab==='pedigree'){ body=pedigreeHtml(); }
  document.getElementById('horseDetail').innerHTML=`
  <div style="display:flex;justify-content:space-between;align-items:baseline">
  <div style="font-size:24px;font-weight:700">${esc(h[0])}</div>
@@ -252,10 +252,9 @@ function renderHorseDetail(){
  <div style="margin-top:10px"><span style="color:#9fb0c0;font-size:13px">グループ</span> ${groupSelect('horses',h[0],lg[h[0]]||'')}</div>
  ${body}
  <div style="margin-top:16px"><a class="horse" onclick="showTab('horses')">← 一覧に戻る</a></div>`;
- if(curDetailTab==='pedigree')renderPedigree();
  window.scrollTo(0,0);
 }
-function showHorse(name){ curHorse=name; curDetailTab='profile'; document.getElementById('footerMain').hidden=true; document.getElementById('footerDetail').hidden=false; renderDetailFooter(); renderHorseDetail(); document.getElementById('tabHorses').hidden=true; document.getElementById('tabRaces').hidden=true; document.getElementById('tabHorse').hidden=false; return;
+function showHorse(name){ curHorse=name; curDetailTab='profile'; document.getElementById('footerMain').hidden=true; document.getElementById('footerDetail').hidden=false; renderDetailFooter(); renderHorseDetail(); document.getElementById('tabHorses').hidden=true; document.getElementById('tabRaces').hidden=true; document.getElementById('tabPedigree').hidden=true; document.getElementById('tabHorse').hidden=false; return;
  const h=db.exec("SELECT name,sex,note,birth_date,sire,dam,damsire,trainer,owner,breeder,origin,coat_color,debut_date,status,starts,wins,earnings_yen,main_surface,distance_min,distance_max,verified_at,source_url,sire_sire,sire_dam,dam_dam FROM horses WHERE name='"+name.replace(/'/g,"''")+"'")[0].values[0];
  const lg=loadGroups().horses;
  const hist=db.exec(`SELECT r.race_date,r.race_name,res.finish,e.jockey FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id WHERE hh.name='${name.replace(/'/g,"''")}' ORDER BY r.race_date DESC`);
@@ -301,12 +300,21 @@ function showTab(which){
  document.getElementById('tabHorse').hidden=true;
  document.getElementById('tabHorses').hidden=which!=='horses';
  document.getElementById('tabRaces').hidden=which!=='races';
+ document.getElementById('tabPedigree').hidden=which!=='pedigree';
  document.getElementById('btnHorses').classList.toggle('active',which==='horses');
  document.getElementById('btnRaces').classList.toggle('active',which==='races');
+ document.getElementById('btnPedigree').classList.toggle('active',which==='pedigree');
+ if(which==='pedigree'){
+   if(!document.getElementById('pedigreeMain').innerHTML){
+     document.getElementById('pedigreeMain').innerHTML=pedigreeHtml();
+   }
+   renderPedigree();
+ }
  window.scrollTo(0,0);
 }
 document.getElementById('btnHorses').addEventListener('click',()=>showTab('horses'));
 document.getElementById('btnRaces').addEventListener('click',()=>showTab('races'));
+document.getElementById('btnPedigree').addEventListener('click',()=>showTab('pedigree'));
 ['q','sex','status','group'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 load().catch(e=>{document.getElementById('meta').textContent='読み込み失敗: '+e.message});
 </script>
