@@ -29138,5 +29138,1205 @@
   "is_primary": 1,
   "captured_at": "2026-12-28",
   "note": "DB既収録の函館記念フィーリウス行（8枠14番・丹内祐次・56.0kg・512kg・2人気・13着・1:59.0・着差3・上がり35.9・通過6-7-6-8）の出典。断片では重複追加していない。"
+ },
+ {
+  "source_id": 2915,
+  "url": "https://pre.smartrc.jp/v4/app/horse/2026041109020510/2019104658?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1",
+  "title": "スマート出馬表 ボーンディスウェイ 詳細（履歴）",
+  "target_type": "競走成績",
+  "target_ref": "ボーンディスウェイ 2021-07-04〜2026-02-21の32戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "頭数・馬番・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・上がり・馬体重・勝ち馬（2着馬）。2026-12-24クロール。着差は勝ち馬との秒差のため、JRA着差表記が確認できないレースはresults.margin_textをnullとした。"
+ },
+ {
+  "source_id": 2916,
+  "url": "https://pre.smartrc.jp/v4/app/horse/2026010406010111/2020105749?mode=jra&horse_view=history&__smartrc_cookie_check=1",
+  "title": "スマート出馬表 マイネルモーント 詳細（履歴）",
+  "target_type": "競走成績",
+  "target_ref": "マイネルモーント 2022-08-14〜2025-12-13の20戦＋取消1戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "頭数・馬番・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・上がり・馬体重・勝ち馬（2着馬）。2026-12-24クロール。茨城新聞杯・江の島Sの頭数はJRA競走馬情報と異なるためJRA側を採用した。"
+ },
+ {
+  "source_id": 2917,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019104658/65",
+  "title": "ボーンディスウェイ 競走馬情報 JRA公式（アプリ版）",
+  "target_type": "馬情報",
+  "target_ref": "ボーンディスウェイ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・血統・馬主・調教師・生産者・産地・総賞金165,921,000円。海外・地方賞金0円で海外出走なし。"
+ },
+ {
+  "source_id": 2918,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102020105749/F2",
+  "title": "マイネルモーント 競走馬情報 JRA公式",
+  "target_type": "馬情報・競走成績",
+  "target_ref": "マイネルモーント 全27戦＋取消1戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全27戦4勝2着8回3着1回、総賞金143,810,000円、条件別成績（馬場・回り・距離・人気）の根拠。2026年の7戦（中山金杯・白富士S・中山記念・福島民報杯・エプソムC・七夕賞・札幌記念）の着順・人気・斤量・馬体重・時計・勝ち馬を確認。海外・地方賞金0円で海外出走なし。"
+ },
+ {
+  "source_id": 2919,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602051020260411/C1",
+  "title": "2026年4月11日 阪神10R 大阪―ハンブルクカップ レース結果 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ボーンディスウェイ 2026-04-11大阪―ハンブルクカップ6着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "13頭立て3番・6番人気・松山弘平57kg・2:37.8・通過6-6-5-6・上がり34.0・496kg(-6)、勝ち馬ウィクトルウェルス2:36.9（良）。"
+ },
+ {
+  "source_id": 2920,
+  "url": "https://own.jra.jp/datafile/seiseki/replay/2026/054.html",
+  "title": "2026年 目黒記念 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ボーンディスウェイ 2026-05-31目黒記念11着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "14頭立て3番・13番人気・松山弘平57kg・2:30.4・通過8-11-10-11・上がり33.7・496kg(0)、勝ち馬ファイアンクランツ。"
+ },
+ {
+  "source_id": 2921,
+  "url": "https://own.jra.jp/datafile/seiseki/replay/2026/062.html",
+  "title": "2026年 七夕賞 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ボーンディスウェイ5着・マイネルモーント2着 2026-07-12七夕賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "稍重16頭立て。ボーンディスウェイ1番14番人気丸山元気56kg1:58.7通過11-10-10-7上がり35.8。マイネルモーント6番6番人気石川裕紀人56kg1:58.3通過8-9-7-5上がり35.7。勝ち馬アスクナイスショー。"
+ },
+ {
+  "source_id": 2922,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202603040820260830/46",
+  "title": "2026年8月30日 新潟記念 レース結果 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ボーンディスウェイ 2026-08-30新潟記念7着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "11頭立て1番・11番人気・丸山元気57kg・2:00.0・通過2-2・上がり34.5・490kg(-4)、勝ち馬ゾロアストロ。馬場稍重。"
+ },
+ {
+  "source_id": 2923,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604051120261012/99",
+  "title": "2026年10月12日 オクトーバーステークス レース結果 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ボーンディスウェイ 2026-10-12オクトーバーS9着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "18頭立て3枠5番・6番人気・木幡巧也56kg・1:59.1・上がり35.2・496kg(+6)、勝ち馬アスクセクシーモア1:58.1。通過順は未確認のためnull。"
+ },
+ {
+  "source_id": 2924,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/105.html",
+  "title": "2026年 福島記念 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ボーンディスウェイ 2026-11-21福島記念5着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "15頭立て4番・15番人気・木幡巧也56kg・2:03.7・通過6-8-9-6・上がり36.4・494kg(-2)、勝ち馬マリアイリダータ。DB既収録レース（稍重・晴）。"
+ },
+ {
+  "source_id": 2925,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/001.html",
+  "title": "2026年 日刊スポーツ賞中山金杯 JRA",
+  "target_type": "競走成績",
+  "target_ref": "マイネルモーント 2026-01-04中山金杯8着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "14頭立て12番・11番人気・丹内祐次56kg・2:00.7・通過5-5-5-4・上がり34.7・474kg(+10)、勝ち馬カラマティアノス。晴・良。"
+ },
+ {
+  "source_id": 2926,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601011120260131/94",
+  "title": "2026年1月31日 白富士ステークス レース結果 JRA",
+  "target_type": "競走成績",
+  "target_ref": "マイネルモーント 2026-01-31白富士S8着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "10頭立て7枠7番・10番人気・津村明秀58kg・1:58.6・通過2-2-2・上がり35.2・472kg(-2)、勝ち馬ダノンシーマ。晴・良。"
+ },
+ {
+  "source_id": 2927,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/022.html",
+  "title": "2026年 中山記念 JRA",
+  "target_type": "競走成績",
+  "target_ref": "マイネルモーント 2026-03-01中山記念4着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "14頭立て7番・9番人気・石川裕紀人57kg・1:45.5・通過9-8-7-9・上がり33.9・470kg(-2)、勝ち馬レーベンスティール。"
+ },
+ {
+  "source_id": 2928,
+  "url": "https://pre.smartrc.jp/v4/app/runners/2026041203010211?mode=jra&race_view=result&__smartrc_cookie_check=1",
+  "title": "スマート出馬表 2026年4月12日 福島11R 福島民報杯",
+  "target_type": "競走成績",
+  "target_ref": "マイネルモーント 2026-04-12福島民報杯4着",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "15頭立て12番・4番人気・石川裕紀人58kg・1:58.8・通過11-10-7-7・上がり34.9・464kg(-6)、勝ち馬サヴォーナ1:58.4。"
+ },
+ {
+  "source_id": 2929,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/048.html",
+  "title": "2026年 エプソムカップ JRA",
+  "target_type": "競走成績",
+  "target_ref": "マイネルモーント 2026-05-09エプソムC12着",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "17頭立て6枠12番・14番人気・丹内祐次57kg・1:46.0・通過12-15-16・上がり33.2・464kg(0)、勝ち馬トロヴァトーレ。"
+ },
+ {
+  "source_id": 2930,
+  "url": "https://www.nikkansports.com/keiba/news/202501030000148.html",
+  "title": "ボーンディスウェイ、初タイトルへ 中山金杯 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ボーンディスウェイ 2025-01-03",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "木幡巧也騎手「自分の形ができれば強い馬」「スタートしてから加速に時間がかかる」等。"
+ },
+ {
+  "source_id": 2931,
+  "url": "https://www.nikkansports.com/keiba/news/202501050000577.html",
+  "title": "ボーンディスウェイ3着 中山金杯 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ボーンディスウェイ 2025-01-05中山金杯3着",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "木幡巧也騎手「やりたい競馬はできた。切れないのはわかっているので、脚質は生かせました」。"
+ },
+ {
+  "source_id": 2932,
+  "url": "https://www.nikkansports.com/keiba/news/202511050000764.html",
+  "title": "ボーンディスウェイ アルゼンチン共和国杯追い切り 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ボーンディスウェイ 2025-11-06",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "牧光二調教師「前走はしまいで脚を使えて、変な面がなくなってきた」。"
+ },
+ {
+  "source_id": 2933,
+  "url": "https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-116879?fm=twitter",
+  "title": "ダイヤモンドS追い切り ボーンディスウェイ 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "ボーンディスウェイ 2026-02-18",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "牧光二調教師「血統的に長いところは向いています。後ろから脚を使う形を徐々に覚えてきました。7歳馬ですが、年齢的な衰えは見られません」。"
+ },
+ {
+  "source_id": 2934,
+  "url": "https://www.chunichi.co.jp/article/1036754",
+  "title": "金鯱賞 マイネルモーント 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "マイネルモーント 2025-03-16金鯱賞前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "高木登調教師の輸送・馬房で暴れる悪癖、雨で馬場が荒れるのは良くない旨の発言。"
+ },
+ {
+  "source_id": 2935,
+  "url": "https://www.nikkansports.com/keiba/news/202602270000226.html",
+  "title": "マイネルモーント初ブリンカー 中山記念 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "マイネルモーント 2026-02-27",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "高木登調教師「切れる脚がないので、前めで粘り込めば」「行きっぷりはよくなっている」。"
+ },
+ {
+  "source_id": 2936,
+  "url": "https://www.nikkansports.com/keiba/news/202512310000467.html",
+  "title": "マイネルモーント 中山金杯追い切り 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "マイネルモーント 2025-12-31",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "高木登調教師「夏は駄目。冬の方がいい馬です。中山も走っている」。"
+ },
+ {
+  "source_id": 2937,
+  "url": "https://umadan.jp/jra/2027-01-04/nakayama/11r",
+  "title": "日刊スポーツ賞中山金杯2027 登録馬データ UMADAN",
+  "target_type": "次走情報",
+  "target_ref": "ボーンディスウェイ・マイネルモーント 2027-01-04中山金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "両馬とも56.0kg、前走（ボーンディスウェイ福島記念5着・マイネルモーント札幌記念8着）を確認。登録21頭で枠順・馬番未確定。"
+ },
+ {
+  "source_id": 2938,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022104765/88",
+  "title": "ミッキーゴールド 競走馬情報 JRA公式",
+  "target_type": "馬情報・競走成績",
+  "target_ref": "ミッキーゴールド 全14戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全14戦4勝2着3回3着2回、総賞金89,066,000円、条件別成績（馬場・回り・距離・人気）の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2939,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022104765/E4",
+  "title": "ミッキーゴールド 競走馬情報 JRA公式（プロフィール）",
+  "target_type": "馬情報",
+  "target_ref": "ミッキーゴールド",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "父リアルスティール、母グローバルビューティ、母父Global Hunter、せん、2022-02-01生、鹿毛、馬主野田みづき、池江泰寿厩舎、ノーザンファーム、安平町。2026-12-28確認。"
+ },
+ {
+  "source_id": 2940,
+  "url": "https://umatoku.hochi.co.jp/articles/20261208-OHT1T51074.html?cx_click=PC_article_related_2",
+  "title": "【中日新聞杯】ミッキーゴールドが2勝2着1回と得意の中京で本領発揮 陣営「左回りの方が結果は出ている」",
+  "target_type": "馬情報・コメント",
+  "target_ref": "ミッキーゴールド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "兼武助手の左回り適性・去勢後の気性改善コメント、母アルゼンチンGⅠ馬、3歳夏去勢。2026-12-08付、2026-12-28確認。"
+ },
+ {
+  "source_id": 2941,
+  "url": "https://www.nikkansports.com/keiba/news/202410270000216.html",
+  "title": "ミッキーゴールド直線追い比べ頭差制す 浜中騎手はJRA1200勝達成／新馬戦",
+  "target_type": "レース・コメント",
+  "target_ref": "ミッキーゴールド 2024-10-26 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "デビュー戦の競馬内容と浜中俊騎手のテンション・幼さに関するコメント。"
+ },
+ {
+  "source_id": 2942,
+  "url": "https://www.nikkansports.com/keiba/news/202501050000336.html",
+  "title": "ミッキーゴールドがデビュー2連勝！浜中騎手「馬の能力で勝ってくれた」／中京7R",
+  "target_type": "レース・コメント",
+  "target_ref": "ミッキーゴールド 2025-01-05 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2連勝の内容と騎手コメント。"
+ },
+ {
+  "source_id": 2943,
+  "url": "https://www.nikkansports.com/keiba/news/202503190000188.html",
+  "title": "ミッキーゴールド、鋭い瞬発力 1週前追い自己最速ラスト10秒9、闘争心に期待／若葉S",
+  "target_type": "馬情報・コメント",
+  "target_ref": "ミッキーゴールド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "岩崎助手の気性・闘争心に関するコメント。2025-03-19付。"
+ },
+ {
+  "source_id": 2944,
+  "url": "https://www.nikkansports.com/keiba/news/202612230001532.html",
+  "title": "中日新聞杯4着のミッキーゴールドは荻野極騎手で1・4中山金杯へ",
+  "target_type": "次走情報",
+  "target_ref": "ミッキーゴールド 2027-01-04中山金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "次走中山金杯・荻野極騎手。2026-12-23付。"
+ },
+ {
+  "source_id": 2945,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102019103823/F4",
+  "title": "リカンカブール 競走馬情報 JRA公式",
+  "target_type": "馬情報・競走成績",
+  "target_ref": "リカンカブール 全21戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全21戦5勝2着1回3着1回、総賞金128,040,000円、条件別成績（馬場・回り・距離・人気）の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2946,
+  "url": "https://pre.smartrc.jp/v4/app/horse/2026010406010111/2019103823?mode=jra&horse_view=history&__smartrc_cookie_check=1",
+  "title": "スマート出馬表 リカンカブール 詳細（履歴）",
+  "target_type": "競走成績",
+  "target_ref": "リカンカブール 2021-10-16〜2025-11-22 18戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "18戦の頭数・馬番・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒、勝ち馬との差）・通過順・上がり・馬体重・勝ち馬（2着馬）。2026-12-24クロール。着差は勝ち馬との秒差のためresults.margin_textはnullとし、枠番・天候・レース番号は未確認のためnullとした（DB既存で確認できるものは除く）。"
+ },
+ {
+  "source_id": 2947,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202401060000609.html",
+  "title": "リカンカブールが重賞初制覇、津村騎手「これからもっとよくなると思います」／中山金杯",
+  "target_type": "レース・コメント",
+  "target_ref": "リカンカブール 2024-01-06 中山金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "中山金杯制覇の内容と津村明秀騎手の精神面・将来性に関するコメント。2024-01-06付。"
+ },
+ {
+  "source_id": 2948,
+  "url": "https://www.nikkansports.com/keiba/news/202501050000614.html",
+  "title": "連覇狙ったリカンカブールまさかの15着…津村騎手悔やむ「あの位置では厳しかった」／中山金杯",
+  "target_type": "レース・コメント",
+  "target_ref": "リカンカブール 2025-01-05 中山金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ゲート・位置取りに関する津村明秀騎手コメント。2025-01-05付。"
+ },
+ {
+  "source_id": 2949,
+  "url": "https://www.chunichi.co.jp/article/1134764?rct=horse",
+  "title": "【オールカマー追い切り】叩き2戦目リカンカブールは栗東CWで6F83秒5―11秒2をマーク、田中克師「相性のいい舞台。楽しみにしています」",
+  "target_type": "馬情報・コメント",
+  "target_ref": "リカンカブール",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "気性面の課題と2025年小倉記念前の去勢手術、田中克典調教師の効果に関するコメント。2025-09-18付。"
+ },
+ {
+  "source_id": 2950,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260706-OHT1T51162",
+  "title": "【七夕賞】ブリンカー効果で変身あるぞ！ 陣営も「勝負どころの反応が変わってこないか」と期待するリカンカブール",
+  "target_type": "馬情報・コメント",
+  "target_ref": "リカンカブール 2026-07-12 七夕賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "去勢後の体調・ブリンカー着用に関する和田助手コメント。2026-07-06付。"
+ },
+ {
+  "source_id": 2951,
+  "url": "https://www.sanspo.com/race/article/general/20261228-FMNO7OVTPJLAFHW65SJN3S57VA/",
+  "title": "【今週のハンデ】中山金杯、京都金杯、サンライズS、万葉S",
+  "target_type": "次走情報",
+  "target_ref": "2027-01-04中山金杯 ハンデ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ミッキーゴールド55kg、リカンカブール56kg。2026-12-28付。"
+ },
+ {
+  "source_id": 2952,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202405070520241026/50",
+  "title": "レース結果 2024-10-26 京都 2歳新馬 JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2024-10-26 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2953,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202501010720250105/F3",
+  "title": "レース結果 2025-01-05 中京 3歳1勝クラス JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2025-01-05 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2954,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202501080920250125/36",
+  "title": "レース結果 2025-01-25 中京 若駒S JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2025-01-25 若駒S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2955,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202501071120250322/C0",
+  "title": "レース結果 2025-03-22 阪神 若葉S JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2025-03-22 若葉S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2956,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202502011020250628/F8",
+  "title": "レース結果 2025-06-28 小倉 柳川特別 JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2025-06-28 柳川特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2957,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202504051220251122/FA",
+  "title": "レース結果 2025-11-22 京都 3歳上2勝クラス JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2025-11-22 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2958,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202505040920251214/3E",
+  "title": "レース結果 2025-12-14 阪神 オリオンS JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2025-12-14 オリオンS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2959,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601121120260301/B6",
+  "title": "レース結果 2026-03-01 小倉 関門橋S JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2026-03-01 関門橋S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2960,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602021020260329/2F",
+  "title": "レース結果 2026-03-29 阪神 御堂筋S JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2026-03-29 御堂筋S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2961,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602040920260503/CC",
+  "title": "レース結果 2026-05-03 東京 府中S JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2026-05-03 府中S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2962,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602010720260725/C1",
+  "title": "レース結果 2026-07-25 中京 関ケ原S JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2026-07-25 関ケ原S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2963,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604031120260912/16",
+  "title": "レース結果 2026-09-12 阪神 チャレンジC JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2026-09-12 チャレンジC",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2964,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604051120261012/99",
+  "title": "レース結果 2026-10-12 東京 オクトーバーS JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2026-10-12 オクトーバーS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2965,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604031120261212/3D",
+  "title": "レース結果 2026-12-12 中京 中日新聞杯 JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "ミッキーゴールド 2026-12-12 中日新聞杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2966,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601011120260104/07",
+  "title": "レース結果 2026-01-04 中山 中山金杯 JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "リカンカブール 2026-01-04 中山金杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2967,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601101120260222/C6",
+  "title": "レース結果 2026-02-22 小倉 小倉大賞典 JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "リカンカブール 2026-02-22 小倉大賞典",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2968,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202602061120260712/5B",
+  "title": "レース結果 2026-07-12 福島 七夕賞 JRA公式",
+  "target_type": "競走成績",
+  "target_ref": "リカンカブール 2026-07-12 七夕賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・推定上がり・馬体重・天候・馬場の根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2969,
+  "url": "https://news.yahoo.co.jp/articles/59dfdc315afbc046d62ad9cfb540b9b67a9bc25d",
+  "title": "【中山金杯】レース展望（サンケイスポーツ）",
+  "target_type": "馬情報",
+  "target_ref": "ミッキーゴールド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "京都2勝クラスで後の天皇賞（秋）2着馬ネブラディスクを破ったこと、中日新聞杯4着、55kgハンデ、初めての中山がポイントであることの根拠。2026-12-28確認。"
+ },
+ {
+  "source_id": 2970,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021105399/0A",
+  "title": "競走馬情報 ヴェローチェエラ JRA",
+  "target_type": "馬",
+  "target_ref": "ヴェローチェエラ 全14戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全14戦の開催・レース名・距離・馬場・頭数・人気・着順・騎手・斤量・馬体重・タイム・1着馬（2着馬）と、総賞金138,639,000円・条件別成績。horse_race_notes全14件とhorsesの根拠。margin_textは秒差しか確認できないためnullとした。"
+ },
+ {
+  "source_id": 2971,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023100947/67",
+  "title": "競走馬情報 アクセス JRA",
+  "target_type": "馬",
+  "target_ref": "アクセス 全7戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全7戦の開催・レース名・距離・馬場・頭数・人気・着順・騎手・斤量・馬体重・タイム・1着馬（2着馬）と、総賞金55,330,000円・条件別成績。horse_race_notes全7件とhorsesの根拠。margin_textは秒差しか確認できないためnullとした。"
+ },
+ {
+  "source_id": 2972,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%83%AD%E3%83%BC%E3%83%81%E3%82%A8%E3%82%A8%E3%83%A9",
+  "title": "ヴェローチェエラ Wikipedia",
+  "target_type": "馬",
+  "target_ref": "ヴェローチェエラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "JBISサーチおよびnetkeibaに基づく競走成績表（枠番・馬番・オッズ・着差秒）と経歴、川田将雅騎手のコメント出典。京都新聞杯の日付は同表で2024-05-08と誤記されているため、JRA公式の2024-05-04を採用した。"
+ },
+ {
+  "source_id": 2973,
+  "url": "https://www.nikkansports.com/keiba/news/202506290001561.html",
+  "title": "サッカーボーイ超え！ヴェローチェエラ37年ぶりレコードV／函館記念 日刊スポーツ",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 函館記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "函館記念のコースレコード更新と競馬ぶり、馬名の由来。"
+ },
+ {
+  "source_id": 2974,
+  "url": "https://www.nikkansports.com/keiba/news/202601140000194.html",
+  "title": "“奇跡”の大物アクセス、夢を背負って東上／京成杯 日刊スポーツ",
+  "target_type": "馬",
+  "target_ref": "アクセス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "上村洋行調教師・月野木助手のコメント、新馬戦の内容、父キセキとの関係。"
+ },
+ {
+  "source_id": 2975,
+  "url": "https://umatoku.hochi.co.jp/articles/20261217-OHT1T51260.html",
+  "title": "3連勝中のアクセスとベラジオボンドは京都金杯へ 馬トク",
+  "target_type": "馬",
+  "target_ref": "アクセス 次走",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "元町S逃げ切りでオープン入り、京都金杯へ向かう上村調教師の談話。"
+ },
+ {
+  "source_id": 2976,
+  "url": "https://www.sanspo.com/race/article/general/20261228-FMNO7OVTPJLAFHW65SJN3S57VA/",
+  "title": "今週のハンデ 中山金杯・京都金杯 サンスポ",
+  "target_type": "レース",
+  "target_ref": "中山金杯・京都金杯 ハンデ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2027-01-04中山金杯ヴェローチェエラ57.5kg、京都金杯アクセス55.0kgのハンデ確定。"
+ },
+ {
+  "source_id": 2977,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202303070520230902/52",
+  "title": "レース結果 2023-09-02 新潟 2歳新馬 JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2978,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202402040620240204/C9",
+  "title": "レース結果 2024-02-04 京都 3歳未勝利 JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2979,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202401050920240309/A0",
+  "title": "レース結果 2024-03-09 阪神 ゆきやなぎ賞 JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ ゆきやなぎ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2980,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202402050920240824/EB",
+  "title": "レース結果 2024-08-24 札幌 ルスツ特別 JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ ルスツ特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2981,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202405010820241005/4C",
+  "title": "レース結果 2024-10-05 京都 3歳上2勝クラス JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2982,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202406060920241117/C0",
+  "title": "レース結果 2024-11-17 京都 比叡S JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 比叡S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2983,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202501061120250629/E3",
+  "title": "レース結果 2025-06-29 函館 函館記念 JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 函館記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2984,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202503041120250831/5B",
+  "title": "レース結果 2025-08-31 新潟 新潟記念 JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 新潟記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2985,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604031120261212/3D",
+  "title": "レース結果 2026-12-12 中京 中日新聞杯 JRA",
+  "target_type": "結果",
+  "target_ref": "ヴェローチェエラ 中日新聞杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2986,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202504040520251116/EE",
+  "title": "レース結果 2025-11-16 京都 2歳新馬 JRA",
+  "target_type": "結果",
+  "target_ref": "アクセス 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2987,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601071120260118/07",
+  "title": "レース結果 2026-01-18 中山 京成杯 JRA",
+  "target_type": "結果",
+  "target_ref": "アクセス 京成杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2988,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603051120260509/66",
+  "title": "レース結果 2026-05-09 京都 京都新聞杯 JRA",
+  "target_type": "結果",
+  "target_ref": "アクセス 京都新聞杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2989,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602070820260815/49",
+  "title": "レース結果 2026-08-15 中京 常滑特別 JRA",
+  "target_type": "結果",
+  "target_ref": "アクセス 常滑特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2990,
+  "url": "https://own.jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030820260912/B7",
+  "title": "レース結果 2026-09-12 阪神 3歳上1勝クラス JRA",
+  "target_type": "結果",
+  "target_ref": "アクセス 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2991,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604051020261012/C2",
+  "title": "レース結果 2026-10-12 京都 堀川特別 JRA",
+  "target_type": "結果",
+  "target_ref": "アクセス 堀川特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2992,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605021020261206/95",
+  "title": "レース結果 2026-12-06 阪神 元町S JRA",
+  "target_type": "結果",
+  "target_ref": "アクセス 元町S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠番・馬番・斤量・騎手・タイム・着差・通過順位・推定上り・馬体重・人気とハロンタイム。races/entries/resultsとhorse_race_notesの根拠。"
+ },
+ {
+  "source_id": 2993,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202302030520231009/6D",
+  "title": "レース結果 2023-10-09 京都 2歳新馬",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2023-10-09 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 2994,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202303010420231104/CD",
+  "title": "レース結果 2023-11-04 京都 2歳未勝利",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2023-11-04 京都 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 2995,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202303080320231126/6B",
+  "title": "レース結果 2023-11-26 京都 2歳未勝利",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2023-11-26 京都 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 2996,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202305050720231216/B3",
+  "title": "レース結果 2023-12-16 阪神 2歳未勝利",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2023-12-16 阪神 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 2997,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202401031120240108/67",
+  "title": "レース結果 2024-01-08 京都 日刊スポシンザン記念",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2024-01-08 京都 日刊スポシンザン記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 2998,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202402041120240204/92",
+  "title": "レース結果 2024-02-04 京都 きさらぎ賞",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2024-02-04 京都 きさらぎ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 2999,
+  "url": "https://jra.jp/datafile/seiseki/replay/2024/031.html",
+  "title": "レース結果 2024-03-17 中山 フジTVスプリングS",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2024-03-17 中山 フジTVスプリングS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3000,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202403081120240414/4B",
+  "title": "レース結果 2024-04-14 中山 皐月賞",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2024-04-14 中山 皐月賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3001,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202402061120240505/C8",
+  "title": "レース結果 2024-05-05 東京 NHKマイルカップ",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2024-05-05 東京 NHKマイルカップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3002,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202404071020241026/0A",
+  "title": "レース結果 2024-10-26 東京 キングカメハメハメモリアル",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2024-10-26 東京 キングカメハメハメモリアル",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3003,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405071120241123/34",
+  "title": "レース結果 2024-11-23 東京 キャピタルステークス",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2024-11-23 東京 キャピタルステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3004,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202501011120250105/07",
+  "title": "レース結果 2025-01-05 中京 スポニチ賞京都金杯",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2025-01-05 中京 スポニチ賞京都金杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3005,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202501041120250209/3B",
+  "title": "レース結果 2025-02-09 東京 東京新聞杯",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2025-02-09 東京 東京新聞杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3006,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202503021120250608/E6",
+  "title": "レース結果 2025-06-08 東京 安田記念",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2025-06-08 東京 安田記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3007,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202503080720250817/AB",
+  "title": "レース結果 2025-08-17 中京 中京記念",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2025-08-17 中京 中京記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3008,
+  "url": "https://jra.jp/datafile/seiseki/replay/2025/095.html",
+  "title": "レース結果 2025-10-18 東京 富士ステークス",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2025-10-18 東京 富士ステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3009,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0108202504061120251123/96",
+  "title": "レース結果 2025-11-23 京都 マイルチャンピオンシップ",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2025-11-23 京都 マイルチャンピオンシップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3010,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/013.html",
+  "title": "レース結果 2026-02-10 東京 東京新聞杯",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2026-02-10 東京 東京新聞杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3011,
+  "url": "https://www.janis.or.jp/users/sairyuta/g1/milersc.html",
+  "title": "レース結果 2026-04-26 京都 読売マイラーズカップ",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2026-04-26 京都 読売マイラーズカップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3012,
+  "url": "https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html",
+  "title": "レース結果 2026-06-07 東京 安田記念",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2026-06-07 東京 安田記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3013,
+  "url": "https://own.jra.jp/datafile/seiseki/replay/2026/095.html",
+  "title": "レース結果 2026-10-17 東京 富士ステークス",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2026-10-17 東京 富士ステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3014,
+  "url": "https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html",
+  "title": "レース結果 2026-11-22 京都 マイルチャンピオンシップ",
+  "target_type": "競走結果",
+  "target_ref": "ウォーターリヒト 2026-11-22 京都 マイルチャンピオンシップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3015,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202304050520231015/3D",
+  "title": "レース結果 2023-10-15 東京 2歳新馬",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2023-10-15 東京 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3016,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202305030220231111/F0",
+  "title": "レース結果 2023-11-11 東京 2歳未勝利",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2023-11-11 東京 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3017,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202401031120240108/67",
+  "title": "レース結果 2024-01-08 京都 日刊スポシンザン記念",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2024-01-08 京都 日刊スポシンザン記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3018,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202403051120240406/12",
+  "title": "レース結果 2024-04-06 中山 ニュージーランドトロフィー",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2024-04-06 中山 ニュージーランドトロフィー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3019,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A0",
+  "title": "レース結果 2025-04-05 中山 ダービー卿チャレンジトロフィー",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2025-04-05 中山 ダービー卿チャレンジトロフィー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3020,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202501041120250511/D4",
+  "title": "レース結果 2025-05-11 新潟 谷川岳S",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2025-05-11 新潟 谷川岳S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3021,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603121020260531/8E",
+  "title": "レース結果 2026-05-31 京都 安土城S",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2026-05-31 京都 安土城S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3022,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604011120260905/2F",
+  "title": "レース結果 2026-09-05 中山 京成杯オータムH",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2026-09-05 中山 京成杯オータムH",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3023,
+  "url": "https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html",
+  "title": "レース結果 2026-11-22 京都 マイルチャンピオンシップ",
+  "target_type": "競走結果",
+  "target_ref": "エコロブルーム 2026-11-22 京都 マイルチャンピオンシップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・人気・騎手・斤量・馬体重・増減・タイム・着差（JRA表記の馬身差、1着はnull）・通過順・上がり3F・馬場状態の確認。DB既収録レースはracesに追加せず、DB既収録の出走行（ウォーターリヒトのフジTVスプリングS・安田記念2026・マイルチャンピオンシップ2026、エコロブルームのマイルチャンピオンシップ2026）はentries/resultsにも追加していない。競走除外のエコロブルーム・ダービー卿チャレンジトロフィーはfinish/time等をnullとした。ウォーターリヒトの読売マイラーズカップは着差（馬身）を確認できなかったためmargin_textをnullとした。"
+ },
+ {
+  "source_id": 3024,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021100953/93",
+  "title": "JRA公式競走馬情報 ウォーターリヒト",
+  "target_type": "馬",
+  "target_ref": "ウォーターリヒト",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3025,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021105565/89",
+  "title": "JRA公式競走馬情報 エコロブルーム",
+  "target_type": "馬",
+  "target_ref": "エコロブルーム",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3026,
+  "url": "https://hochi.news/articles/20261228-OHT1T51094.html",
+  "title": "京都金杯・木戸の特注馬 冬に良績を残すウォーターリヒト（スポーツ報知2026-12-28）",
+  "target_type": "馬",
+  "target_ref": "ウォーターリヒト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3027,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202502090000772.html",
+  "title": "ウォーターリヒトが豪快外差し 東京新聞杯（日刊スポーツ2025-02-09）",
+  "target_type": "馬",
+  "target_ref": "ウォーターリヒト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3028,
+  "url": "https://www.nikkansports.com/keiba/news/202511230001153.html",
+  "title": "マイルCS15番人気ウォーターリヒト3着 高杉騎手コメント（日刊スポーツ2025-11-23）",
+  "target_type": "馬",
+  "target_ref": "ウォーターリヒト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3029,
+  "url": "https://www.nikkansports.com/keiba/news/202602100001286.html",
+  "title": "東京新聞杯ウォーターリヒト接触3着（日刊スポーツ2026-02-10）",
+  "target_type": "馬",
+  "target_ref": "ウォーターリヒト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3030,
+  "url": "https://www.oricon.co.jp/article/2549789/",
+  "title": "ニュージーランドT横山武史騎手コメント エコロブルーム（ORICON NEWS2024-04-06）",
+  "target_type": "馬",
+  "target_ref": "エコロブルーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3031,
+  "url": "https://www.nikkansports.com/keiba/news/202609050000878.html",
+  "title": "京成杯AHエコロブルーム2着 武豊騎手コメント（日刊スポーツ2026-09-05）",
+  "target_type": "馬",
+  "target_ref": "エコロブルーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3032,
+  "url": "https://news.yahoo.co.jp/articles/479e94a8446299be9d3a2879d7454ac3cd76ad01",
+  "title": "京都金杯展望 エコロブルーム中心（デイリースポーツ2026-12-27頃）",
+  "target_type": "馬",
+  "target_ref": "エコロブルーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3033,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%AA%E3%83%92%E3%83%88",
+  "title": "ウォーターリヒト 競走成績表（netkeiba・JBISサーチに基づく）",
+  "target_type": "馬",
+  "target_ref": "ウォーターリヒト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
+ },
+ {
+  "source_id": 3034,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%96%E3%83%AB%E3%83%BC%E3%83%A0",
+  "title": "エコロブルーム 競走成績表（JBISサーチ・netkeibaに基づく）",
+  "target_type": "馬",
+  "target_ref": "エコロブルーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "プロフィール・得意不得意・分析・備考の出典。推測には（推測）と明記した。"
  }
 ]
