@@ -1678,5 +1678,1135 @@
   "is_primary": 0,
   "captured_at": "2026-12-28",
   "note": "生年月日・毛色・血統・馬主・調教師・生産者・産地・戦績・賞金の出典。"
+ },
+ {
+  "source_id": 169,
+  "url": "https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html",
+  "title": "2026年 マイルチャンピオンシップ JRA公式結果",
+  "target_type": "結果",
+  "target_ref": "マイルチャンピオンシップ 2026-11-22",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第43回マイルチャンピオンシップ（2026-11-22、5回京都6日11R、芝1600m右外回り、3歳以上オープン定量、発走15:40）。天候晴・芝良。全18頭の着順・枠・馬番・斤量・騎手・タイム・着差・コーナー通過順位・推定上り・馬体重（増減）・調教師・単勝人気、ハロンタイム12.4-10.6-11.0-12.2-11.9-11.6-11.0-11.1（上り4F45.6・3F33.7）、コーナー通過順位（3角・4角）、払戻全12件（単勝1=740円、複勝1=280円/2=190円/14=170円、枠連1-1=2,490円、ワイド1-2=1,340円/1-14=890円/2-14=640円、馬連1-2=2,690円、馬単1-2=4,760円、三連複1-2-14=4,730円、三連単1-2-14=24,610円）、本賞金・付加賞、勝馬情報、レース回顧（出走18頭中17頭が重賞勝ち・うち6頭がGⅠウィナー、外国馬初のマイルCS制覇等）の確認に使用。エルデナリとシックスペンスは馬体重の増減表示なしのためbody_weight_diffはnull。"
+ },
+ {
+  "source_id": 170,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605061120261122/F0",
+  "title": "レース結果詳細 2026年11月22日京都11R マイルチャンピオンシップ JRA",
+  "target_type": "結果",
+  "target_ref": "マイルチャンピオンシップ 2026-11-22",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "競走中の出来事（オフトレイル号の騎手菅原明良が最後の直線で外側に斜行し過怠金50,000円、被害馬5番・11番・10番）とレーティング等の確認に使用。"
+ },
+ {
+  "source_id": 171,
+  "url": "https://jra.jp/keiba/g1/mile/syutsuba.html",
+  "title": "マイルチャンピオンシップ 出馬表 JRA公式",
+  "target_type": "レース",
+  "target_ref": "マイルチャンピオンシップ 2026-11-22",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全18頭の性齢・毛色・父・母・母父・馬主・生産者・調教師の確認に使用（血統出典）。"
+ },
+ {
+  "source_id": 172,
+  "url": "https://own.jra.jp/news/gaikokuba/2026/mile01.html",
+  "title": "マイルチャンピオンシップ 外国馬プロフィール エルデナリ JRA",
+  "target_type": "馬",
+  "target_ref": "エルデナリ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "エルデナリの生年月日（2023-03-12）・生産地（フランス）・戦績（マイルCS終了時点で通算6戦5勝、内中央1戦1勝・内海外5戦4勝）・獲得賞金（約279,922,000円、内中央183,822,000円・内海外約96,100,000円）の確認に使用。PDF版 https://www.jra.go.jp/news/gaikokuba/2026/pdf/mile01.pdf も参照。"
+ },
+ {
+  "source_id": 173,
+  "url": "https://note.com/nemo_inf/n/n80a30c6d8638",
+  "title": "2026-11/23までの東京・京都芝傾向｜ネモの競馬傾向まとめ",
+  "target_type": "馬場",
+  "target_ref": "マイルチャンピオンシップ 2026-11-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "京都芝クッション値9.7（2026-11-22午前7時測定）の二次出典。11月21日からCコース使用で22日はCコース2日目、JRA発表では正面直線の内柵沿いに軽微な傷み・全体はおおむね良好、京都芝は高速加速・末脚持続型で22日は4角6〜9番手の好走が増えたとの集計も参照。同記事は含水率の地点別数値は確実に照合できなかったため掲載していないと明記。"
+ },
+ {
+  "source_id": 174,
+  "url": "https://www.sanspo.com/race/article/general/20261129-2BPVAON6NVF4FJYYIQWUJJZY2Y/",
+  "title": "サンスポZBAT 京都芝クッション値記事（2026-11-29）",
+  "target_type": "馬場",
+  "target_ref": "マイルチャンピオンシップ 2026-11-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "「前週日曜日の9.7から0.7ポイントダウン」との記述で、2026-11-22京都芝クッション値9.7の裏付けに使用（二次出典）。"
+ },
+ {
+  "source_id": 175,
+  "url": "https://note.com/keiba_kozo_lab/n/n8612002e8c85",
+  "title": "競馬構造ラボ 京都馬場記事（2026-11-28）",
+  "target_type": "馬場",
+  "target_ref": "マイルチャンピオンシップ 2026-11-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "含水率（芝ゴール前8.6％・4コーナー8.2％）の二次出典。「前回開催時は芝8.6％・8.2％、ダート5.7％・5.2％」との記載によるもので、測定時点（前日正午か当日朝か）は同記事からは特定できなかった。2026-11-22京都芝6レースのトラックバイアス集計（勝ち馬は前3・後ろ3、3着以内は前5・後ろ13、上級芝は3着以内が前0・後ろ9）も参照。"
+ },
+ {
+  "source_id": 176,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20261122-OHT1T51120",
+  "title": "スポーツ報知 京都馬場当日報道（2026-11-22 13:13）",
+  "target_type": "馬場",
+  "target_ref": "マイルチャンピオンシップ 2026-11-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "Cコース替わりで若干内有利、差しも利くが先行馬の粘りが目立つ、内外の大きな違いはなく直線は外も伸びるとの当日馬場観の参照に使用。"
+ },
+ {
+  "source_id": 177,
+  "url": "https://jra.jp/news/202611/112609.html",
+  "title": "ココナッツブラウン競走馬登録抹消 JRAニュース（2026-11-26）",
+  "target_type": "馬",
+  "target_ref": "ココナッツブラウン",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-11-26付け競走馬登録抹消、下河辺牧場日高支場で繁殖入り予定の確認に使用（status引退の根拠）。"
+ },
+ {
+  "source_id": 178,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105185/",
+  "title": "エンブロイダリー 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "エンブロイダリー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 179,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105891/",
+  "title": "ドラゴンブースト 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ドラゴンブースト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 180,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105724/",
+  "title": "シックスペンス 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "シックスペンス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 181,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105396/",
+  "title": "アドマイヤズーム 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "アドマイヤズーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 182,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022101765/",
+  "title": "ピコローズ 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ピコローズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 183,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2020101607/",
+  "title": "ココナッツブラウン 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ココナッツブラウン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 184,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107166/",
+  "title": "ロデオドライブ 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ロデオドライブ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 185,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021100913/",
+  "title": "ジューンテイク 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ジューンテイク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 186,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021100953/",
+  "title": "ウォーターリヒト 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ウォーターリヒト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 187,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/",
+  "title": "ガイアフォース 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ガイアフォース",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 188,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105864/",
+  "title": "ワールズエンド 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "ワールズエンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 189,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023103268/",
+  "title": "レザベーション 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "レザベーション",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 190,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106920/",
+  "title": "スターアニス 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "スターアニス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 191,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105565/",
+  "title": "エコロブルーム 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "エコロブルーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 192,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2020105018/",
+  "title": "スズハローム 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "スズハローム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 193,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021110030/",
+  "title": "アンパドゥ 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "アンパドゥ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 194,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021110031/",
+  "title": "オフトレイル 馬ページ スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "オフトレイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・産地・本賞金／付加賞金・総合成績合計（中央平地）・戦績一覧（デビュー日＝最古出走日）の確認に使用。starts/winsとearnings_yenの最終値はJRA競走馬情報の平地レース合計・総賞金（中央・地方・海外すべて）を採用し、中央のみの馬は同ページの値と一致することを確認した。"
+ },
+ {
+  "source_id": 195,
+  "url": "https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html",
+  "title": "2026年 エリザベス女王杯 JRA公式結果",
+  "target_type": "レース",
+  "target_ref": "エリザベス女王杯 2026-11-15 京都11R",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・斤量・タイム・着差・コーナー通過順位・推定上り・馬体重・調教師・単勝人気・天候小雨・芝重・ハロンタイム・払戻金全券種・勝馬情報（父アルアイン・母バンゴール・馬主・生産地・生産牧場・戦績7戦3勝・獲得賞金270,014,000円）の出典。"
+ },
+ {
+  "source_id": 196,
+  "url": "https://own.jra.jp/keiba/baba/archive/2026pdf/kyoto05.pdf",
+  "title": "2026年 第5回 京都競馬 クッション値・含水率一覧（JRA）",
+  "target_type": "馬場",
+  "target_ref": "エリザベス女王杯 2026-11-15 京都11R",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第4日11月15日はBコース、クッション値9.7（06:00測定）、芝含水率ゴール前9.0％／4コーナー8.2％（05:00測定）。前日11月14日はクッション値10.1・含水率8.9％／8.0％。朝の測定値であり、発走時の重馬場とは条件が異なる。"
+ },
+ {
+  "source_id": 197,
+  "url": "https://sports.yahoo.co.jp/keiba/race/denma/2608050411",
+  "title": "2026年エリザベス女王杯 出馬表（スポーツナビ）",
+  "target_type": "レース",
+  "target_ref": "エリザベス女王杯 2026-11-15 京都11R",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全18頭の毛色・父・母・母父、調教師所属、単勝オッズの出典。"
+ },
+ {
+  "source_id": 198,
+  "url": "https://www.nikkansports.com/keiba/news/202611150000202.html",
+  "title": "【エリザベス女王杯】雨で馬場悪化の京都、カギは今秋拡大の「掘れにくい」鳥取産野芝（日刊スポーツ）",
+  "target_type": "馬場",
+  "target_ref": "エリザベス女王杯 2026-11-15 京都11R",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "前夜から雨、午前8時45分に芝が良からやや重へ悪化。今秋から鳥取産野芝の面積を向正面・3～4コーナー・正面へ拡大したこと、雨は夕方まで降り続く予報だったことの出典。"
+ },
+ {
+  "source_id": 199,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021107098/",
+  "title": "ラヴァンダ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "ラヴァンダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 200,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023103906/",
+  "title": "レイクラシック データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "レイクラシック",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 201,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105743/",
+  "title": "ステレンボッシュ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "ステレンボッシュ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 202,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022101192/",
+  "title": "エストゥペンダ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "エストゥペンダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 203,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021100244/",
+  "title": "ニシノティアモ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "ニシノティアモ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 204,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022104617/",
+  "title": "ヴーレヴー データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "ヴーレヴー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 205,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105402/",
+  "title": "カムニャック データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "カムニャック",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 206,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105346/",
+  "title": "レーゼドラマ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "レーゼドラマ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 207,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/",
+  "title": "クイーンズウォーク データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "クイーンズウォーク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 208,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021103975/",
+  "title": "セキトバイースト データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "セキトバイースト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 209,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023102979%2F5B",
+  "title": "ジュウリョクピエロ JRA競走馬情報（既存充実値の出典）",
+  "target_type": "馬",
+  "target_ref": "ジュウリョクピエロ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "既存充実値（生年月日・毛色・血統・馬主・調教師・生産者・産地・戦績・賞金）を優先採用したため、その出典をそのまま記録。"
+ },
+ {
+  "source_id": 210,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022105454/",
+  "title": "シャドウメテオ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "シャドウメテオ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 211,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022104767/",
+  "title": "ジョスラン データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "ジョスラン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 212,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105643/",
+  "title": "チェルヴィニア データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "チェルヴィニア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 213,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107154/",
+  "title": "ラフターラインズ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "ラフターラインズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 214,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105433/",
+  "title": "アクアヴァーナル データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "アクアヴァーナル",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 215,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2022102296/",
+  "title": "ケリフレッドアスク データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "ケリフレッドアスク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 216,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021106823/",
+  "title": "コガネノソラ データベース（スポーツナビ）",
+  "target_type": "馬",
+  "target_ref": "コガネノソラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・登録抹消表示・本賞金／付加賞金・総合成績・戦績（デビュー日）の出典。血統はスポーツナビ出馬表で確認。"
+ },
+ {
+  "source_id": 217,
+  "url": "https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html",
+  "title": "第174回 天皇賞（秋） JRA公式結果",
+  "target_type": "結果",
+  "target_ref": "天皇賞（秋） 2026-11-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・斤量・タイム・着差・コーナー通過順位（2〜4角）・推定上り3F・馬体重・調教師・単勝人気・天候晴・芝良・ハロンタイム・払戻金全券種・本賞金（1着3億円ほか）・レース回顧（ダノンデサイルは外枠から無理に位置を取りに行かず後方待機、直線大外から加速。GⅠ3着4連続を止めた。戸崎圭太談話）・制裁（幸英明、C.デムーロが直線で内側に斜行し16番・13番に影響、戒告）の中心出典。マスカレードボールの馬体重は474kgのみで増減表記なし。"
+ },
+ {
+  "source_id": 218,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0105202604111120261101/62",
+  "title": "レース結果 2026年11月1日 東京11R 天皇賞（秋） JRAデータベース",
+  "target_type": "結果",
+  "target_ref": "天皇賞（秋） 2026-11-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRA公式結果ページとの照合用。"
+ },
+ {
+  "source_id": 219,
+  "url": "https://jra.jp/keiba/baba/archive/2026pdf/tokyo04.pdf",
+  "title": "2026年4回東京 馬場情報（クッション値・含水率） JRA",
+  "target_type": "馬場",
+  "target_ref": "東京 2026-11-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-11-01（4回東京11日、Bコース）クッション値9.7（7:00測定）、芝含水率ゴール前13.8％・4コーナー13.4％（5:30測定）。前日10月31日はクッション値9.6、含水率12.9％／12.6％。"
+ },
+ {
+  "source_id": 220,
+  "url": "https://jra.jp/news/202611/110508.html",
+  "title": "セイウンハーデス登録抹消 JRAニュース",
+  "target_type": "馬",
+  "target_ref": "セイウンハーデス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-11-05競走馬登録抹消、浦河町イーストスタッドで種牡馬入りの確認。status引退の根拠。"
+ },
+ {
+  "source_id": 221,
+  "url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022105102/F4",
+  "title": "クロワデュノール 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "クロワデュノール",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "充実済み既存値と同一表記で記し、starts/wins/earnings_yenは既存DBの2026-12-27有馬記念終了時点の値と時点が異なるためnullとして既存値を優先する。血統（父・母・母父）は既存DB出典（下記source_url）による。"
+ },
+ {
+  "source_id": 222,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020100680/C0",
+  "title": "エルトンバローズ 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "エルトンバローズ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-01天皇賞（秋）終了時点（2026-12-28確認）。starts/winsは国内外通算（国内24戦5勝・海外1戦0勝）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 223,
+  "url": "https://db.netkeiba.com/horse/2021105898/",
+  "title": "レガレイラ 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "レガレイラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "充実済み既存値と同一表記で記し、starts/wins/earnings_yenは既存DBの2026-12-27有馬記念終了時点の値と時点が異なるためnullとして既存値を優先する。血統（父・母・母父）は既存DB出典（下記source_url）による。"
+ },
+ {
+  "source_id": 224,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022104416/18",
+  "title": "レディネス 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "レディネス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-12-05鳴尾記念終了時点（2026-12-28確認）。starts/winsはJRA通算（地方・海外出走なし）。同名の1997年生牝馬とは別馬（2022年生牡馬）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 225,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002020103075%2FAF",
+  "title": "シャンパンカラー 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "シャンパンカラー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-28時点（2026-12-28確認）。starts/winsは国内外通算（中央21戦3勝・香港1戦0勝。天皇賞（秋）後に1走追加）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 226,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002019102632/CE",
+  "title": "セイウンハーデス 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "セイウンハーデス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-01天皇賞（秋）終了（ラストラン、2026-11-05JRA競走馬登録抹消・浦河町イーストスタッドで種牡馬入り）時点（2026-12-28確認）。starts/winsはJRA通算。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 227,
+  "url": "https://db.netkeiba.com/horse/2022105519/",
+  "title": "マスカレードボール 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "マスカレードボール",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "充実済み既存値と同一表記で記し、starts/wins/earnings_yenは既存DBの2026-12-27有馬記念終了時点の値と時点が異なるためnullとして既存値を優先する。血統（父・母・母父）は既存DB出典（下記source_url）による。馬体重474kgは前走香港QE2世Cの474kgと同値のためentriesのbody_weight_diffは0とした（JRA結果表では増減表記なし）。"
+ },
+ {
+  "source_id": 228,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019105118/1F",
+  "title": "ジュンブロッサム 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "ジュンブロッサム",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-01天皇賞（秋）終了時点（2026-12-28確認）。starts/winsはJRA通算（地方・海外出走なし）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 229,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102020103941/DE",
+  "title": "ホウオウビスケッツ 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "ホウオウビスケッツ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-12-05鳴尾記念終了時点（2026-12-28確認）。starts/winsは中央・地方通算（川崎記念11着の地方1走を含む）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 230,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022105140/4E",
+  "title": "ネブラディスク 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "ネブラディスク",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-01天皇賞（秋）終了時点（2026-12-28確認）。starts/winsはJRA通算（地方・海外出走なし）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 231,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020103101/8B",
+  "title": "シェイクユアハート 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "シェイクユアハート",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-29ジャパンカップ終了時点（2026-12-28確認）。starts/winsはJRA通算（地方・海外出走なし）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 232,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021106787/3C",
+  "title": "コスモキュランダ 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "コスモキュランダ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "充実済み既存値と同一表記で記し、starts/wins/earnings_yenは既存DBの2026-12-27有馬記念終了時点の値と時点が異なるためnullとして既存値を優先する。血統（父・母・母父）は既存DB出典（下記source_url）による。"
+ },
+ {
+  "source_id": 233,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023103604/08",
+  "title": "リアライズシリウス 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "リアライズシリウス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-01天皇賞（秋）終了時点（2026-12-28確認）。starts/winsはJRA通算（地方・海外出走なし）。唯一の3歳馬で負担重量56.0kg。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 234,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106548/98",
+  "title": "タガノデュード 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "タガノデュード",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-11-29ジャパンカップ終了時点（2026-12-28確認）。starts/winsはJRA通算（取消1回は出走数に含めない。地方・海外出走なし）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 235,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022104094/D5",
+  "title": "サクラファレル 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "サクラファレル",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-12-13中日新聞杯終了時点（2026-12-28確認）。starts/winsはJRA平地通算（地方・海外出走なし）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。origin/birthplaceは生産牧場（谷岡牧場）の所在地から推測せず未確認のためnull。"
+ },
+ {
+  "source_id": 236,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022103995/2B",
+  "title": "ジョバンニ 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "ジョバンニ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "戦績・賞金は2026-12-13香港カップ終了時点（2026-12-28確認）。starts/winsは国内外通算（国内14戦3勝・香港2戦0勝、海外賞金21,141,100円を含む）。earnings_yenはJRA競走馬情報の総賞金（本賞金＋付加賞、JRA・地方・海外分を含む定義）。血統（父・母・母父）はJRA競走馬情報で確認。"
+ },
+ {
+  "source_id": 237,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021105143/A6",
+  "title": "ダノンデサイル 競走馬情報・馬ページ",
+  "target_type": "馬",
+  "target_ref": "ダノンデサイル",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "充実済み既存値と同一表記で記し、starts/wins/earnings_yenは既存DBの2026-12-27有馬記念終了時点の値と時点が異なるためnullとして既存値を優先する。血統（父・母・母父）は既存DB出典（下記source_url）による。参考: 本レース終了時点では通算15戦6勝（国内13戦5勝・海外2戦1勝）、総賞金1,844,444,400円（JRA天皇賞（秋）結果ページ）。"
+ },
+ {
+  "source_id": 238,
+  "url": "https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html",
+  "title": "2026年 菊花賞 JRA公式結果",
+  "target_type": "結果",
+  "target_ref": "菊花賞 2026-10-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・斤量57.0kg・タイム・着差・コーナー通過順位・推定上り・馬体重（増減）・調教師・単勝人気・天候曇・芝良・ハロンタイム・払戻金全券種・勝馬情報（ゴーイントゥスカイ7戦3勝・獲得賞金344,298,000円、菊花賞終了時点）。レース回顧で午前中の重馬場から良馬場へ回復、キンググローリーの大逃げ、ロブチェン後方待機の形も確認。"
+ },
+ {
+  "source_id": 239,
+  "url": "https://jra.jp/keiba/g1/kikka/syutsuba.html",
+  "title": "出馬表 2026年菊花賞（GⅠ）JRA",
+  "target_type": "レース",
+  "target_ref": "菊花賞 2026-10-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全18頭の馬主・生産者・調教師（所属）・血統（父・母・母父）・性齢/毛色・単勝オッズ/人気・馬体重と、前走〜4走前の着順・タイム・上り3Fを確認。"
+ },
+ {
+  "source_id": 240,
+  "url": "https://jra.jp/keiba/baba/archive/2026pdf/kyoto04.pdf",
+  "title": "2026年 第4回 京都競馬 クッション値・含水率一覧（JRA）",
+  "target_type": "馬場",
+  "target_ref": "京都 2026-10-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第9日10月25日 Aコース。クッション値9.2（06:00測定）、芝含水率ゴール前10.2％／4コーナー10.6％（05:00測定）。前日10月24日はクッション値9.5、芝含水率10.2％／10.6％。"
+ },
+ {
+  "source_id": 241,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2608040911",
+  "title": "2026年菊花賞 結果 スポーツナビ",
+  "target_type": "結果",
+  "target_ref": "菊花賞 2026-10-25",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "JRA公式との照合用。通過順位のハイフン表記（例: ゴーイントゥスカイ09-09-07-07、バステール16-16-16-12）、着差表記、払戻金、200mごとのラップ（1000m58.4、2000m2:00.7）を確認。"
+ },
+ {
+  "source_id": 242,
+  "url": "https://ja.wikipedia.org/wiki/%E7%AC%AC87%E5%9B%9E%E8%8F%8A%E8%8A%B1%E8%B3%9E",
+  "title": "第87回菊花賞 Wikipedia",
+  "target_type": "レース",
+  "target_ref": "菊花賞 2026-10-25",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "制裁（バステール川田将雅騎手は4コーナー斜行で過怠金5万円・被害馬アウダーシア、ショウナンハヤナミ池添謙一騎手は直線斜行で戒告・被害馬バステールとロブチェン、ダノンヒストリーC.ルメール騎手は直線斜行で過怠金1万円・被害馬コンジェスタス）と、神戸新聞杯2着アルトラムスの回避でエムズビギンが繰り上がり出走した経緯、父子3代菊花賞制覇の記録を確認。"
+ },
+ {
+  "source_id": 243,
+  "url": "https://hochi.news/articles/20261223-OHT1T51058.html",
+  "title": "有馬記念 ロブチェン追い切り スポーツ報知",
+  "target_type": "馬",
+  "target_ref": "ロブチェン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "菊花賞でロブチェンが出遅れて14着だったこと、杉山晴紀調教師が「今まで出遅れたことはなかっただけに、リカバリーできないまま終わってしまった」と振り返ったことを確認。"
+ },
+ {
+  "source_id": 244,
+  "url": "https://www.oricon.co.jp/article/3466739/",
+  "title": "香港カップ アスクエジンバラ12着 ORICON NEWS",
+  "target_type": "馬",
+  "target_ref": "アスクエジンバラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-13香港カップ（シャティン芝2000m）でアスクエジンバラが12着だったことを確認。馬データのstarts/wins/earnings_yenは中央分のみで海外分を含まない定義とした。"
+ },
+ {
+  "source_id": 245,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023105378/",
+  "title": "ゴーイントゥスカイ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ゴーイントゥスカイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（7戦3勝）・デビュー日（2025-10-05）を確認。"
+ },
+ {
+  "source_id": 246,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107005/",
+  "title": "ダノンヒストリー スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ダノンヒストリー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（5戦3勝）・デビュー日（2025-06-08）を確認。"
+ },
+ {
+  "source_id": 247,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023100724/",
+  "title": "サノノグレーター スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "サノノグレーター",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（9戦3勝）・デビュー日（2025-06-22）を確認。"
+ },
+ {
+  "source_id": 248,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023101200/",
+  "title": "シートゥサミット スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "シートゥサミット",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（10戦1勝）・デビュー日（2025-10-26）を確認。"
+ },
+ {
+  "source_id": 249,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023103828/",
+  "title": "ショウナンハヤナミ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ショウナンハヤナミ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（5戦2勝）・デビュー日（2025-12-27）を確認。"
+ },
+ {
+  "source_id": 250,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023103531/",
+  "title": "マジョレルブルー スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "マジョレルブルー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（7戦3勝）・デビュー日（2025-10-19）を確認。"
+ },
+ {
+  "source_id": 251,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106963/",
+  "title": "コンジェスタス スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "コンジェスタス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（6戦3勝）・デビュー日（2025-12-28）を確認。"
+ },
+ {
+  "source_id": 252,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107321/",
+  "title": "アウダーシア スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "アウダーシア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（7戦2勝）・デビュー日（2025-06-08）を確認。"
+ },
+ {
+  "source_id": 253,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106924/",
+  "title": "ジャスティンシカゴ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ジャスティンシカゴ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（8戦3勝）・デビュー日（2025-08-17）を確認。"
+ },
+ {
+  "source_id": 254,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107389/",
+  "title": "チャリングクロス スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "チャリングクロス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（9戦4勝）・デビュー日（2025-06-21）を確認。"
+ },
+ {
+  "source_id": 255,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023105560/",
+  "title": "ラージアンサンブル スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ラージアンサンブル",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（9戦2勝）・デビュー日（2025-09-27）を確認。"
+ },
+ {
+  "source_id": 256,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023107127/",
+  "title": "エムズビギン スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "エムズビギン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（7戦1勝）・デビュー日（2025-10-26）を確認。"
+ },
+ {
+  "source_id": 257,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023100021/",
+  "title": "キンググローリー スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "キンググローリー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（14戦3勝）・デビュー日（2025-08-23）を確認。"
+ },
+ {
+  "source_id": 258,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023105046/",
+  "title": "ナリタエスペランサ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ナリタエスペランサ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（9戦3勝）・デビュー日（2025-07-20）を確認。"
+ },
+ {
+  "source_id": 259,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023106400/",
+  "title": "アスクエジンバラ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "アスクエジンバラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（11戦2勝）・デビュー日（2025-06-07）を確認。"
+ },
+ {
+  "source_id": 260,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2023105332/",
+  "title": "ショウナンガルフ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ショウナンガルフ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・本賞金・付加賞金・総合成績（8戦2勝）・デビュー日（2025-07-06）を確認。"
+ },
+ {
+  "source_id": 261,
+  "url": "https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html",
+  "title": "2026年 秋華賞 JRA公式結果",
+  "target_type": "結果",
+  "target_ref": "秋華賞 2026-10-18",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・斤量・タイム・着差・コーナー通過順位・推定上り・馬体重・単勝人気・天候・馬場状態・ハロンタイム・払戻金全券種・競走中の出来事（スウィートハピネスの競走中止、エンネ坂井瑠星騎手の戒告）の確認に使用。"
+ },
+ {
+  "source_id": 262,
+  "url": "https://jra.jp/keiba/g1/shuka/syutsuba.html",
+  "title": "2026年 秋華賞 JRA公式出馬表",
+  "target_type": "レース",
+  "target_ref": "秋華賞 2026-10-18",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全17頭の父・母・母父・馬主・生産者・調教師・毛色・単勝オッズの確認に使用。"
+ },
+ {
+  "source_id": 263,
+  "url": "https://jra.jp/keiba/baba/archive/2026pdf/kyoto04.pdf",
+  "title": "JRA馬場情報 京都 2026年4回（クッション値・含水率）",
+  "target_type": "馬場",
+  "target_ref": "秋華賞 2026-10-18",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-10-18のクッション値10.7（07:00測定）、芝含水率ゴール前6.7%・4コーナー7.3%（06:00測定）の確認に使用。"
+ },
+ {
+  "source_id": 264,
+  "url": "https://www.nikkansports.com/keiba/news/202610180000701.html",
+  "title": "秋華賞 全着順 日刊スポーツ",
+  "target_type": "結果",
+  "target_ref": "秋華賞 2026-10-18",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全着順と勝ちタイム1:56.1がレースレコード（2015年ミッキークイーンを0.8秒更新）であることの照合に使用。"
+ },
+ {
+  "source_id": 265,
+  "url": "https://db.netkeiba.com/horse/2023102102/",
+  "title": "エンネ 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "エンネ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 266,
+  "url": "https://db.netkeiba.com/horse/2023106846/",
+  "title": "カナルサンマルタン 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "カナルサンマルタン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 267,
+  "url": "https://db.netkeiba.com/horse/2023107075/",
+  "title": "ガーネットフレア 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ガーネットフレア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 268,
+  "url": "https://db.netkeiba.com/horse/2023105825/",
+  "title": "ギャラボーグ 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ギャラボーグ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 269,
+  "url": "https://db.netkeiba.com/horse/2023106219/",
+  "title": "サムシングスイート 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "サムシングスイート",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 270,
+  "url": "https://db.netkeiba.com/horse/2023104475/",
+  "title": "スウィートハピネス 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "スウィートハピネス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 271,
+  "url": "https://db.netkeiba.com/horse/2023106900/",
+  "title": "タイセイボーグ 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "タイセイボーグ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 272,
+  "url": "https://db.netkeiba.com/horse/2023100448/",
+  "title": "テイエムアイラン 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "テイエムアイラン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 273,
+  "url": "https://db.netkeiba.com/horse/2023107146/",
+  "title": "ドリームコア 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ドリームコア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 274,
+  "url": "https://db.netkeiba.com/horse/2023105420/",
+  "title": "ナイスプレーアスク 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ナイスプレーアスク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 275,
+  "url": "https://db.netkeiba.com/horse/2023106894/",
+  "title": "ハヤブササキチャン 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ハヤブササキチャン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 276,
+  "url": "https://db.netkeiba.com/horse/2023102906/",
+  "title": "バースデイフライト 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "バースデイフライト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 277,
+  "url": "https://db.netkeiba.com/horse/2023107265/",
+  "title": "フェスティバルヒル 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "フェスティバルヒル",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 278,
+  "url": "https://db.netkeiba.com/horse/2023106810/",
+  "title": "マスターソアラ 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "マスターソアラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 279,
+  "url": "https://db.netkeiba.com/horse/2023106859/",
+  "title": "モンローウォーク 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "モンローウォーク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 280,
+  "url": "https://db.netkeiba.com/horse/2023103818/",
+  "title": "ラベルセーヌ 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ラベルセーヌ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
+ },
+ {
+  "source_id": 281,
+  "url": "https://db.netkeiba.com/horse/2023103661/",
+  "title": "ロザーンジュ 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ロザーンジュ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・産地・通算成績（starts/wins）・status・調教師の確認に使用。賞金の正確な円額はJRA競走馬情報の総賞金で確認（netkeiba表示は万円単位）。"
  }
 ]
