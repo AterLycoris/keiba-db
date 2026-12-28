@@ -10488,5 +10488,655 @@
   "is_primary": 0,
   "captured_at": "2026-12-28",
   "note": "英名Los Angeles。生年月日はEquineline血統書（TDN掲載PDF）、生産者はBloodHorse。状態は未確認のため不明。"
+ },
+ {
+  "source_id": 1050,
+  "url": "https://jra.jp/news/202602/021506.html",
+  "title": "アミールトロフィー（G2）の結果 JRA",
+  "target_type": "結果",
+  "target_ref": "アミールトロフィー 2026-02-14",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "アルライヤン3R、芝右2400m、7頭。JRA所属馬ディープモンスター1着（T.マーカンド）・サトノグランツ4着（笹川翼）・ビザンチンドリーム7着（C.デムーロ）。JRAによる馬券発売なしのため日本式払戻は存在せず、payoutsは空。現地払戻（カタールは賭博禁止で公式払戻なし）も確認できず、円換算もしていない。単勝オッズの確定値は確認できずoddsは空（人気はビザンチンドリーム1番人気報道・ゴリアット2番人気netkeibaのみentriesに記録。なおレース前報道ではジアヴェロットが1番人気とされた記事もあり人気順位には出典間で揺れがある）。"
+ },
+ {
+  "source_id": 1051,
+  "url": "https://jra.jp/news/202602/021207.html",
+  "title": "アミールトロフィー（G2）のJRA所属馬出走 JRA",
+  "target_type": "出走",
+  "target_ref": "アミールトロフィー 2026-02-14",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "現地2026-02-14 16:15発走（日本時間22:15）、3R、芝右2400m、7頭、JRA所属3頭と騎手。馬券発売なし。"
+ },
+ {
+  "source_id": 1052,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/jravan/sports/jravan-N0018646?redirect=1",
+  "title": "アミールトロフィー枠順確定 JRA-VAN Ver.World",
+  "target_type": "出走",
+  "target_ref": "アミールトロフィー 2026-02-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ゲート（entriesのbracket）: ディープモンスター1・ゴリアット2・ライオンズプライド3・エルコルドベス4・サトノグランツ5・ビザンチンドリーム6・ジアヴェロット7。総賞金250万米ドル。馬番はnetkeibaで確認できたビザンチンドリーム1・ゴリアット3・ディープモンスター5・サトノグランツ7のみ記録し、ジアヴェロット・エルコルドベス・ライオンズプライドの馬番（残り2・4・6のいずれか）は個別確認できずnull。馬体重は日本馬3頭とも計不、他馬も未確認のため全馬null。斤量は確認できた4頭（58.0kg）のみ記録し他3頭はnull。"
+ },
+ {
+  "source_id": 1053,
+  "url": "https://mdmar.net/en/hh-the-amir-crowns-champions-on-festival-finale-lippo-de-carrere-lands-golden-sword-over-al-ghadeer/",
+  "title": "HH The Amir crowns champions on Festival finale (QREC報道転載)",
+  "target_type": "結果",
+  "target_ref": "アミールトロフィー 2026-02-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "3R、4歳上G2、芝2400m、7頭。1着ディープモンスター（T.マーカンド、クビ差）、2着ゴリアット（C.スミヨン、3着に1馬身先着）、3着ジアヴェロット（P.C.ブドー）。馬場はgood to firm（良）。天候の確定記載はなくweatherはnull。"
+ },
+ {
+  "source_id": 1054,
+  "url": "https://www.dazn.com/en-GB/news/horse-racing/deep-monster-strikes-for-japan-in-doha-feature/kpwtco9328cj14wdozj1h1ny7",
+  "title": "Deep Monster strikes for Japan in Doha feature (PA/DAZN)",
+  "target_type": "結果",
+  "target_ref": "アミールトロフィー 2026-02-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "1着ディープモンスター、クビ差2着ゴリアット、さらに1馬身差3着ジアヴェロット。ビザンチンドリームが1番人気、エルコルドベス（W.ビュイック）は5着相当の内容、ライオンズプライド6着。"
+ },
+ {
+  "source_id": 1055,
+  "url": "https://db.netkeiba.com/horse/result/2018104475/",
+  "title": "ディープモンスター 競走成績 netkeiba",
+  "target_type": "結果",
+  "target_ref": "ディープモンスター",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬番5、斤量58、タイム2:26.40（速報値。確定2:26.43はJust Horse Racing/BloodHorse）、通過3-3-3-4、馬体重計不、芝良。上がり・人気・オッズ記載なし。"
+ },
+ {
+  "source_id": 1056,
+  "url": "https://en.netkeiba.com/db/horse/result/2020190005/",
+  "title": "Goliath Race Record netkeiba",
+  "target_type": "結果",
+  "target_ref": "ゴリアット",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2番人気、2着、馬番3、斤量58、タイム2:26.5、着差0.1秒、通過1-1-1-1。既存DB登録（3番・C.スミヨン・2着）と一致。"
+ },
+ {
+  "source_id": 1057,
+  "url": "https://db.netkeiba.com/horse/result/2021105587/",
+  "title": "ビザンチンドリーム 競走成績 netkeiba",
+  "target_type": "結果",
+  "target_ref": "ビザンチンドリーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬番1、斤量58、7着、馬体重計不。タイム・着差・通過・上がり記載なし。"
+ },
+ {
+  "source_id": 1058,
+  "url": "https://db.netkeiba.com/horse/result/2020103473/",
+  "title": "サトノグランツ 競走成績 netkeiba",
+  "target_type": "結果",
+  "target_ref": "サトノグランツ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬番7、斤量58、4着、馬体重計不。タイムはWikipedia競走成績表のR2:26.87を採用。着差・通過・上がりは未確認。"
+ },
+ {
+  "source_id": 1059,
+  "url": "https://www.justhorseracing.com.au/news/international-racing/deep-monster-wins-hh-the-amir-trophy/882801",
+  "title": "Deep Monster wins HH The Amir Trophy",
+  "target_type": "結果",
+  "target_ref": "アミールトロフィー 2026-02-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "勝ちタイム2:26.43、good-firm、ゲート1から発走しゴリアットはゲート2。1着賞金142万5000米ドル・総賞金250万米ドル。"
+ },
+ {
+  "source_id": 1060,
+  "url": "https://paulickreport.com/news/thoroughbred-racing/el-cordobes-to-take-another-crack-at-joe-hirsch-turf-classic",
+  "title": "El Cordobes To Take Another Crack At Joe Hirsch Turf Classic",
+  "target_type": "結果",
+  "target_ref": "エルコルドベス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "エルコルドベスはアミールトロフィー5着、勝ち馬から4馬身1/4差。"
+ },
+ {
+  "source_id": 1061,
+  "url": "https://gg.co.uk/horse/lions-pride/",
+  "title": "Lions Pride Horse Form GG.co.uk",
+  "target_type": "馬",
+  "target_ref": "ライオンズプライド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "新規馬ライオンズプライドの生年月日・性別・血統・関係者・デビュー戦（2023-05-09ニューカッスル2着）。毛色・産地は出典間で表記が異なる（馬note参照）。"
+ },
+ {
+  "source_id": 1062,
+  "url": "https://www.thoroughbreddailynews.com/risingstars/lions-pride-gb/",
+  "title": "Lion's Pride (GB) TDN Rising Star",
+  "target_type": "馬",
+  "target_ref": "ライオンズプライド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "父Roaring Lion・母Crimson Ribbon（母父Lemon Drop Kid）、馬主A E Oppenheimer、生産者Hascombe & Valiant Stud Ltd、調教師John & Thady Gosden、デビューはニューカッスル2着。"
+ },
+ {
+  "source_id": 1063,
+  "url": "https://jra.jp/news/202509/091504.html",
+  "title": "クロワデュノールのプランスドランジュ賞（G3）結果 JRA",
+  "target_type": "結果",
+  "target_ref": "プランスドランジュ賞 2025-09-14",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRA公式。2025-09-14パリロンシャン2レース、プランスドランジュ賞(G3)芝右回り2000m、クロワデュノール北村友一1着/7頭。現地主催者France Galop結果ページへのリンクあり（同ページはテキスト抽出できず未使用）。racesのrace_number・grade・surface・distance_mの出典。"
+ },
+ {
+  "source_id": 1064,
+  "url": "https://www.oricon.co.jp/article/3034292/",
+  "title": "仏プランスドランジュ賞 ダービー馬・クロワデュノールは5番ゲートから",
+  "target_type": "出馬表",
+  "target_ref": "プランスドランジュ賞 2025-09-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全7頭の馬番・性齢・斤量・騎手・調教師・ゲート番。馬番1ボルスター58kg P.ジャマン ゲート2、2デアリングプリンス58kg T.バシュロ ゲート4、3クロワデュノール58kg 北村友一 ゲート5、4ダリズ57kg M.バルザローナ ゲート7、5ウスレッド55kg A.マダムト ゲート6、6ナフラーン55kg O.マーフィー ゲート1、7デュモネ55kg C.デムーロ ゲート3。ゲート番はentriesのbracket（枠）とは別物のためbracketは全馬null。発走現地14:33、日本時間21:33。JRAによる馬券発売は行われないと明記。馬体重は確認できずnull。popularityはPMU最終単勝オッズの順位から付けた（sourcesのPMU項目参照）。"
+ },
+ {
+  "source_id": 1065,
+  "url": "https://www.oricon.co.jp/article/3034931/",
+  "title": "仏プランスドランジュ賞 ダービー馬・クロワデュノールが際どく凌ぐ",
+  "target_type": "結果",
+  "target_ref": "プランスドランジュ賞 2025-09-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全着順1クロワデュノール・2ダリズ・3ナフラーン・4ウスレッド・5ボルスター・6デュモネ・7デアリングプリンス、勝ちタイム2:11.69。馬場は重（東スポ・日刊スポーツ記事でも重、英表記Very Soft/Soft）。天候の確定情報は確認できずweatherはnull。"
+ },
+ {
+  "source_id": 1066,
+  "url": "https://www.bloodhorse.com/horse-racing/race/fr/lch/2025/9/14/2/prix-du-prince-dorange-g3",
+  "title": "Prix du Prince d'Orange (G3) 2025 BloodHorse",
+  "target_type": "結果",
+  "target_ref": "プランスドランジュ賞 2025-09-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "上位3頭の血統・騎手・調教師・生産者・馬主と着差（1着馬から2着へ短アタマ相当のhead、2着から3着へ1 1/4、3着から4着へクビ）。4着以下は馬名・年齢のみ。resultsのmargin_textは先着馬との差で記した。5着1/2・6着6・7着5はAt The Races各馬ページの勝ち馬からの累計着差（ウスレッド1 3/4・ボルスター2 1/4・デュモネ8 1/4・デアリングプリンス13 1/4）の差分から算出。"
+ },
+ {
+  "source_id": 1067,
+  "url": "https://www.nikkansports.com/keiba/news/202509140002570.html",
+  "title": "さあ本番の凱旋門賞へ！ダービー馬クロワデュノールが前哨戦G3を快勝／プランスドランジュ賞 日刊スポーツ",
+  "target_type": "結果",
+  "target_ref": "プランスドランジュ賞 2025-09-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "重馬場、勝ちタイム2:11.69、前半1000m70.41、上がり3ハロンはダリズ33.47（メンバー最速）・クロワデュノール33.78。他馬の上がり・通過順は確認できずnull（クロワデュノールは3〜4番手追走、ボルスター逃げの記述のみで通過順文字列は作らない）。"
+ },
+ {
+  "source_id": 1068,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-14-09-2025/reunion-parislongchamp-45661/course-du-prince-d-orange-339683.html",
+  "title": "Rapports PMU Arrivees 14-09-2025 Course du Prince d'Orange",
+  "target_type": "オッズ",
+  "target_ref": "プランスドランジュ賞 2025-09-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "PMU最終単勝コート（Cote Fin）全7頭: 3番クロワデュノール2.4、4番ダリズ3.8、5番ウスレッド4.3、6番ナフラーン7.1、7番デュモネ15、1番ボルスター20、2番デアリングプリンス33。oddsはこれを採用し、entriesのpopularityはこの順位（1〜7番人気）。JRA発売がないため払戻はPMU分のみだが、同ページの払戻額欄は空欄で金額を確認できず、payoutsは空配列とした。単勝・複勝・馬連・ワイド・3連複に相当する組合せ（3、3-4、3-6、4-6、3-4-6）の存在のみ確認。"
+ },
+ {
+  "source_id": 1069,
+  "url": "https://www.attheraces.com/racecards/Parislongchamp/14-September-2025",
+  "title": "All Races at Parislongchamp Sunday 14th September 2025 At The Races",
+  "target_type": "出馬表",
+  "target_ref": "プランスドランジュ賞 2025-09-14",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬場Soft、全7頭の毛色（全馬bay）・血統（父-母（母父））・性齢・斤量（ストーン表記）の確認に使用。クロワデュノールもbay表記だが既存DBの青鹿毛を優先し最小限登録とした。"
+ },
+ {
+  "source_id": 1070,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/nahraan-gb/11171683",
+  "title": "Nahraan (GB) Horse Card BloodHorse",
+  "target_type": "馬",
+  "target_ref": "ナフラーン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ナフラーンの馬主・生産者・調教師・血統・通算8戦3勝・賞金集計$105,620（earnings_yenはnull）。デビュー日はSporting Life 2025-05-27ウルヴァーハンプトン結果で確認。"
+ },
+ {
+  "source_id": 1071,
+  "url": "https://www.attheraces.com/form/horse/Uthred/FR/3764136?raceid=1541797",
+  "title": "Uthred Horse Profile At The Races",
+  "target_type": "馬",
+  "target_ref": "ウスレッド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ウスレッドの性別・毛色・血統・馬主・調教師・通算9戦3勝・戦績（デビュー2025-04-18、当該レース4着で勝ち馬から1 3/4馬身差）。"
+ },
+ {
+  "source_id": 1072,
+  "url": "https://www.attheraces.com/form/horse/Bolster/GB/3467044?raceid=1541797",
+  "title": "Bolster Horse Profile At The Races",
+  "target_type": "馬",
+  "target_ref": "ボルスター",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ボルスターの性別・毛色・血統・現在の馬主・調教師・通算19戦6勝・戦績（デビュー2022-10-04、当該レース5着で勝ち馬から2 1/4馬身差）。"
+ },
+ {
+  "source_id": 1073,
+  "url": "https://www.attheraces.com/form/horse/Dumonet/IRE/3715614?raceid=1541797",
+  "title": "Dumonet Horse Profile At The Races",
+  "target_type": "馬",
+  "target_ref": "デュモネ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "デュモネのフランス戦績7戦（デビュー2024-11-22、当該レース6着で勝ち馬から8 1/4馬身差）。カタール移籍後の状態はTen Furlongs Magazine記事で確認。"
+ },
+ {
+  "source_id": 1074,
+  "url": "https://www.attheraces.com/form/horse/Daring-Prince/3586462?raceid=1396041",
+  "title": "Daring Prince Horse Profile At The Races",
+  "target_type": "馬",
+  "target_ref": "デアリングプリンス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "デアリングプリンスの性別・毛色・血統・馬主・調教師・通算19戦4勝・戦績（デビュー2023-10-15、当該レース7着で勝ち馬から13 1/4馬身差）。"
+ },
+ {
+  "source_id": 1075,
+  "url": "https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf",
+  "title": "Die deutschen Gruppe-Rennen 2025（155. Grosser Preis von Baden）",
+  "target_type": "結果",
+  "target_ref": "バーデン大賞 2025-09-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "バーデンバーデン8R相当、GⅠ・芝2400m・賞金総額300,000ユーロ（1着165,000、2着68,000、3着32,000、4着15,000、5着10,000、6着6,000ユーロ）、6頭出走、勝ちタイム2:29.02、馬場gut（良）。着順ゴリアット、ドバイオナー、ストレート、アレーノ、パスオブソルジャー、コールドハート。着差は先着馬から1 1/4、1 3/4、1 1/4、2 3/4、17馬身。ドイツ表記の単勝オッズは上位4頭が2.9、2.0、20、11.1。"
+ },
+ {
+  "source_id": 1076,
+  "url": "https://www.thoroughbreddailynews.com/goliath-back-in-the-big-time-at-baden-baden/",
+  "title": "Goliath Back In The Big Time At Baden-Baden",
+  "target_type": "結果",
+  "target_ref": "バーデン大賞 2025-09-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "第155回、3歳以上、芝12f、2:29.02、馬場good。上位3頭の斤量132lb（60kg）・性齢・父・母・母父・馬主・生産者・調教師・賞金、取消馬レベルスロマンスとホッホケーニヒを確認。"
+ },
+ {
+  "source_id": 1077,
+  "url": "https://consvc.hkjc.com/-/media/Sites/JCRW/FormGuide/Simulcast/25_26/20250907/OSE20250907_starter_s2_r1.pdf",
+  "title": "HKJC Starters List Grosser Preis von Baden 2025",
+  "target_type": "レース",
+  "target_ref": "バーデン大賞 2025-09-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ドイツ8R、発走15:25現地時間、芝2400m左回り、全8頭の馬番・ゲート・性齢・斤量・調教師・騎手。ゲートはアレーノ4、コールドハート6、ドバイオナー5、ゴリアット8、レベルスロマンス7、ストレート1、ホッホケーニヒ2、パスオブソルジャー3で、entriesのbracket（枠）とは別物のためbracketは全馬null。馬体重は確認できずnull。"
+ },
+ {
+  "source_id": 1078,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-07-09-2025/reunion-baden-baden-allemagne-45599/course-wettstar-de-339230.html",
+  "title": "Rapports PMU Baden-Baden 07-09-2025 course 8",
+  "target_type": "オッズ",
+  "target_ref": "バーデン大賞 2025-09-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "PMU最終単勝オッズ全6頭：ドバイオナー1.9、ゴリアット2.8、パスオブソルジャー7.9、アレーノ11、コールドハート12、ストレート20。popularityはこの順。ドイツ表記オッズ（2.9/2.0/20/11.1等）とはプールが異なり僅差があるため、oddsはPMUの統一セットを収録した。"
+ },
+ {
+  "source_id": 1079,
+  "url": "https://www.deutscher-galopp.de/gr-wAssets/docs/pressemitteilungen/dokumente-pressebereich/0709-pm-baden-galopp-nachbericht-wettstar.de-155.-grosser-preis-von-baden.pdf",
+  "title": "Baden Galopp Presseinformation 155. Grosser Preis von Baden",
+  "target_type": "レース",
+  "target_ref": "バーデン大賞 2025-09-07",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "主催者発表。取消2頭を除く6頭出走、ゴリアット逃げ切り、ドバイオナー2着、ストレート3着、アレーノ4着、パスオブソルジャー5着、コールドハート6着の展開。最高の夏日和との記述はあるが天候の公式区分を確認できないためweatherはnull。"
+ },
+ {
+  "source_id": 1080,
+  "url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2025/2025-09-07/Kosu/GunlukYarisSonuclari/2025-09-07--2554964-GunlukYarisSonuclari-EN.pdf",
+  "title": "TJK Race Result Baden-Baden 07 September 2025",
+  "target_type": "結果",
+  "target_ref": "バーデン大賞 2025-09-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全8頭（取消2頭含む）の馬番・性齢・毛色記号・父・母・斤量・騎手・馬主・調教師・ゲートを確認。トルコプールの払戻・オッズは日本円払戻ではないためpayoutsには収録していない。JRA発売の円払戻は確認できなかったためpayoutsは空。"
+ },
+ {
+  "source_id": 1081,
+  "url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "title": "ゴリアット競走成績 netkeiba",
+  "target_type": "結果",
+  "target_ref": "ゴリアット バーデン大賞 2025-09-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存DB登録値の出典。ゴリアット2番人気・1着・60kg・2:29.02・着差-0.2・通過順1-1-1-1。既存値を上書きしないためresultsのゴリアット分はこの表記を保持した。上がり3Fは全馬確認できずnull、他馬の通過順・個別タイムも未確認のためnull。"
+ },
+ {
+  "source_id": 1082,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/straight-ger/11014035",
+  "title": "Straight (GER) Horse Card BloodHorse",
+  "target_type": "馬",
+  "target_ref": "ストレート",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬主・生産者Gestüt Karlshof、通算21戦3勝、バーデン大賞3着を含む重賞実績。"
+ },
+ {
+  "source_id": 1083,
+  "url": "https://www.bloodhorse.com:443/horse-racing/thoroughbred/horsecard/alleno-ire/10982479",
+  "title": "Alleno (IRE) Horse Card BloodHorse",
+  "target_type": "馬",
+  "target_ref": "アレーノ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬主Gestüt Ittlingen、生産者Gestüt Hof Ittlingen、調教師Marcel Weiss、血統、通算14戦4勝。"
+ },
+ {
+  "source_id": 1084,
+  "url": "https://www.thoroughbreddailynews.com/wp-content/uploads/2025/04/0421alleno.pdf",
+  "title": "Alleno Equineline pedigree",
+  "target_type": "馬",
+  "target_ref": "アレーノ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "Bay colt、2021-03-26、アイルランド生産、父Nathaniel・母Alandia・母父Adlerflug。"
+ },
+ {
+  "source_id": 1085,
+  "url": "https://www.bloodhorse.com/horse-racing/race/ger/hop/2025/8/10/8/westminster-135th-grosser-preis-von-berlin-g1",
+  "title": "Grosser Preis von Berlin 2025 BloodHorse",
+  "target_type": "馬",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "コールドハートの父Alpha・母Netherlands・母父Point Given、馬主・生産者Fazenda Mondesir、調教師Peter Schiergen。"
+ },
+ {
+  "source_id": 1086,
+  "url": "https://jra.jp/keiba/overseas/race/2025ins/kaiko.html",
+  "title": "2025年 インターナショナルステークス JRA公式結果（海外競馬発売）",
+  "target_type": "結果",
+  "target_ref": "インターナショナルS 2025-08-20",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "ヨーク4R、3歳以上定量、芝2050m左回り、現地発走15:35、芝・良、賞金総額1,250,000ポンド・1着708,875ポンド。全6頭の着順・馬番（ゲート）・性齢・負担重量・騎手・勝ちタイム2:07.90・着差（先着馬からの着差）・調教師・単勝人気と、単勝・複勝・馬連・ワイド・馬単・3連複・3連単の全払戻金（JRA国内発売分、100円あたり日本円）・人気。entriesのbracketには英国のゲート／ドロー番号（馬番順に6,4,5,2,1,3）を入れた（日本の枠連の枠ではない）。馬体重欄は空欄のためbody_weight_kg/diffはnull。天候の公式確定情報は確認できずweatherはnull（既存DBの『晴』は本調査の公式出典では裏付けられなかった）。上がり・通過順の記載はなくnull。"
+ },
+ {
+  "source_id": 1087,
+  "url": "https://jra.jp/keiba/overseas/race/2025ins/syutsuba.html",
+  "title": "2025年 インターナショナルステークス JRA公式出馬表（海外競馬発売）",
+  "target_type": "出馬表",
+  "target_ref": "インターナショナルS 2025-08-20",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全6頭の馬主・調教師・血統（父・母・母父）・生産国・性齢/毛色・負担重量・騎手・ゲート番号・戦績と、JRA国内発売分の最終単勝オッズ・人気（馬番順に84.8/6番人気、3.6/3番人気、2.4/1番人気、8.6/4番人気、12.3/5番人気、2.7/2番人気）。oddsにはJRA国内プールではなく英国SPを記録したため、このJRAオッズとは異なる。entriesのpopularityはJRA表記で、英国SP順とも一致する。"
+ },
+ {
+  "source_id": 1088,
+  "url": "https://racingbetter.co.uk/race/york/2025/international.html",
+  "title": "Juddmonte International Stakes 2025 result York (Racing Better)",
+  "target_type": "オッズ",
+  "target_ref": "インターナショナルS 2025-08-20",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "英国現地結果。6頭立て、馬場Good to Firm, Good in places、1m2f56y、勝ちタイム2m7.90s。全6頭の着順・ドロー・斤量（9-8/9-5/9-1）・騎手・調教師と英国SP分数オッズ（オンブズマン7/4F、ドラクロワ9/4、ダノンデサイル7/2、シーザファイア7/1、ダリズ14/1、バーキャッスル150/1）。oddsは英国式分数オッズに1を加えて小数換算した値（7/4→2.75、9/4→3.25、7/2→4.5、7/1→8.0、14/1→15.0、150/1→151.0）を記録した。"
+ },
+ {
+  "source_id": 1089,
+  "url": "https://www.worldofhorses.co.uk/juddmonte-international-stakes-2025-results-runners-prize-money/",
+  "title": "Juddmonte International Stakes 2025 Results (World of Horses)",
+  "target_type": "オッズ",
+  "target_ref": "インターナショナルS 2025-08-20",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "英国SP分数オッズの照合用（馬番順にバーキャッスル150/1、ダノンデサイル7/2、オンブズマン7/4F、シーザファイア7/1、ダリズ14/1、ドラクロワ9/4）。賞金内訳（1着£748,217.56等、JRA表示の708,875ポンドとは定義差があるため未採用）と現地Tote払戻（Win £2.75、Place £1.35/£1.70、Exacta £7.00、CSF £5.58、Trifecta £133.30）も記載。payoutsにはJRA国内発売分の円払戻を記録した。"
+ },
+ {
+  "source_id": 1090,
+  "url": "https://www.bloodhorse.com/horse-racing/race/eng/yor/2025/8/20/4/juddmonte-international-stakes-g1",
+  "title": "Juddmonte International Stakes (G1) 2025 (BloodHorse)",
+  "target_type": "結果",
+  "target_ref": "インターナショナルS 2025-08-20",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "バーキャッスルの生産者F. Rohault（FR）の確認用。あわせて各馬の父・母・母父・馬主・調教師の照合にも使用。"
+ },
+ {
+  "source_id": 1091,
+  "url": "https://www.zone-turf.fr/cheval/birr-castle-1786002/",
+  "title": "Birr Castle (Zone-Turf)",
+  "target_type": "馬",
+  "target_ref": "バーキャッスル",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "バーキャッスルの成績一覧（デビュー2022-08-18ドーヴィル3着〜直近2026-04-12ロンシャン7着）、馬主Godolphin Snc・調教師A. Fabre・賞金472,719ユーロ表示。見出しは24戦5勝だが列挙走数を数えると25戦5勝で、horsesのstarts/winsは列挙走数とJRA本レース前戦績からの積み上げが一致する25戦5勝を採用し、差異をhorsesのnoteに明記した。"
+ },
+ {
+  "source_id": 1092,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/11178264",
+  "title": "Delacroix (IRE) Horse Card (BloodHorse)",
+  "target_type": "馬",
+  "target_ref": "ドラクロワ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ドラクロワの2022年産・鹿毛・2026年種牡馬入り、血統、戦績12戦6勝・賞金$2,356,839の確認用。生年月日2022-04-02・生産者Tepin Syndicate・馬主・デビュー2024-07-25はWikipedia/TDNでも照合。"
+ },
+ {
+  "source_id": 1093,
+  "url": "https://en.wikipedia.org/wiki/Delacroix_(horse)",
+  "title": "Delacroix (horse) (Wikipedia)",
+  "target_type": "馬",
+  "target_ref": "ドラクロワ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ドラクロワの生年月日2022-04-02、生産者Tepin Syndicate、馬主Derrick Smith, Mrs John Magnier & Michael Tabor、引退・種牡馬入り、デビュー2024-07-25レパーズタウン2着の確認用。"
+ },
+ {
+  "source_id": 1094,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10968030",
+  "title": "See The Fire (GB) Horse Card (BloodHorse)",
+  "target_type": "馬",
+  "target_ref": "シーザファイア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "シーザファイアの馬主J. C. Smith・生産者Littleton Stud・調教師Andrew Balding・血統・戦績23戦5勝・賞金$1,584,698の確認用。"
+ },
+ {
+  "source_id": 1095,
+  "url": "https://www.thoroughbreddailynews.com/wp-content/uploads/2026/05/20260514SEETHEFIRE.pdf",
+  "title": "See The Fire (GB) Equineline pedigree (TDN)",
+  "target_type": "馬",
+  "target_ref": "シーザファイア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "シーザファイアの生年月日2021-03-31・栗毛・英国産・血統（父Sea The Stars、母Arabian Queen、母父Dubawi）の確認用。"
+ },
+ {
+  "source_id": 1096,
+  "url": "https://emiratesracing.com/horses/h-67679",
+  "title": "Beautiful Love (IRE) (Emirates Racing Authority)",
+  "target_type": "馬",
+  "target_ref": "シーザファイア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "シーザファイアのデビュー日確認用。2023-08-12ニューマーケットの新馬戦でSee The Fireが勝ちBeautiful Loveが3着と記載され、TDNの『ニューマーケットのデビュー戦を勝った』記述と合わせデビュー日を2023-08-12とした。"
+ },
+ {
+  "source_id": 1097,
+  "url": "https://www.tattersalls.com/news/venetian-sun-tops-sceptre-sessions-at-4000000-guineas-at-tattersalls-december-mares-sale/",
+  "title": "Tattersalls December Mares Sale 2026 Sceptre Sessions",
+  "target_type": "馬",
+  "target_ref": "シーザファイア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "シーザファイアが2026-12-01にTDR Equineへ3,200,000ギニーで売却されたことの確認用。売却後の馬主・調教師・競走継続は未確認。"
+ },
+ {
+  "source_id": 1098,
+  "url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
+  "title": "France Galop Bulletin Officiel 2025 No.17（2025-08-16ドーヴィル）",
+  "target_type": "結果",
+  "target_ref": "ゴントービロン賞 2025-08-16",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "公式公報。PRIX GONTAUT-BIRON HONG KONG JOCKEY CLUB、Groupe III、芝2000m、馬場Terrain SOUPLE（soft。既存DB/JRA表記の重を採用）、賞金総額73,200ユーロ（1着36,600・2着14,640・3着10,980・4着7,320）。4頭立て、着順ファーストルック・ゴリアット・ウッドチャック・カリフ、着差tete, 1 long, 9 long（直前馬との着差）、勝ちタイム2'05''74（2:05.74。仏Wikipediaの2'05\"94は採用せず）。馬番・ゲート（corde）・騎手・斤量・調教師・馬主・血統・性別年齢：1番ウッドチャック corde3 A.Orani 58kg N.Bellanger、2番ゴリアット corde1 C.Soumillon 58kg F.H.Graffard、3番カリフ corde4 A.Pouchin 57kg C.&Y.Lerner、4番ファーストルック corde2 J.Doyle 57kg A.Fabre。bracketは海外レース慣例によりnullとしゲートは本noteに記録。馬体重・天候の記載なし。"
+ },
+ {
+  "source_id": 1099,
+  "url": "https://en.netkeiba.com/db/horse/result/2020190005/",
+  "title": "Goliath Race Record and Form - netkeiba",
+  "target_type": "結果",
+  "target_ref": "ゴリアット ゴントービロン賞 2025-08-16",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ゴリアット：1番人気、2着、タイム2:05.7、通過順2-2-2-2、上がり3F33.8、C.Soumillon 58kg、馬場Sft。他3頭の通過順・上がりは本出典では未確認のためnull（展開記事から推測で作らない）。"
+ },
+ {
+  "source_id": 1100,
+  "url": "https://www.attheraces.com/racecards/Deauville/16-August-2025",
+  "title": "All Races at Deauville 16th August 2025 - At The Races",
+  "target_type": "出走表",
+  "target_ref": "ゴントービロン賞 2025-08-16",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "当日カード。Going Soft、馬番（ゲート）：1(3)ウッドチャック、2(1)ゴリアット、3(4)カリフ、4(2)ファーストルック、血統・年齢・斤量の照合。"
+ },
+ {
+  "source_id": 1101,
+  "url": "https://www.attheraces.com/form/horse/Goliath/GER/3541101?raceid=1535458",
+  "title": "Goliath Horse Profile & Form - At The Races",
+  "target_type": "オッズ",
+  "target_ref": "ゴリアット 単勝SP",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "本レースSP 8/11 F（1番人気）。小数オッズ換算1.727→1.73として記録。"
+ },
+ {
+  "source_id": 1102,
+  "url": "https://www.attheraces.com/form/horse/Woodchuck/FR/3525290?raceid=1535458",
+  "title": "Woodchuck Horse Profile & Form - At The Races",
+  "target_type": "オッズ・馬詳細",
+  "target_ref": "ウッドチャック 単勝SP・デビュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "本レース3/4着 SP 17/2（小数9.5）。全成績最古出走2023-04-05サロン＝ド＝プロヴァンス未勝利2着をデビュー日とした。2026年出走（2026-07-22ヴィシーGⅢ2着等）で現役確認。ATR集計は一部欠落のため通算戦績には不採用。"
+ },
+ {
+  "source_id": 1103,
+  "url": "https://www.attheraces.com/form/horse/Calif/GER/3410001?raceid=1535458",
+  "title": "Calif Horse Profile & Form - At The Races",
+  "target_type": "オッズ・馬詳細",
+  "target_ref": "カリフ 単勝SP・デビュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "本レース4/4着 SP 9/1（小数10.0。Punters SP10.00と一致）。全成績最古出走2021-08-08ホッペガルテン未勝利2着をデビュー日とした。現馬主表示Victorious Forever・調教師F.Nass、2026-12-18バーレーンListed3着まで出走し現役確認。"
+ },
+ {
+  "source_id": 1104,
+  "url": "https://www.qatar-tribune.com/article/189857/sports/wathnan-racings-first-look-lands-gr3-prix-gontaut-biron-title",
+  "title": "Wathnan Racing's First Look lands Gr3 Prix Gontaut-Biron title - Qatar Tribune",
+  "target_type": "結果",
+  "target_ref": "ゴントービロン賞 2025-08-16 展開",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "4頭立て、展開（ファーストルック逃げ、ゴリアット2番手、カリフ3番手、ウッドチャック最後方、残り300mでゴリアットが前に出るもファーストルックが差し返しアタマ差）、血統・馬主・調教師・生産者の照合。通過順文字列は推測で作らずnullとした根拠確認用。"
+ },
+ {
+  "source_id": 1105,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10950260",
+  "title": "First Look (IRE) Horse Card - BloodHorse",
+  "target_type": "馬詳細",
+  "target_ref": "ファーストルック",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬主WATHNAN RACING、生産者Haras De La Perelle、調教師FABRE ANDRE & LAVINIA（最終出走時点）、血統、通算19戦4勝・賞金$756,294（年齢別内訳含む）、本レース勝ちタイム2:05.74の照合。"
+ },
+ {
+  "source_id": 1106,
+  "url": "https://emiratesracing.com/horses/h-78021",
+  "title": "FIRST LOOK (IRE) - Emirates Racing",
+  "target_type": "馬詳細",
+  "target_ref": "ファーストルック",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "4勝/19戦、Chestnut Gelding、父Lope de Vega・母Bilissie・母父Dansili、馬主Wathnan Racing、生産者Haras de la Perelle (IRE)、本レース1/4着2:05.74・J.Doyle・Andre Fabre。見出し調教師表示はHamad Al JehaniでBloodHorse/出走記録と食い違うため移籍未確認としてnoteに明記。直近出走2026-10-03ロンシャンGⅡ5着。"
+ },
+ {
+  "source_id": 1107,
+  "url": "https://www.thoroughbreddailynews.com/wp-content/uploads/2025/08/0816firstlook.pdf",
+  "title": "Equineline Pedigree First Look (IRE) - TDN",
+  "target_type": "馬詳細",
+  "target_ref": "ファーストルック 生年月日・毛色・産地",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "Chestnut Gelding; Jan 26, 2021、Foaled in Ireland、父Lope de Vega・母Bilissie・母父Dansili。"
+ },
+ {
+  "source_id": 1108,
+  "url": "https://www.irace.com.sg/2023/10/26/france-chantilly-angers-form-sheet-race-previews-friday-october-27/",
+  "title": "France (Chantilly/Angers) Form Sheet 27th October 2023 - iRace",
+  "target_type": "馬詳細",
+  "target_ref": "ファーストルック デビュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2023-10-27シャンティイPrix de l'Avenue de Condeに新馬（newcomer/debut）として出走予定と掲載。France Galop 2023年11月未勝利勝ち馬記事（同コース初戦2着、2023-11-23シャンティイ勝利）と合わせデビュー日2023-10-27とした。"
+ },
+ {
+  "source_id": 1109,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/woodchuck-fr/11185728",
+  "title": "Woodchuck (FR) Horse Card - BloodHorse",
+  "target_type": "馬詳細",
+  "target_ref": "ウッドチャック",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬主DAVID DROMARD、生産者Haras de la Huderie、調教師BELLANGER NICOLAS、血統、通算32戦10勝・賞金$999,824（年齢別内訳含む、2026-11-08ローマGⅢ2着まで）。"
+ },
+ {
+  "source_id": 1110,
+  "url": "https://www.thoroughbreddailynews.com/wp-content/uploads/2025/11/Woodchuck-ped.pdf",
+  "title": "Equineline Pedigree Woodchuck (FR) - TDN",
+  "target_type": "馬詳細",
+  "target_ref": "ウッドチャック 生年月日・毛色・産地",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "Bay Gelding; Mar 01, 2020、Foaled in France、父Birchwood・母Reinedetroie・母父Dunkerque、2歳時不出走。"
+ },
+ {
+  "source_id": 1111,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10839007",
+  "title": "Calif (GER) Horse Card - BloodHorse",
+  "target_type": "馬詳細",
+  "target_ref": "カリフ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬主VICTORIOUS、生産者Gestut Brummerhof、調教師FAWZI ABDULLA NASS（最終出走時点）、血統、通算38戦6勝・賞金$1,714,050（年齢別内訳含む）。"
+ },
+ {
+  "source_id": 1112,
+  "url": "https://www.thoroughbreddailynews.com/wp-content/uploads/2024/07/0728calif.pdf",
+  "title": "Equineline Pedigree Calif (GER) - TDN",
+  "target_type": "馬詳細",
+  "target_ref": "カリフ 生年月日・毛色・産地",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "Dark Bay or Brown Gelding; Apr 19, 2019、Foaled in Germany、父Areion・母Cherry Danon・母父Rock of Gibraltar。"
+ },
+ {
+  "source_id": 1113,
+  "url": "https://www.singaporepools.com.sg/en/HorseRacing/Documents/OverseasRaceCardLibrary/FRANCE_FORM_160825.pdf",
+  "title": "France Meeting Saturday 16 Aug 2025 Race Card - Singapore Pools",
+  "target_type": "出走表",
+  "target_ref": "ゴントービロン賞 2025-08-16",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬番・斤量・ゲート（BP）・騎手・調教師・年齢・性別・産地の照合。レース前戦績のため通算戦績には不採用。"
+ },
+ {
+  "source_id": 1114,
+  "url": "https://www.punters.com.au/horses/calif-ger_999483/",
+  "title": "Calif Horse Profile - Punters",
+  "target_type": "オッズ・結果",
+  "target_ref": "カリフ 単勝SP",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "本レースSP10.00、勝ちタイム02:05.740の照合。馬場GOOD表示は公式公報SOUPLEと矛盾するため不採用。"
  }
 ]
