@@ -33098,5 +33098,585 @@
   "is_primary": 0,
   "captured_at": "2026-12-28",
   "note": "リアライズシリウス58kg・武豊騎手、レザベーション57kg等のハンデ確認。"
+ },
+ {
+  "source_id": 3311,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024100725/00",
+  "title": "アイゼンフォルク 競走馬情報 JRA",
+  "target_type": "競走成績",
+  "target_ref": "アイゼンフォルク 全4戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-06-13デビュー戦から2026-10-18京都2歳未勝利まで全4戦の着順・人気・距離・馬場・頭数・時計・馬体重・騎手・負担重量と総賞金1,050万円。地方・海外出走なしを確認。"
+ },
+ {
+  "source_id": 3312,
+  "url": "https://db.netkeiba.com/horse/2024100725/",
+  "title": "アイゼンフォルク 競走馬データ netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "アイゼンフォルク 全4戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・調教師・馬主・生産者と全4戦の枠・馬番・オッズ・人気・着順・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。"
+ },
+ {
+  "source_id": 3313,
+  "url": "https://stest.keibabook.co.jp/cyuou/syoin/202604000702",
+  "title": "前走のインタビュー 2026年10月18日京都2R 競馬ブック",
+  "target_type": "コメント",
+  "target_ref": "アイゼンフォルク 松山弘平騎手コメント",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-09-26阪神2歳未勝利3着後の松山弘平騎手コメント「枠がツイていない方に出てしまいました…」を収録。"
+ },
+ {
+  "source_id": 3314,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024103516/CE",
+  "title": "アシャカブラーヴ 競走馬情報 JRA",
+  "target_type": "競走成績",
+  "target_ref": "アシャカブラーヴ 全4戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-07-05デビュー戦から2026-12-20阪神2歳未勝利まで全4戦の着順・人気・距離・馬場・頭数・時計・馬体重・騎手・負担重量と総賞金668万円。地方・海外出走なしを確認。2026-07-18小倉戦の枠内駐立不良〔立上る〕はJRAレース結果ページで確認。"
+ },
+ {
+  "source_id": 3315,
+  "url": "https://db.netkeiba.com/horse/2024103516/",
+  "title": "アシャカブラーヴ 競走馬データ netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "アシャカブラーヴ 全4戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・調教師・馬主・生産者・産地・セリ取引価格と全4戦の枠・馬番・オッズ・人気・着順・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。"
+ },
+ {
+  "source_id": 3316,
+  "url": "https://stest.keibabook.co.jp/cyuou/seiseki/202605010603",
+  "title": "レース結果 2026年12月20日阪神3R 競馬ブック",
+  "target_type": "コメント",
+  "target_ref": "アシャカブラーヴ 幸英明騎手コメント",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-20阪神2歳未勝利1着後の幸英明騎手インタビューと次走へのメモ（3番手のイン、渋太い伸び、湿った馬場）を収録。"
+ },
+ {
+  "source_id": 3317,
+  "url": "https://www.daily.co.jp/umaya/news/2026/12/26/0021174801.shtml",
+  "title": "POGうま屋 デイリースポーツ online 2026-12-26",
+  "target_type": "コメント",
+  "target_ref": "アシャカブラーヴ 大根田裕之調教師・幸英明騎手コメント",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "大根田裕之調教師のゲート練習・芝適性コメント、幸英明騎手のデビュー戦への期待、気性的に散漫という指摘、次走シンザン記念予定を収録。"
+ },
+ {
+  "source_id": 3318,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024106665/A9",
+  "title": "ウィンザーグレース 競走馬情報 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ウィンザーグレース 全1戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-11-23東京2歳新馬1着の着順・人気・距離・馬場・頭数・時計・馬体重・騎手・負担重量と総賞金780万円。地方・海外出走なしを確認。"
+ },
+ {
+  "source_id": 3319,
+  "url": "https://keiba.jp/db/horse/2024106665/",
+  "title": "ウィンザーグレース 優馬JAPAN",
+  "target_type": "競走成績",
+  "target_ref": "ウィンザーグレース 全1戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・血統とデビュー戦の枠・馬番・人気・時計・通過順・馬体重。上がり33.2・着差1馬身3/4はnetkeibaレース結果で確認。"
+ },
+ {
+  "source_id": 3320,
+  "url": "https://www.sanspo.com/race/article/general/20261123-YVTLSFWZKVA6NJCSUW7WBUTC3E/",
+  "title": "東京5R2歳新馬 ウィンザーグレース サンスポZBAT 2026-11-23",
+  "target_type": "コメント",
+  "target_ref": "ウィンザーグレース C.デムーロ騎手コメント",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "デビュー戦のレース内容（後方追走から直線で鋭く伸びて差し切り）とC.デムーロ騎手コメント、血統・生産者・馬主を収録。"
+ },
+ {
+  "source_id": 3321,
+  "url": "https://www.sanspo.com/race/article/general/20261218-B6CLF5F6HBNFPJ6F4G65AZ3X7I/",
+  "title": "2歳次走報 ウィンザーグレースは北村友騎手でシンザン記念へ サンスポZBAT 2026-12-18",
+  "target_type": "次走予定",
+  "target_ref": "ウィンザーグレース シンザン記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "次走2027-01-11シンザン記念（京都芝1600m・GⅢ）に北村友一騎手との新コンビで向かう予定を収録。"
+ },
+ {
+  "source_id": 3322,
+  "url": "https://www.keibanomiryoku.com/%e3%82%b7%e3%83%b3%e3%82%b6%e3%83%b3%e8%a8%98%e5%bf%b5",
+  "title": "シンザン記念2027 出走予定馬 keibanomiryoku",
+  "target_type": "次走予定",
+  "target_ref": "アイゼンフォルク・アシャカブラーヴ・ウィンザーグレース シンザン記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-25時点のシンザン記念出走予定馬18頭の一覧。アイゼンフォルク・アシャカブラーヴの想定騎手は空欄、ウィンザーグレースは北村友一。既存DB horsesのsource_urlと同一。"
+ },
+ {
+  "source_id": 3323,
+  "url": "https://www.keibalab.jp/db/horse/2024102791/",
+  "title": "ウォータージェード - Water Jade - 競走馬データベース | 競馬ラボ",
+  "target_type": "競走成績",
+  "target_ref": "ウォータージェード 全3戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-09-19デビュー戦から2026-12-05さざんか賞まで全3戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・ペース・上がり・馬体重・通過順・勝ち馬（2着馬）と、生年月日・毛色・調教師・馬主・生産者・産地・血統・通算成績・中央獲得賞金。着差は秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3324,
+  "url": "https://own.jra.jp/JRADB/accessU.html?CNAME=pw01dud102024102791/0D",
+  "title": "競走馬情報 ウォータージェード JRA",
+  "target_type": "馬",
+  "target_ref": "ウォータージェード",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRA公式の総賞金18,654,000円、収得賞金9,000,000円、出走レース3戦（さざんか賞・2歳未勝利・2歳新馬）の着順・人気・騎手・負担重量・馬体重・タイムを確認。"
+ },
+ {
+  "source_id": 3325,
+  "url": "https://umatoku.hochi.co.jp/articles/20261205-OHT1T51088.html",
+  "title": "【阪神8R・さざんか賞】1番人気ウォータージェードが2連勝 松若風馬騎手「坂も苦にすることなく最後もしっかり」 | 馬トク",
+  "target_type": "コメント",
+  "target_ref": "ウォータージェード 2026-12-05さざんか賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "松若風馬騎手・藤野健太調教師のレース後コメント（坂への対応、ハミの受け方の課題、折り合い、今後の距離試行の可能性）。"
+ },
+ {
+  "source_id": 3326,
+  "url": "https://www.sanspo.com/race/article/general/20261205-HCHRRK7FNBFLVNADFPSPFPTK34/",
+  "title": "【さざんか賞】ウォータージェードが2番手から鮮やかに抜け出して快勝 - サンスポZBAT!",
+  "target_type": "レース",
+  "target_ref": "ウォータージェード 2026-12-05さざんか賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2番手追走からゴール前で抜け出したレース内容、1番人気に応えた連勝・オープン入り、騎手・調教師コメントの照合。"
+ },
+ {
+  "source_id": 3327,
+  "url": "https://www.keibalab.jp/db/horse/2024103024/",
+  "title": "オタヴァ - Otava - 競走馬データベース | 競馬ラボ",
+  "target_type": "競走成績",
+  "target_ref": "オタヴァ 全1戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-11-29京都2歳新馬の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・ペース・上がり・馬体重・通過順・2着馬と、生年月日・毛色・調教師・馬主・生産者・産地・血統・通算成績・中央獲得賞金。着差は秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3328,
+  "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102024103024/8E",
+  "title": "競走馬情報 オタヴァ JRA",
+  "target_type": "馬",
+  "target_ref": "オタヴァ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRA公式の総賞金7,800,000円、収得賞金4,000,000円、出走レース1戦（京都2歳新馬1着）の人気・騎手・負担重量・馬体重・タイムを確認。"
+ },
+ {
+  "source_id": 3329,
+  "url": "https://www.sanspo.com/race/article/general/20261129-BIPFEXERFNDTBLFJTV3SVIAWKU/",
+  "title": "【2歳新馬・京都3R】オタヴァ持ったままで完勝！ 西村淳也騎手「いいスタートで、終始楽でした」 - サンスポZBAT!",
+  "target_type": "コメント",
+  "target_ref": "オタヴァ 2026-11-29京都2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2番手追走から1馬身1/4差のレース内容、西村淳也騎手・角田晃一調教師のコメント（ゲートの速さ、幼さ、1600mまでの距離見立て、朝日杯FS視野）、馬名の意味。"
+ },
+ {
+  "source_id": 3330,
+  "url": "https://db.netkeiba.com/horse/2024102444/",
+  "title": "カーミントラウム (Karmin Traum) | 競走馬データ - netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "カーミントラウム 全1戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-20中山2歳新馬の着順・枠・馬番・人気・騎手・斤量・距離・馬場（重）・時計・着差（秒）・ペース・上がり・馬体重・通過順・2着馬と、生年月日・毛色・調教師・馬主・生産者・産地・通算成績・獲得賞金。着差は秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3331,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102024102444/83",
+  "title": "競走馬情報 カーミントラウム JRA",
+  "target_type": "馬",
+  "target_ref": "カーミントラウム",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRA公式の総賞金7,800,000円、収得賞金4,000,000円、出走レース1戦（中山2歳新馬・重馬場1着）と、2026-12-13中山5R非当選の出走・出馬投票履歴を確認。"
+ },
+ {
+  "source_id": 3332,
+  "url": "https://hochi.news/articles/20261220-OHT1T51080.html?page=1",
+  "title": "【中山5R・2歳新馬】単勝1番人気のカーミントラウムが快勝 佐々木大輔騎手は騎乗機会3連勝！「能力で勝ちきってくれました」 - スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "カーミントラウム 2026-12-20中山2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "重馬場変更の経緯、好位から残り100mで先頭に立って3/4馬身差のレース内容、佐々木大輔騎手・加藤士津八調教師のコメント（リズム、距離見立て、セリでの選定と落札価格、馬主の初勝利）。"
+ },
+ {
+  "source_id": 3333,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=352666",
+  "title": "【中山5R新馬戦結果】サリオス産駒カーミントラウムが人気に応えてV | 競馬ニュース - netkeiba",
+  "target_type": "レース",
+  "target_ref": "カーミントラウム 2026-12-20中山2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "好位追走から直線で先頭に立ち2着ファーストペンギンに3/4馬身差、父サリオス・母オオシマサフィール・母父エピファネイアの血統と全着順の照合。"
+ },
+ {
+  "source_id": 3334,
+  "url": "https://db.netkeiba.com/horse/2024106333/",
+  "title": "ガヤーズアモーレ 競走馬データ netkeiba",
+  "target_type": "競走成績・プロフィール",
+  "target_ref": "ガヤーズアモーレ 全2戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-09-06阪神2歳新馬3着から2026-10-17東京2歳未勝利1着まで全2戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬、および生年月日・調教師・馬主・生産者・産地・獲得賞金。"
+ },
+ {
+  "source_id": 3335,
+  "url": "https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud002024106333/A4",
+  "title": "競走馬情報 ガヤーズアモーレ JRA",
+  "target_type": "競走成績・プロフィール",
+  "target_ref": "ガヤーズアモーレ 全2戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金7,900,000円、出走レース2戦の着順・人気・騎手・斤量・馬体重・タイムの照合。"
+ },
+ {
+  "source_id": 3336,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38518.html",
+  "title": "メイクデビュー阪神5R リスグロワールが鋭く抜け出しデビュー勝ち ラジオNIKKEI競馬実況web",
+  "target_type": "レース後コメント",
+  "target_ref": "ガヤーズアモーレ 2026-09-06阪神2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "3着ガヤーズアモーレ武豊騎手コメント「良い馬ですし、跳びの良い走りをします。現時点では、上位の馬の方が強かったです」（2026-09-06）。"
+ },
+ {
+  "source_id": 3337,
+  "url": "https://own.netkeiba.com/news/news_detail.html?id=345835",
+  "title": "東京2Rでガヤーズアモーレが初勝利 武豊騎手「やっぱりいい馬です」 netkeibaオーナーズ",
+  "target_type": "レース後コメント",
+  "target_ref": "ガヤーズアモーレ 2026-10-17東京2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "武豊騎手・田中勝春調教師コメント、メンバー最速上がり33.5、セール価格、近親サリオス（2026-10-17）。"
+ },
+ {
+  "source_id": 3338,
+  "url": "https://www.sanspo.com/race/article/general/20261017-I7GLHJ4YDVODDF5BSLARLQENUM/",
+  "title": "2歳未勝利・東京2R ガヤーズアモーレ快勝で武豊騎手＆田中勝春調教師コンビが初勝利 サンスポZBAT!",
+  "target_type": "レース後コメント",
+  "target_ref": "ガヤーズアモーレ 2026-10-17東京2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "コンビ7戦目で初勝利、両者コメントの照合（2026-10-17）。"
+ },
+ {
+  "source_id": 3339,
+  "url": "https://db.netkeiba.com/horse/2024101140/",
+  "title": "キムケンシーサー 競走馬データ netkeiba",
+  "target_type": "競走成績・プロフィール",
+  "target_ref": "キムケンシーサー 2026-08-29まで3戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・調教師・馬主・生産者・産地・獲得賞金879万円と、2026-06-28小倉新馬から2026-08-29新潟未勝利まで3戦の詳細。キャッシュがこうやまき賞前だったため通算はJRA・東スポで補った。"
+ },
+ {
+  "source_id": 3340,
+  "url": "https://tospo-keiba.jp/horse/2024101140/race-list",
+  "title": "キムケンシーサー 戦績一覧 東スポ競馬",
+  "target_type": "競走成績",
+  "target_ref": "キムケンシーサー 全4戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-06-28小倉新馬3着から2026-12-05中京こうやまき賞7着まで全4戦の枠・馬番・人気・騎手・斤量・通過順・上がり・馬体重・着差（秒）。"
+ },
+ {
+  "source_id": 3341,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024101140/AA",
+  "title": "競走馬情報 キムケンシーサー JRA",
+  "target_type": "競走成績・プロフィール",
+  "target_ref": "キムケンシーサー 全4戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金8,790,000円、出走レース4戦の着順・人気・騎手・斤量・馬体重・タイムの照合。"
+ },
+ {
+  "source_id": 3342,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38437.html",
+  "title": "2歳未勝利（新潟3R）外から追い込んだキムケンシーサーが差し切り勝ち ラジオNIKKEI競馬実況web",
+  "target_type": "レース後コメント",
+  "target_ref": "キムケンシーサー 2026-08-29新潟2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "今村聖奈騎手コメント「1400m、1600mくらいが元々良さそうと思っていて、プラスに出ました」等（2026-08-29）。"
+ },
+ {
+  "source_id": 3343,
+  "url": "https://umatoku.hochi.co.jp/articles/20260829-OHT1T51091.html",
+  "title": "新潟3R・2歳未勝利 今村聖奈騎手＆前川調教師の女性タッグで初勝利 馬トク報知",
+  "target_type": "レース後コメント",
+  "target_ref": "キムケンシーサー 2026-08-29新潟2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "前川恭子調教師コメント「左回りの平坦の1600はたぶんぴったりだった」等（2026-08-29）。"
+ },
+ {
+  "source_id": 3344,
+  "url": "https://www.nikkansports.com/keiba/news/202612010002405.html",
+  "title": "出世レースにキムケンシーサー臨む「この馬なりに全体的にしっかりしてきました」／こうやまき賞 日刊スポーツ",
+  "target_type": "厩舎コメント",
+  "target_ref": "キムケンシーサー 2026-12-05こうやまき賞前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "前川恭子調教師コメント、3戦すべて上がり最速（タイ含む）（2026-12-01）。"
+ },
+ {
+  "source_id": 3345,
+  "url": "https://own.jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604010920261205/8A",
+  "title": "レース結果 2026年12月5日中京9Rこうやまき賞 JRA",
+  "target_type": "レース結果",
+  "target_ref": "キムケンシーサー 2026-12-05こうやまき賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "7着・タイム1:35.5・着差2馬身1/2・上がり36.3・通過順1-1-1・ハロンタイムの照合。"
+ },
+ {
+  "source_id": 3346,
+  "url": "https://keiba.jp/db/horse/2024101070/",
+  "title": "サウンドアミューズ 優馬JAPAN",
+  "target_type": "競走成績・プロフィール",
+  "target_ref": "サウンドアミューズ 全2戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・調教師・馬主・生産者・産地と、2026-10-04京都新馬5着・2026-10-31京都未勝利1着の詳細。"
+ },
+ {
+  "source_id": 3347,
+  "url": "https://keibalab.jp/db/horse/2024101070/",
+  "title": "サウンドアミューズ 競走馬データベース 競馬ラボ",
+  "target_type": "競走成績・プロフィール",
+  "target_ref": "サウンドアミューズ 全2戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "毛色黒鹿毛、血統、全2戦の通過順・前後半ペース・上がり・着差（秒）の照合。"
+ },
+ {
+  "source_id": 3348,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002024101070/4D",
+  "title": "競走馬情報 サウンドアミューズ JRA",
+  "target_type": "競走成績・プロフィール",
+  "target_ref": "サウンドアミューズ 全2戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金6,680,000円、出走レース2戦の着順・人気・騎手・斤量・馬体重・タイムの照合。"
+ },
+ {
+  "source_id": 3349,
+  "url": "https://keiba.jp/db/race/202610040804/raceresult.html",
+  "title": "サラ系2歳新馬の結果・払戻情報 2026年10月4日京都4R 優馬JAPAN",
+  "target_type": "レース後コメント",
+  "target_ref": "サウンドアミューズ 2026-10-04京都2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "河原田菜々騎手コメント「ゲートの出はあまり良くなかったですが、追ってからはしっかり反応してくれて、終いはいい伸びでした」（2026-10-04）。"
+ },
+ {
+  "source_id": 3350,
+  "url": "https://stest.keibabook.co.jp/cyuou/seiseki/202604001002",
+  "title": "レース結果 2026年10月31日京都2R 競馬ブック",
+  "target_type": "レース後コメント",
+  "target_ref": "サウンドアミューズ 2026-10-31京都2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "河原田菜々騎手インタビューと次走メモ「この上がりは速い。まだ良くなりそう」（2026-10-31）。"
+ },
+ {
+  "source_id": 3351,
+  "url": "https://www.keibanomiryoku.com/%e3%82%b7%e3%83%b3%e3%82%b6%e3%83%b3%e8%a8%98%e5%bf%b5",
+  "title": "シンザン記念 keibanomiryoku",
+  "target_type": "出走予定",
+  "target_ref": "ガヤーズアモーレ・キムケンシーサー・サウンドアミューズ 既存DB登録",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存DBのhorses.note・source_urlの転記元。2027-01-11シンザン記念出走予定馬18頭（2026-12-25時点）。"
+ },
+ {
+  "source_id": 3352,
+  "url": "https://db.netkeiba.com/horse/2024106161/",
+  "title": "ジョドレルバンク 馬ページ・競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ジョドレルバンク 全3戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-06-07デビュー戦から2026-11-23東京スポーツ杯2歳Sまで全3戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。生年月日・調教師・馬主・生産者・産地・獲得賞金・通算成績も同ページで確認。"
+ },
+ {
+  "source_id": 3353,
+  "url": "https://own.jra.jp/JRADB/accessU.html?CNAME=pw01dud102024106161/73",
+  "title": "ジョドレルバンク 競走馬情報 JRA",
+  "target_type": "馬情報",
+  "target_ref": "ジョドレルバンク",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金16,125,000円、通算3戦1勝・3着1回、全3戦の着順・人気・騎手・負担重量・馬体重・タイムをJRA公式で確認。"
+ },
+ {
+  "source_id": 3354,
+  "url": "https://news.sp.netkeiba.com/?pid=news_view&no=333648",
+  "title": "【新馬戦】ジョドレルバンク 圧倒的強さで初陣飾る netkeibaニュース",
+  "target_type": "コメント",
+  "target_ref": "ジョドレルバンク 2026-06-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "武井亮調教師「着差以上の強さがあった」、D.レーン騎手の精神面・折り合いへの評価、父エフフォーリア産駒初勝利（2026-06-08）。"
+ },
+ {
+  "source_id": 3355,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38655.html",
+  "title": "【芙蓉S】スタースポットがゴール前差し切りV ラジオNIKKEI",
+  "target_type": "コメント",
+  "target_ref": "ジョドレルバンク 2026-09-26",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "戸崎圭太騎手の緩さ・バラつき・乾いた馬場向きとのコメント（2026-09-26）。"
+ },
+ {
+  "source_id": 3356,
+  "url": "https://www.nikkansports.com/keiba/news/202609260000789.html",
+  "title": "単勝1.6倍ジョドレルバンクは3着 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ジョドレルバンク 2026-09-26",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "芙蓉Sのレース内容と戸崎圭太騎手コメント（2026-09-26）。"
+ },
+ {
+  "source_id": 3357,
+  "url": "https://db.netkeiba.com/horse/2024105964/",
+  "title": "スローブギ 馬ページ・競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "スローブギ 全2戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-09-13デビュー戦から2026-11-23東京スポーツ杯2歳Sまで全2戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3358,
+  "url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024105964/DA",
+  "title": "スローブギ 競走馬情報 JRA",
+  "target_type": "馬情報",
+  "target_ref": "スローブギ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金13,800,000円、通算2戦1勝、全2戦の着順・人気・タイム・馬体重・騎手・負担重量をJRA公式で確認。"
+ },
+ {
+  "source_id": 3359,
+  "url": "https://www.sanspo.com/race/article/general/20260913-GUJZRDXWORH4DKD25HULZJN3XM/",
+  "title": "【2歳新馬・中山5R】コントレイル産駒スローブギが快勝 サンスポ",
+  "target_type": "コメント",
+  "target_ref": "スローブギ 2026-09-13",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "M.ミシェル騎手・和田勇介調教師コメント、距離見立て（1800m中心・2000m可）、脚元への配慮と放牧方針、血統（父コントレイル・母トロワゼトワル・母父ロードカナロア）（2026-09-13）。"
+ },
+ {
+  "source_id": 3360,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38565.html",
+  "title": "【メイクデビュー】スローブギが鋭い末脚で差し切って人気に応える ラジオNIKKEI",
+  "target_type": "コメント",
+  "target_ref": "スローブギ 2026-09-13",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "M.ミシェル騎手のレース後コメント（2026-09-13）。"
+ },
+ {
+  "source_id": 3361,
+  "url": "https://dbv1.netkeiba.com:443/horse/2024106229/",
+  "title": "ドラゴンドール 馬ページ・競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ドラゴンドール 全3戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-06-21デビュー戦から2026-11-07京都未勝利戦まで全3戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。血統・セリ取引価格・獲得賞金も同ページで確認。"
+ },
+ {
+  "source_id": 3362,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024106229/71",
+  "title": "ドラゴンドール 競走馬情報 JRA",
+  "target_type": "馬情報",
+  "target_ref": "ドラゴンドール",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金9,080,000円、通算3戦1勝・2着1回、全3戦の着順・人気・タイム・馬体重・騎手・負担重量をJRA公式で確認。"
+ },
+ {
+  "source_id": 3363,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_37911.html",
+  "title": "【メイクデビュー】（阪神5R）トップチェッカーが外から差し切る ラジオNIKKEI",
+  "target_type": "コメント",
+  "target_ref": "ドラゴンドール 2026-06-21",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "M.デムーロ騎手の力み・反応の鈍さ・幼さへのコメント（2026-06-21）。"
+ },
+ {
+  "source_id": 3364,
+  "url": "https://www.oricon.co.jp/article/3430480/",
+  "title": "【京都4R】今村聖奈が6番人気ドラゴンドールで勝利 ORICON NEWS",
+  "target_type": "レース内容",
+  "target_ref": "ドラゴンドール 2026-11-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "京都未勝利戦のレース内容（好位追走から3頭横並びを制す）と今村聖奈騎手の勝利数（2026-11-07）。"
+ },
+ {
+  "source_id": 3365,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=349738",
+  "title": "【東スポ杯2歳Sレース後コメント】オンユアマークス武豊騎手ら netkeibaニュース",
+  "target_type": "コメント",
+  "target_ref": "スローブギ・ジョドレルバンク 2026-11-23",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "松山弘平騎手（スローブギ4着）・J.モレイラ騎手（ジョドレルバンク5着）のレース後コメント（2026-11-23）。"
+ },
+ {
+  "source_id": 3366,
+  "url": "https://www.sanspo.com/race/article/general/20261224-6IA2QQRKM5MEFCRLQWL6Y2VD6Q/",
+  "title": "【2歳次走報】東スポ杯2歳S5着のジョドレルバンクはシンザン記念を目指す サンスポ",
+  "target_type": "次走予定",
+  "target_ref": "ジョドレルバンク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "シンザン記念（2027-01-11、京都、GⅢ、芝1600m）を目指すとの報道（2026-12-24）。"
+ },
+ {
+  "source_id": 3367,
+  "url": "https://umatoku.hochi.co.jp/articles/20261216-OHT1T51084.html",
+  "title": "【注目馬動向】ドラゴンドールは引き続き今村聖奈騎手でシンザン記念へ 馬トク",
+  "target_type": "次走予定",
+  "target_ref": "ドラゴンドール",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "大久保龍志調教師が2026-12-16にシンザン記念へ今村聖奈騎手で向かうと明かしたとの報道。"
+ },
+ {
+  "source_id": 3368,
+  "url": "https://www.keibanomiryoku.com/%e3%82%b7%e3%83%b3%e3%82%b6%e3%83%b3%e8%a8%98%e5%bf%b5",
+  "title": "シンザン記念2027 出走予定馬 keibanomiryoku",
+  "target_type": "次走予定",
+  "target_ref": "ジョドレルバンク・スローブギ・ドラゴンドール",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存DB収録の出走予定一覧（2026-12-25時点想定）。3頭ともシンザン記念出走予定に含まれる。"
  }
 ]
