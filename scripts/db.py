@@ -219,7 +219,8 @@ def export_json() -> dict:
     """GitHub Pages / 他のMuse向けに機械可読JSONを書き出す。一次情報のみ。"""
     EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     tables = ["horses", "horses_history", "races", "race_entries",
-              "race_results", "odds_snapshots", "payouts", "sources"]
+              "race_results", "odds_snapshots", "payouts", "sources",
+              "horse_profiles", "horse_race_notes"]
     counts = {}
     with connect() as con:
         for t in tables:
@@ -228,7 +229,7 @@ def export_json() -> dict:
                 json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
             counts[t] = len(rows)
     meta = {"exported_at": now(), "counts": counts,
-            "note": "一次情報のみ。推測・評価は含まない。"}
+            "note": "一次情報＋分析側（horse_profiles/horse_race_notes、Pages公開許可済み）。"}
     (EXPORT_DIR / "meta.json").write_text(
         json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     return counts
