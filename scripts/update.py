@@ -1,0 +1,127 @@
+"""DB更新の入口。ここを通せば諸々が更新される。
+
+使い方:
+  python3 scripts/update.py <取り込みJSON> [--push] [--message "コミット文"]
+
+取り込みJSONの形式（全部任意、必要な分だけ）:
+  {"horses":[...], "races":[...], "entries":[...], "results":[...],
+   "odds":[...], "payouts":[...], "sources":[...],
+   "horse_profiles":[...], "horse_race_notes":[...]}
+
+やること:
+  1. 更新前の件数を記録
+  2. SQL正本へ取り込み（メイン表は履歴表へ旧行を落としてから更新）
+  3. 分析側（horse_profiles / horse_race_notes）も取り込み
+  4. data-export/*.json を書き出し
+  5. docs/ と site/ の keiba.sqlite3 を差し替え（Pagesはこれを読む）
+  6. スペース取り込み用JSONを /tmp/keiba-import.json に生成
+  7. 更新前後の件数比較（減っていたら警告して止める＝ダウングレード確認）
+  8. --push 指定時のみ git commit & push（Pages反映）
+"""
+import json
+import shutil
+import sqlite3
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import db as keibadb  # noqa: E402
+
+TABLES = ["horses", "races", "race_entries", "race_results",
+          "odds_snapshots", "payouts", "sources",
+          "horse_profiles", "horse_race_notes"]
+
+
+def counts() -> dict:
+    con = sqlite3.connect(ROOT / "data" / "keiba.sqlite3")
+    out = {}
+    for t in TABLES:
+        try:
+            out[t] = con.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
+        except sqlite3.OperationalError:
+            out[t] = 0
+    con.close()
+    return out
+
+
+def main() -> int:
+    args = sys.argv[1:]
+    push = "--push" in args
+    message = "競馬DB更新"
+    if "--message" in args:
+        i = args.index("--message")
+        message = args[i + 1]
+        args = args[:i] + args[i + 2:]
+    args = [a for a in args if a != "--push"]
+    if not args:
+        print(__doc__)
+        return 1
+    src = Path(args[0])
+
+    before = counts()
+    keibadb.init_db()
+    result = keibadb.import_json(src)
+
+    payload = json.loads(src.read_text(encoding="utf-8"))
+    con = sqlite3.connect(ROOT / "data" / "keiba.sqlite3")
+    for p in payload.get("horse_profiles", []):
+        con.execute(
+            "INSERT OR REPLACE INTO horse_profiles VALUES (?,?,?,?,?,?)",
+            (p["horse_name"], p.get("strengths"), p.get("analysis"),
+             p.get("remarks"), p.get("author"), p.get("updated_at")))
+    for n in payload.get("horse_race_notes", []):
+        con.execute(
+            "INSERT OR REPLACE INTO horse_race_notes VALUES (?,?,?,?,?,?,?,?,?)",
+            (n["horse_name"], n["race_date"], n["racecourse"], n["race_name"],
+             n.get("win_reason"), n.get("lose_reason"), n.get("special_note"),
+             n.get("author"), n.get("updated_at")))
+    con.commit()
+    con.close()
+    result["horse_profiles"] = len(payload.get("horse_profiles", []))
+    result["horse_race_notes"] = len(payload.get("horse_race_notes", []))
+
+    keibadb.export_json()
+    for d in ["docs", "site"]:
+        shutil.copy(ROOT / "data" / "keiba.sqlite3",
+                    ROOT / d / "keiba.sqlite3")
+
+    space = {}
+    for t in ["horses", "races", "race_entries", "race_results", "payouts",
+              "sources", "horse_profiles", "horse_race_notes"]:
+        space[t] = json.loads(
+            (ROOT / "data-export" / f"{t}.json").read_text(encoding="utf-8"))
+    space["meta"] = json.loads(
+        (ROOT / "data-export" / "meta.json").read_text(encoding="utf-8"))
+    Path("/tmp/keiba-import.json").write_text(
+        json.dumps(space, ensure_ascii=False), encoding="utf-8")
+
+    after = counts()
+    print("取り込み:", result)
+    print("件数 before -> after:")
+    downgrade = False
+    for t in TABLES:
+        mark = ""
+        if after[t] < before[t]:
+            mark = "  ← 減っている（ダウングレード疑い）"
+            downgrade = True
+        print(f"  {t}: {before[t]} -> {after[t]}{mark}")
+    if downgrade:
+        print("件数が減ったため push せず止めます。内容を確認してください。")
+        return 2
+
+    if push:
+        subprocess.run(["git", "add", "-A"], cwd=ROOT, check=True)
+        subprocess.run(
+            ["git", "-c", "user.name=えーくん",
+             "-c", "user.email=aaakun@muse.ai",
+             "commit", "-q", "-m", message], cwd=ROOT, check=True)
+        subprocess.run(["git", "push", "-q"], cwd=ROOT, check=True)
+        print("push済み（Pages反映は数十秒〜）")
+    print("スペースへは /tmp/keiba-import.json を importData で渡す")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
