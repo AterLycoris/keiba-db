@@ -31,7 +31,7 @@ import db as keibadb  # noqa: E402
 
 TABLES = ["horses", "races", "race_entries", "race_results",
           "odds_snapshots", "payouts", "sources",
-          "horse_profiles", "horse_race_notes"]
+          "horse_profiles", "horse_race_notes", "pedigree"]
 
 
 def counts() -> dict:
@@ -77,10 +77,21 @@ def main() -> int:
             (n["horse_name"], n["race_date"], n["racecourse"], n["race_name"],
              n.get("win_reason"), n.get("lose_reason"), n.get("special_note"),
              n.get("author"), n.get("updated_at")))
+    for pd in payload.get("pedigree", []):
+        con.execute(
+            "INSERT INTO pedigree VALUES (?,?,?,?,?,?) "
+            "ON CONFLICT(name) DO UPDATE SET "
+            "sire_name=COALESCE(excluded.sire_name, pedigree.sire_name), "
+            "dam_name=COALESCE(excluded.dam_name, pedigree.dam_name), "
+            "verified_at=excluded.verified_at, source_url=excluded.source_url, "
+            "updated_at=excluded.updated_at",
+            (pd["name"], pd.get("sire_name"), pd.get("dam_name"),
+             pd.get("verified_at"), pd.get("source_url"), pd.get("updated_at")))
     con.commit()
     con.close()
     result["horse_profiles"] = len(payload.get("horse_profiles", []))
     result["horse_race_notes"] = len(payload.get("horse_race_notes", []))
+    result["pedigree"] = len(payload.get("pedigree", []))
 
     keibadb.export_json()
     for d in ["docs", "site"]:
@@ -89,7 +100,7 @@ def main() -> int:
 
     space = {}
     for t in ["horses", "races", "race_entries", "race_results", "payouts",
-              "sources", "horse_profiles", "horse_race_notes"]:
+              "sources", "horse_profiles", "horse_race_notes", "pedigree"]:
         space[t] = json.loads(
             (ROOT / "data-export" / f"{t}.json").read_text(encoding="utf-8"))
     space["meta"] = json.loads(
