@@ -39,8 +39,8 @@ footer.detail button{font-size:13px;padding:14px 2px}
 </head>
 <body>
 <header>
-<h1>競馬データベース</h1>
-<div class="sub">直近1年の重賞・大手レース出走馬（一次情報＋分析・備考）／SQLite3ファイルをブラウザで直接読んでいます</div>
+<h1 id="pageTitle">競馬データベース</h1>
+<div class="sub" id="pageSub">直近1年の重賞・大手レース出走馬（一次情報＋分析・備考）／SQLite3ファイルをブラウザで直接読んでいます</div>
 <div class="controls" id="horseControls">
 <input id="q" type="search" placeholder="馬名で検索" size="28">
 <select id="sex"><option value="">性別すべて</option><option>牡</option><option>牝</option><option>せん</option></select>
@@ -302,7 +302,7 @@ function renderHorseDetail(){
  <div style="margin-top:16px"><a class="horse" onclick="showTab('horses')">← 一覧に戻る</a></div>`;
  window.scrollTo(0,0);
 }
-function showHorse(name){ curHorse=name; curDetailTab='profile'; document.getElementById('footerMain').hidden=true; document.getElementById('footerDetail').hidden=false; renderDetailFooter(); renderHorseDetail(); document.getElementById('tabHorses').hidden=true; document.getElementById('tabRaces').hidden=true; document.getElementById('tabPedigree').hidden=true; document.getElementById('horseControls').hidden=true; document.getElementById('tabHorse').hidden=false; return;
+function showHorse(name){ curHorse=name; curDetailTab='profile'; document.getElementById('footerMain').hidden=true; document.getElementById('footerDetail').hidden=false; renderDetailFooter(); renderHorseDetail(); document.getElementById('tabHorses').hidden=true; document.getElementById('tabRaces').hidden=true; document.getElementById('tabPedigree').hidden=true; document.getElementById('horseControls').hidden=true; document.getElementById('pageTitle').hidden=true; document.getElementById('pageSub').hidden=true; document.getElementById('tabHorse').hidden=false; return;
  const h=db.exec("SELECT name,sex,note,birth_date,sire,dam,damsire,trainer,owner,breeder,origin,coat_color,debut_date,status,starts,wins,earnings_yen,main_surface,distance_min,distance_max,verified_at,source_url,sire_sire,sire_dam,dam_dam FROM horses WHERE name='"+name.replace(/'/g,"''")+"'")[0].values[0];
  const lg=loadGroups().horses;
  const hist=db.exec(`SELECT r.race_date,r.race_name,res.finish,e.jockey FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id WHERE hh.name='${name.replace(/'/g,"''")}' ORDER BY r.race_date DESC`);
@@ -350,6 +350,8 @@ function showTab(which){
  document.getElementById('tabRaces').hidden=which!=='races';
  document.getElementById('tabPedigree').hidden=which!=='pedigree';
  document.getElementById('horseControls').hidden=which!=='horses';
+ document.getElementById('pageTitle').hidden=which!=='horses';
+ document.getElementById('pageSub').hidden=which!=='horses';
  document.getElementById('btnHorses').classList.toggle('active',which==='horses');
  document.getElementById('btnRaces').classList.toggle('active',which==='races');
  document.getElementById('btnPedigree').classList.toggle('active',which==='pedigree');
