@@ -35098,5 +35098,705 @@
   "is_primary": 0,
   "captured_at": "2026-12-28",
   "note": "2027-01-10中山芝1600mフェアリーステークス出走予定18頭に3頭が含まれることの根拠（2026-12-27時点の想定一覧、特別登録前）。既存DB horsesのsource_urlと同一。ローザヴェローナについて「新馬戦こそ2着に敗れたものの、続く未勝利戦では1.1倍の断然人気に応えて5馬身差の圧勝」との紹介も含む。"
+ },
+ {
+  "source_id": 3511,
+  "url": "https://db.netkeiba.com/horse/result/2020102226/",
+  "title": "リベイクフルシティ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "リベイクフルシティ 全35戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2022-06-28デビュー戦から2026-12-02勝島王冠まで全35戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3512,
+  "url": "https://db.netkeiba.com/horse/2020102226/",
+  "title": "リベイクフルシティ 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "リベイクフルシティ",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "生年月日2020-02-27、宗形竹見厩舎（大井）、馬主藤本栄史、生産者槇本牧場、産地日高、通算35戦10勝、地方獲得賞金1億1,769万円。"
+ },
+ {
+  "source_id": 3513,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/16&k_raceNo=11&k_babaCode=20",
+  "title": "2026年4月16日 大井 第11競走 ブリリアントカップ レース成績表（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "リベイクフルシティ 2026-04-16ブリリアントカップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "公式成績表。優勝馬情報として生年月日・毛色・産地（北海道沙流郡日高町）・生産牧場・血統・馬主・調教師を確認。"
+ },
+ {
+  "source_id": 3514,
+  "url": "https://news.yahoo.co.jp/articles/69382bfcb73f58a7f058021371358bf25e518425",
+  "title": "【大井SⅡ・勝島王冠】充実期を迎えたリベイクフルシティ 和田譲「僕自身もこの馬と一緒に成長してきた」（東スポ競馬）",
+  "target_type": "コメント",
+  "target_ref": "リベイクフルシティ 2026-12-02勝島王冠前",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "和田譲治騎手の気性・精神的成長・キックバックへの言及。"
+ },
+ {
+  "source_id": 3515,
+  "url": "https://www.sanspo.com/race/article/general/20260826-K475AGANNNPZRHKB4IR4SSAKMM/?outputType=theme_funabashi_graderace",
+  "title": "【フリオーソレジェンドC】リベイクフルシティが鋭く伸びて3度目の重賞制覇（サンスポZBAT!）",
+  "target_type": "コメント",
+  "target_ref": "リベイクフルシティ 2026-08-26フリオーソレジェンドカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "和田譲治騎手・宗形竹見調教師のレース後コメント。2026-08-26。"
+ },
+ {
+  "source_id": 3516,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=342931&rf=horse_related",
+  "title": "【東京記念】リベイクフルシティは2着好走も…和田譲治騎手「今日は相手が強かった」（netkeibaニュース）",
+  "target_type": "コメント",
+  "target_ref": "リベイクフルシティ 2026-09-16東京記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "和田譲治騎手のレース後コメント。2026-09-16。"
+ },
+ {
+  "source_id": 3517,
+  "url": "https://db.netkeiba.com/horse/result/2021105591/",
+  "title": "ジュンゴールド 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ジュンゴールド 全22戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2023-08-20デビュー戦から2026-12-22師走特別まで全22戦（中央17戦・地方5戦）。既存DB収録の京成杯・フジTVスプリングSは既存値を転記し上書き回避。着差は秒差のためresults.margin_textはnull（既存DB分を除く）。"
+ },
+ {
+  "source_id": 3518,
+  "url": "https://db.netkeiba.com/horse/2021105591/",
+  "title": "ジュンゴールド 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ジュンゴールド",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "生年月日2021-01-21、水上直人厩舎（浦和）、通算22戦2勝。horsesは既存DB転記のためstarts/wins/earnings_yenは既存値（中央分）のまま。"
+ },
+ {
+  "source_id": 3519,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_31163.html",
+  "title": "【京成杯】栗東レポート ジュンゴールド 友道調教師（ラジオNIKKEI競馬実況web）",
+  "target_type": "コメント",
+  "target_ref": "ジュンゴールド 2024-01-14京成杯前",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "友道康夫調教師のコメント。2024-01-10更新。"
+ },
+ {
+  "source_id": 3520,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_30446.html",
+  "title": "【紫菊賞】（京都）断然人気のジュンゴールドが圧勝（ラジオNIKKEI競馬実況web）",
+  "target_type": "コメント",
+  "target_ref": "ジュンゴールド 2023-10-14紫菊賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "坂井瑠星騎手のレース後コメント。2023-10-14更新。"
+ },
+ {
+  "source_id": 3521,
+  "url": "https://db.netkeiba.com/horse/result/2019105746/",
+  "title": "ホウオウルーレット 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ホウオウルーレット 全31戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2021-12-04デビュー戦から2026-11-03JBCクラシックまで全31戦。既存DB収録の東京大賞典2025・川崎記念・名古屋グランプリ・白山大賞典・JBCクラシックは既存値を転記し上書き回避（通過順・着差表記は既存DB優先）。着差は秒差のためresults.margin_textはnull（既存DB分を除く）。"
+ },
+ {
+  "source_id": 3522,
+  "url": "https://db.netkeiba.com/horse/2019105746/",
+  "title": "ホウオウルーレット 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ホウオウルーレット",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "生年月日2019-05-19、栗田徹厩舎（美浦）、通算31戦8勝、獲得賞金中央1億7,030万円・地方1億1,700万円。horsesは既存DB転記。"
+ },
+ {
+  "source_id": 3523,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=343466",
+  "title": "「勝つならこれしかない」栗田調教師がまくり切った岩田康誠騎手に感謝 ホウオウルーレットが白山大賞典で重賞3勝目（netkeibaニュース）",
+  "target_type": "コメント",
+  "target_ref": "ホウオウルーレット 2026-09-22白山大賞典",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "栗田徹調教師のレース後コメント。2026-09-22。"
+ },
+ {
+  "source_id": 3524,
+  "url": "https://www.oricon.co.jp/article/3426486/",
+  "title": "【JBCクラシック】レース後ジョッキーコメント（ORICON NEWS）",
+  "target_type": "コメント",
+  "target_ref": "ホウオウルーレット 2026-11-03JBCクラシック",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "岩田康誠騎手・栗田徹調教師のレース後コメント。2026-11-03。"
+ },
+ {
+  "source_id": 3525,
+  "url": "https://hochi.news/articles/20261227-OHT1T51038.html",
+  "title": "【東京大賞典】「前回より雰囲気がいい」栗田調教師が上昇を確信する7歳のホウオウルーレット（スポーツ報知）",
+  "target_type": "コメント",
+  "target_ref": "ホウオウルーレット 2026-12-29東京大賞典前",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "栗田徹調教師の東京大賞典2026に向けたコメント。2026-12-27。"
+ },
+ {
+  "source_id": 3526,
+  "url": "https://db.netkeiba.com/horse/result/2022106883/",
+  "title": "ケンシレインボー 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ケンシレインボー 全20戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2024-06-30デビュー戦から2026-12-08好機到来特別まで全20戦（地方19戦・中央1戦）。既存DB収録のダイオライト記念は既存値を転記し上書き回避。着差は秒差のためresults.margin_textはnull（既存DB分を除く）。"
+ },
+ {
+  "source_id": 3527,
+  "url": "https://db.netkeiba.com/horse/2022106883/",
+  "title": "ケンシレインボー 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ケンシレインボー",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "生年月日2022-03-10、佐藤裕太厩舎（船橋）、通算20戦4勝、地方獲得賞金4,395万円。horsesは既存DB転記。"
+ },
+ {
+  "source_id": 3528,
+  "url": "https://keiba.sponichi.co.jp/news/20250508s00004049346000c",
+  "title": "【船橋・東京湾カップ】ケンシレインボー快勝！鞍上山中とともに重賞初制覇（スポニチ競馬Web）",
+  "target_type": "コメント",
+  "target_ref": "ケンシレインボー 2025-05-08東京湾カップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "佐藤裕太調教師・山中悠希騎手のコメント。2025-05-09掲載。"
+ },
+ {
+  "source_id": 3529,
+  "url": "https://www.sanspo.com/race/article/general/20250509-QZTF7AFQPJP6TDAH4CLN3VIJTY/?outputType=theme_funabashi_graderace",
+  "title": "【東京湾C】ケンシレインボー東京ダービー切符取った！（サンスポZBAT!）",
+  "target_type": "コメント",
+  "target_ref": "ケンシレインボー 2025-05-08東京湾カップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "山中悠希騎手・佐藤裕太調教師のレース後コメント。2025-05-08。"
+ },
+ {
+  "source_id": 3530,
+  "url": "https://www.tokyocitykeiba.com/race/grade_race/2025-06-11/",
+  "title": "第71回 東京ダービー(JpnI)（東京シティ競馬）",
+  "target_type": "コメント",
+  "target_ref": "ケンシレインボー 2025-06-11東京ダービー",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "佐藤裕太調教師の東京ダービー前コメントと山中悠希騎手のレース後コメント。公式サイト。"
+ },
+ {
+  "source_id": 3531,
+  "url": "https://www.tokyocitykeiba.com/news/75130/",
+  "title": "第72回東京大賞典競走（GⅠ）出走予定馬（東京シティ競馬）",
+  "target_type": "レース",
+  "target_ref": "東京大賞典 2026-12-29",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "2026-12-29大井ダート2000m東京大賞典の出走予定馬公式発表。対象4頭の出走確認。枠順・騎手はnetkeibaおよび各紙報道で確認（リベイクフルシティ1枠1番和田譲治、ジュンゴールド2枠2番見越彬央、ホウオウルーレット2枠3番岩田康誠、ケンシレインボー3枠4番山中悠希、いずれも57kg）。"
+ },
+ {
+  "source_id": 3532,
+  "url": "https://www.keiba.go.jp/gradedrace/schedule_2025.html?course=ooi",
+  "title": "重賞競走一覧（地方競馬情報サイト）",
+  "target_type": "レース",
+  "target_ref": "南関東重賞格付け",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "金盃SⅡ・ブリリアントカップSⅢ・大井記念SⅠ・東京記念SⅡ・勝島王冠SⅡ等の格付け確認。格付け未確認の地方重賞はgradeを「重賞」とした。"
+ },
+ {
+  "source_id": 3533,
+  "url": "https://db.netkeiba.com/horse/result/2021105727/",
+  "title": "フォーエバーヤング 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "フォーエバーヤング 全17戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2023-10-14デビュー戦から2026-11-01BCクラシックまで全17戦（海外11戦含む）の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は秒差のためresults.margin_textはnullとした。海外レースの日付はnetkeiba表記（日本日付）。BCクラシック2026年の時計・着差はnetkeiba欄が空欄のためWikipedia表の2:00.92・0.56秒差を用い、要確認として明記した。"
+ },
+ {
+  "source_id": 3534,
+  "url": "https://jra.jp/news/202612/121205.html",
+  "title": "フォーエバーヤングの引退式の実施 JRA",
+  "target_type": "馬",
+  "target_ref": "フォーエバーヤング",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "JRA公式。馬主・調教師・生年月日・血統・成績（JRA1戦1勝、地方5戦5勝、海外11戦6勝）・獲得賞金内訳（合計5,056,110,600円、2026-12-12時点）・引退式2027-01-04京都競馬場。"
+ },
+ {
+  "source_id": 3535,
+  "url": "https://www.nikkansports.com/keiba/news/202612240000455.html",
+  "title": "東京大賞典 フォーエバーヤング最終追い切り 日刊スポーツ",
+  "target_type": "馬",
+  "target_ref": "フォーエバーヤング",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2026-12-24最終追い切りと矢作芳人調教師コメント「いいところ七分かな」「あとはこの馬の底力にかけるしかない」。"
+ },
+ {
+  "source_id": 3536,
+  "url": "https://db.netkeiba.com/horse/result/2023102813/",
+  "title": "フィンガー 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "フィンガー 全10戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2025-09-27デビュー戦から2026-10-07ジャパンダートクラシックまで全10戦（海外パシフィッククラシック含む）の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。既存DB収録5戦は既存値を転記した。パシフィッククラシックの時計・着差・通過順・上がりはnetkeiba欄空欄のためnullで未確認。"
+ },
+ {
+  "source_id": 3537,
+  "url": "https://www.keiba.go.jp/dirtgraderace/2026/1007_japandirtclassic/horses.html",
+  "title": "ジャパンダートクラシック2026 注目馬情報 フィンガー ダートグレード競走特設サイト",
+  "target_type": "馬",
+  "target_ref": "フィンガー",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "NAR公式特設サイト。パシフィッククラシック敗因に関する田中博康調教師コメントと臨戦過程。"
+ },
+ {
+  "source_id": 3538,
+  "url": "https://db.netkeiba.com/horse/result/2020103400/",
+  "title": "セラフィックコール 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "セラフィックコール 全20戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2023-02-12デビュー戦から2026-11-03JBCクラシックまで全20戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。既存DB収録5戦は既存値を転記した。"
+ },
+ {
+  "source_id": 3539,
+  "url": "https://www.nikkansports.com/keiba/news/202609160001747.html",
+  "title": "東京記念 セラフィックコール 日刊スポーツ",
+  "target_type": "馬",
+  "target_ref": "セラフィックコール",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2026-09-16東京記念勝利と吉原寛人騎手コメント「掛かりっぱなしになったけど」「夏を過ごして一段と力がついた」。"
+ },
+ {
+  "source_id": 3540,
+  "url": "https://umatoku.hochi.co.jp/articles/20260916-OHT1T51346.html",
+  "title": "東京記念 セラフィックコール 馬トク報知",
+  "target_type": "馬",
+  "target_ref": "セラフィックコール",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2026-09-16東京記念勝利、内田勝義調教師コメント「うちの厩舎に来てから、今回が一番落ち着いていた」。"
+ },
+ {
+  "source_id": 3541,
+  "url": "https://db.netkeiba.com/horse/result/2020105621/",
+  "title": "アウトレンジ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "アウトレンジ 全24戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2022-11-12デビュー戦から2026-11-03JBCクラシックまで全24戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。既存DB収録6戦は既存値を転記した。白山大賞典2026年は既存DB・netkeibaの2026-09-22・12頭立てを採用し、外部一部表記の9月21日・13頭立てとの食い違いは未確認として明記した。"
+ },
+ {
+  "source_id": 3542,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=347728",
+  "title": "JBCクラシックレース後コメント アウトレンジ netkeiba",
+  "target_type": "馬",
+  "target_ref": "アウトレンジ",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2026-11-03JBCクラシック勝利後の松山弘平騎手・大久保龍志調教師・生産者ノースヒルズのコメント。休み明けはズブく2回目以降に状態がアップするという調教師コメントを含む。"
+ },
+ {
+  "source_id": 3543,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=353392",
+  "title": "東京大賞典2026 枠順確定 netkeiba",
+  "target_type": "レース",
+  "target_ref": "東京大賞典 2026-12-29",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "第72回東京大賞典（2026-12-29大井ダート2000m）枠順。フォーエバーヤング3枠5番57kg坂井瑠星、フィンガー4枠6番56kg戸崎圭太、セラフィックコール4枠7番57kg吉原寛人、アウトレンジ5枠8番57kg松山弘平。発走前のため本レース自体はraces/entries/resultsに収録していない。"
+ },
+ {
+  "source_id": 3544,
+  "url": "https://db.netkeiba.com/horse/result/2020105060/",
+  "title": "ナンセイホワイト 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ナンセイホワイト 全29戦+競走除外1件",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2022-11-18デビュー戦から2026-12-02勝島王冠まで全29戦と2024-05-15大井記念の競走除外の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textは既存DB収録分を除きnullとした。"
+ },
+ {
+  "source_id": 3545,
+  "url": "https://db.netkeiba.com/horse/2020105060/",
+  "title": "ナンセイホワイト 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ナンセイホワイト",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "牡6歳鹿毛、2020-04-18生、米田英世厩舎（大井）、馬主池田喜吉、生産者大狩部牧場、産地新冠町、通算29戦9勝、地方獲得賞金8,705万円。horsesは既存DB転記のため未反映。"
+ },
+ {
+  "source_id": 3546,
+  "url": "https://www.tokyocitykeiba.com/race/grade_race/2026-03-10/",
+  "title": "第17回フジノウェーブ記念 東京シティ競馬公式",
+  "target_type": "コメント",
+  "target_ref": "ナンセイホワイト 2026-03-10フジノウェーブ記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "優勝馬ナンセイホワイト、安藤洋一騎手・米田英世調教師のコメント、半兄アランバローズ、東京ダービー3着の経歴。"
+ },
+ {
+  "source_id": 3547,
+  "url": "https://www.sanspo.com/race/article/general/20260311-NBOLOWVRE5JV3CMY7RVCQ6JEGU/",
+  "title": "フジノウェーブ記念 ナンセイホワイト重賞初制覇 サンスポ",
+  "target_type": "コメント",
+  "target_ref": "ナンセイホワイト 2026-03-10",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "安藤洋一騎手「少し力んで走るので1400メートルは大丈夫だと思った」、米田英世調教師「精神面も成長している」。2026-03-11付。"
+ },
+ {
+  "source_id": 3548,
+  "url": "https://db.netkeiba.com/horse/result/2018104709/",
+  "title": "ノットリグレット 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ノットリグレット 全56戦+出走取消1件",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2020-05-14門別デビュー戦から2026-12-15スパーキングマイラーズチャレンジまで全56戦と2025-09-11川崎・多摩オープンの出走取消の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。門別・園田・名古屋の一部レースは前後半ペースが記録されておらずnull。"
+ },
+ {
+  "source_id": 3549,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30086404556",
+  "title": "ノットリグレット 馬情報 地方競馬情報サイト公式",
+  "target_type": "馬情報",
+  "target_ref": "ノットリグレット",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "2018-03-18生、父クロフネ、母ノットオーソリティ、調教師川島正一（船橋）、馬主吉田照哉、生産牧場社台ファーム、産地北海道千歳市。新規馬horsesの基本情報の出典。"
+ },
+ {
+  "source_id": 3550,
+  "url": "https://db.netkeiba.com/horse/2018104709/",
+  "title": "ノットリグレット 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ノットリグレット",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "牡8歳芦毛、川島正一厩舎（船橋）、馬主吉田照哉、生産者社台ファーム、産地千歳市、通算56戦7勝、地方獲得賞金6,495万円。"
+ },
+ {
+  "source_id": 3551,
+  "url": "https://www.radionikkei.jp/keiba_article/news/495.html",
+  "title": "六甲盃 マルカイグアス圧勝 ラジオNIKKEI競馬実況web",
+  "target_type": "コメント",
+  "target_ref": "ノットリグレット 2025-06-05六甲盃2着",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "廣瀬航騎手「揉まれ弱いと聞いていましたので、出たなりで運ぼうと考えました」。2025-06-05更新。"
+ },
+ {
+  "source_id": 3552,
+  "url": "https://www.radionikkei.jp/keiba_article/news/6_43.html",
+  "title": "姫山菊花賞 マルカイグアス重賞6勝目 ラジオNIKKEI競馬実況web",
+  "target_type": "コメント",
+  "target_ref": "ノットリグレット 2025-10-02姫山菊花賞3着",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "廣瀬航騎手「渋いところはありますが、反応しだしたらいい脚で伸びてくれます」。2025-10-02更新。"
+ },
+ {
+  "source_id": 3553,
+  "url": "https://www.radionikkei.jp/keiba_article/news/34_3.html",
+  "title": "六甲盃 ダンテバローズ重賞初制覇 ラジオNIKKEI競馬実況web",
+  "target_type": "コメント",
+  "target_ref": "ノットリグレット 2026-06-04六甲盃6着",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "保園翔也騎手「前日の厩舎でのテンションが影響していて、それがレースにも影響したと思います」。2026-06-04更新。"
+ },
+ {
+  "source_id": 3554,
+  "url": "https://www.tokyocitykeiba.com/race/grade_race/2021-04-29/",
+  "title": "第66回羽田盃 東京シティ競馬公式",
+  "target_type": "コメント",
+  "target_ref": "ノットリグレット 2021-04-29羽田盃12着",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "石崎駿騎手の母ノットオーソリティとの類似・幼さ・伸びしろへの言及。"
+ },
+ {
+  "source_id": 3555,
+  "url": "https://www.tokyocitykeiba.com/race/grade_race/2021-08-18/",
+  "title": "第55回黒潮盃 東京シティ競馬公式",
+  "target_type": "コメント",
+  "target_ref": "ノットリグレット 2021-08-18黒潮盃5着",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "御神本訓史騎手「スイッチが入らなくて反応が薄かった」「水分を含むような馬場はあまり得意ではなさそう」。母ノットオーソリティの初仔であることも明記。"
+ },
+ {
+  "source_id": 3556,
+  "url": "https://db.netkeiba.com/horse/result/2018105448/",
+  "title": "ディクテオン 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ディクテオン 全34戦（海外2戦含む）",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2021-05-01阪神デビュー戦から2026-09-06コリアカップまで全34戦（中央16戦・地方16戦・海外2戦）の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。コリアカップ2戦は通過順・上がり・馬体重増減が未確認のためnull（2025年は競馬ブックの上がり37.1・着差0.2秒、2026年は着差1.1秒を採用）。着差は勝ち馬との秒差のためresults.margin_textは既存DB収録分を除きnullとした。"
+ },
+ {
+  "source_id": 3557,
+  "url": "https://db.netkeiba.com/horse/2018105448/",
+  "title": "ディクテオン 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ディクテオン",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "セン8歳黒鹿毛、2018-03-10生、荒山勝徳厩舎（大井）、馬主G1レーシング、生産者追分ファーム、産地安平町、通算34戦12勝。horsesは既存DB転記のため未反映。"
+ },
+ {
+  "source_id": 3558,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=318436",
+  "title": "東京大賞典レース後コメント ディクテオン矢野貴之騎手ら netkeiba",
+  "target_type": "コメント",
+  "target_ref": "ディクテオン 2025-12-29東京大賞典1着",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "矢野貴之騎手・荒山勝徳調教師のレース後コメント。2025-12-29付。"
+ },
+ {
+  "source_id": 3559,
+  "url": "https://www.tokyocitykeiba.com/news/73693/",
+  "title": "ディクテオンが見事に連覇 コリアカップ（G2）レース結果 東京シティ競馬公式",
+  "target_type": "コメント",
+  "target_ref": "ディクテオン 2026-09-06コリアカップ1着",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "特別区競馬組合プレスリリース。レース経緯（序盤後方から向正面で進出、6馬身差）、荒山勝徳調教師・矢野貴之騎手のコメント、地方所属馬初の海外ダート国際グレード連覇。"
+ },
+ {
+  "source_id": 3560,
+  "url": "https://www.tokyocitykeiba.com/race/grade_race/2025-12-29/",
+  "title": "第71回東京大賞典 東京シティ競馬公式",
+  "target_type": "レース情報",
+  "target_ref": "ディクテオン 2025-12-29東京大賞典",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "優勝馬ディクテオン、地方所属馬20年ぶり・大井所属馬32年ぶりの制覇、矢野貴之騎手・荒山勝徳調教師のコメント。"
+ },
+ {
+  "source_id": 3561,
+  "url": "https://db.netkeiba.com/horse/result/2023103142/",
+  "title": "イッテラッシャイ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "イッテラッシャイ 全9戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2025-10-19東京デビュー戦から2026-11-25浦和記念まで全9戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textは既存DB収録分を除きnullとした。"
+ },
+ {
+  "source_id": 3562,
+  "url": "https://db.netkeiba.com/horse/2023103142",
+  "title": "イッテラッシャイ 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "イッテラッシャイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "牡3歳栗毛、2023-03-04生、斎藤誠厩舎（美浦）、馬主SNSグループ、生産者藤沢牧場、産地新ひだか町、通算9戦5勝。horsesは既存DB転記のため未反映。"
+ },
+ {
+  "source_id": 3563,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=349949&rf=horse_related",
+  "title": "浦和記念レース後コメント イッテラッシャイ戸崎圭太騎手ら netkeiba",
+  "target_type": "コメント",
+  "target_ref": "イッテラッシャイ 2026-11-25浦和記念1着",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "戸崎圭太騎手・斎藤誠調教師のコメント、ジャパンダートクラシック後の脱水症状、気性への言及。2026-11-26付。"
+ },
+ {
+  "source_id": 3564,
+  "url": "https://news.sp.netkeiba.com/?pid=column_view&cid=60121&rf=x",
+  "title": "斎藤誠調教師「ダート界を背負っていけるほどの馬」 netkeibaコラム",
+  "target_type": "コメント",
+  "target_ref": "イッテラッシャイ 東京大賞典へ",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "斎藤誠調教師の浦和記念・ジャパンダートクラシック回顧と東京大賞典への手応え。2026-12-27付。"
+ },
+ {
+  "source_id": 3565,
+  "url": "https://www.tokyocitykeiba.com/news/75130/",
+  "title": "第72回東京大賞典競走（GⅠ）出走予定馬 東京シティ競馬公式",
+  "target_type": "レース情報",
+  "target_ref": "東京大賞典2026 出走予定馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "2026-12-29大井ダート2000m、ナンセイホワイト（米田英世・笹川翼）、ノットリグレット（川島正一・保園翔也）、ディクテオン（荒山勝徳・矢野貴之）、イッテラッシャイの出走予定。枠順は報知新聞2026-12-25確定分で確認。"
+ },
+ {
+  "source_id": 3566,
+  "url": "https://umatoku.hochi.co.jp/articles/20261225-OHT1T51032.html",
+  "title": "東京大賞典・枠順確定 馬トク報知",
+  "target_type": "レース情報",
+  "target_ref": "東京大賞典2026 枠順",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "5枠9番ナンセイホワイト57kg笹川翼、6枠10番ノットリグレット57kg保園翔也、6枠11番ディクテオン57kg矢野貴之、7枠12番イッテラッシャイ56kg斎藤新。2026-12-25確定。なおノットリグレットの騎手変更情報（御神本訓史への変更）は二次情報のみで公式確認が取れていないため未反映。"
+ },
+ {
+  "source_id": 3567,
+  "url": "https://db.netkeiba.com/horse/result/2020100912/",
+  "title": "ジューンアヲニヨシ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ジューンアヲニヨシ 全28戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2023-04-08デビュー戦から2026-12-02勝島王冠まで全28戦（海外出走なし）の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3568,
+  "url": "https://db.netkeiba.com/horse/result/2023105303/",
+  "title": "メルカントゥール 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "メルカントゥール 全7戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2025-11-16デビュー戦から2026-11-21シトリンSまで全7戦（海外出走なし）の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3569,
+  "url": "https://db.netkeiba.com/horse/result/2023107424/",
+  "title": "アヤサンジョウタロ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "アヤサンジョウタロ 全13戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2025-05-07デビュー戦から2026-12-10フェイスフルブーツ特別まで全13戦（海外出走なし）の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・上がり・馬体重・勝ち馬。門別2歳戦は前後半ペース表示がないためnotesにペースを記していない。着差は勝ち馬との秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 3570,
+  "url": "https://www.oricon.co.jp/article/3479517/",
+  "title": "【東京大賞典】ラストランのフォーエバーヤングは3枠5番 ORICON NEWS",
+  "target_type": "レース",
+  "target_ref": "2026-12-29 大井 東京大賞典 枠順",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "第72回東京大賞典（2026-12-29大井ダート2000m、15時40分発走、15頭）の枠順・馬番・性齢・斤量・騎手・調教師（2026-12-25決定）。ただしノットリグレットの騎手は同記事時点の保園翔也から後に御神本訓史へ変更されたため、同馬のentryのみ別出典を用いた。"
+ },
+ {
+  "source_id": 3571,
+  "url": "https://kyodonewsprwire.jp/corp/shioj/13754/",
+  "title": "東京大賞典2026は何時から？ 共同通信PRワイヤー（汐塾）",
+  "target_type": "レース",
+  "target_ref": "2026-12-29 大井 東京大賞典 騎手変更",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2026-12-28 17:24時点の出走表でノットリグレット（6枠10番）の騎手が御神本訓史であること、および東京大賞典が大井第9競走・15時40分発走であることを確認。"
+ },
+ {
+  "source_id": 3572,
+  "url": "https://www.keiba.go.jp/dirtgraderace/2026/1229_tokyodaishoten/introduction.html",
+  "title": "レース紹介 東京大賞典 2026年 ダートグレード競走特設サイト（地方競馬全国協会）",
+  "target_type": "レース",
+  "target_ref": "2026-12-29 大井 東京大賞典 実施条件",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "実施日2026-12-29、大井競馬場、ダート右回り外2000m、サラブレッド系3歳以上、負担重量定量（3歳56kg、4歳以上57kg、牝馬2kg減）、1着賞金1億円の一次情報。"
+ },
+ {
+  "source_id": 3573,
+  "url": "https://www.sanspo.com/race/article/general/20260228-UNEF4KLWFNG6TATNCY2FGIP37A/",
+  "title": "【仁川S】ジューンアヲニヨシ 浜中俊騎手コメント サンスポZBAT!",
+  "target_type": "馬",
+  "target_ref": "ジューンアヲニヨシ 備考",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2026-02-28仁川S勝利後の浜中俊騎手コメント（乗りやすさ、揉まれ・砂被りへの懸念、惜しい競馬の多さ）。"
+ },
+ {
+  "source_id": 3574,
+  "url": "https://www.tokyocitykeiba.com/race/grade_race/2026-12-02/",
+  "title": "第18回勝島王冠(SII) 東京シティ競馬公式",
+  "target_type": "馬",
+  "target_ref": "ジューンアヲニヨシ 備考",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "2026-12-02勝島王冠7着後の藤本現暉騎手コメント（まだ重い、距離延長歓迎、内から力を発揮）。"
+ },
+ {
+  "source_id": 3575,
+  "url": "https://www.nikkansports.com/keiba/news/202611210002369.html",
+  "title": "メルカントゥール シトリンS完勝 日刊スポーツ",
+  "target_type": "馬",
+  "target_ref": "メルカントゥール 備考",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "2026-11-21シトリンS勝利後のC.デムーロ騎手コメント（砂被りを嫌がる、抜け出して止まろうとする気の悪さ）。"
+ },
+ {
+  "source_id": 3576,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=352419",
+  "title": "シトリンS勝ちのメルカントゥールが東京大賞典でG1初挑戦 netkeibaニュース",
+  "target_type": "馬",
+  "target_ref": "メルカントゥール 備考",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "杉山晴紀調教師の東京大賞典参戦コメント（1800mより1900m向き、大井2000mを試したい）と川田将雅騎手とのコンビ復活。"
+ },
+ {
+  "source_id": 3577,
+  "url": "https://www.tokyocitykeiba.com/race/grade_race/2026-02-18/",
+  "title": "第8回雲取賞(JpnIII) 東京シティ競馬公式",
+  "target_type": "馬",
+  "target_ref": "アヤサンジョウタロ 備考",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "齊藤敏調教師の移籍初戦前コメント（トモの緩さ、心肺機能とポテンシャル、しまいを生かす競馬）と野畑凌騎手の雲取賞6着後コメント。"
+ },
+ {
+  "source_id": 3578,
+  "url": "https://db.netkeiba.com/horse/2020102226/",
+  "title": "リベイクフルシティ 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "リベイクフルシティ 基本情報",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "既存DB未登録のため新規登録。生年月日・調教師・馬主・生産者・通算成績の確認に使用。"
+ },
+ {
+  "source_id": 3579,
+  "url": "https://jra.jp/news/202612/121205.html",
+  "title": "フォーエバーヤングの引退式の実施 JRA",
+  "target_type": "馬",
+  "target_ref": "フォーエバーヤング 基本情報",
+  "is_primary": 1,
+  "captured_at": "2026-12-29",
+  "note": "既存DB未登録のため新規登録。馬主・調教師・生年月日・血統・成績内訳（JRA1戦1勝、地方5戦5勝、海外11戦6勝）の一次情報。"
+ },
+ {
+  "source_id": 3580,
+  "url": "https://db.netkeiba.com/horse/2018104709/?rf=link_news",
+  "title": "ノットリグレット 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "ノットリグレット 基本情報",
+  "is_primary": 0,
+  "captured_at": "2026-12-29",
+  "note": "既存DB未登録のため新規登録。生年月日・調教師・馬主・生産者・通算成績の確認に使用。"
  }
 ]
