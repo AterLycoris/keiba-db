@@ -31788,5 +31788,1315 @@
   "is_primary": 1,
   "captured_at": "2026-12-28",
   "note": "日付・枠・馬番・通過順等を補完"
+ },
+ {
+  "source_id": 3180,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021104893/5E",
+  "title": "ファーヴェント 競走馬情報 JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "ファーヴェント",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・出走一覧21件（20戦4勝、1件競走除外）・条件別成績。"
+ },
+ {
+  "source_id": 3181,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021105454/D5",
+  "title": "ブエナオンダ 競走馬情報 JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "ブエナオンダ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・出走一覧26戦5勝・条件別成績。"
+ },
+ {
+  "source_id": 3182,
+  "url": "https://pre.smartrc.jp/v4/app/horse/2026072604020207/2021104893?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1",
+  "title": "ファーヴェント 競走履歴 smart出馬表",
+  "target_type": "競走成績",
+  "target_ref": "ファーヴェント",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "通過順・上がり・着差（秒）・馬体重増減の照合用。2026-06-21時点までの表示。"
+ },
+ {
+  "source_id": 3183,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%82%A8%E3%83%8A%E3%82%AA%E3%83%B3%E3%83%80",
+  "title": "ブエナオンダ Wikipedia",
+  "target_type": "馬情報",
+  "target_ref": "ブエナオンダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "血統・馬名由来・セレクトセール落札額・競走成績表の照合用。フォーチュンCの時計・斤量、まほろばS（2025年）の斤量、ダート戦の時計はJRA公式と食い違うためJRAを優先した。"
+ },
+ {
+  "source_id": 3184,
+  "url": "https://www.sanspo.com/race/article/general/20261227-CSBMXUFG5VDC5BY4A6LBFGE5LM/",
+  "title": "京都金杯2027 登録馬 サンスポ",
+  "target_type": "結果",
+  "target_ref": "2027-01-04 京都金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "登録20頭・フルゲート18頭（2026-12-27発表）。"
+ },
+ {
+  "source_id": 3185,
+  "url": "https://www.nikkansports.com/keiba/news/202612240001903.html",
+  "title": "ファーヴェント 京都金杯へ 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ファーヴェント",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "キャロットクラブ発表で京都金杯へ、2026-12-22帰厩、鞍上調整中（2026-12-24）。"
+ },
+ {
+  "source_id": 3186,
+  "url": "https://news.sp.netkeiba.com/?pid=news_view&no=353235",
+  "title": "京都金杯2027 想定馬 netkeiba",
+  "target_type": "結果",
+  "target_ref": "2027-01-04 京都金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ブエナオンダ鞍上は田山旺佑騎手の想定、ファーヴェント鞍上は未定表示（2026-12-25頃）。"
+ },
+ {
+  "source_id": 3187,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/chuspo/sports/chuspo-1231380",
+  "title": "ファーヴェント ダービー卿CT追い切り 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ファーヴェント",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "藤原英昭調教師コメント（2026-04-01頃）。"
+ },
+ {
+  "source_id": 3188,
+  "url": "https://www.chunichi.co.jp/article/1286856",
+  "title": "関屋記念 ファーヴェント3着 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ファーヴェント 2026-07-26 関屋記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "西塚洸二騎手コメント（2026-07-26）。"
+ },
+ {
+  "source_id": 3189,
+  "url": "https://umatoku.hochi.co.jp/articles/20261205-OHT1T51207.html",
+  "title": "鳴尾記念 ファーヴェント5着 報知",
+  "target_type": "コメント",
+  "target_ref": "ファーヴェント 2026-12-05 鳴尾記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "C.デムーロ騎手コメント（2026-12-05）。"
+ },
+ {
+  "source_id": 3190,
+  "url": "https://www.chunichi.co.jp/article/1188137",
+  "title": "京都金杯 ブエナオンダ制覇 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ブエナオンダ 2026-01-04 京都金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "川田将雅騎手・須貝尚介調教師コメント（2026-01-04）。"
+ },
+ {
+  "source_id": 3191,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202302030520230805/11",
+  "title": "2023-08-05 新潟 2歳新馬 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2023-08-05 新潟 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3192,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202302080520231028/A3",
+  "title": "2023-10-28 京都 2歳新馬 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2023-10-28 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3193,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202305051120231118/9E",
+  "title": "2023-11-18 東京 東京スポーツ杯2歳S レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2023-11-18 東京 東京スポーツ杯2歳S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3194,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202401060920240120/E2",
+  "title": "2024-01-20 京都 若駒S レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-01-20 京都 若駒S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3195,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202402041120240204/92",
+  "title": "2024-02-04 京都 きさらぎ賞 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-02-04 京都 きさらぎ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3196,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202401040920240317/79",
+  "title": "2024-03-17 中京 フローラルウォーク賞 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-03-17 中京 フローラルウォーク賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3197,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202402011120240323/F5",
+  "title": "2024-03-23 阪神 毎日杯 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-03-23 阪神 毎日杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3198,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202402050520240406/41",
+  "title": "2024-04-06 阪神 3歳1勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-04-06 阪神 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3199,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202403051120240504/A7",
+  "title": "2024-05-04 京都 京都新聞杯 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-05-04 京都 京都新聞杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3200,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202405020720241006/C7",
+  "title": "2024-10-06 京都 3歳以上1勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-10-06 京都 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3201,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202404080920241027/45",
+  "title": "2024-10-27 東京 国立特別 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-10-27 東京 国立特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3202,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202406051220241116/EF",
+  "title": "2024-11-16 京都 3歳以上2勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-11-16 京都 3歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3203,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202404011220241130/BD",
+  "title": "2024-11-30 中京 3歳以上1勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-11-30 中京 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3204,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405051020241214/C1",
+  "title": "2024-12-14 中山 霞ヶ浦特別 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-12-14 中山 霞ヶ浦特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3205,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202407090720241228/72",
+  "title": "2024-12-28 京都 3歳以上1勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-12-28 京都 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3206,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202407091020241228/D1",
+  "title": "2024-12-28 京都 フォーチュンC レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2024-12-28 京都 フォーチュンC",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3207,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202501030920250111/A9",
+  "title": "2025-01-11 中京 渥美特別 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-01-11 中京 渥美特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3208,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202501030620250210/92",
+  "title": "2025-02-10 京都 4歳以上1勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-02-10 京都 4歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3209,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202502040820250309/D2",
+  "title": "2025-03-09 中山 4歳以上2勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-03-09 中山 4歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3210,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202501060720250316/D3",
+  "title": "2025-03-16 阪神 4歳以上1勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-03-16 阪神 4歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3211,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202502030820250405/C4",
+  "title": "2025-04-05 阪神 4歳以上2勝クラス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-04-05 阪神 4歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3212,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202502010920250426/DC",
+  "title": "2025-04-26 東京 石和特別 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-04-26 東京 石和特別",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3213,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202501061120250518/E5",
+  "title": "2025-05-18 新潟 弥彦S レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-05-18 新潟 弥彦S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3214,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202503041020250615/62",
+  "title": "2025-06-15 阪神 花のみちS レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-06-15 阪神 花のみちS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3215,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202503020920250824/A8",
+  "title": "2025-08-24 新潟 長岡S レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-08-24 新潟 長岡S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3216,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202503041020251012/17",
+  "title": "2025-10-12 京都 三年坂S レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-10-12 京都 三年坂S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3217,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202504061120251018/73",
+  "title": "2025-10-18 東京 富士ステークス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-10-18 東京 富士ステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3218,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202503111120251102/A4",
+  "title": "2025-11-02 京都 まほろばS レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-11-02 京都 まほろばS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3219,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202505071120251129/A9",
+  "title": "2025-11-29 東京 キャピタルステークス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2025-11-29 東京 キャピタルステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3220,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601011120260104/9B",
+  "title": "2026-01-04 京都 京都金杯 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-01-04 京都 京都金杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3221,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601041120260210/F7",
+  "title": "2026-02-10 東京 東京新聞杯 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-02-10 東京 東京新聞杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3222,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603031120260404/C0",
+  "title": "2026-04-04 中山 ダービー卿チャレンジトロフィー レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-04-04 中山 ダービー卿チャレンジトロフィー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3223,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603021120260426/0F",
+  "title": "2026-04-26 京都 読売マイラーズカップ レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-04-26 京都 読売マイラーズカップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3224,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603061120260621/6A",
+  "title": "2026-06-21 阪神 しらさぎS レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-06-21 阪神 しらさぎS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3225,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602020720260726/13",
+  "title": "2026-07-26 新潟 関屋記念 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-07-26 新潟 関屋記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3226,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602080720260816/C4",
+  "title": "2026-08-16 中京 中京記念 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-08-16 中京 中京記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3227,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604061120261017/BD",
+  "title": "2026-10-17 東京 富士ステークス レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-10-17 東京 富士ステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3228,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604111120261101/1F",
+  "title": "2026-11-01 京都 まほろばS レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-11-01 京都 まほろばS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3229,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605011120261205/F9",
+  "title": "2026-12-05 阪神 鳴尾記念 レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "2026-12-05 阪神 鳴尾記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・人気・騎手・斤量・時計・着差・通過順・上がり・馬体重・天候・馬場状態・競走中の出来事。"
+ },
+ {
+  "source_id": 3230,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022105230/FA",
+  "title": "競走馬情報 ミニトランザット | JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "ミニトランザット",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2022-04-11生・芦毛牡、父エピファネイア・母イチオクノホシ・母父ゼンノロブロイ、馬主谷掛龍夫、杉山佳明厩舎、生産者社台ファーム（千歳市）、13戦4勝、総賞金88,092,000円、出走レース一覧との照合。"
+ },
+ {
+  "source_id": 3231,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022104401/25",
+  "title": "競走馬情報 ランスオブカオス | JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "ランスオブカオス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2022-03-27生・黒鹿毛牡、父シルバーステート・母ハイドラン・母父ローエングリン、馬主五影慶則、奥村豊厩舎、生産者フジワラフアーム（新ひだか町）、12戦3勝、総賞金136,621,000円、出走レース一覧との照合。"
+ },
+ {
+  "source_id": 3232,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202406030520241109/B3",
+  "title": "レース結果 2024-11-09 京都 2歳新馬 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2024-11-09 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3233,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202407020520241201/04",
+  "title": "レース結果 2024-12-01 京都 2歳新馬 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2024-12-01 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3234,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202407061120241215/9C",
+  "title": "レース結果 2024-12-15 京都 朝日杯フューチュリティステークス | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2024-12-15 京都 朝日杯フューチュリティステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3235,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202501071120250119/BD",
+  "title": "レース結果 2025-01-19 中山 京成杯 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-01-19 中山 京成杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3236,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202501041120250209/19",
+  "title": "レース結果 2025-02-09 京都 きさらぎ賞 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-02-09 京都 きさらぎ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3237,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202502031120250405/23",
+  "title": "レース結果 2025-04-05 阪神 チャーチルダウンズカップ | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-04-05 阪神 チャーチルダウンズカップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3238,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202502061120250511/35",
+  "title": "レース結果 2025-05-11 東京 NHKマイルカップ | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-05-11 東京 NHKマイルカップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3239,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202503011220250726/71",
+  "title": "レース結果 2025-07-26 中京 3歳以上1勝クラス | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-07-26 中京 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3240,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202503051120251013/FC",
+  "title": "レース結果 2025-10-13 京都 スワンS | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-10-13 京都 スワンS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3241,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202503070820251019/F1",
+  "title": "レース結果 2025-10-19 京都 3歳以上2勝クラス | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-10-19 京都 3歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3242,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202505031120251213/B8",
+  "title": "レース結果 2025-12-13 阪神 リゲルS | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2025-12-13 阪神 リゲルS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3243,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601011120260104/9B",
+  "title": "レース結果 2026-01-04 京都 京都金杯 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-01-04 京都 京都金杯",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3244,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601041020260111/62",
+  "title": "レース結果 2026-01-11 京都 新春S | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-01-11 京都 新春S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3245,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202602040920260210/5C",
+  "title": "レース結果 2026-02-10 京都 石清水S | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-02-10 京都 石清水S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3246,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602061020260315/CF",
+  "title": "レース結果 2026-03-15 中山 東風S | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-03-15 中山 東風S",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3247,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603031120260404/C0",
+  "title": "レース結果 2026-04-04 中山 ダービー卿チャレンジトロフィー | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-04-04 中山 ダービー卿チャレンジトロフィー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3248,
+  "url": "https://sp.jra.jp/JRADB/accessS.html?CNAME=sw01sde1008202603021120260426/9C",
+  "title": "レース結果 2026-04-26 京都 読売マイラーズカップ | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-04-26 京都 読売マイラーズカップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3249,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603061120260621/6A",
+  "title": "レース結果 2026-06-21 阪神 しらさぎS | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-06-21 阪神 しらさぎS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3250,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/065.html",
+  "title": "レース結果 2026-07-26 新潟 関屋記念 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-07-26 新潟 関屋記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3251,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602080720260816/C4",
+  "title": "レース結果 2026-08-16 中京 中京記念 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-08-16 中京 中京記念",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3252,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604021120261004/60",
+  "title": "レース結果 2026-10-04 東京 毎日王冠 | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-10-04 東京 毎日王冠",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3253,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604051120261012/77",
+  "title": "レース結果 2026-10-12 京都 スワンS | JRA",
+  "target_type": "レース結果",
+  "target_ref": "2026-10-12 京都 スワンS",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・枠・馬番・騎手・負担重量・タイム・着差・コーナー通過順位・推定上がり・馬体重・単勝人気・天候・馬場状態。"
+ },
+ {
+  "source_id": 3254,
+  "url": "https://www.nikkansports.com/keiba/news/202411100000218.html",
+  "title": "ミニトランザット新馬戦 鮫島克駿騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ミニトランザット 2024-11-09 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2024-11-10掲載。「調教も動いていましたし、自信がありました」等。"
+ },
+ {
+  "source_id": 3255,
+  "url": "https://www.nikkansports.com/keiba/news/202501200000218.html",
+  "title": "京成杯 ミニトランザット3着 田辺裕信騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ミニトランザット 2025-01-19 京成杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2025-01-20掲載。前半1000m58.3秒が20年ぶりの速さとの指摘と騎手コメント。"
+ },
+ {
+  "source_id": 3256,
+  "url": "https://www.nikkansports.com/keiba/news/202502050000115.html",
+  "title": "きさらぎ賞前 ミニトランザット厩舎談話 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ミニトランザット 2025-02-09 きさらぎ賞前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2025-02-05掲載。山口厩務員「使って良くなるところが姉と似ている」。"
+ },
+ {
+  "source_id": 3257,
+  "url": "https://www.nikkansports.com/keiba/news/202504060000210.html",
+  "title": "チャーチルダウンズC ミニトランザット3着 鮫島克駿騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ミニトランザット 2025-04-05 チャーチルダウンズカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2025-04-06掲載。「フレッシュな方が動ける感じ」等。"
+ },
+ {
+  "source_id": 3258,
+  "url": "https://www.nikkansports.com/keiba/news/202505070000094.html",
+  "title": "NHKマイルC前 杉山佳明調教師コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ミニトランザット 2025-05-11 NHKマイルカップ前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2025-05-07掲載。「フレッシュな方がいいので前走後は短期放牧に出しました」等。"
+ },
+ {
+  "source_id": 3259,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/hochi/sports/hochi-20260314-OHT1T51086",
+  "title": "ダービー卿CT前 杉山佳明調教師コメント スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "ミニトランザット 2026-04-04 ダービー卿チャレンジトロフィー前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-03-14掲載。「G3のハンデ戦でどこまでやれるか」等。"
+ },
+ {
+  "source_id": 3260,
+  "url": "https://www.chunichi.co.jp/article/1269686",
+  "title": "ダービー卿CT ミニトランザット評価 キムラヨウヘイ 中日スポーツ",
+  "target_type": "分析",
+  "target_ref": "ミニトランザット 2026-04-04 ダービー卿チャレンジトロフィー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "外が伸びる馬場で最内・好位から4着の評価と、エピファネイア産駒が他馬を気にする傾向の指摘。"
+ },
+ {
+  "source_id": 3261,
+  "url": "https://www.chunichi.co.jp/article/1297342",
+  "title": "中京記念 ミニトランザット2着 松山弘平騎手コメント 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ミニトランザット 2026-08-16 中京記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "「最後に甘くなるところがあるので今日のような競馬をイメージして乗りました」等。"
+ },
+ {
+  "source_id": 3262,
+  "url": "https://umatoku.hochi.co.jp/articles/20261228-OHT1T51107.html",
+  "title": "京都金杯・松ケ下の特注馬 ミニトランザット 馬トク",
+  "target_type": "分析",
+  "target_ref": "ミニトランザット 京都金杯2027前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28掲載。スワンS11着の評価、京都マイル3勝、枠と並びの重要性の指摘。"
+ },
+ {
+  "source_id": 3263,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202412020000137.html",
+  "title": "ランスオブカオス新馬戦快勝 吉村誠之助騎手・奥村豊調教師コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ランスオブカオス 2024-12-01 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2024-12-02掲載。「走りに真面目で、ゴーサインを出してからの反応が良かったです」等。"
+ },
+ {
+  "source_id": 3264,
+  "url": "https://www.jra.go.jp/keiba/thisweek/2025/1013_1/horse.html",
+  "title": "出走馬情報 スワンS JRA今週の注目レース",
+  "target_type": "コメント",
+  "target_ref": "ランスオブカオス 2025-05-11 NHKマイルカップ回顧・2025-10-13 スワンS前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "NHKマイルC後の吉村誠之助騎手コメントと、水分を含んだ馬場が苦手との展望指摘。"
+ },
+ {
+  "source_id": 3265,
+  "url": "https://www.nikkansports.com/keiba/news/202510140000147.html",
+  "title": "スワンS ランスオブカオス3着 吉村誠之助騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ランスオブカオス 2025-10-13 スワンS",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2025-10-14掲載。「1600メートルでひと息入れられる方がいいかもしれません」等。"
+ },
+ {
+  "source_id": 3266,
+  "url": "https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-316364?redirect=1",
+  "title": "リゲルS ランスオブカオス優勝 netkeiba",
+  "target_type": "レース結果",
+  "target_ref": "ランスオブカオス 2025-12-13 リゲルS",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "中団外から差し切り、2着ワールズエンドにクビ差で優勝との結果報道。"
+ },
+ {
+  "source_id": 3267,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-113044?redirect=1",
+  "title": "京都金杯前 奥村豊調教師コメント 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "ランスオブカオス 2026-01-04 京都金杯前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "「馬群を気にしませんし、狭いところを割る根性もあります」等。リゲルSの回顧を含む。"
+ },
+ {
+  "source_id": 3268,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/hochi/sports/hochi-20260103-OHT1T51081",
+  "title": "京都金杯前 奥村豊調教師コメント スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "ランスオブカオス 2026-01-04 京都金杯前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-01-03掲載。「内枠の方がいいと思います」等。"
+ },
+ {
+  "source_id": 3269,
+  "url": "https://www.nikkansports.com/keiba/news/202601040000823.html",
+  "title": "京都金杯 ランスオブカオス5着 吉村誠之助騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ランスオブカオス 2026-01-04 京都金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-01-04掲載。「あまりうまく乗れなかったです」。レース経過の描写を含む。"
+ },
+ {
+  "source_id": 3270,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-113294",
+  "title": "京都金杯 ランスオブカオス5着の敗因分析 東スポ競馬",
+  "target_type": "分析",
+  "target_ref": "ランスオブカオス 2026-01-04 京都金杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "直線で外に出そうとして勝ち馬に蓋をされ内を突く形になった進路取りの分析。"
+ },
+ {
+  "source_id": 3271,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/keibana/sports/keibana-2026-03-15-130927",
+  "title": "東風S ヴァルキリーバース快勝 競馬のおはなし",
+  "target_type": "レース結果",
+  "target_ref": "ランスオブカオス 2026-03-15 東風S",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-03-15掲載。ランスオブカオス11着敗退を含む全着順。"
+ },
+ {
+  "source_id": 3272,
+  "url": "https://topics.smt.docomo.ne.jp/article/keibana/sports/keibana-2026-04-26-132815",
+  "title": "マイラーズC アドマイヤズーム復活V 競馬のおはなし",
+  "target_type": "レース結果",
+  "target_ref": "ランスオブカオス 2026-04-26 読売マイラーズカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-04-26掲載。全着順と勝ちタイム1:31.7（良）。"
+ },
+ {
+  "source_id": 3273,
+  "url": "https://news.sp.netkeiba.com/?pid=news_view&no=353235",
+  "title": "京都金杯想定馬・騎手 netkeiba",
+  "target_type": "出走予定",
+  "target_ref": "京都金杯2027",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ミニトランザット松山弘平、ランスオブカオス横山典弘の想定騎手。想定であり確定情報ではない旨の注記あり。"
+ },
+ {
+  "source_id": 3274,
+  "url": "https://www.sanspo.com/race/article/general/20261228-FMNO7OVTPJLAFHW65SJN3S57VA/",
+  "title": "今週のハンデ 中山金杯・京都金杯 サンスポZBAT!",
+  "target_type": "出走予定",
+  "target_ref": "京都金杯2027",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28発表のハンデ。ミニトランザット57.0kg、ランスオブカオス57.5kg、登録20頭。"
+ },
+ {
+  "source_id": 3275,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%AA%E3%82%A6%E3%82%B9",
+  "title": "リアライズシリウス Wikipedia",
+  "target_type": "競走成績",
+  "target_ref": "リアライズシリウス 全8戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全8戦の着順・人気・騎手・斤量・距離・馬場・時計・着差・通過順・上がり・馬体重の照合。元出典はJBIS・netkeiba等。"
+ },
+ {
+  "source_id": 3276,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%B6%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+  "title": "レザベーション Wikipedia",
+  "target_type": "競走成績",
+  "target_ref": "レザベーション 全11戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "競走中止のデビュー戦を含む全11戦の照合。見出しの10戦3勝表記と表の11行が食い違うため、出走数はJRA・既存DBの11戦を採用した。"
+ },
+ {
+  "source_id": 3277,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023103604/08",
+  "title": "競走馬情報 リアライズシリウス JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "リアライズシリウス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "既存DB horsesのsource_url。基本詳細・戦績・賞金は既存DB値を優先した。"
+ },
+ {
+  "source_id": 3278,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023103268/70",
+  "title": "競走馬情報 レザベーション JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "レザベーション",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金91,491,000円、11戦3勝の照合。まほろばS・マイルCS等の出走一覧確認。"
+ },
+ {
+  "source_id": 3279,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202503040520250615/71",
+  "title": "レース結果 2025-06-15東京5R 2歳新馬 JRA",
+  "target_type": "結果",
+  "target_ref": "リアライズシリウス 2025-06-15 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "1着1:35.7、通過1-1、上がり34.8、512kg初出走、2着に7馬身差。"
+ },
+ {
+  "source_id": 3280,
+  "url": "https://www.nikkansports.com/keiba/news/202506150000500.html",
+  "title": "リアライズシリウス新馬圧勝 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2025-06-15",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "津村明秀騎手の物見・余裕・返し馬に関するコメント。"
+ },
+ {
+  "source_id": 3281,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202503021120250824/52",
+  "title": "レース結果 2025-08-24新潟11R 新潟2歳ステークス JRA",
+  "target_type": "結果",
+  "target_ref": "リアライズシリウス 2025-08-24 新潟2歳ステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "天候晴・芝良、1着1:33.4、通過2-2、上がり33.4、518kg(+6)。"
+ },
+ {
+  "source_id": 3282,
+  "url": "https://www.nikkansports.com/keiba/news/202508240000705.html",
+  "title": "新潟2歳S リアライズシリウス 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2025-08-24",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ゲート入り・出遅れと津村騎手・手塚調教師のコメント。"
+ },
+ {
+  "source_id": 3283,
+  "url": "https://www.oricon.co.jp/article/3015697/",
+  "title": "新潟2歳ステークス関係者コメント ORICON",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2025-08-24",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ワンターン向き、母系ステイゴールド等、手塚調教師の評価。"
+ },
+ {
+  "source_id": 3284,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202505061120251221/F1",
+  "title": "レース結果 2025-12-21阪神11R 朝日杯FS JRA",
+  "target_type": "結果",
+  "target_ref": "リアライズシリウス 2025-12-21 朝日杯フューチュリティステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "重馬場5着1:34.0、通過4-4、上がり35.4、530kg(+12)。"
+ },
+ {
+  "source_id": 3285,
+  "url": "https://contents.oricon.co.jp/article/3124837/",
+  "title": "朝日杯FS関係者コメント ORICON",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2025-12-21",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ゲート入り、ハミを取らなかった点など津村騎手のコメント。"
+ },
+ {
+  "source_id": 3286,
+  "url": "https://www.nikkansports.com/keiba/news/202602160001212.html",
+  "title": "共同通信杯 リアライズシリウス 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2026-02-15",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ゲート改善、成長、精神的に大人になった等のコメント。"
+ },
+ {
+  "source_id": 3287,
+  "url": "https://www.nikkansports.com/keiba/news/202604190001136.html",
+  "title": "皐月賞 リアライズシリウス2着 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2026-04-19",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ロブチェン逃げ想定外、右回り克服、折り合い・距離の評価。"
+ },
+ {
+  "source_id": 3288,
+  "url": "https://www.chunichi.co.jp/article/1259677",
+  "title": "日本ダービー リアライズシリウス 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2026-05-31",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "距離に関する津村騎手・手塚調教師のコメント。"
+ },
+ {
+  "source_id": 3289,
+  "url": "https://www.nikkansports.com/keiba/news/202605310001210.html",
+  "title": "日本ダービー リアライズシリウス 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2026-05-31",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2000m以下なら強いとの津村騎手コメント。"
+ },
+ {
+  "source_id": 3290,
+  "url": "https://www.nikkansports.com/keiba/news/202610040001073.html",
+  "title": "毎日王冠 リアライズシリウス 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2026-10-04",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "休み明けの走り、+10kgが重かった等のコメント。"
+ },
+ {
+  "source_id": 3291,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604021120261004/60",
+  "title": "レース結果 2026-10-04東京11R 毎日王冠 JRA",
+  "target_type": "結果",
+  "target_ref": "リアライズシリウス 2026-10-04 毎日王冠",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "7着1:45.9、通過2-2-2、上がり34.1、538kg(+10)。"
+ },
+ {
+  "source_id": 3292,
+  "url": "https://hochi.news/articles/20261228-OHT1T51208.html",
+  "title": "京都金杯 リアライズシリウス距離短縮 スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2026-12-28",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "手塚調教師の2000mは長い、京都は阪神より合う、1600〜1800mで頑張ってほしいとの発言。"
+ },
+ {
+  "source_id": 3293,
+  "url": "https://www.sanspo.com/race/article/general/20261228-FYA4H2QY5NPRVKHBBBVTDVWFGQ/",
+  "title": "京都金杯1週前談話 サンスポ",
+  "target_type": "コメント",
+  "target_ref": "リアライズシリウス 2026-12-28",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "休み明け感なし、動きの良さ、追い切り内容。"
+ },
+ {
+  "source_id": 3294,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0108202504010320251108/6C",
+  "title": "レース結果 2025-11-08京都3R 2歳未勝利 JRA",
+  "target_type": "結果",
+  "target_ref": "レザベーション 2025-11-08 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "4着1:47.7、通過8-7、上がり33.8、458kg(-2)。"
+ },
+ {
+  "source_id": 3295,
+  "url": "https://pre.smartrc.jp/v4/app/runners/2025112208040504?mode=jra&race_view=result&__smartrc_cookie_check=1",
+  "title": "スマート出馬表 2025-11-22京都4R結果",
+  "target_type": "結果",
+  "target_ref": "レザベーション 2025-11-22 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "6着1:47.3、通過5-2、上がり34.9、462kg(+4)。"
+ },
+ {
+  "source_id": 3296,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602060620260215/D4",
+  "title": "レース結果 2026-02-15京都6R 3歳未勝利 JRA",
+  "target_type": "結果",
+  "target_ref": "レザベーション 2026-02-15 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2着1:34.3、着差1馬身、通過4-3、上がり34.5、460kg(-2)、ハロンタイム。"
+ },
+ {
+  "source_id": 3297,
+  "url": "https://pre.smartrc.jp/v4/app/runners/2026030709010505?mode=jra&race_view=result",
+  "title": "スマート出馬表 2026-03-07阪神5R結果",
+  "target_type": "結果",
+  "target_ref": "レザベーション 2026-03-07 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "初勝利1:34.3、通過4-3、上がり34.2、458kg(-2)。"
+ },
+ {
+  "source_id": 3298,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260407-OHT1T51155",
+  "title": "ニュージーランドT前 レザベーション スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-04-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "初勝利時の発馬改善、好位から王道の競馬との松下調教師コメント。"
+ },
+ {
+  "source_id": 3299,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603051120260411/C9",
+  "title": "レース結果 2026-04-11中山11R ニュージーランドトロフィー JRA",
+  "target_type": "結果",
+  "target_ref": "レザベーション 2026-04-11 ニュージーランドトロフィー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "天候晴・芝良、1着1:33.3、通過2-2-2、上がり34.2、458kg(±0)。"
+ },
+ {
+  "source_id": 3300,
+  "url": "https://www.nikkansports.com/keiba/news/202604110002806.html",
+  "title": "ニュージーランドT レザベーション快勝 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-04-11",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "原優介騎手のソラを使う余裕、ゲート駐立の良さ。"
+ },
+ {
+  "source_id": 3301,
+  "url": "https://topics.smt.docomo.ne.jp/article/spaia/sports/spaia-column_34780",
+  "title": "ニュージーランドT回顧 SPAIA",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-04-13",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "前半800m47.3秒、600m以降のラップ、内枠の立ち回り評価。"
+ },
+ {
+  "source_id": 3302,
+  "url": "https://news.yahoo.co.jp/articles/258ec4ade5151248b4fce504dbbedb6a5cd8eeaf",
+  "title": "NHKマイルC前 レザベーション厩舎談話",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-05-10前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "初の左回りでも手前替えは悪くないとの厩舎評価。"
+ },
+ {
+  "source_id": 3303,
+  "url": "https://www.nikkansports.com/keiba/news/202609050001965.html",
+  "title": "京成杯オータムH レザベーション 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-09-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "4コーナーで手応えがなくなっていたとの原騎手コメント。"
+ },
+ {
+  "source_id": 3304,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604051120261012/77",
+  "title": "レース結果 2026-10-12京都11R スワンステークス JRA",
+  "target_type": "結果",
+  "target_ref": "レザベーション 2026-10-12 スワンステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "10着1:19.5、通過16-16、上がり33.0、468kg(+6)。"
+ },
+ {
+  "source_id": 3305,
+  "url": "https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-347440",
+  "title": "まほろばS レザベーション差し切り netkeiba",
+  "target_type": "結果",
+  "target_ref": "レザベーション 2026-11-01 まほろばS",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "好位追走から差し切り、スマートワイスに1 1/4馬身差、1:33.5。"
+ },
+ {
+  "source_id": 3306,
+  "url": "https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-139251",
+  "title": "まほろばS 田口貫太騎手コメント 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-11-01",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "パワーアップ、返し馬から自信、もう1個上でもとの評価。"
+ },
+ {
+  "source_id": 3307,
+  "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261122-0338",
+  "title": "マイルCS関係者コメント スポニチ",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-11-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "外を回る展開でも最後まで脚を使ったとの田口騎手コメント。"
+ },
+ {
+  "source_id": 3308,
+  "url": "https://www.chunichi.co.jp/article/1341722",
+  "title": "マイルCS前 田口貫太騎手談話 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-11-22前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "乗りやすさと自在性が持ち味、成長しているとの評価。"
+ },
+ {
+  "source_id": 3309,
+  "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261122-0055",
+  "title": "マイルCS前 松下武士調教師談話 スポニチ",
+  "target_type": "コメント",
+  "target_ref": "レザベーション 2026-11-22前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "秋4戦目でもタフで疲れなし、右回り得意、全3勝右回り。"
+ },
+ {
+  "source_id": 3310,
+  "url": "https://news.yahoo.co.jp/articles/974840960494b24d71c006491e69e9c2bf2caa15",
+  "title": "京都金杯展望・ハンデ 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "京都金杯 2027-01-04",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "リアライズシリウス58kg・武豊騎手、レザベーション57kg等のハンデ確認。"
  }
 ]
