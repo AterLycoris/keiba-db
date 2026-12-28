@@ -66,7 +66,9 @@ CSV: <a href="export/horses.csv">horses</a> / <a href="export/races.csv">races</
 <section id="tabHorse" hidden><div id="horseDetail"></div></section>
 <section id="tabPedigree" hidden><div id="pedigreeMain"></div></section>
 <section id="tabRaces" hidden>
-<div class="controls"><select id="raceGroup"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option><option value="none">未設定</option></select><select id="race"></select></div>
+<h2 style="margin:0 0 6px;font-size:22px">レース詳細</h2>
+<div class="sub" style="margin-bottom:10px">レースを選ぶと着順・払戻・レース分析を表示します</div>
+<div class="controls"><select id="race"></select></div>
 <div class="meta" id="raceInfo"></div>
 <table>
 <thead><tr><th>着順</th><th>馬番</th><th>馬名</th><th>性別</th><th>騎手</th><th>タイム</th><th>着差</th></tr></thead>
@@ -97,7 +99,7 @@ function render(){
  document.getElementById('meta').textContent=`${list.length}頭を表示中（全${rows.length}頭／${races}レース）`;
 }
 function fillRaces(){
- const gr=document.getElementById('raceGroup').value;
+ const gr='';
  const lg=loadGroups().races;
  const all=db.exec("SELECT race_id,race_date,racecourse,race_name,grade FROM races ORDER BY race_date DESC")[0].values;
  const races=all.filter(r=>!gr||(gr==='none'?!lg[r[0]]:String(lg[r[0]]||'')===gr));
@@ -136,7 +138,6 @@ async function load(){
  fetch('export/meta.json').then(r=>r.json()).then(m=>{document.getElementById('exportUpdated').textContent='最終更新: '+m.exported_at+'（'+Object.entries(m.counts).map(([k,v])=>k+' '+v+'件').join(' / ')+'）';}).catch(()=>{document.getElementById('exportUpdated').textContent='更新日時を取得できませんでした';});
 }
 document.getElementById('race').addEventListener('change',renderRace);
-document.getElementById('raceGroup').addEventListener('change',()=>{fillRaces();renderRace();});
 
 let curHorse=null, curDetailTab='profile';
 const DETAIL_TABS=[['profile','個別ページ'],['past','過去レース'],['strengths','得意不得意'],['analysis','分析'],['remarks','備考']];
