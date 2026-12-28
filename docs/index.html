@@ -71,7 +71,7 @@ CSV: <a href="export/horses.csv">horses</a> / <a href="export/races.csv">races</
 <div class="controls"><select id="race"></select></div>
 <div class="meta" id="raceInfo"></div>
 <table>
-<thead><tr><th>着順</th><th>馬番</th><th>馬名</th><th>性別</th><th>騎手</th><th>タイム</th><th>着差</th></tr></thead>
+<thead><tr><th>着順</th><th>枠</th><th>馬番</th><th>馬名</th><th>性別</th><th>騎手</th><th>斤量</th><th>馬体重</th><th>人気</th><th>単勝</th><th>タイム</th><th>着差</th><th>上がり</th><th>通過順</th></tr></thead>
 <tbody id="raceRows"></tbody>
 </table>
 <div class="meta" id="payouts"></div>
@@ -114,18 +114,19 @@ function renderRace(){
   (info[8]!=null?` クッション値:${esc(info[8])}`:"")+
   (info[9]!=null?` 含水率ゴール前:${esc(info[9])}%`:"")+
   (info[11]?` <a href="${esc(info[11])}">出典</a>`:"");
- const res=db.exec(`SELECT r.finish,e.horse_number,h.name,h.sex,e.jockey,r.time_text,r.margin_text
+ const res=db.exec(`SELECT r.finish,e.bracket,e.horse_number,h.name,h.sex,e.jockey,e.weight_kg,e.body_weight_kg,e.body_weight_diff,e.popularity,r.time_text,r.margin_text,r.last3f,r.passing_text,
+   (SELECT o.odds FROM odds_snapshots o WHERE o.race_id=e.race_id AND o.bet_type='単勝' AND o.combination=CAST(e.horse_number AS TEXT) ORDER BY o.captured_at DESC LIMIT 1)
    FROM race_entries e JOIN horses h ON h.horse_id=e.horse_id
    LEFT JOIN race_results r ON r.race_id=e.race_id AND r.horse_id=e.horse_id
    WHERE e.race_id=${Number(id)} ORDER BY (r.finish IS NULL), r.finish, e.horse_number`);
  const rows=res.length?res[0].values:[];
- document.getElementById('raceRows').innerHTML=rows.map(r=>`<tr><td>${esc(r[0]??"")}</td><td>${esc(r[1]??"")}</td><td><a class="horse" onclick="showHorse('${r[2]}')">${esc(r[2])}</a></td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td></tr>`).join("");
+ document.getElementById('raceRows').innerHTML=rows.map(r=>`<tr><td>${esc(r[0]??"")}</td><td>${esc(r[1]??"")}</td><td>${esc(r[2]??"")}</td><td><a class="horse" onclick="showHorse('${r[3]}')">${esc(r[3])}</a></td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6]??"")}</td><td>${r[7]!=null?esc(r[7])+(r[8]!=null?`(${r[8]>0?'+':''}${esc(r[8])})`:""):""}</td><td>${esc(r[9]??"")}</td><td>${esc(r[14]??"")}</td><td>${esc(r[10])}</td><td>${esc(r[11])}</td><td>${esc(r[12]??"")}</td><td>${esc(r[13])}</td></tr>`).join("");
  const pay=db.exec(`SELECT bet_type,combination,payout_yen FROM payouts WHERE race_id=${Number(id)} ORDER BY payout_id`);
  document.getElementById('payouts').textContent=pay.length?("払戻: "+pay[0].values.map(p=>`${p[0]} ${p[1]} ${p[2].toLocaleString()}円`).join("／")):"";
  try{
   const ra=db.exec(`SELECT analysis,author,updated_at FROM race_profiles WHERE race_date='${info[0]}' AND racecourse='${info[1]}' AND race_name='${info[2]}'`);
   const wrap=document.getElementById('raceAnalysisWrap');
-  if(ra.length&&ra[0].values.length){wrap.style.display="";document.getElementById('raceAnalysis').textContent=(ra[0].values[0][0]||"")+"\n（書き手: "+(ra[0].values[0][1]||"")+"／"+(ra[0].values[0][2]||"")+"）";}
+  if(ra.length&&ra[0].values.length){wrap.style.display="";document.getElementById('raceAnalysis').textContent=((ra[0].values[0][0]||"").split(/\n#{1,3}\s*次回への教訓/)[0].trim())+"\n（書き手: "+(ra[0].values[0][1]||"")+"／"+(ra[0].values[0][2]||"")+"）";}
   else{wrap.style.display="none";}
  }catch(e){document.getElementById('raceAnalysisWrap').style.display="none";}
 }
