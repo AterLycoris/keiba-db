@@ -94,12 +94,29 @@ def upsert_horse(data: dict, reason: str = "", changed_by: str = "えーくん")
 
 
 def upsert_race(data: dict, reason: str = "", changed_by: str = "えーくん"):
+    """レースの同一性キー: 日付+会場+ラウンド+種類+距離（ゼット指定 2026-12-28）。
+    同じキーは新規登録せず最新情報で更新する。ラウンド未確認時は
+    日付+会場+レース名で照合する。"""
     with connect() as con:
+        if data.get("race_number") is not None:
+            where = ("race_date = ? AND racecourse = ? AND race_number = ? "
+                     "AND surface IS ? AND distance_m IS ?")
+            params = (data["race_date"], data["racecourse"],
+                      data["race_number"], data.get("surface"),
+                      data.get("distance_m"))
+            row = con.execute(
+                f"SELECT race_id FROM races WHERE {where}", params).fetchone()
+            if row is None:
+                # 表記違い等でキー照合に漏れた既存行を名前でも拾う
+                where = "race_date = ? AND racecourse = ? AND race_name = ?"
+                params = (data["race_date"], data["racecourse"],
+                          data["race_name"])
+        else:
+            where = "race_date = ? AND racecourse = ? AND race_name = ?"
+            params = (data["race_date"], data["racecourse"], data["race_name"])
         return _upsert_with_history(
             con, "races", "races_history", "race_id", RACE_COLS, data,
-            "race_date = ? AND racecourse = ? AND race_name = ?",
-            (data["race_date"], data["racecourse"], data["race_name"]),
-            "更新", reason, changed_by)
+            where, params, "更新", reason, changed_by)
 
 
 def import_json(path: Path) -> dict:
