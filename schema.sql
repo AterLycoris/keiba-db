@@ -193,3 +193,25 @@ CREATE TABLE IF NOT EXISTS sources (
   captured_at   TEXT NOT NULL,
   note          TEXT
 );
+
+-- 分析側（一次情報と分ける。Pages公開はゼット許可済み 2026-12-28）
+CREATE TABLE IF NOT EXISTS horse_profiles (
+  horse_name TEXT PRIMARY KEY,
+  strengths TEXT,          -- 得意不得意（得意馬場・距離・脚質など、想定は明記）
+  analysis TEXT,           -- その馬に対する分析結果
+  remarks TEXT,            -- 備考（騎手・調教師コメント、性格・気質）
+  author TEXT,
+  updated_at TEXT
+);
+CREATE TABLE IF NOT EXISTS horse_race_notes (
+  horse_name TEXT NOT NULL,
+  race_date TEXT NOT NULL,
+  racecourse TEXT NOT NULL,
+  race_name TEXT NOT NULL,
+  win_reason TEXT,         -- 1着、2-3着で記入
+  lose_reason TEXT,        -- 2-16着で記入
+  special_note TEXT,       -- 特記
+  author TEXT,
+  updated_at TEXT,
+  PRIMARY KEY (horse_name, race_date, racecourse, race_name)
+);

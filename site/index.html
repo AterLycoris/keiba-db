@@ -30,6 +30,9 @@ th,td{padding:9px 10px;border-bottom:1px solid #26313d;text-align:left;font-size
 th{color:#9fb0c0;font-weight:600}
 a{color:#7cc4ff}
 .meta{color:#9fb0c0;font-size:13px;margin-top:12px}
+.txt{white-space:pre-wrap;line-height:1.7;font-size:14px}
+.reason td{white-space:normal;vertical-align:top}
+footer.detail button{font-size:13px;padding:14px 2px}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
 </head>
@@ -63,7 +66,8 @@ a{color:#7cc4ff}
 <div class="meta" id="payouts"></div>
 </section>
 </main>
-<footer><button id="btnHorses" class="active">馬から見る</button><button id="btnRaces">レースから見る</button></footer>
+<footer id="footerMain"><button id="btnHorses" class="active">馬から見る</button><button id="btnRaces">レースから見る</button></footer>
+<footer id="footerDetail" class="detail" hidden></footer>
 <script>
 let db=null;
 const LS_KEY='keiba-groups-v1';
@@ -116,7 +120,78 @@ async function load(){
 }
 document.getElementById('race').addEventListener('change',renderRace);
 document.getElementById('raceGroup').addEventListener('change',()=>{fillRaces();renderRace();});
-function showHorse(name){
+
+let curHorse=null, curDetailTab='profile';
+const DETAIL_TABS=[['profile','個別ページ'],['past','過去レース'],['strengths','得意不得意'],['analysis','分析'],['remarks','備考']];
+function renderDetailFooter(){
+ const f=document.getElementById('footerDetail');
+ f.innerHTML=DETAIL_TABS.map(([k,label])=>`<button class="${curDetailTab===k?'active':''}" onclick="showDetailTab('${k}')">${label}</button>`).join('');
+}
+function showDetailTab(k){curDetailTab=k;renderDetailFooter();renderHorseDetail();}
+function profileText(col){
+ const r=db.exec(`SELECT ${col},author,updated_at FROM horse_profiles WHERE horse_name='${curHorse.replace(/'/g,"''")}'`);
+ if(!r.length||!r[0].values[0][0])return '<div class="meta">未記入</div>';
+ const v=r[0].values[0];
+ return `<div class="txt">${esc(v[0])}</div><div class="meta">${esc(v[1]||'')} ${esc((v[2]||'').slice(0,10))}</div>`;
+}
+function pastRacesHtml(){
+ const q=`SELECT r.race_date,r.racecourse,r.race_name,r.grade,r.surface,r.distance_m,r.weather,r.going,res.finish,e.jockey,e.popularity,res.time_text,res.margin_text,res.last3f,res.passing_text,n.win_reason,n.lose_reason,n.special_note
+  FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id
+  LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id
+  LEFT JOIN horse_race_notes n ON n.horse_name=hh.name AND n.race_date=r.race_date AND n.racecourse=r.racecourse AND n.race_name=r.race_name
+  WHERE hh.name='${curHorse.replace(/'/g,"''")}' ORDER BY r.race_date DESC`;
+ const res=db.exec(q); const rows=res.length?res[0].values:[];
+ if(!rows.length)return '<div class="meta">収録レースなし</div>';
+ return `<table class="reason"><thead><tr><th>レース・状態</th><th>結果</th><th>理由・特記</th></tr></thead><tbody>`+
+ rows.map(r=>{
+  const fin=r[8];
+  let reason='';
+  if(fin===1)reason=`<b>勝利理由</b>：${esc(r[15]||'未記入')}`;
+  else if(fin===2||fin===3)reason=`<b>勝利理由</b>：${esc(r[15]||'未記入')}<br><b>敗北理由</b>：${esc(r[16]||'未記入')}`;
+  else if(fin)reason=`<b>敗北理由</b>：${esc(r[16]||'未記入')}`;
+  else reason=esc(r[16]||'');
+  if(r[17])reason+=`<br><b>特記</b>：${esc(r[17])}`;
+  return `<tr><td>${esc(r[0])} ${esc(r[2])}（${esc(r[3]||'')})<br>${esc(r[1])}${esc(r[4]||'')}${r[5]?esc(r[5])+'m':''}${r[7]?'・'+esc(r[7]):''}${r[6]?'・'+esc(r[6]):''}</td><td>${fin?esc(fin)+'着':''}${r[10]?'（'+esc(r[10])+'人気）':''}<br>${esc(r[9]||'')}${r[11]?'<br>'+esc(r[11]):''}${r[13]?'<br>上がり'+esc(r[13]):''}</td><td>${reason}</td></tr>`;
+ }).join('')+'</tbody></table>';
+}
+function renderHorseDetail(){
+ const name=curHorse;
+ const h=db.exec("SELECT name,sex,note,birth_date,sire,dam,damsire,trainer,owner,breeder,origin,coat_color,debut_date,status,starts,wins,earnings_yen,main_surface,distance_min,distance_max,verified_at,source_url,sire_sire,sire_dam,dam_dam FROM horses WHERE name='"+name.replace(/'/g,"''")+"'")[0].values[0];
+ const lg=loadGroups().horses;
+ const u=v=>(v===null||v===undefined||v==="")?"未確認":esc(v);
+ let body='';
+ if(curDetailTab==='profile'){
+  body=`<details open><summary>血統（家系図）</summary><div class="body"><table class="ped">
+  <tr><td rowspan="4" style="background:#171e26;font-weight:700">${esc(h[0])}</td><td rowspan="2">父<br>${u(h[4])}</td><td>父父<br>${u(h[22])}</td></tr>
+  <tr><td>父母<br>${u(h[23])}</td></tr><tr><td rowspan="2">母<br>${u(h[5])}</td><td>母父<br>${u(h[6])}</td></tr>
+  <tr><td>母母<br>${u(h[24])}</td></tr></table></div></details>
+  <details><summary>基本情報</summary><div class="body"><table class="kv">
+  <tr><td>生年月日</td><td>${u(h[3])}</td></tr><tr><td>調教師</td><td>${u(h[7])}</td></tr>
+  <tr><td>馬主</td><td>${u(h[8])}</td></tr><tr><td>生産者</td><td>${u(h[9])}</td></tr>
+  <tr><td>産地</td><td>${u(h[10])}</td></tr><tr><td>毛色</td><td>${u(h[11])}</td></tr>
+  <tr><td>デビュー日</td><td>${u(h[12])}</td></tr></table></div></details>
+  <details><summary>戦績・賞金</summary><div class="body"><table class="kv">
+  <tr><td>出走数</td><td>${u(h[14])}</td></tr><tr><td>勝利数</td><td>${u(h[15])}</td></tr>
+  <tr><td>獲得賞金</td><td>${h[16]!=null?Number(h[16]).toLocaleString()+"円":"未確認"}</td></tr>
+  <tr><td>主戦場</td><td>${u(h[17])}</td></tr>
+  <tr><td>適性距離</td><td>${h[18]!=null?esc(h[18])+"〜"+esc(h[19])+"m":"未確認"}</td></tr></table></div></details>
+  <details><summary>出典・確認日時</summary><div class="body"><table class="kv">
+  <tr><td>確認日時</td><td>${u((h[20]||"").slice(0,10))}</td></tr>
+  <tr><td>出典</td><td>${h[21]?`<a href="${esc(h[21])}">出典リンク</a>`:"未確認"}</td></tr></table></div></details>`;
+ } else if(curDetailTab==='past'){ body='<h3>過去レース戦績一覧</h3>'+pastRacesHtml(); }
+ else if(curDetailTab==='strengths'){ body='<h3>得意不得意</h3>'+profileText('strengths'); }
+ else if(curDetailTab==='analysis'){ body='<h3>分析</h3>'+profileText('analysis'); }
+ else if(curDetailTab==='remarks'){ body='<h3>備考</h3>'+profileText('remarks'); }
+ document.getElementById('horseDetail').innerHTML=`
+ <div style="display:flex;justify-content:space-between;align-items:baseline">
+ <div style="font-size:24px;font-weight:700">${esc(h[0])}</div>
+ <div style="color:#9fb0c0">${esc(h[1])}・${esc(ageOf(h[2],h[3]))}・${esc(h[13])}</div></div>
+ <div style="margin-top:10px"><span style="color:#9fb0c0;font-size:13px">グループ</span> ${groupSelect('horses',h[0],lg[h[0]]||'')}</div>
+ ${body}
+ <div style="margin-top:16px"><a class="horse" onclick="showTab('horses')">← 一覧に戻る</a></div>`;
+ window.scrollTo(0,0);
+}
+function showHorse(name){ curHorse=name; curDetailTab='profile'; document.getElementById('footerMain').hidden=true; document.getElementById('footerDetail').hidden=false; renderDetailFooter(); renderHorseDetail(); document.getElementById('tabHorses').hidden=true; document.getElementById('tabRaces').hidden=true; document.getElementById('tabHorse').hidden=false; return;
  const h=db.exec("SELECT name,sex,note,birth_date,sire,dam,damsire,trainer,owner,breeder,origin,coat_color,debut_date,status,starts,wins,earnings_yen,main_surface,distance_min,distance_max,verified_at,source_url,sire_sire,sire_dam,dam_dam FROM horses WHERE name='"+name.replace(/'/g,"''")+"'")[0].values[0];
  const lg=loadGroups().horses;
  const hist=db.exec(`SELECT r.race_date,r.race_name,res.finish,e.jockey FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id WHERE hh.name='${name.replace(/'/g,"''")}' ORDER BY r.race_date DESC`);
@@ -158,6 +233,7 @@ function showHorse(name){
  window.scrollTo(0,0);
 }
 function showTab(which){
+ document.getElementById('footerMain').hidden=false; document.getElementById('footerDetail').hidden=true;
  document.getElementById('tabHorse').hidden=true;
  document.getElementById('tabHorses').hidden=which!=='horses';
  document.getElementById('tabRaces').hidden=which!=='races';
