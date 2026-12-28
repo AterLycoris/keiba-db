@@ -25728,5 +25728,555 @@
   "is_primary": 0,
   "captured_at": "2026-12-28",
   "note": "生年月日2017/04/15・生産地沙流郡日高町・生産牧場下河辺牧場・馬主石川達絵・父ゴールドアリュール・母インプレスゴールド・母父ブライアンズタイムの確認に使用（2026-04-15更新表示）。"
+ },
+ {
+  "source_id": 2574,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21",
+  "title": "2026年4月8日 川崎 第11競走 川崎記念 レース成績表（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "川崎記念 2026-04-08",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第75回川崎記念JpnⅠ・ダート2100m（左）・天候晴・馬場稍重、全11頭の着順・枠・馬番・性齢・負担重量・騎手（略称）・調教師・馬体重（増減）・タイム・着差・上がり3F・コーナー通過順・人気・単勝オッズ、および単勝・複勝・枠連複・馬連複・枠連単・馬連単・ワイド・三連複・三連単の全払戻金と人気。券種は枠連・馬連・枠単・馬単・三連複・三連単表記に正規化し、枠単・馬単・三連単の組合せは>区切り（3>6、3>7、3>7>9）、枠連・馬連・ワイド・三連複は-区切り。着差は公式表記を保持し1着はnull。"
+ },
+ {
+  "source_id": 2575,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_raceDate=2026%2F04%2F08&k_babaCode=21&k_raceNo=11",
+  "title": "2026年4月8日 川崎 第11競走 川崎記念 出馬表（地方競馬情報サイト）",
+  "target_type": "レース",
+  "target_ref": "川崎記念 2026-04-08",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "20:10発走、全11頭の枠・馬番・騎手・調教師・馬主・生産牧場・単勝オッズと人気・馬体重（増減）。ドゥラエレーデは騎手変更で野畑凌騎乗と表示。"
+ },
+ {
+  "source_id": 2576,
+  "url": "https://news.yahoo.co.jp/articles/dfcdbcc6628fa3db907296b6181e66f7cbf9a822",
+  "title": "【川崎記念】枠順確定（馬トク報知）",
+  "target_type": "レース",
+  "target_ref": "川崎記念 2026-04-08",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "騎手フルネームの確認用（高橋悠里・笹川翼・西村淳也・岩田望来・横山武史・岩田康誠・矢野貴之・坂井瑠星・松山弘平・吉原寛人）。ドゥラエレーデは枠順確定時点では御神本訓史予定だったが、公式出馬表・成績表では騎手変更後の野畑凌を採用。"
+ },
+ {
+  "source_id": 2577,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_RaceHorseInfo_ipat?k_lineageLoginCode=30097404366",
+  "title": "グリューヴルム 馬情報（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "グリューヴルム",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・血統・調教師・馬主・生産牧場・産地・収得賞金（地方・中央・付加）・生涯成績28戦7勝。"
+ },
+ {
+  "source_id": 2578,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=2&k_lineageLoginCode=30097404366",
+  "title": "グリューヴルム 出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "グリューヴルム",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "最古出走2022-01-15中山3歳新馬1着（debut_date）の確認用。"
+ },
+ {
+  "source_id": 2579,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002020102745/72",
+  "title": "デルマソトガケ 競走馬情報（JRA）",
+  "target_type": "馬",
+  "target_ref": "デルマソトガケ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "放牧表示、総賞金486,637,300円（内付加賞・地方賞金・海外賞金）、平地レース合計23戦4勝、全出走レース（最古は阪神2歳新馬、直近は2026-04-08川崎記念9着）。"
+ },
+ {
+  "source_id": 2580,
+  "url": "https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/4920251519",
+  "title": "デルマソトガケの競走馬情報（楽天競馬）",
+  "target_type": "馬",
+  "target_ref": "デルマソトガケ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "性別・毛色・父・母・母父・馬主・生年月日2020/04/28・生産地千歳市・生産牧場社台ファームの確認用（調教師表示は転厩前の須貝尚介）。"
+ },
+ {
+  "source_id": 2581,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260506-OHT1T51315",
+  "title": "デルマソトガケが栗東の牧田厩舎へ転厩（スポーツ報知）",
+  "target_type": "馬",
+  "target_ref": "デルマソトガケ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-05-06付で須貝尚介厩舎から牧田和弥厩舎へ転厩。horsesのtrainerは転厩後の牧田和弥とした。"
+ },
+ {
+  "source_id": 2582,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/01&k_babaCode=27&k_raceNo=11",
+  "title": "2026年4月1日 園田第11競走 競走成績 第3回兵庫女王盃JpnIII（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "兵庫女王盃 2026-04-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "ダート1870m（右）・天候雨・馬場稍重・サラブレッド系4歳以上別定。全10頭（馬番1〜10、取消・除外なし、8番オーケーバーディーは競走中止）の着順・枠・馬番・所属・性齢・負担重量・騎手（略称）・調教師（略称）・馬体重（増減）・タイム・着差（公式表記のまま。例1.1/4=1馬身1/4、2.1/2=2馬身1/2）・上がり3F・コーナー通過順・人気・単勝オッズ、および払戻金。払戻の原表記は単勝4・複勝4/9/7・枠連複4-8・馬連複4-9・馬連単4-9・ワイド4-9/4-7/7-9・三連複4-7-9・三連単4-9-7で、payoutsでは枠連複→枠連、馬連複→馬連、馬連単→馬単（組合せ4>9）、三連単（組合せ4>9>7）と正規化した。枠単（枠連単）の払戻表示は公式成績になく、発売なしとしてpayoutsに含めていない。上がりタイム3F38.7。優勝馬メモリアカフェの馬情報（レース確定時点）も同ページ。entriesの騎手はフルネームで記した（既存断片等の表記で照合）。クッション値・含水率は地方競馬のため公式表示がなくnull。"
+ },
+ {
+  "source_id": 2583,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_raceDate=2026/04/01&k_raceNo=11&k_babaCode=27",
+  "title": "2026年4月1日 園田第11競走 オッズ（地方競馬情報サイト）",
+  "target_type": "オッズ",
+  "target_ref": "兵庫女王盃 2026-04-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "16:05発走の確認。単勝オッズ・馬体重（増減）・負担重量は公式成績と一致。"
+ },
+ {
+  "source_id": 2584,
+  "url": "https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30018403186",
+  "title": "モンゲーギフト 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "モンゲーギフト",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。2026-04-07に地方競馬登録抹消（出走履歴末尾表示）のためstatusは抹消。生年月日・毛色・血統・馬主・調教師・生産牧場・産地は楽天競馬競走馬情報、starts/winsは地方競馬情報サイト出走履歴の全24出走（地方のみ、2023-12-29園田2歳初出走1着がデビュー）から集計。earnings_yenは同履歴の収得賞金合計27,480,000円で、楽天競馬の地方獲得賞金（2026-04-01更新）と一致。"
+ },
+ {
+  "source_id": 2585,
+  "url": "https://www.keiba.go.jp/KeibaWeb/DataRoom/RaceHorseInfo?k_lineageLoginCode=30008407786",
+  "title": "カルテメトレス 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "カルテメトレス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点（直近2026-12-26佐賀5着）。生年月日・毛色・血統・馬主・調教師・生産牧場・産地・生涯成績・収得賞金は地方競馬情報サイト馬情報。starts/winsは中央・地方通算45戦9勝（地方40戦9勝・JRA5戦0勝、2024-05-09笠松の取消は出走数に含めない）。earnings_yenは収得賞金の地方20,255,000円＋中央0円＋付加0円。デビューは2023-11-19京都2歳新馬6着。当該レース時の調教師は田中守（高知）で、確認時点は池田忠好（佐賀）。"
+ },
+ {
+  "source_id": 2586,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30004409296&k_activeCode=1",
+  "title": "コパノエミリア 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "コパノエミリア",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点（直近2026-09-03名古屋秋桜賞5着）。生年月日・毛色・血統・馬主・調教師・生産牧場・産地・生涯成績・収得賞金は地方競馬情報サイト馬情報。starts/winsは中央・地方通算24戦5勝（地方21戦5勝・中央3戦0勝）。earnings_yenは収得賞金の地方59,050,000円＋中央0円＋付加0円。デビューは2024-05-01門別フレッシュチャレンジ2着（出走履歴）。"
+ },
+ {
+  "source_id": 2587,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=40060408996&k_activeCode=1",
+  "title": "キミノハート 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "キミノハート",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。生年月日・毛色・血統・馬主・調教師・生産牧場・産地・生涯成績・収得賞金は地方競馬情報サイト馬情報。starts/winsは地方通算23戦5勝（中央出走なし）。earnings_yenは収得賞金の地方30,050,000円＋中央0円＋付加0円。デビューは2024-07-24園田NewBeginning2歳2着（出走履歴）。"
+ },
+ {
+  "source_id": 2588,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30064406966",
+  "title": "アキュートガール 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "アキュートガール",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点（直近2026-12-13金沢中日杯4着）。生年月日・毛色・血統・馬主・生産牧場・産地・生涯成績・収得賞金は地方競馬情報サイト馬情報。starts/winsは中央・地方通算47戦9勝（地方41戦8勝・中央6戦1勝）。earnings_yenは収得賞金の地方47,810,000円＋中央6,000,000円＋付加0円。デビューは2022-02-05中京3歳新馬1着。当該レース時の調教師は尾林幸二（兵庫）、その後金沢・池田敦厩舎での出走を経て、確認時点の馬情報表示は諏訪貴正（兵庫）。馬主は当該レース以前の山口敦広から変更されている。"
+ },
+ {
+  "source_id": 2589,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020100930/03",
+  "title": "ライオットガール 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "ライオットガール",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。2026-04-04付けでJRA競走馬登録抹消（繁殖馬予定）のためstatusは抹消。生年月日・毛色・血統・馬主・調教師・生産牧場・産地・総賞金はJRA競走馬情報。starts/winsはJRA通算10戦4勝と地方15戦3勝の合計25戦7勝。earnings_yenはJRA総賞金214,239,000円（本賞金＋付加賞、内付加賞539,000円・内地方賞金143,400,000円）。デビューは2022-09-24中京2歳新馬4着（JRA公式結果）。"
+ },
+ {
+  "source_id": 2590,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002021100980/F8",
+  "title": "オーケーバーディー 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "オーケーバーディー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点（直近2026-12-13中山師走S15着）。毛色・父・母・調教師・馬主・生産者はスポーツ情報馬情報、母父ベーカバドは母セラファンの父として確認。生年月日・産地は今回確認できずnull。starts/winsはJRA競走馬情報の平地成績15戦4勝（当該レースの競走中止を含む）。earnings_yenはJRA総賞金57,896,000円（本賞金＋付加賞、内付加賞696,000円・地方賞金0円）。デビューは2023-11-05福島2歳新馬1着。地方競馬登録は2026-04-08抹消表示だが、その後もJRAで出走しているためstatusは現役。"
+ },
+ {
+  "source_id": 2591,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30057402776&k_activeCode=1",
+  "title": "ラヴィアン 馬情報・出走履歴",
+  "target_type": "馬",
+  "target_ref": "ラヴィアン",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点（直近2026-12-11園田近畿畜産特別2着）。生年月日・毛色・血統・馬主・調教師・生産牧場・産地・生涯成績・収得賞金は地方競馬情報サイト馬情報。starts/winsは地方通算31戦13勝（中央出走なし）。earnings_yenは収得賞金の地方39,530,000円＋中央0円＋付加0円。デビューは2023-05-02園田3歳C2・1着（出走履歴）。"
+ },
+ {
+  "source_id": 2592,
+  "url": "https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/1120230693",
+  "title": "モンゲーギフトの競走馬情報（楽天競馬）",
+  "target_type": "馬",
+  "target_ref": "モンゲーギフト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日2021/03/08・栗毛・父バンブーエール・母ヴィグシュテラウス・母父ダイタクリーヴァ・馬主須山悟至・調教師飯田良弘・生産地新冠郡新冠町・生産牧場坂元芳春・地方獲得賞金27,480,000円（2026年04月01日更新）。"
+ },
+ {
+  "source_id": 2593,
+  "url": "https://jra.jp/news/202604/040403.html",
+  "title": "ライオットガールの競走馬登録抹消（JRA）",
+  "target_type": "馬",
+  "target_ref": "ライオットガール",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-04-04付け登録抹消・繁殖馬予定、JRA通算成績10戦4勝の確認。"
+ },
+ {
+  "source_id": 2594,
+  "url": "https://sports.smt.docomo.ne.jp/keiba/data/horse/2021100980/",
+  "title": "オーケーバーディー 馬情報（スポーツ情報）",
+  "target_type": "馬",
+  "target_ref": "オーケーバーディー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "牝・鹿毛・父シニスターミニスター・母セラファン・調教師相沢郁（美浦）・馬主小野建・生産者三好牧場の確認。生年月日・産地は確認できずnullとした。"
+ },
+ {
+  "source_id": 2595,
+  "url": "https://own.jra.jp/datafile/seiseki/replay/2026/036.html",
+  "title": "2026年 マーチステークス JRA公式結果",
+  "target_type": "結果",
+  "target_ref": "マーチステークス 2026-03-29",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "中山11R・ダート1800m右回り・ハンデ・4歳以上オープン、発走15:25、天候晴、ダート稍重。登録16頭・出走15頭、1番ハピが出走取消（疾病〔右前挫跖〕、返還馬番1番・返還同枠1枠）。全頭の着順・枠・馬番・性齢・斤量・騎手・タイム・着差・コーナー通過順位・推定上り・馬体重（増減）・調教師・単勝人気、および単勝・複勝・枠連・ワイド・馬連・馬単・三連複・三連単の全払戻金と人気。券種は三連複・三連単表記に正規化し、馬単・三連単の組合せは>区切り（15>7、15>7>4）、馬連・ワイド・三連複・枠連は-区切り。着差はJRA表記を保持し1着はnull。通過順位はJRAの連結表記をコーナーごとに-区切りへ展開した。複勝4番の人気はJRA払戻欄の6番人気表記を採用（単勝人気は7番人気）。"
+ },
+ {
+  "source_id": 2596,
+  "url": "https://jra.jp/keiba/baba/archive/2026pdf/nakayama03.pdf",
+  "title": "2026年 第3回中山競馬 クッション値・含水率一覧 JRA公式",
+  "target_type": "馬場",
+  "target_ref": "マーチステークス 2026-03-29",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第2日3月29日（Aコース）芝クッション値9.4（07:00測定）、含水率06:00測定で芝ゴール前13.8%・4コーナー12.3%、ダートゴール前10.8%・4コーナー10.7%。本レースはダートのためmoistureはダート値を採用し、cushion_valueは芝コース値のためnullとした（芝9.4はここに記録）。"
+ },
+ {
+  "source_id": 2597,
+  "url": "https://umascope.com/races/march-stakes/",
+  "title": "マーチステークス UMASCOPE 年度別結果",
+  "target_type": "オッズ",
+  "target_ref": "マーチステークス 2026-03-29",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "単勝オッズ全頭（出走取消の1番ハピを除く15頭）。最終オッズとしてis_final=true、combinationは馬番文字列。"
+ },
+ {
+  "source_id": 2598,
+  "url": "https://pre.smartrc.jp/v4/app/runners/2026032906030211?mode=jra&race_view=result&__smartrc_cookie_check=1",
+  "title": "スマート出馬表 マーチステークス 2026-03-29",
+  "target_type": "出走馬",
+  "target_ref": "マーチステークス 2026-03-29",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "新規馬の父・母父・馬主・生産者等の補助確認（ショウナンライシン、ハナウマビーチ等）。"
+ },
+ {
+  "source_id": 2599,
+  "url": "https://jra.jp/news/202609/092504.html",
+  "title": "マテンロウスカイ競走馬登録抹消 JRA公式ニュース",
+  "target_type": "競走馬",
+  "target_ref": "マテンロウスカイ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-09-25登録抹消、今後は中山競馬場で乗馬（誘導馬）予定。status=抹消の根拠。"
+ },
+ {
+  "source_id": 2600,
+  "url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020103148/F0",
+  "title": "ショウナンライシン 競走馬情報 JRA",
+  "target_type": "競走馬",
+  "target_ref": "ショウナンライシン",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "放牧表示、総賞金100,412,000円（内付加賞1,112,000円、地方・海外0円）、平地成績5-3-0-21（29戦5勝）、デビュー2022-12-10中山2歳新馬1着を含む全出走レース。"
+ },
+ {
+  "source_id": 2601,
+  "url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019105604/38",
+  "title": "ブレイクフォース 競走馬情報 JRA",
+  "target_type": "競走馬",
+  "target_ref": "ブレイクフォース",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "放牧表示、総賞金150,019,000円（内付加賞1,159,000円、地方・海外0円）、平地成績6-3-2-17（28戦6勝）、デビュー2021-08-22新潟2歳新馬11着を含む全出走レース。"
+ },
+ {
+  "source_id": 2602,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022102874/5F",
+  "title": "ハナウマビーチ 競走馬情報 JRA",
+  "target_type": "競走馬",
+  "target_ref": "ハナウマビーチ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金83,184,000円（内付加賞974,000円、地方・海外0円）、平地成績5-1-2-7（15戦5勝）、中山3歳新馬4着（デビュー）を含む全出走レース、直近2026-12-20阪神ベテルギウスS7着。"
+ },
+ {
+  "source_id": 2603,
+  "url": "https://sp.keiba.go.jp/KeibaWeb/DataRoom/RaceHorseInfo?k_lineageLoginCode=30044409796&k_activeCode=1",
+  "title": "ハナウマビーチ 馬情報 地方競馬情報サイト",
+  "target_type": "競走馬",
+  "target_ref": "ハナウマビーチ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日2022-05-10、毛色栗毛、馬主ライフエンタープライズ（株）、産地北海道浦河郡浦河町、生産牧場多田善弘、父ゴールドドリーム・母メイショウベーネ・母父スキャターザゴールド。"
+ },
+ {
+  "source_id": 2604,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102018105431/AC",
+  "title": "ミッキーヌチバナ 競走馬情報 JRA",
+  "target_type": "競走馬",
+  "target_ref": "ミッキーヌチバナ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "放牧表示、総賞金168,893,000円（内付加賞1,333,000円）、平地成績5-3-8-17（33戦5勝）。"
+ },
+ {
+  "source_id": 2605,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002020103043/24",
+  "title": "コレペティトール 競走馬情報 JRA",
+  "target_type": "競走馬",
+  "target_ref": "コレペティトール",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "放牧表示、総賞金137,102,000円（内付加賞1,562,000円、地方・海外0円）、平地23戦5勝＋障害3戦2勝。"
+ },
+ {
+  "source_id": 2606,
+  "url": "https://own.jra.jp/keiba/thisweek/2026/0329_1/horse.html",
+  "title": "出走馬情報：マーチステークス JRA今週の注目レース",
+  "target_type": "出走馬",
+  "target_ref": "マーチステークス 2026-03-29",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "注目馬の血統（父・母・母父）の補助確認。"
+ },
+ {
+  "source_id": 2607,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_raceDate=2026/03/25&k_babaCode=20&k_raceNo=11",
+  "title": "2026年3月25日 大井第11競走 出馬表 第49回京浜盃JpnII（地方競馬情報サイト）",
+  "target_type": "出馬表",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。発走20:10、ダート1700m（外コース・右）、天候雨・馬場稍重、サラブレッド系3歳定量（牡56.0kg・牝54.0kg）、賞金1着30,000,000円等。全7頭の枠・馬番・性齢・毛色・父・母・母父・騎手（略称）・調教師（略称）・馬主・生産牧場・単勝オッズ・人気・馬体重（増減）。entriesの騎手はフルネームで記した（報道等で照合）。クッション値・含水率は地方競馬のため公式表示がなくnull。"
+ },
+ {
+  "source_id": 2608,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_raceDate=2026/03/25&k_raceNo=11&k_babaCode=20",
+  "title": "2026年3月25日 大井第11競走 単勝・複勝オッズ 京浜盃JpnII（地方競馬情報サイト）",
+  "target_type": "オッズ",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。全7頭の最終単勝オッズ（1番2.4・2番158.4・3番168.1・4番2.7・5番4.6・6番19.4・7番5.2）と馬体重（増減）・負担重量・騎手・調教師。複勝は2着払い表示。"
+ },
+ {
+  "source_id": 2609,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/TodayRaceInfo/S_RaceMarkTable?k_raceDate=2026%2F03%2F25&k_raceNo=11&k_babaCode=20",
+  "title": "2026年3月25日 大井第11競走 競走成績 京浜盃JpnII（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。1〜5着の着順・枠・馬番・人気・レーティング・タイム・上がり3F・着差・騎手（略称）・負担重量・調教師（略称）を確認（取得テキストは5着までで途切れた）。6着タマモフリージア（1:48.3・アタマ差）・7着アイリーズ（1:48.7・2馬身差）のタイム・着差は下記JCSA成績表で照合。コーナー通過順は本ページ取得テキストで確認できず、サイカンサンユウ（7-7-7-7）とアイリーズ（1-1-1-1）のみ後日公式出馬表の近走欄で確認し、他5頭はnull。タマモフリージアの上がり3Fも確認できずnull。"
+ },
+ {
+  "source_id": 2610,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/TodayRaceInfo/S_RefundMoneyList?k_raceDate=2026%2F03%2F25&k_raceNo=11&k_babaCode=20",
+  "title": "2026年3月25日 大井第11競走 払戻金 京浜盃JpnII（地方競馬情報サイト）",
+  "target_type": "払戻",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。払戻全券種は単勝4・複勝4/1（7頭のため2着払い）・馬連複1-4・馬連単4-1・ワイド1-4/4-7/1-7・三連複1-4-7・三連単4-1-7の計10件で、枠連・枠単の払戻表示はなかった。payoutsでは馬連複→馬連、馬連単→馬単（組合せ4>1）、三連単（組合せ4>1>7）と正規化した。"
+ },
+ {
+  "source_id": 2611,
+  "url": "https://www.keiba.go.jp/furlong/2026/20260325_01/",
+  "title": "第49回京浜盃JpnII｜web Furlong（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。7頭立て（地方3頭・JRA4頭）、人気順と単勝オッズ上位（フィンガー2.4・ロックターミガン2.7・タマモフリージア4.6・カタリテ5.2・ゼーロス19.4）、展開と上位着順の照合に使用。"
+ },
+ {
+  "source_id": 2612,
+  "url": "https://jcsa.live/api/v1/web-embed/proxy?proxyUrl=https%3A%2F%2Fjapanracing.jp%2F_info%2F2026graded%2F260325.pdf&mode=full",
+  "title": "11R KEIHIN HAI (LR) March 25, 2026 Oi Racecourse 成績表（JCSA経由）",
+  "target_type": "結果",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。全7頭の着順・枠・馬番・所属・性齢・負担重量・タイム・着差（6着Head・7着2）・騎手・調教師の照合に使用。特に公式成績ページ取得テキストで途切れた6・7着のタイム・着差の確認に使用。"
+ },
+ {
+  "source_id": 2613,
+  "url": "https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTableSmall?k_raceDate=2026%2F04%2F29&k_raceNo=11&k_babaCode=20",
+  "title": "2026年4月29日 大井第11競走 出馬表 羽田盃JpnI（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。サイカンサンユウの近走欄で本レース（2026-03-25大井右1700・京浜盃JpnII・5/7・7人気・安藤洋56.0・馬体重472・1:48.3・コーナー通過順7-7-7-7・上がり3F37.3）を確認。"
+ },
+ {
+  "source_id": 2614,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_raceDate=2026/04/24&k_raceNo=8&k_babaCode=18",
+  "title": "2026年4月24日 浦和第8競走 出馬表（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "京浜盃 2026-03-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。アイリーズの近走欄で本レース（2026-03-25大井右1700・京浜盃JpnII・7着・6人気・野畑凌56.0・馬体重466・1:48.7・コーナー通過順1-1-1-1・上がり3F39.7）を確認。"
+ },
+ {
+  "source_id": 2615,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023104626/72",
+  "title": "カタリテ 競走馬情報（JRA）",
+  "target_type": "馬",
+  "target_ref": "カタリテ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。父ダノンレジェンド・母ツナグテ・母父デュランダル・牡・2023-04-09生・黒鹿毛・馬主(株)ノルマンディーサラブレッドレーシング・調教師北出成人（栗東）・生産牧場村上欽哉・産地新冠町・総賞金33,343,000円（内付加賞343,000円・内地方賞金14,400,000円）・2026-07-09登録抹消。"
+ },
+ {
+  "source_id": 2616,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_RaceHorseInfo_ipat?k_lineageLoginCode=30006401507",
+  "title": "カタリテ 馬情報（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "カタリテ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。抹消・牡・黒鹿毛・2023-04-09生・血統・調教師北出成人（JRA）・馬主・生産牧場村上欽哉・産地北海道新冠郡新冠町、収得賞金（地方14,400,000円・中央18,600,000円・付加343,000円）、生涯成績4戦2勝（地方2戦0勝・中央2戦2勝）。"
+ },
+ {
+  "source_id": 2617,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30006401507",
+  "title": "カタリテ 出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "カタリテ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認。全4出走（2025-11-22京都2歳新馬1着がデビュー、2025-12-21中京寒椿賞1着、2026-01-21船橋ブルーバードカップ2着、2026-03-25大井京浜盃3着）。"
+ },
+ {
+  "source_id": 2618,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f03%2f24&k_raceNo=4&k_babaCode=31",
+  "title": "2026年3月24日 高知 第4競走 黒船賞 レース成績表（地方競馬情報サイト）",
+  "target_type": "結果",
+  "target_ref": "黒船賞 2026-03-24",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第28回黒船賞［指定交流］JpnIII・ダート1400m（右）・天候晴・馬場稍重、全12頭の着順・枠・馬番・所属・性齢・負担重量・騎手（略称）・調教師（略称）・馬体重（増減）・タイム・着差・上がり3F・コーナー通過順・人気・単勝オッズ、および単勝・複勝・枠連複・馬連複・馬連単・ワイド・三連複・三連単の全払戻金と人気（枠単の払戻表示なし）。券種は枠連・馬連・馬単・三連複・三連単表記に正規化し、馬単・三連単の組合せは>区切り（3>8、3>8>5）、枠連・馬連・ワイド・三連複は-区切り。着差は公式表記を保持し1着はnull。騎手は公式略称をフルネーム化したもの（岡村卓のみ公式略称のまま）。"
+ },
+ {
+  "source_id": 2619,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_raceDate=2026%2f03%2f24&k_raceNo=4&k_babaCode=31",
+  "title": "2026年3月24日 高知 第4競走 黒船賞 出馬表（地方競馬情報サイト）",
+  "target_type": "レース",
+  "target_ref": "黒船賞 2026-03-24",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "16:45発走、全12頭の枠・馬番・性齢・毛色・誕生月日・父・母・母父・騎手・調教師・馬主・生産牧場・単勝オッズと人気・馬体重（増減）。既存馬5頭（マテンロウコマンド・ダノンフィーゴ・インユアパレス・ロードフォンス・シャマル）はDB既存のためhorsesに含めていない。"
+ },
+ {
+  "source_id": 2620,
+  "url": "https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30068409396",
+  "title": "オタマジャクシ 馬情報・出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "オタマジャクシ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。新規馬（既存DBに同名なし）。性齢・毛色・誕生月日（03.02生）・血統（父・母・母父）・馬主・生産牧場は地方競馬情報サイト公式出馬表、調教師フルネームは高知競馬報道（sources参照）で確認。birth_dateは2026年4歳・03.02生から2022-03-02。starts/winsは公式出走履歴17戦7勝（中央8戦1勝・高知9戦6勝）、debut_dateは最古出走2024-11-03福島2歳新馬3着。earnings_yenは公式出走履歴の各レース収得賞金合計45,200,000円（中央11,200,000円はJRA競走馬情報の総賞金とも一致、高知分34,000,000円）。公式出走履歴の直近は2026-03-24黒船賞12着で、その後の出走・地方登録抹消を確認できなかったためstatusは不明（JRA登録抹消2025-09-24は高知転入に伴うもの）。origin/birthplaceは確認できずnull。"
+ },
+ {
+  "source_id": 2621,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30003400556",
+  "title": "ウインザナドゥ 馬情報・出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "ウインザナドゥ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。新規馬（既存DBに同名なし）。生年月日・毛色・血統（父・母・母父）・調教師・馬主・生産牧場・産地（北海道新冠郡新冠町）・生涯成績51戦14勝（地方29戦12勝・中央22戦2勝）・収得賞金（地方35,535,000円＋中央38,870,000円＋付加188,000円）は地方競馬情報サイト公式馬情報で確認。earnings_yenはその合計74,593,000円。debut_dateは公式出走履歴の最古出走2020-07-12福島2歳新馬9着。statusは2026-12-05高知・長浜特別3着まで出走を確認し登録抹消・引退を確認できなかったため現役。"
+ },
+ {
+  "source_id": 2622,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30054400276",
+  "title": "ニクソンテソーロ 馬情報・出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "ニクソンテソーロ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。新規馬（既存DBに同名なし）。生年月日・毛色・血統（父・母・母父）・調教師・馬主・生産牧場・産地（北海道沙流郡日高町）・生涯成績56戦18勝（地方52戦18勝・中央4戦0勝）・収得賞金（地方62,532,500円＋中央0円＋付加0円）は地方競馬情報サイト公式馬情報で確認。earnings_yenはその合計62,532,500円。debut_dateは公式出走履歴の最古出走2022-08-21新潟2歳新馬11着。statusは2026-12-20高知A-2・6着まで出走を確認し登録抹消・引退を確認できなかったため現役。"
+ },
+ {
+  "source_id": 2623,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=40000401946",
+  "title": "ワイドカント 馬情報・出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "ワイドカント",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。新規馬（既存DBに同名なし）。生年月日・毛色・血統（父・母・母父）・調教師・馬主・生産牧場・産地（青森県上北郡横浜町）・生涯成績58戦14勝（地方31戦11勝・中央27戦3勝）・収得賞金（地方29,160,000円＋中央46,290,000円＋付加159,000円）は地方競馬情報サイト公式馬情報で確認。earnings_yenはその合計75,609,000円（中央分46,449,000円はJRA競走馬情報の総賞金とも一致）。debut_dateは公式出走履歴の最古出走2019-12-08阪神2歳新馬2着。statusは2026-11-22高知・大好き高知競馬特別3着まで出走を確認し登録抹消・引退を確認できなかったため現役。"
+ },
+ {
+  "source_id": 2624,
+  "url": "https://www.keiba.go.jp/KeibaWeb/DataRoom/RaceHorseInfo?k_lineageLoginCode=30023409466",
+  "title": "エコロクラージュ 馬情報・出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "エコロクラージュ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。新規馬（既存DBに同名なし）。生年月日・毛色・血統（父・母・母父）・生産牧場・産地（北海道沙流郡日高町）・生涯成績39戦17勝（全て地方）・収得賞金（地方101,080,000円＋中央0円＋付加0円）は地方競馬情報サイト公式馬情報で確認。earnings_yenはその合計101,080,000円。debut_dateは公式出走履歴の最古出走2022-02-15姫路3歳C2・1着。owner/trainerは2026-12-28確認時点の公式馬情報（石本鈴雄・西山裕貴（高知））で、黒船賞出走時は原村正紀・保利良平（兵庫）だった（公式出馬表）。statusは2026-11-25園田A1A2・5着まで出走を確認し登録抹消・引退を確認できなかったため現役。"
+ },
+ {
+  "source_id": 2625,
+  "url": "https://sp.keiba.go.jp/KeibaWeb/DataRoom/RaceHorseInfo?k_lineageLoginCode=30076407576",
+  "title": "ジョウショーホープ 馬情報・出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "ジョウショーホープ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。新規馬（既存DBに同名なし）。生年月日・毛色・血統（父・母・母父）・調教師・馬主・生産牧場・産地（北海道日高郡新ひだか町）・生涯成績41戦5勝（地方18戦1勝・JRA23戦4勝）・収得賞金（地方11,380,000円＋中央83,340,000円＋付加881,000円）は地方競馬情報サイト公式馬情報で確認。earnings_yenはその合計95,601,000円。debut_dateは公式出走履歴の最古出走2022-06-05中京2歳新馬1着。statusは2026-10-25高知A-2・9着（2026-11-08高知A-3は取消）まで確認し登録抹消・引退を確認できなかったため現役。"
+ },
+ {
+  "source_id": 2626,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=40081402876",
+  "title": "ペースセッティング 馬情報・出走履歴（地方競馬情報サイト）",
+  "target_type": "馬",
+  "target_ref": "ペースセッティング",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2026-12-28確認時点。新規馬（既存DBに同名なし）。生年月日・毛色・血統（父・母・母父）・調教師・馬主・生産牧場・産地（英）・生涯成績29戦5勝（地方9戦3勝・中央20戦2勝）・収得賞金（地方24,650,000円＋中央90,400,000円＋付加761,000円）は地方競馬情報サイト公式馬情報で確認。earnings_yenはその合計115,811,000円。debut_dateは公式出走履歴の最古出走2022-07-17福島2歳新馬2着。statusは2026-09-25園田チャレンジカップ2着まで出走を確認し登録抹消・引退を確認できなかったため現役。"
+ },
+ {
+  "source_id": 2627,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022106494/77",
+  "title": "オタマジャクシ 競走馬情報（JRA）",
+  "target_type": "馬",
+  "target_ref": "オタマジャクシ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRA登録抹消2025年9月24日、総賞金11,200,000円、中央8戦1勝・最古出走は福島2歳新馬3着。産地は確認できずnullとした。"
+ },
+ {
+  "source_id": 2628,
+  "url": "https://contents.oricon.co.jp/article/3117608/",
+  "title": "【高知・玉島特別】オタマジャクシが3連勝（ORICON NEWS）",
+  "target_type": "馬",
+  "target_ref": "オタマジャクシ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "調教師フルネーム雑賀正光・騎手永森大智・馬主内田玄祥・生産者中地広大の確認用。"
  }
 ]
