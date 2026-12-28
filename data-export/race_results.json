@@ -3177,7 +3177,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T15:56:52+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 213,
@@ -3672,7 +3672,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T15:52:45+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 246,
@@ -6276,13 +6276,13 @@
   "finish": 1,
   "time_text": "2:49.49",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.06,
+  "passing_text": "4-4-4-4-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230523SAI03_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 441,
@@ -6306,13 +6306,13 @@
   "finish": 1,
   "time_text": "2:34.70",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.44,
+  "passing_text": "4-4-4-1-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230630CLA01_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 443,
@@ -6366,13 +6366,13 @@
   "finish": 1,
   "time_text": "2:33.60",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.73,
+  "passing_text": "4-4-4-4-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230729CLA06_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 447,
@@ -6381,13 +6381,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.39,
+  "passing_text": "6-7-7-7-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2023/2023-09-03/Kosu/GunlukYarisSonuclari/2023-09-03--542467-GunlukYarisSonuclari-EN.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 448,
@@ -6744,10 +6744,10 @@
   "last3f": null,
   "passing_text": null,
   "note": null,
-  "verified_at": "2026-12-28T13:03:53+09:00",
-  "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
+  "verified_at": "2026-12-28",
+  "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202401060920240120/E2",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 472,
@@ -6906,13 +6906,13 @@
   "finish": 2,
   "time_text": "2:42.6",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.85,
+  "passing_text": "3-3-4-5-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20240414LON01_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 483,
@@ -6925,9 +6925,9 @@
   "passing_text": null,
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
+  "source_url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2024.html",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 484,
@@ -7012,12 +7012,12 @@
   "time_text": "2:51.36",
   "margin_text": null,
   "last3f": 33.77,
-  "passing_text": null,
+  "passing_text": "1-1-1-1-1",
   "note": null,
   "verified_at": "2026-12-28",
   "source_url": "https://www7.france-galop.com/Casaques/Tracking//20240505LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T19:11:32+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 490,
@@ -7074,10 +7074,10 @@
   "last3f": null,
   "passing_text": null,
   "note": null,
-  "verified_at": "2026-12-28T13:03:53+09:00",
-  "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
+  "verified_at": "2026-12-28",
+  "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0105202402121120240526/9E",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 494,
@@ -7446,13 +7446,13 @@
   "finish": 1,
   "time_text": "2:28.65",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.13,
+  "passing_text": "4-4-3-2-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.nikkansports.com/keiba/news/202410200001994.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T19:07:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 519,
@@ -8001,13 +8001,13 @@
   "finish": 9,
   "time_text": "2:01.60",
   "margin_text": "6 3/4",
-  "last3f": null,
+  "last3f": 35.12,
   "passing_text": "7-7-8-8-9",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 556,
@@ -8347,12 +8347,12 @@
   "time_text": "2:11.69",
   "margin_text": null,
   "last3f": 33.78,
-  "passing_text": null,
+  "passing_text": "4-4-4-3-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.oricon.co.jp/article/3034931/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250914LON02_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 579,
@@ -8436,13 +8436,13 @@
   "finish": 14,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 37.61,
+  "passing_text": "1-1-1-2-8",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 585,
@@ -8482,12 +8482,12 @@
   "time_text": null,
   "margin_text": "1 1/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "5-4-2-1-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 588,
@@ -8605,9 +8605,9 @@
   "passing_text": null,
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
+  "source_url": "https://jra.jp/datafile/seiseki/g1/jc/result/jc2025.html",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 596,
@@ -9066,13 +9066,13 @@
   "finish": 2,
   "time_text": "2:00.80",
   "margin_text": "1",
-  "last3f": null,
+  "last3f": 32.96,
   "passing_text": "7-8-8-8-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 638,
@@ -9081,13 +9081,13 @@
   "finish": 1,
   "time_text": "2:26.75",
   "margin_text": null,
-  "last3f": null,
+  "last3f": 34.39,
   "passing_text": "5-5-4-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.thoroughbreddailynews.com/goliath-back-in-the-winning-groove-at-chantilly/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20260531CHA04_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:40:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 648,
@@ -9126,13 +9126,13 @@
   "finish": 5,
   "time_text": "2:29.5",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 38.18,
+  "passing_text": "5-6-6-7-7-7-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "source_url": "https://media-cdn.cortextech.io/4wFmGOK/1BSdBWIjChWbPZ/f6a89307-b0cb-40c0-a6bd-4b29427fcb89.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 651,
@@ -9141,13 +9141,13 @@
   "finish": 7,
   "time_text": "2:30.1",
   "margin_text": "2.4",
-  "last3f": null,
+  "last3f": 37.98,
   "passing_text": "9-9-8",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2022105519/",
+  "source_url": "https://media-cdn.cortextech.io/4wFmGOK/1BSdBWIjChWbPZ/f6a89307-b0cb-40c0-a6bd-4b29427fcb89.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 652,
@@ -9156,13 +9156,13 @@
   "finish": 9,
   "time_text": null,
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 63.66,
+  "passing_text": "6-4-5-5-5-5-5",
   "note": null,
-  "verified_at": "2026-12-28T13:03:53+09:00",
-  "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
+  "verified_at": "2026-12-28",
+  "source_url": "https://media-cdn.cortextech.io/4wFmGOK/1BSdBWIjChWbPZ/f6a89307-b0cb-40c0-a6bd-4b29427fcb89.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 653,
@@ -9261,13 +9261,13 @@
   "finish": 11,
   "time_text": null,
   "margin_text": "1 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.51,
+  "passing_text": "4-4-3-3-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 660,
@@ -9321,13 +9321,13 @@
   "finish": 14,
   "time_text": null,
   "margin_text": "短クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.85,
+  "passing_text": "1-1-1-2-8",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 664,
@@ -12177,7 +12177,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/111.html",
   "created_at": "2026-12-28T18:32:07+09:00",
-  "updated_at": "2026-12-28T18:32:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1287,
@@ -12861,13 +12861,13 @@
   "finish": 1,
   "time_text": "2:27.11",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.32,
+  "passing_text": "9-9-8-6-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1336,
@@ -12876,13 +12876,13 @@
   "finish": 2,
   "time_text": null,
   "margin_text": "1 1/4",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.93,
+  "passing_text": "2-2-2-1-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1337,
@@ -12891,13 +12891,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.76,
+  "passing_text": "6-5-5-4-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1338,
@@ -12906,13 +12906,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "短クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.86,
+  "passing_text": "3-3-4-5-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1339,
@@ -12921,13 +12921,13 @@
   "finish": 5,
   "time_text": null,
   "margin_text": "2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.76,
+  "passing_text": "8-8-10-8-9",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1340,
@@ -12936,13 +12936,13 @@
   "finish": 6,
   "time_text": null,
   "margin_text": "ハナ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.0,
+  "passing_text": "7-7-6-7-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1341,
@@ -12951,13 +12951,13 @@
   "finish": 7,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.44,
+  "passing_text": "12-13-15-13-12",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1342,
@@ -12966,13 +12966,13 @@
   "finish": 8,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.75,
+  "passing_text": "15-14-11-11-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1343,
@@ -12981,13 +12981,13 @@
   "finish": 9,
   "time_text": null,
   "margin_text": "短クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.65,
+  "passing_text": "11-12-14-12-10",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1344,
@@ -12996,13 +12996,13 @@
   "finish": 10,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.99,
+  "passing_text": "5-6-9-9-11",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1346,
@@ -13011,13 +13011,13 @@
   "finish": 12,
   "time_text": null,
   "margin_text": "短クビ",
-  "last3f": null,
+  "last3f": 33.99,
   "passing_text": null,
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1347,
@@ -13026,13 +13026,13 @@
   "finish": 13,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.73,
+  "passing_text": "14-15-16-16-16",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1349,
@@ -13041,13 +13041,13 @@
   "finish": 15,
   "time_text": null,
   "margin_text": "短アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.14,
+  "passing_text": "10-11-12-15-15",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1350,
@@ -13056,13 +13056,13 @@
   "finish": 16,
   "time_text": null,
   "margin_text": "1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.45,
+  "passing_text": "13-10-7-10-14",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20261004LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:35:20+09:00",
-  "updated_at": "2026-12-28T18:35:20+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1352,
@@ -13911,13 +13911,13 @@
   "finish": 2,
   "time_text": null,
   "margin_text": "2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.42,
+  "passing_text": "6-6-6-5-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/racecard/Chantilly/31-May-2026/1340?horsename=Zarraf&raceid=1593166",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20260531CHA04_last_times_fr.pdf",
   "created_at": "2026-12-28T18:40:34+09:00",
-  "updated_at": "2026-12-28T18:40:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1416,
@@ -13926,13 +13926,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.92,
+  "passing_text": "3-2-2-1-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/racecard/Chantilly/31-May-2026/1340?horsename=Zarraf&raceid=1593166",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20260531CHA04_last_times_fr.pdf",
   "created_at": "2026-12-28T18:40:34+09:00",
-  "updated_at": "2026-12-28T18:40:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1417,
@@ -13941,13 +13941,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.18,
+  "passing_text": "1-1-1-2-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/racecard/Chantilly/31-May-2026/1340?horsename=Zarraf&raceid=1593166",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20260531CHA04_last_times_fr.pdf",
   "created_at": "2026-12-28T18:40:34+09:00",
-  "updated_at": "2026-12-28T18:40:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1418,
@@ -13956,13 +13956,13 @@
   "finish": 5,
   "time_text": null,
   "margin_text": "2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.98,
+  "passing_text": "4-5-5-6-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/racecard/Chantilly/31-May-2026/1340?horsename=Zarraf&raceid=1593166",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20260531CHA04_last_times_fr.pdf",
   "created_at": "2026-12-28T18:40:34+09:00",
-  "updated_at": "2026-12-28T18:40:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1419,
@@ -13971,13 +13971,13 @@
   "finish": 6,
   "time_text": null,
   "margin_text": "3",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.68,
+  "passing_text": "2-3-3-4-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/racecard/Chantilly/31-May-2026/1340?horsename=Zarraf&raceid=1593166",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20260531CHA04_last_times_fr.pdf",
   "created_at": "2026-12-28T18:40:34+09:00",
-  "updated_at": "2026-12-28T18:40:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1420,
@@ -14211,13 +14211,13 @@
   "finish": 1,
   "time_text": "2:00.64",
   "margin_text": null,
-  "last3f": null,
+  "last3f": 33.24,
   "passing_text": "4-4-4-4-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1438,
@@ -14226,13 +14226,13 @@
   "finish": 3,
   "time_text": "2:00.88",
   "margin_text": "1 1/2",
-  "last3f": null,
+  "last3f": 33.28,
   "passing_text": "5-6-6-6-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1439,
@@ -14241,13 +14241,13 @@
   "finish": 4,
   "time_text": "2:01.08",
   "margin_text": "2 3/4",
-  "last3f": null,
+  "last3f": 33.8,
   "passing_text": "3-3-3-3-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1440,
@@ -14256,13 +14256,13 @@
   "finish": 5,
   "time_text": "2:01.19",
   "margin_text": "3 1/2",
-  "last3f": null,
+  "last3f": 34.03,
   "passing_text": "2-2-2-2-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1441,
@@ -14271,13 +14271,13 @@
   "finish": 6,
   "time_text": "2:01.38",
   "margin_text": "4 3/4",
-  "last3f": null,
+  "last3f": 33.78,
   "passing_text": "6-5-5-5-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1442,
@@ -14286,13 +14286,13 @@
   "finish": 7,
   "time_text": "2:01.51",
   "margin_text": "5 1/2",
-  "last3f": null,
+  "last3f": 34.47,
   "passing_text": "1-1-1-1-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1443,
@@ -14301,13 +14301,13 @@
   "finish": 8,
   "time_text": "2:01.58",
   "margin_text": "6",
-  "last3f": null,
+  "last3f": 33.74,
   "passing_text": "8-7-7-7-8",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "source_url": "https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1444,
@@ -14467,12 +14467,12 @@
   "time_text": "2:25.45",
   "margin_text": null,
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "13-13-12-10-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1456,
@@ -14482,12 +14482,12 @@
   "time_text": null,
   "margin_text": "1 1/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "3-3-4-5-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1457,
@@ -14497,12 +14497,12 @@
   "time_text": null,
   "margin_text": "3/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "9-9-10-8-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1458,
@@ -14512,12 +14512,12 @@
   "time_text": null,
   "margin_text": "1/2",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "6-6-7-6-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1459,
@@ -14527,12 +14527,12 @@
   "time_text": null,
   "margin_text": "1 1/2",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "14-14-14-14-9",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1460,
@@ -14542,12 +14542,12 @@
   "time_text": null,
   "margin_text": "3/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "8-7-3-2-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1461,
@@ -14557,12 +14557,12 @@
   "time_text": null,
   "margin_text": "3/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "4-5-8-7-8",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1462,
@@ -14572,12 +14572,12 @@
   "time_text": null,
   "margin_text": "1 1/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "10-10-6-4-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1463,
@@ -14587,12 +14587,12 @@
   "time_text": null,
   "margin_text": "1",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "12-12-13-13-12",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1464,
@@ -14602,12 +14602,12 @@
   "time_text": null,
   "margin_text": "ハナ",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "11-11-11-11-10",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1466,
@@ -14617,12 +14617,12 @@
   "time_text": null,
   "margin_text": "6 1/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "7-8-9-12-13",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1467,
@@ -14632,12 +14632,12 @@
   "time_text": null,
   "margin_text": "4 3/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "1-1-1-3-11",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1468,
@@ -14647,12 +14647,12 @@
   "time_text": null,
   "margin_text": "12 3/4",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "2-2-5-9-14",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "source_url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1469,
@@ -14661,13 +14661,13 @@
   "finish": 1,
   "time_text": "2:29.17",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.52,
+  "passing_text": "6-6-5-3-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1470,
@@ -14676,13 +14676,13 @@
   "finish": 2,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.75,
+  "passing_text": "4-4-4-1-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1471,
@@ -14691,13 +14691,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "5 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.05,
+  "passing_text": "11-11-11-10-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1472,
@@ -14706,13 +14706,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.29,
+  "passing_text": "9-7-7-5-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1473,
@@ -14721,13 +14721,13 @@
   "finish": 5,
   "time_text": null,
   "margin_text": "クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.19,
+  "passing_text": "12-10-8-6-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1474,
@@ -14736,13 +14736,13 @@
   "finish": 6,
   "time_text": null,
   "margin_text": "3/4",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.68,
+  "passing_text": "17-17-17-16-9",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1475,
@@ -14751,13 +14751,13 @@
   "finish": 7,
   "time_text": null,
   "margin_text": "短クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.24,
+  "passing_text": "10-12-12-7-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1476,
@@ -14766,13 +14766,13 @@
   "finish": 8,
   "time_text": null,
   "margin_text": "短アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.12,
+  "passing_text": "15-13-13-12-11",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1477,
@@ -14781,13 +14781,13 @@
   "finish": 9,
   "time_text": null,
   "margin_text": "2 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.91,
+  "passing_text": "5-5-6-9-10",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1478,
@@ -14796,13 +14796,13 @@
   "finish": 10,
   "time_text": null,
   "margin_text": "アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 37.34,
+  "passing_text": "2-2-2-4-12",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1479,
@@ -14811,13 +14811,13 @@
   "finish": 11,
   "time_text": null,
   "margin_text": "1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.81,
+  "passing_text": "8-8-9-8-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1480,
@@ -14826,13 +14826,13 @@
   "finish": 12,
   "time_text": null,
   "margin_text": "クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.65,
+  "passing_text": "14-14-14-13-13",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1481,
@@ -14841,13 +14841,13 @@
   "finish": 13,
   "time_text": null,
   "margin_text": "ハナ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.54,
+  "passing_text": "16-16-15-15-15",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1483,
@@ -14856,13 +14856,13 @@
   "finish": 15,
   "time_text": null,
   "margin_text": "3/4",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.7,
+  "passing_text": "13-15-16-17-14",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1484,
@@ -14871,13 +14871,13 @@
   "finish": 16,
   "time_text": null,
   "margin_text": "3 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 37.63,
+  "passing_text": "7-9-10-14-16",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1485,
@@ -14886,13 +14886,13 @@
   "finish": 17,
   "time_text": null,
   "margin_text": "7",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 39.45,
+  "passing_text": "3-3-3-11-17",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf",
   "created_at": "2026-12-28T18:44:07+09:00",
-  "updated_at": "2026-12-28T18:44:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1486,
@@ -14962,12 +14962,12 @@
   "time_text": null,
   "margin_text": "4馬身1/4（勝ち馬から）",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "5-5-5-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://paulickreport.com/news/thoroughbred-racing/el-cordobes-to-take-another-crack-at-joe-hirsch-turf-classic",
+  "source_url": "https://db.sp.netkeiba.com/race/2026M8a00103/",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1492,
@@ -15007,12 +15007,12 @@
   "time_text": "2:11.70",
   "margin_text": "短アタマ",
   "last3f": 33.47,
-  "passing_text": null,
+  "passing_text": "6-6-6-5-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.oricon.co.jp/article/3034931/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250914LON02_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1496,
@@ -15021,13 +15021,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "1 1/4",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.15,
+  "passing_text": "3-3-3-4-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.bloodhorse.com/horse-racing/race/fr/lch/2025/9/14/2/prix-du-prince-dorange-g3",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250914LON02_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1497,
@@ -15036,13 +15036,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "クビ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.35,
+  "passing_text": "2-2-2-1-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.bloodhorse.com/horse-racing/race/fr/lch/2025/9/14/2/prix-du-prince-dorange-g3",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250914LON02_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1498,
@@ -15051,13 +15051,13 @@
   "finish": 5,
   "time_text": null,
   "margin_text": "1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.55,
+  "passing_text": "1-1-1-2-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/form/horse/Bolster/GB/3467044?raceid=1541797",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250914LON02_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1499,
@@ -15066,13 +15066,13 @@
   "finish": 6,
   "time_text": null,
   "margin_text": "6",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.85,
+  "passing_text": "5-5-5-6-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/form/horse/Dumonet/IRE/3715614?raceid=1541797",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250914LON02_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1500,
@@ -15081,13 +15081,13 @@
   "finish": 7,
   "time_text": null,
   "margin_text": "5",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.26,
+  "passing_text": "7-7-7-7-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.attheraces.com/form/horse/Daring-Prince/3586462?raceid=1396041",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250914LON02_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1502,
@@ -15201,13 +15201,13 @@
   "finish": 1,
   "time_text": "2:07.90",
   "margin_text": null,
-  "last3f": null,
+  "last3f": 34.15,
   "passing_text": null,
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2025ins/kaiko.html",
+  "source_url": "https://www.thoroughbreddailynews.com/gosden-hails-ombudsmans-overdrive-as-juddmonte-international-tactics-threaten-to-implode/",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1510,
@@ -15276,13 +15276,13 @@
   "finish": 1,
   "time_text": "2:05.74",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.0,
+  "passing_text": "1-1-1-1-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250816DEA01_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1517,
@@ -15291,13 +15291,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "1",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.74,
+  "passing_text": "4-4-4-4-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250816DEA01_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1518,
@@ -15306,13 +15306,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "9",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.28,
+  "passing_text": "3-3-3-3-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250816DEA01_last_times_fr.pdf",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1520,
@@ -15747,7 +15747,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/054.html",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1552,
@@ -16041,13 +16041,13 @@
   "finish": 2,
   "time_text": null,
   "margin_text": "3 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.48,
+  "passing_text": "3-3-3-3-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.zone-turf.fr/cheval/junko-1711714/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1574,
@@ -16056,13 +16056,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "2 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 35.43,
+  "passing_text": "1-1-1-1-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.zone-turf.fr/cheval/junko-1711714/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1575,
@@ -16071,13 +16071,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "3",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.86,
+  "passing_text": "5-5-5-5-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.zone-turf.fr/cheval/junko-1711714/",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1578,
@@ -16086,13 +16086,13 @@
   "finish": 2,
   "time_text": null,
   "margin_text": "1 3/4",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.24,
+  "passing_text": "3-3-3-2-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1579,
@@ -16101,13 +16101,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "2 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.83,
+  "passing_text": "2-2-2-3-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1580,
@@ -16116,13 +16116,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "短アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.3,
+  "passing_text": "6-6-6-5-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1581,
@@ -16131,13 +16131,13 @@
   "finish": 5,
   "time_text": null,
   "margin_text": "短アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.57,
+  "passing_text": "4-4-4-4-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1582,
@@ -16146,13 +16146,13 @@
   "finish": 6,
   "time_text": null,
   "margin_text": "1 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.3,
+  "passing_text": "7-7-7-7-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1583,
@@ -16161,13 +16161,13 @@
   "finish": 7,
   "time_text": null,
   "margin_text": "4",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.11,
+  "passing_text": "5-5-5-6-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1585,
@@ -16836,13 +16836,13 @@
   "finish": 1,
   "time_text": "2:00.51",
   "margin_text": null,
-  "last3f": null,
+  "last3f": 34.39,
   "passing_text": "4-4-3-2-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1633,
@@ -16851,13 +16851,13 @@
   "finish": 2,
   "time_text": "2:00.80",
   "margin_text": "1 3/4",
-  "last3f": null,
+  "last3f": 34.2,
   "passing_text": "11-11-10-9-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1634,
@@ -16866,13 +16866,13 @@
   "finish": 3,
   "time_text": "2:00.85",
   "margin_text": "2",
-  "last3f": null,
+  "last3f": 34.53,
   "passing_text": "5-5-5-5-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1635,
@@ -16881,13 +16881,13 @@
   "finish": 4,
   "time_text": "2:00.96",
   "margin_text": "2 3/4",
-  "last3f": null,
+  "last3f": 34.6,
   "passing_text": "6-6-6-7-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1636,
@@ -16896,13 +16896,13 @@
   "finish": 5,
   "time_text": "2:00.98",
   "margin_text": "3",
-  "last3f": null,
+  "last3f": 35.02,
   "passing_text": "2-2-2-1-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1637,
@@ -16911,13 +16911,13 @@
   "finish": 6,
   "time_text": "2:00.99",
   "margin_text": "3",
-  "last3f": null,
+  "last3f": 34.39,
   "passing_text": "8-8-9-10-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1638,
@@ -16926,13 +16926,13 @@
   "finish": 7,
   "time_text": "2:01.11",
   "margin_text": "3 3/4",
-  "last3f": null,
+  "last3f": 34.99,
   "passing_text": "3-3-4-4-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1639,
@@ -16941,13 +16941,13 @@
   "finish": 8,
   "time_text": "2:01.27",
   "margin_text": "4 3/4",
-  "last3f": null,
+  "last3f": 34.59,
   "passing_text": "9-10-11-11-8",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1641,
@@ -16956,13 +16956,13 @@
   "finish": 10,
   "time_text": "2:01.91",
   "margin_text": "8 3/4",
-  "last3f": null,
+  "last3f": 36.11,
   "passing_text": "1-1-1-3-10",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8",
+  "source_url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=27/04/2025&All=True",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1642,
@@ -17002,12 +17002,12 @@
   "time_text": null,
   "margin_text": "0.01馬身",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "2-4-2-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html",
+  "source_url": "https://db.netkeiba.com/race/2025J0010107",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1645,
@@ -17077,12 +17077,12 @@
   "time_text": null,
   "margin_text": "3.72馬身",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "7-7-6-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html",
+  "source_url": "https://db.netkeiba.com/race/2025J0010107",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1651,
@@ -17092,12 +17092,12 @@
   "time_text": null,
   "margin_text": "3.97馬身",
   "last3f": null,
-  "passing_text": null,
+  "passing_text": "3-7-8-8",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html",
+  "source_url": "https://db.netkeiba.com/race/2025J0010107",
   "created_at": "2026-12-28T18:55:05+09:00",
-  "updated_at": "2026-12-28T18:55:05+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1652,
@@ -17262,7 +17262,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202502011120250329/8B",
   "created_at": "2026-12-28T18:57:56+09:00",
-  "updated_at": "2026-12-28T18:57:56+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1665,
@@ -18642,7 +18642,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2024.html",
   "created_at": "2026-12-28T19:01:31+09:00",
-  "updated_at": "2026-12-28T19:01:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1766,
@@ -19836,13 +19836,13 @@
   "finish": 2,
   "time_text": null,
   "margin_text": "1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.39,
+  "passing_text": "2-2-2-3-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.godolphin.com/news/marquisat-third-in-g2-prix-du-conseil-de-paris",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:07:31+09:00",
-  "updated_at": "2026-12-28T19:07:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1854,
@@ -19851,13 +19851,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "1強",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 36.3,
+  "passing_text": "5-5-5-5-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.godolphin.com/news/marquisat-third-in-g2-prix-du-conseil-de-paris",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:07:31+09:00",
-  "updated_at": "2026-12-28T19:07:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1855,
@@ -19866,13 +19866,13 @@
   "finish": 4,
   "time_text": null,
   "margin_text": "6 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 37.21,
+  "passing_text": "3-3-4-6-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.godolphin.com/news/marquisat-third-in-g2-prix-du-conseil-de-paris",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:07:31+09:00",
-  "updated_at": "2026-12-28T19:07:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1856,
@@ -19881,13 +19881,13 @@
   "finish": 5,
   "time_text": null,
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 37.39,
+  "passing_text": "6-6-6-4-5",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2024/2024-10-20/Kosu/GunlukYarisSonuclari/2024-10-20--2297501-GunlukYarisSonuclari-EN.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:07:31+09:00",
-  "updated_at": "2026-12-28T19:07:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1857,
@@ -19896,13 +19896,13 @@
   "finish": 6,
   "time_text": null,
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 38.85,
+  "passing_text": "1-1-1-1-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2024/2024-10-20/Kosu/GunlukYarisSonuclari/2024-10-20--2297501-GunlukYarisSonuclari-EN.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:07:31+09:00",
-  "updated_at": "2026-12-28T19:07:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1858,
@@ -20452,12 +20452,12 @@
   "time_text": "2:51.78",
   "margin_text": "3",
   "last3f": 33.81,
-  "passing_text": null,
+  "passing_text": "5-5-4-4-4",
   "note": null,
   "verified_at": "2026-12-28",
   "source_url": "https://www7.france-galop.com/Casaques/Tracking//20240505LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T19:11:32+09:00",
-  "updated_at": "2026-12-28T19:11:32+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1900,
@@ -20467,12 +20467,12 @@
   "time_text": "2:51.84",
   "margin_text": "0.3",
   "last3f": 33.97,
-  "passing_text": null,
+  "passing_text": "3-3-3-2-2",
   "note": null,
   "verified_at": "2026-12-28",
   "source_url": "https://www7.france-galop.com/Casaques/Tracking//20240505LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T19:11:32+09:00",
-  "updated_at": "2026-12-28T19:11:32+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1901,
@@ -20482,12 +20482,12 @@
   "time_text": "2:52.28",
   "margin_text": "3",
   "last3f": 34.5,
-  "passing_text": null,
+  "passing_text": "2-2-2-3-5",
   "note": null,
   "verified_at": "2026-12-28",
   "source_url": "https://www7.france-galop.com/Casaques/Tracking//20240505LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T19:11:32+09:00",
-  "updated_at": "2026-12-28T19:11:32+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1902,
@@ -20497,12 +20497,12 @@
   "time_text": "2:53.11",
   "margin_text": "6",
   "last3f": 34.93,
-  "passing_text": null,
+  "passing_text": "4-4-5-5-3",
   "note": null,
   "verified_at": "2026-12-28",
   "source_url": "https://www7.france-galop.com/Casaques/Tracking//20240505LON06_last_times_fr.pdf",
   "created_at": "2026-12-28T19:11:32+09:00",
-  "updated_at": "2026-12-28T19:11:32+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1903,
@@ -21582,7 +21582,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1981,
@@ -21702,7 +21702,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1989,
@@ -21807,7 +21807,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 1997,
@@ -22011,13 +22011,13 @@
   "finish": 1,
   "time_text": "2:04.62",
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.07,
+  "passing_text": "5-5-5-4-1",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.thoroughbreddailynews.com/pdf/tdn/2023/tdn230904e.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 2013,
@@ -22026,13 +22026,13 @@
   "finish": 2,
   "time_text": null,
   "margin_text": "2 1/2",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.36,
+  "passing_text": "7-6-6-6-4",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.thoroughbreddailynews.com/pdf/tdn/2023/tdn230904e.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 2014,
@@ -22041,13 +22041,13 @@
   "finish": 3,
   "time_text": null,
   "margin_text": "短アタマ",
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 33.64,
+  "passing_text": "4-4-4-3-2",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.thoroughbreddailynews.com/pdf/tdn/2023/tdn230904e.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 2016,
@@ -22056,13 +22056,13 @@
   "finish": 5,
   "time_text": null,
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.2,
+  "passing_text": "2-2-2-1-3",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2023/2023-09-03/Kosu/GunlukYarisSonuclari/2023-09-03--542467-GunlukYarisSonuclari-EN.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 2017,
@@ -22071,13 +22071,13 @@
   "finish": 6,
   "time_text": null,
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.38,
+  "passing_text": "1-1-1-2-6",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2023/2023-09-03/Kosu/GunlukYarisSonuclari/2023-09-03--542467-GunlukYarisSonuclari-EN.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 2018,
@@ -22086,13 +22086,13 @@
   "finish": 7,
   "time_text": null,
   "margin_text": null,
-  "last3f": null,
-  "passing_text": null,
+  "last3f": 34.47,
+  "passing_text": "3-3-3-5-7",
   "note": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2023/2023-09-03/Kosu/GunlukYarisSonuclari/2023-09-03--542467-GunlukYarisSonuclari-EN.pdf",
+  "source_url": "https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "result_id": 2019,
@@ -23533,5 +23533,20 @@
   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=11&k_babaCode=27",
   "created_at": "2026-12-28T19:40:34+09:00",
   "updated_at": "2026-12-28T19:40:34+09:00"
+ },
+ {
+  "result_id": 2244,
+  "race_id": 95,
+  "horse_id": 435,
+  "finish": null,
+  "time_text": null,
+  "margin_text": null,
+  "last3f": null,
+  "passing_text": null,
+  "note": null,
+  "verified_at": "2026-12-28",
+  "source_url": "https://jra.jp/datafile/seiseki/replay/2024/087.html",
+  "created_at": "2026-12-28T19:42:21+09:00",
+  "updated_at": "2026-12-28T19:42:21+09:00"
  }
 ]

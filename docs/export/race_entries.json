@@ -3565,7 +3565,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T15:56:52+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 224,
@@ -4093,7 +4093,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T15:52:45+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 257,
@@ -7194,10 +7194,10 @@
   "body_weight_kg": 490,
   "body_weight_diff": -12,
   "popularity": null,
-  "verified_at": "2026-12-28T13:03:53+09:00",
-  "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
+  "verified_at": "2026-12-28",
+  "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202401060920240120/E2",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 483,
@@ -7387,9 +7387,9 @@
   "body_weight_diff": -2,
   "popularity": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
+  "source_url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2024.html",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 495,
@@ -7546,10 +7546,10 @@
   "body_weight_kg": null,
   "body_weight_diff": null,
   "popularity": null,
-  "verified_at": "2026-12-28T13:03:53+09:00",
-  "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
+  "verified_at": "2026-12-28",
+  "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0105202402121120240526/9E",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 505,
@@ -9179,9 +9179,9 @@
   "body_weight_diff": -2,
   "popularity": 10,
   "verified_at": "2026-12-28",
-  "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
+  "source_url": "https://jra.jp/datafile/seiseki/g1/jc/result/jc2025.html",
   "created_at": "2026-12-28T13:05:50+09:00",
-  "updated_at": "2026-12-28T13:05:50+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 607,
@@ -14221,7 +14221,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/111.html",
   "created_at": "2026-12-28T18:32:07+09:00",
-  "updated_at": "2026-12-28T18:32:07+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1376,
@@ -17529,11 +17529,11 @@
   "weight_kg": 58.0,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 4,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
+  "source_url": "https://www.canalturf.com/resultats-PMU/2025-08-16/deauville/380488_prix-gontaut-biron-hong-kong-jockey-club.html",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1605,
@@ -17545,11 +17545,11 @@
   "weight_kg": 57.0,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 3,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
+  "source_url": "https://www.canalturf.com/resultats-PMU/2025-08-16/deauville/380488_prix-gontaut-biron-hong-kong-jockey-club.html",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1606,
@@ -17561,11 +17561,11 @@
   "weight_kg": 57.0,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 2,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
+  "source_url": "https://www.canalturf.com/resultats-PMU/2025-08-16/deauville/380488_prix-gontaut-biron-hong-kong-jockey-club.html",
   "created_at": "2026-12-28T18:48:34+09:00",
-  "updated_at": "2026-12-28T18:48:34+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1607,
@@ -18029,7 +18029,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/054.html",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1640,
@@ -18393,11 +18393,11 @@
   "weight_kg": 57.0,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 4,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www.canalturf.com:8443/resultats-PMU/2025-06-08/longchamp/373876_la-coupe.html",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1666,
@@ -18409,11 +18409,11 @@
   "weight_kg": 57.0,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 6,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www.canalturf.com:8443/resultats-PMU/2025-06-08/longchamp/373876_la-coupe.html",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1667,
@@ -18425,11 +18425,11 @@
   "weight_kg": 57.0,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 4,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www.canalturf.com:8443/resultats-PMU/2025-06-08/longchamp/373876_la-coupe.html",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1668,
@@ -18457,11 +18457,11 @@
   "weight_kg": 57.0,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 7,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www.canalturf.com:8443/resultats-PMU/2025-06-08/longchamp/373876_la-coupe.html",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1671,
@@ -18473,11 +18473,11 @@
   "weight_kg": 55.5,
   "body_weight_kg": null,
   "body_weight_diff": null,
-  "popularity": null,
+  "popularity": 3,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "source_url": "https://www.canalturf.com:8443/resultats-PMU/2025-06-08/longchamp/373876_la-coupe.html",
   "created_at": "2026-12-28T18:52:42+09:00",
-  "updated_at": "2026-12-28T18:52:42+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1672,
@@ -19645,7 +19645,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202502011120250329/8B",
   "created_at": "2026-12-28T18:57:56+09:00",
-  "updated_at": "2026-12-28T18:57:56+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1752,
@@ -21117,7 +21117,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2024.html",
   "created_at": "2026-12-28T19:01:31+09:00",
-  "updated_at": "2026-12-28T19:01:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1854,
@@ -22045,7 +22045,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/087.html",
   "created_at": "2026-12-28T19:07:31+09:00",
-  "updated_at": "2026-12-28T19:07:31+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 1916,
@@ -24285,7 +24285,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 2071,
@@ -24413,7 +24413,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 2079,
@@ -24525,7 +24525,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html",
   "created_at": "2026-12-28T19:20:12+09:00",
-  "updated_at": "2026-12-28T19:20:12+09:00"
+  "updated_at": "2026-12-28T19:42:21+09:00"
  },
  {
   "entry_id": 2087,
