@@ -35,6 +35,14 @@ a{color:#7cc4ff}
 <tbody id="rows"></tbody>
 </table>
 <div class="meta" id="meta">読み込み中…</div>
+<h2 style="margin-top:36px">レース</h2>
+<div class="controls"><select id="race"></select></div>
+<div class="meta" id="raceInfo"></div>
+<table>
+<thead><tr><th>着順</th><th>馬番</th><th>馬名</th><th>性別</th><th>騎手</th><th>タイム</th><th>着差</th></tr></thead>
+<tbody id="raceRows"></tbody>
+</table>
+<div class="meta" id="payouts"></div>
 </main>
 <script>
 let db=null;
@@ -49,12 +57,33 @@ function render(){
  const races=db.exec("SELECT COUNT(*) FROM races")[0].values[0][0];
  document.getElementById('meta').textContent=`${list.length}頭を表示中（全${rows.length}頭／${races}レース）`;
 }
+function renderRace(){
+ if(!db)return;
+ const id=document.getElementById('race').value;
+ const info=db.exec(`SELECT race_date,racecourse,race_name,grade,surface,distance_m,weather,going,cushion_value,moisture_goal_pct,moisture_4c_pct,source_url FROM races WHERE race_id=${Number(id)}`)[0].values[0];
+ document.getElementById('raceInfo').innerHTML=`${esc(info[0])} ${esc(info[1])} ${esc(info[2])}（${esc(info[3])}）${esc(info[4])}${esc(info[5])}m`+
+  (info[6]?` 天候:${esc(info[6])}`:"")+(info[7]?` 馬場:${esc(info[7])}`:"")+
+  (info[8]!=null?` クッション値:${esc(info[8])}`:"")+
+  (info[9]!=null?` 含水率ゴール前:${esc(info[9])}%`:"")+
+  (info[11]?` <a href="${esc(info[11])}">出典</a>`:"");
+ const res=db.exec(`SELECT r.finish,e.horse_number,h.name,h.sex,e.jockey,r.time_text,r.margin_text
+   FROM race_entries e JOIN horses h ON h.horse_id=e.horse_id
+   LEFT JOIN race_results r ON r.race_id=e.race_id AND r.horse_id=e.horse_id
+   WHERE e.race_id=${Number(id)} ORDER BY (r.finish IS NULL), r.finish, e.horse_number`);
+ const rows=res.length?res[0].values:[];
+ document.getElementById('raceRows').innerHTML=rows.map(r=>`<tr><td>${esc(r[0]??"")}</td><td>${esc(r[1]??"")}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td></tr>`).join("");
+ const pay=db.exec(`SELECT bet_type,combination,payout_yen FROM payouts WHERE race_id=${Number(id)} ORDER BY payout_id`);
+ document.getElementById('payouts').textContent=pay.length?("払戻: "+pay[0].values.map(p=>`${p[0]} ${p[1]} ${p[2].toLocaleString()}円`).join("／")):"";
+}
 async function load(){
  const SQL=await initSqlJs({locateFile:f=>`https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/${f}`});
  const buf=await (await fetch('keiba.sqlite3')).arrayBuffer();
  db=new SQL.Database(new Uint8Array(buf));
- render();
+ const races=db.exec("SELECT race_id,race_date,racecourse,race_name,grade FROM races ORDER BY race_date DESC")[0].values;
+ document.getElementById('race').innerHTML=races.map(r=>`<option value="${r[0]}">${esc(r[1])} ${esc(r[2])} ${esc(r[3])}（${esc(r[4])}）</option>`).join("");
+ render(); renderRace();
 }
+document.getElementById('race').addEventListener('change',renderRace);
 ['q','sex','status'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 load().catch(e=>{document.getElementById('meta').textContent='読み込み失敗: '+e.message});
 </script>
