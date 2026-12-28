@@ -113,7 +113,7 @@ def main() -> int:
                     ROOT / d / "keiba.sqlite3")
 
     space = {}
-    for t in ["horses", "races", "race_entries", "race_results", "payouts",
+    for t in ["horses", "races", "race_entries", "race_results", "odds_snapshots", "payouts",
               "sources", "horse_profiles", "horse_race_notes", "pedigree"]:
         space[t] = json.loads(
             (ROOT / "data-export" / f"{t}.json").read_text(encoding="utf-8"))
