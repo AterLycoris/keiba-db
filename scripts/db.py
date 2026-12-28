@@ -237,7 +237,7 @@ def export_json() -> dict:
     EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     tables = ["horses", "horses_history", "races", "race_entries",
               "race_results", "odds_snapshots", "payouts", "sources",
-              "horse_profiles", "horse_race_notes", "pedigree"]
+              "horse_profiles", "horse_race_notes", "pedigree", "race_profiles"]
     counts = {}
     with connect() as con:
         for t in tables:

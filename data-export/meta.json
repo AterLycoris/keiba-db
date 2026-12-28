@@ -1,5 +1,5 @@
 {
- "exported_at": "2026-12-28T15:22:09+09:00",
+ "exported_at": "2026-12-28T15:44:37+09:00",
  "counts": {
   "horses": 354,
   "horses_history": 106,
@@ -11,7 +11,8 @@
   "sources": 57,
   "horse_profiles": 16,
   "horse_race_notes": 265,
-  "pedigree": 320
+  "pedigree": 320,
+  "race_profiles": 1
  },
  "note": "一次情報＋分析側（horse_profiles/horse_race_notes、Pages公開許可済み）。"
 }

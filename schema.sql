@@ -231,3 +231,14 @@ CREATE TABLE IF NOT EXISTS pedigree (
   source_url TEXT,
   updated_at TEXT
 );
+
+-- レース分析（分析側。レース画面の着順表の下に折りたたみ表示。ゼット指定 2026-12-28）
+CREATE TABLE IF NOT EXISTS race_profiles (
+  race_date TEXT NOT NULL,
+  racecourse TEXT NOT NULL,
+  race_name TEXT NOT NULL,
+  analysis TEXT,           -- 展開／馬場・コース／結果の読み／次回への教訓など
+  author TEXT,
+  updated_at TEXT,
+  PRIMARY KEY (race_date, racecourse, race_name)
+);

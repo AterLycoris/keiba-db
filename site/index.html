@@ -66,6 +66,7 @@ footer.detail button{font-size:13px;padding:14px 2px}
 <tbody id="raceRows"></tbody>
 </table>
 <div class="meta" id="payouts"></div>
+<details id="raceAnalysisWrap" style="margin-top:12px"><summary style="cursor:pointer;font-weight:700">レース分析</summary><div class="meta" id="raceAnalysis" style="white-space:pre-wrap;line-height:1.7"></div></details>
 </section>
 </main>
 <footer id="footerMain"><button id="btnHorses" class="active">馬から見る</button><button id="btnRaces">レースから見る</button><button id="btnPedigree">血統</button></footer>
@@ -112,6 +113,12 @@ function renderRace(){
  document.getElementById('raceRows').innerHTML=rows.map(r=>`<tr><td>${esc(r[0]??"")}</td><td>${esc(r[1]??"")}</td><td><a class="horse" onclick="showHorse('${r[2]}')">${esc(r[2])}</a></td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td></tr>`).join("");
  const pay=db.exec(`SELECT bet_type,combination,payout_yen FROM payouts WHERE race_id=${Number(id)} ORDER BY payout_id`);
  document.getElementById('payouts').textContent=pay.length?("払戻: "+pay[0].values.map(p=>`${p[0]} ${p[1]} ${p[2].toLocaleString()}円`).join("／")):"";
+ try{
+  const ra=db.exec(`SELECT analysis,author,updated_at FROM race_profiles WHERE race_date='${info[0]}' AND racecourse='${info[1]}' AND race_name='${info[2]}'`);
+  const wrap=document.getElementById('raceAnalysisWrap');
+  if(ra.length&&ra[0].values.length){wrap.style.display="";document.getElementById('raceAnalysis').textContent=(ra[0].values[0][0]||"")+"\n（書き手: "+(ra[0].values[0][1]||"")+"／"+(ra[0].values[0][2]||"")+"）";}
+  else{wrap.style.display="none";}
+ }catch(e){document.getElementById('raceAnalysisWrap').style.display="none";}
 }
 async function load(){
  const SQL=await initSqlJs({locateFile:f=>`https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/${f}`});

@@ -31,7 +31,7 @@ import db as keibadb  # noqa: E402
 
 TABLES = ["horses", "races", "race_entries", "race_results",
           "odds_snapshots", "payouts", "sources",
-          "horse_profiles", "horse_race_notes", "pedigree"]
+          "horse_profiles", "horse_race_notes", "pedigree", "race_profiles"]
 
 
 def counts() -> dict:
@@ -101,11 +101,17 @@ def main() -> int:
             con.execute(
                 f"INSERT INTO pedigree ({', '.join(cols)}) "
                 f"VALUES ({', '.join('?' for _ in cols)})", vals)
+    for rp in payload.get("race_profiles", []):
+        con.execute(
+            "INSERT OR REPLACE INTO race_profiles VALUES (?,?,?,?,?,?)",
+            (rp["race_date"], rp["racecourse"], rp["race_name"],
+             rp.get("analysis"), rp.get("author"), rp.get("updated_at")))
     con.commit()
     con.close()
     result["horse_profiles"] = len(payload.get("horse_profiles", []))
     result["horse_race_notes"] = len(payload.get("horse_race_notes", []))
     result["pedigree"] = len(payload.get("pedigree", []))
+    result["race_profiles"] = len(payload.get("race_profiles", []))
 
     keibadb.export_json()
     for d in ["docs", "site"]:
@@ -114,7 +120,7 @@ def main() -> int:
 
     space = {}
     for t in ["horses", "races", "race_entries", "race_results", "odds_snapshots", "payouts",
-              "sources", "horse_profiles", "horse_race_notes", "pedigree"]:
+              "sources", "horse_profiles", "horse_race_notes", "pedigree", "race_profiles"]:
         space[t] = json.loads(
             (ROOT / "data-export" / f"{t}.json").read_text(encoding="utf-8"))
     space["meta"] = json.loads(
