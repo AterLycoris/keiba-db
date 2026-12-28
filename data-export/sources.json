@@ -1,0 +1,262 @@
+[
+ {
+  "source_id": 1,
+  "url": "https://www.jra.go.jp/keiba/baba/",
+  "title": "JRA馬場情報",
+  "target_type": "馬場",
+  "target_ref": "中山 2026-12-27",
+  "is_primary": 1,
+  "captured_at": "2026-12-27T12:12:00+09:00",
+  "note": null
+ },
+ {
+  "source_id": 2,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/g1.html",
+  "title": "2026年 GⅠレース一覧 JRA",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 3,
+  "url": "https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html",
+  "title": "2026年 フェブラリーステークス JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 4,
+  "url": "https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html",
+  "title": "2026年 高松宮記念 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 5,
+  "url": "https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html",
+  "title": "2026年 大阪杯 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 6,
+  "url": "https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html",
+  "title": "2026年 桜花賞 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 7,
+  "url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html",
+  "title": "2026年 皐月賞 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 8,
+  "url": "https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html",
+  "title": "2026年 天皇賞（春） JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 9,
+  "url": "https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html",
+  "title": "2026年 NHKマイルカップ JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 10,
+  "url": "https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html",
+  "title": "2026年 ヴィクトリアマイル JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 11,
+  "url": "https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html",
+  "title": "2026年 オークス JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 12,
+  "url": "https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html",
+  "title": "2026年 日本ダービー JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 13,
+  "url": "https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html",
+  "title": "2026年 安田記念 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 14,
+  "url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
+  "title": "2026年 宝塚記念 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 15,
+  "url": "https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html",
+  "title": "2026年 スプリンターズステークス JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 16,
+  "url": "https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html",
+  "title": "2026年 秋華賞 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 17,
+  "url": "https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html",
+  "title": "2026年 菊花賞 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 18,
+  "url": "https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html",
+  "title": "2026年 天皇賞（秋） JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 19,
+  "url": "https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html",
+  "title": "2026年 エリザベス女王杯 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 20,
+  "url": "https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html",
+  "title": "2026年 マイルチャンピオンシップ JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 21,
+  "url": "https://jra.jp/datafile/seiseki/g1/jc/result/jc2026.html",
+  "title": "2026年 ジャパンカップ JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 22,
+  "url": "https://jra.jp/datafile/seiseki/g1/jcd/result/jcd2026.html",
+  "title": "2026年 チャンピオンズカップ JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 23,
+  "url": "https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html",
+  "title": "2026年 阪神ジュベナイルフィリーズ JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 24,
+  "url": "https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html",
+  "title": "2026年 朝日杯フューチュリティステークス JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 25,
+  "url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html",
+  "title": "2026年 ホープフルステークス JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ },
+ {
+  "source_id": 26,
+  "url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html",
+  "title": "2026年 有馬記念 JRAレース結果",
+  "target_type": "レース",
+  "target_ref": null,
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": null
+ }
+]

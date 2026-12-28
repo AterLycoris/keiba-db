@@ -1,0 +1,62 @@
+[
+ {
+  "payout_id": 1,
+  "race_id": 1,
+  "bet_type": "単勝",
+  "combination": "1",
+  "payout_yen": 400,
+  "popularity": null,
+  "verified_at": null,
+  "source_url": null,
+  "created_at": "2026-12-28T09:53:43+09:00",
+  "updated_at": "2026-12-28T09:53:43+09:00"
+ },
+ {
+  "payout_id": 2,
+  "race_id": 1,
+  "bet_type": "馬連",
+  "combination": "1-15",
+  "payout_yen": 3430,
+  "popularity": null,
+  "verified_at": null,
+  "source_url": null,
+  "created_at": "2026-12-28T09:53:43+09:00",
+  "updated_at": "2026-12-28T09:53:43+09:00"
+ },
+ {
+  "payout_id": 3,
+  "race_id": 1,
+  "bet_type": "ワイド",
+  "combination": "1-2",
+  "payout_yen": 380,
+  "popularity": null,
+  "verified_at": null,
+  "source_url": null,
+  "created_at": "2026-12-28T09:53:43+09:00",
+  "updated_at": "2026-12-28T09:53:43+09:00"
+ },
+ {
+  "payout_id": 4,
+  "race_id": 1,
+  "bet_type": "三連複",
+  "combination": "1-2-15",
+  "payout_yen": 2900,
+  "popularity": null,
+  "verified_at": null,
+  "source_url": null,
+  "created_at": "2026-12-28T09:53:43+09:00",
+  "updated_at": "2026-12-28T09:53:43+09:00"
+ },
+ {
+  "payout_id": 5,
+  "race_id": 1,
+  "bet_type": "三連単",
+  "combination": "1>15>2",
+  "payout_yen": 5150,
+  "popularity": null,
+  "verified_at": null,
+  "source_url": null,
+  "created_at": "2026-12-28T09:53:43+09:00",
+  "updated_at": "2026-12-28T09:53:43+09:00"
+ }
+]

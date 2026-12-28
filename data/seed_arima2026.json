@@ -1,0 +1,385 @@
+{
+ "horses": [
+  {
+   "name": "クロワデュノール",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "ダノンデサイル",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "エコロディノス",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "アドマイヤテラ",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "ファミリータイム",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "ヴェルテンベルク",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "コスモキュランダ",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "メイショウタバル",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "スティンガーグラス",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "マスカレードボール",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "レガレイラ",
+   "sex": "牝",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "ヘデントール",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "ロブチェン",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "ジュウリョクピエロ",
+   "sex": "牝",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "バステール",
+   "sex": "牡",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  },
+  {
+   "name": "ゴリアット",
+   "sex": "せん",
+   "status": "現役",
+   "verified_at": "2026-12-27T12:10:00+09:00",
+   "source_url": "https://www.jra.go.jp/JRADB/accessO.html"
+  }
+ ],
+ "races": [
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_number": 11,
+   "race_name": "有馬記念",
+   "grade": "GⅠ",
+   "surface": "芝",
+   "distance_m": 2500,
+   "direction": "右",
+   "course_note": "内回り",
+   "weather": "晴",
+   "going": "稍重",
+   "cushion_value": 8.9,
+   "moisture_goal_pct": 13.5,
+   "moisture_4c_pct": 14.3,
+   "going_measured_at": "2026-12-27T09:00:00+09:00",
+   "post_time": "15:40",
+   "verified_at": "2026-12-27T12:12:00+09:00",
+   "source_url": "https://www.jra.go.jp/keiba/baba/"
+  }
+ ],
+ "entries": [
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "クロワデュノール",
+   "horse_number": 1,
+   "jockey": "C.デムーロ",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ダノンデサイル",
+   "horse_number": 2,
+   "jockey": "戸崎圭太",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "エコロディノス",
+   "horse_number": 3,
+   "jockey": "田口貫太",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "アドマイヤテラ",
+   "horse_number": 4,
+   "jockey": "岩田康誠",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ファミリータイム",
+   "horse_number": 5,
+   "jockey": "菅原明良",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ヴェルテンベルク",
+   "horse_number": 6,
+   "jockey": "横山典弘",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "コスモキュランダ",
+   "horse_number": 7,
+   "jockey": "丹内祐次",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "メイショウタバル",
+   "horse_number": 8,
+   "jockey": "武豊",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "スティンガーグラス",
+   "horse_number": 9,
+   "jockey": "T.マーカンド",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "マスカレードボール",
+   "horse_number": 10,
+   "jockey": "C.ルメール",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "レガレイラ",
+   "horse_number": 11,
+   "jockey": "岩田望来",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ヘデントール",
+   "horse_number": 12,
+   "jockey": "A.プーシャン",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ロブチェン",
+   "horse_number": 13,
+   "jockey": "松山弘平",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ジュウリョクピエロ",
+   "horse_number": 14,
+   "jockey": "今村聖奈",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "バステール",
+   "horse_number": 15,
+   "jockey": "川田将雅",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ゴリアット",
+   "horse_number": 16,
+   "jockey": "C.スミヨン",
+   "verified_at": "2026-12-27T12:10:00+09:00"
+  }
+ ],
+ "results": [
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "クロワデュノール",
+   "finish": 1,
+   "time_text": "2:33.0",
+   "verified_at": "2026-12-27T19:13:00+09:00",
+   "source_url": "https://umadane.com/arima-kinen-yosou-2026-46919"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "バステール",
+   "finish": 2,
+   "margin_text": "クビ",
+   "verified_at": "2026-12-27T19:13:00+09:00",
+   "source_url": "https://umadane.com/arima-kinen-yosou-2026-46919"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ダノンデサイル",
+   "finish": 3,
+   "verified_at": "2026-12-27T19:13:00+09:00",
+   "source_url": "https://umadane.com/arima-kinen-yosou-2026-46919"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ゴリアット",
+   "finish": 4,
+   "verified_at": "2026-12-27T19:13:00+09:00",
+   "source_url": "https://umadane.com/arima-kinen-yosou-2026-46919"
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "horse_name": "ロブチェン",
+   "finish": 6,
+   "verified_at": "2026-12-27T19:13:00+09:00",
+   "source_url": "https://umadane.com/arima-kinen-yosou-2026-46919"
+  }
+ ],
+ "payouts": [
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "bet_type": "単勝",
+   "combination": "1",
+   "payout_yen": 400
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "bet_type": "馬連",
+   "combination": "1-15",
+   "payout_yen": 3430
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "bet_type": "ワイド",
+   "combination": "1-2",
+   "payout_yen": 380
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "bet_type": "三連複",
+   "combination": "1-2-15",
+   "payout_yen": 2900
+  },
+  {
+   "race_date": "2026-12-27",
+   "racecourse": "中山",
+   "race_name": "有馬記念",
+   "bet_type": "三連単",
+   "combination": "1>15>2",
+   "payout_yen": 5150
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.jra.go.jp/keiba/baba/",
+   "title": "JRA馬場情報",
+   "target_type": "馬場",
+   "target_ref": "中山 2026-12-27",
+   "is_primary": true,
+   "captured_at": "2026-12-27T12:12:00+09:00"
+  }
+ ]
+}

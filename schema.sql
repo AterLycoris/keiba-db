@@ -1,0 +1,190 @@
+-- 競馬データベース スキーマ
+-- 正本はSQLite。メイン表の更新時は旧行を履歴表へ落としてから書き換える（scripts/db.py が保証）。
+-- 一時的情報（一次情報）と二次的推測は分ける。推測・評価はこのDBに入れない。
+
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE IF NOT EXISTS horses (
+  horse_id      INTEGER PRIMARY KEY AUTOINCREMENT,
+  external_id   TEXT,                 -- 外部の登録番号等（取れた場合）
+  name          TEXT NOT NULL UNIQUE,
+  name_kana     TEXT,
+  name_en       TEXT,
+  sex           TEXT CHECK (sex IN ('牡','牝','せん')),
+  birth_date    TEXT,                 -- YYYY-MM-DD。年齢は表示時に計算
+  coat_color    TEXT,
+  sire          TEXT,
+  dam           TEXT,
+  damsire       TEXT,
+  owner         TEXT,
+  trainer       TEXT,
+  breeder       TEXT,
+  origin        TEXT,
+  status        TEXT NOT NULL DEFAULT '現役' CHECK (status IN ('現役','休養中','引退','抹消','不明')),
+  debut_date    TEXT,
+  starts        INTEGER,
+  wins          INTEGER,
+  earnings_yen  INTEGER,
+  main_surface  TEXT CHECK (main_surface IN ('芝','ダート','両方')),
+  distance_min  INTEGER,
+  distance_max  INTEGER,
+  verified_at   TEXT,                 -- 出典で最後に確認した日時 (ISO8601 JST)
+  source_url    TEXT,
+  note          TEXT,                 -- 事実の補足のみ。推測・評価は書かない
+  created_at    TEXT NOT NULL,
+  updated_at    TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS horses_history (
+  history_id    INTEGER PRIMARY KEY AUTOINCREMENT,
+  horse_id      INTEGER NOT NULL,
+  external_id   TEXT,
+  name          TEXT,
+  name_kana     TEXT,
+  name_en       TEXT,
+  sex           TEXT,
+  birth_date    TEXT,
+  coat_color    TEXT,
+  sire          TEXT,
+  dam           TEXT,
+  damsire       TEXT,
+  owner         TEXT,
+  trainer       TEXT,
+  breeder       TEXT,
+  origin        TEXT,
+  status        TEXT,
+  debut_date    TEXT,
+  starts        INTEGER,
+  wins          INTEGER,
+  earnings_yen  INTEGER,
+  main_surface  TEXT,
+  distance_min  INTEGER,
+  distance_max  INTEGER,
+  verified_at   TEXT,
+  source_url    TEXT,
+  note          TEXT,
+  created_at    TEXT,
+  updated_at    TEXT,                 -- 旧行の更新日時
+  history_at    TEXT NOT NULL,        -- 履歴に落とした日時
+  change_type   TEXT NOT NULL,        -- 新規 / 更新 / 引退 等
+  change_reason TEXT,
+  changed_by    TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_horses_history_horse ON horses_history(horse_id, history_at);
+
+CREATE TABLE IF NOT EXISTS races (
+  race_id        INTEGER PRIMARY KEY AUTOINCREMENT,
+  race_date      TEXT NOT NULL,       -- YYYY-MM-DD
+  racecourse     TEXT NOT NULL,
+  race_number    INTEGER,
+  race_name      TEXT NOT NULL,
+  grade          TEXT,                -- GⅠ / GⅡ / GⅢ / JpnⅠ / OP / L 等
+  surface        TEXT CHECK (surface IN ('芝','ダート','障害')),
+  distance_m     INTEGER,
+  direction      TEXT,                -- 右 / 左 / 直線
+  course_note    TEXT,                -- 内回り・外回り等
+  weather        TEXT,
+  going          TEXT,                -- 良 / 稍重 / 重 / 不良
+  cushion_value  REAL,
+  moisture_goal_pct REAL,
+  moisture_4c_pct   REAL,
+  going_measured_at TEXT,
+  post_time      TEXT,
+  verified_at    TEXT,
+  source_url     TEXT,
+  created_at     TEXT NOT NULL,
+  updated_at     TEXT NOT NULL,
+  UNIQUE (race_date, racecourse, race_name)
+);
+
+CREATE TABLE IF NOT EXISTS races_history (
+  history_id    INTEGER PRIMARY KEY AUTOINCREMENT,
+  race_id       INTEGER NOT NULL,
+  race_date     TEXT, racecourse TEXT, race_number INTEGER, race_name TEXT,
+  grade TEXT, surface TEXT, distance_m INTEGER, direction TEXT, course_note TEXT,
+  weather TEXT, going TEXT, cushion_value REAL,
+  moisture_goal_pct REAL, moisture_4c_pct REAL, going_measured_at TEXT,
+  post_time TEXT, verified_at TEXT, source_url TEXT,
+  created_at TEXT, updated_at TEXT,
+  history_at    TEXT NOT NULL,
+  change_type   TEXT NOT NULL,
+  change_reason TEXT,
+  changed_by    TEXT
+);
+
+CREATE TABLE IF NOT EXISTS race_entries (
+  entry_id     INTEGER PRIMARY KEY AUTOINCREMENT,
+  race_id      INTEGER NOT NULL REFERENCES races(race_id),
+  horse_id     INTEGER NOT NULL REFERENCES horses(horse_id),
+  bracket      INTEGER,
+  horse_number INTEGER,
+  jockey       TEXT,
+  weight_kg    REAL,                  -- 斤量
+  body_weight_kg INTEGER,
+  body_weight_diff INTEGER,
+  popularity   INTEGER,
+  verified_at  TEXT,
+  source_url   TEXT,
+  created_at   TEXT NOT NULL,
+  updated_at   TEXT NOT NULL,
+  UNIQUE (race_id, horse_id)
+);
+CREATE INDEX IF NOT EXISTS idx_entries_horse ON race_entries(horse_id);
+CREATE INDEX IF NOT EXISTS idx_entries_race ON race_entries(race_id);
+
+CREATE TABLE IF NOT EXISTS race_results (
+  result_id     INTEGER PRIMARY KEY AUTOINCREMENT,
+  race_id       INTEGER NOT NULL REFERENCES races(race_id),
+  horse_id      INTEGER NOT NULL REFERENCES horses(horse_id),
+  finish        INTEGER,              -- 着順（取消・除外は NULL + note）
+  time_text     TEXT,                 -- 例 2:33.0
+  margin_text   TEXT,                 -- 着差
+  last3f        REAL,                 -- 上がり3F
+  passing_text  TEXT,                 -- 通過順 例 3-3-2-1
+  note          TEXT,
+  verified_at   TEXT,
+  source_url    TEXT,
+  created_at    TEXT NOT NULL,
+  updated_at    TEXT NOT NULL,
+  UNIQUE (race_id, horse_id)
+);
+
+CREATE TABLE IF NOT EXISTS odds_snapshots (
+  odds_id       INTEGER PRIMARY KEY AUTOINCREMENT,
+  race_id       INTEGER NOT NULL REFERENCES races(race_id),
+  bet_type      TEXT NOT NULL,        -- 単勝 / 複勝 / 馬連 / ワイド / 三連複 / 三連単 等
+  combination   TEXT NOT NULL,        -- 例 13 / 1-2 / 1-2-15 / 8>1>2
+  odds          REAL NOT NULL,
+  odds_low      REAL,                 -- 複勝・ワイドの下限
+  odds_high     REAL,                 -- 複勝・ワイドの上限
+  captured_at   TEXT NOT NULL,        -- 取得日時。時刻の違うオッズを混ぜない
+  is_final      INTEGER NOT NULL DEFAULT 0,
+  source_url    TEXT,
+  created_at    TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_odds_race ON odds_snapshots(race_id, captured_at);
+
+CREATE TABLE IF NOT EXISTS payouts (
+  payout_id     INTEGER PRIMARY KEY AUTOINCREMENT,
+  race_id       INTEGER NOT NULL REFERENCES races(race_id),
+  bet_type      TEXT NOT NULL,
+  combination   TEXT NOT NULL,
+  payout_yen    INTEGER NOT NULL,     -- 100円あたり
+  popularity   INTEGER,
+  verified_at   TEXT,
+  source_url    TEXT,
+  created_at    TEXT NOT NULL,
+  updated_at    TEXT NOT NULL,
+  UNIQUE (race_id, bet_type, combination)
+);
+
+CREATE TABLE IF NOT EXISTS sources (
+  source_id     INTEGER PRIMARY KEY AUTOINCREMENT,
+  url           TEXT NOT NULL,
+  title         TEXT,
+  target_type   TEXT,                 -- 馬 / レース / オッズ / 馬場 / 結果
+  target_ref    TEXT,                 -- 馬名・レース名等
+  is_primary    INTEGER NOT NULL DEFAULT 0,  -- 一次情報かどうか
+  captured_at   TEXT NOT NULL,
+  note          TEXT
+);
