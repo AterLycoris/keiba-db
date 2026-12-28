@@ -7,28 +7,31 @@
   "name_en": null,
   "sex": "牡",
   "birth_date": "2022-03-21",
-  "coat_color": null,
+  "coat_color": "青鹿毛",
   "sire": "キタサンブラック",
   "dam": "ライジングクロス",
   "damsire": "Cape Cross",
-  "owner": null,
-  "trainer": "斉藤 崇史",
-  "breeder": null,
-  "origin": null,
+  "owner": "サンデーレーシング",
+  "trainer": "斉藤崇史（栗東）",
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
   "status": "現役",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "debut_date": "2024-06-09",
+  "starts": 14,
+  "wins": 8,
+  "earnings_yen": 1924280600,
+  "main_surface": "芝",
+  "distance_min": 1800,
+  "distance_max": 3200,
   "verified_at": "2026-12-28",
-  "source_url": "https://www.jbis.or.jp/horse/0001352760/",
-  "note": "2026年時点4歳",
+  "source_url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022105102/F4",
+  "note": "2026-12-27有馬記念終了時点。starts/winsは海外2戦1勝を含む通算。earnings_yenはJRA総賞金（中央・地方・海外の本賞金+付加賞、海外分5,970,600円含む。褒賞金2億円は含まない）。distanceは勝ち距離の範囲。血統詳細はnetkeiba https://db.netkeiba.com/horse/2022105102/ で照合。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ブラックタイド",
+  "sire_dam": "シュガーハート",
+  "dam_dam": "Woodrising"
  },
  {
   "horse_id": 2,
@@ -37,29 +40,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "安田 翔伍",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2021-04-06",
+  "coat_color": "栗毛",
+  "sire": "エピファネイア",
+  "dam": "トップデサイル",
+  "damsire": "Congrats",
+  "owner": "ダノックス",
+  "trainer": "安田翔伍（栗東）",
+  "breeder": "社台ファーム",
+  "origin": "千歳市",
+  "status": "現役",
+  "debut_date": "2023-10-09",
+  "starts": 17,
+  "wins": 6,
+  "earnings_yen": 2105464400,
+  "main_surface": "芝",
+  "distance_min": 1800,
+  "distance_max": 2410,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021105143/A6",
+  "note": "2026-12-27有馬記念終了時点。starts/winsは海外出走を含む通算。earnings_yenはJRA総賞金（海外分553,060,400円含む）。distanceは勝ち距離の範囲（最長はドバイシーマクラシック2410m）。血統詳細はnetkeiba https://db.netkeiba.com/horse/2021105143 で照合。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "シンボリクリスエス",
+  "sire_dam": "シーザリオ",
+  "dam_dam": "Sequoia Queen"
  },
  {
   "horse_id": 3,
@@ -68,29 +74,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "大久保 龍志",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2022-02-11",
+  "coat_color": "黒鹿毛",
+  "sire": "キタサンブラック",
+  "dam": "ミスティックリップス",
+  "damsire": "Generous",
+  "owner": "原村正紀",
+  "trainer": "大久保龍志（栗東）",
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
+  "status": "現役",
+  "debut_date": "2024-11-10",
+  "starts": 12,
+  "wins": 5,
+  "earnings_yen": 144089000,
+  "main_surface": "芝",
+  "distance_min": 2000,
+  "distance_max": 2400,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html",
-  "note": "2026年時点4歳",
+  "source_url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude002022105073/BF",
+  "note": "2026-12-27有馬記念終了時点（14着、賞金加算なし）。earnings_yenはJRA総賞金。distanceは勝ち距離の範囲。血統詳細はnetkeiba https://db.netkeiba.com/horse/2022105073 で照合。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ブラックタイド",
+  "sire_dam": "シュガーハート",
+  "dam_dam": "Majorata"
  },
  {
   "horse_id": 4,
@@ -99,29 +108,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "友道 康夫",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2021-02-07",
+  "coat_color": "芦毛",
+  "sire": "レイデオロ",
+  "dam": "アドマイヤミヤビ",
+  "damsire": "ハーツクライ",
+  "owner": "近藤旬子",
+  "trainer": "友道康夫（栗東）",
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
+  "status": "現役",
+  "debut_date": "2023-11-19",
+  "starts": 17,
+  "wins": 6,
+  "earnings_yen": 338259000,
+  "main_surface": "芝",
+  "distance_min": 2000,
+  "distance_max": 3000,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021105369/DA",
+  "note": "2026-12-27有馬記念終了時点（9着）。starts/winsは海外1戦（凱旋門賞）を含む通算、中央は16戦6勝。earnings_yenはJRA総賞金（海外賞金0円）。distanceは勝ち距離の範囲。血統詳細はnetkeiba https://db.netkeiba.com/horse/2021105369/ で照合。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "キングカメハメハ",
+  "sire_dam": "ラドラーダ",
+  "dam_dam": "レディスキッパー"
  },
  {
   "horse_id": 5,
@@ -130,29 +142,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "石坂 公一",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2021-03-07",
+  "coat_color": "鹿毛",
+  "sire": "リアルスティール",
+  "dam": "プリオバーン",
+  "damsire": "Galileo",
+  "owner": "東豊物産（株）",
+  "trainer": "石坂公一（栗東）",
+  "breeder": "笠松牧場",
+  "origin": "浦河町",
+  "status": "現役",
+  "debut_date": "2024-01-20",
+  "starts": 20,
+  "wins": 5,
+  "earnings_yen": 148235000,
+  "main_surface": "芝",
+  "distance_min": 2000,
+  "distance_max": 3000,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021100651/1A",
+  "note": "2026-12-27有馬記念13着終了時点。starts/earningsはJRA総計（海外・地方含む、海外0円）。distanceは全出走距離の最小-最大。血統・産地等はnetkeiba https://db.netkeiba.com/horse/2021100651 でも確認。JBIS産地表記は荻伏産。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ディープインパクト",
+  "sire_dam": "ラヴズオンリーミー",
+  "dam_dam": "Tropical Lake"
  },
  {
   "horse_id": 6,
@@ -161,29 +176,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "宮本 博",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2020-05-02",
+  "coat_color": "鹿毛",
+  "sire": "キタサンブラック",
+  "dam": "マルカアイチャン",
+  "damsire": "フレンチデピュティ",
+  "owner": "吉田照哉",
+  "trainer": "宮本博（栗東）",
+  "breeder": "社台ファーム",
+  "origin": "千歳市",
+  "status": "現役",
+  "debut_date": "2022-08-14",
+  "starts": 31,
+  "wins": 4,
+  "earnings_yen": 261020000,
+  "main_surface": "芝",
+  "distance_min": 1800,
+  "distance_max": 3600,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html",
-  "note": "2026年時点6歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102020103060/D2",
+  "note": "2026-12-27有馬記念5着終了時点（5着賞金5000万円加算後）。startsはJRA総計31戦で海外キングジョージ1戦含む（netkeiba中央表記は30戦）。earningsはJRA総賞金。distanceは全出走距離の最小-最大。血統等はnetkeiba https://db.netkeiba.com/horse/2020103060 でも確認。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ブラックタイド",
+  "sire_dam": "シュガーハート",
+  "dam_dam": "マルカコマチ"
  },
  {
   "horse_id": 7,
@@ -192,29 +210,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "加藤 士津八",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2021-02-23",
+  "coat_color": "黒鹿毛",
+  "sire": "アルアイン",
+  "dam": "サザンスピード",
+  "damsire": "Southern Image",
+  "owner": "（有）ビッグレッドファーム",
+  "trainer": "加藤士津八（美浦）",
+  "breeder": "ビッグレッドファーム",
+  "origin": "新冠町",
+  "status": "現役",
+  "debut_date": "2023-06-10",
+  "starts": 25,
+  "wins": 2,
+  "earnings_yen": 438390000,
+  "main_surface": "芝",
+  "distance_min": 1600,
+  "distance_max": 3000,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021106787/3C",
+  "note": "2026-12-27有馬記念16着終了時点。有馬前24戦2勝に有馬1戦を加えた25戦。earningsはJRA総賞金（有馬16着で加算なし）。distanceは全出走距離の最小-最大。血統等はnetkeiba https://db.netkeiba.com/horse/2021106787 でも確認。netkeiba調教師表記は加藤士津だがJRA正式表記は加藤士津八。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ディープインパクト",
+  "sire_dam": "ドバイマジェスティ",
+  "dam_dam": "Golden Eagle"
  },
  {
   "horse_id": 8,
@@ -223,29 +244,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "石橋 守",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2021-04-20",
+  "coat_color": "鹿毛",
+  "sire": "ゴールドシップ",
+  "dam": "メイショウツバクロ",
+  "damsire": "フレンチデピュティ",
+  "owner": "松本好隆",
+  "trainer": "石橋守（栗東）",
+  "breeder": "三嶋牧場",
+  "origin": "浦河町",
+  "status": "現役",
+  "debut_date": "2023-10-09",
+  "starts": 18,
+  "wins": 6,
+  "earnings_yen": 866338600,
+  "main_surface": "芝",
+  "distance_min": 1800,
+  "distance_max": 3000,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021103272/B6",
+  "note": "2026-12-27有馬記念12着終了時点。startsはJRA総計18戦で海外2戦含む、取消・除外は含まない。earningsはJRA総賞金で海外分23,553,600円含む（中央分842,785,000円）。distanceは取消・除外を除く全出走距離の最小-最大。血統等はnetkeiba https://db.netkeiba.com/horse/2021103272/ でも確認。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ステイゴールド",
+  "sire_dam": "ポイントフラッグ",
+  "dam_dam": "ダンシングハピネス"
  },
  {
   "horse_id": 9,
@@ -254,29 +278,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
+  "birth_date": "2021-03-12",
+  "coat_color": "鹿毛",
+  "sire": "キズナ",
+  "dam": "ライフフォーセール",
+  "damsire": "Not For Sale",
+  "owner": "エムズレーシング",
   "trainer": "友道 康夫",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
+  "status": "現役",
+  "debut_date": "2024-01-07",
+  "starts": 13,
+  "wins": 6,
+  "earnings_yen": 152422000,
+  "main_surface": "芝",
+  "distance_min": 1800,
+  "distance_max": 3400,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://db.netkeiba.com/horse/2021105829",
+  "note": "2026-12-27有馬記念7着まで含む13戦6勝（netkeiba馬ページは確認時点で有馬記念未反映の12戦6勝表示。有馬記念はJRA公式結果で確認、5着以下で賞金加算なし）。調教師は栗東所属。距離帯は全出走距離の最小-最大。",
   "created_at": "2026-12-28T09:53:42+09:00",
-  "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ディープインパクト",
+  "sire_dam": "キャットクイル",
+  "dam_dam": "Doubt Fire"
  },
  {
   "horse_id": 10,
@@ -285,29 +312,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
+  "birth_date": "2022-03-02",
+  "coat_color": "黒鹿毛",
+  "sire": "ドゥラメンテ",
+  "dam": "マスクオフ",
+  "damsire": "ディープインパクト",
+  "owner": "(株)社台レースホース",
   "trainer": "手塚 貴久",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "breeder": "社台ファーム",
+  "origin": "千歳市",
+  "status": "現役",
+  "debut_date": "2024-08-11",
+  "starts": 13,
+  "wins": 4,
+  "earnings_yen": 826690000,
+  "main_surface": "芝",
+  "distance_min": 1600,
+  "distance_max": 2500,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html",
-  "note": "2026年時点4歳",
+  "source_url": "https://db.netkeiba.com/horse/2022105519/",
+  "note": "2026-12-27有馬記念10着まで含む通算13戦4勝（中央11戦4勝、海外2戦0勝。netkeiba馬ページは確認時点で有馬記念未反映の12戦4勝表示。有馬記念はJRA公式結果で確認、5着以下で賞金加算なし）。earnings_yenは中央獲得賞金のみ。海外（香港）獲得賞金630万香港ドルは含まない。調教師は美浦所属。距離帯は全出走距離の最小-最大（英国2390m含む）。",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "キングカメハメハ",
+  "sire_dam": "アドマイヤグルーヴ",
+  "dam_dam": "ビハインドザマスク"
  },
  {
   "horse_id": 11,
@@ -316,29 +346,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牝",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
+  "birth_date": "2021-04-12",
+  "coat_color": "鹿毛",
+  "sire": "スワーヴリチャード",
+  "dam": "ロカ",
+  "damsire": "ハービンジャー",
+  "owner": "(有)サンデーレーシング",
   "trainer": "木村 哲也",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
+  "status": "引退",
+  "debut_date": "2023-07-09",
+  "starts": 16,
+  "wins": 5,
+  "earnings_yen": 996147000,
+  "main_surface": "芝",
+  "distance_min": 1800,
+  "distance_max": 2500,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://db.netkeiba.com/horse/2021105898/",
+  "note": "2026-12-27有馬記念11着まで含む16戦5勝（netkeiba馬ページは確認時点で有馬記念未反映の15戦5勝表示。有馬記念はJRA公式結果で確認、5着以下で賞金加算なし）。同レースをラストランとして引退と馬主クラブが発表し、レース後も引退として報じられた。調教師は美浦所属。距離帯は全出走距離の最小-最大。",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "ハーツクライ",
+  "sire_dam": "ピラミマ",
+  "dam_dam": "ランズエッジ"
  },
  {
   "horse_id": 12,
@@ -347,29 +380,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
+  "birth_date": "2021-04-06",
+  "coat_color": "黒鹿毛",
+  "sire": "ルーラーシップ",
+  "dam": "コルコバード",
+  "damsire": "ステイゴールド",
+  "owner": "(有)キャロットファーム",
   "trainer": "木村 哲也",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
+  "status": "現役",
+  "debut_date": "2023-11-18",
+  "starts": 14,
+  "wins": 6,
+  "earnings_yen": 522801000,
+  "main_surface": "芝",
+  "distance_min": 2000,
+  "distance_max": 3400,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html",
-  "note": "2026年時点5歳",
+  "source_url": "https://db.netkeiba.com/horse/2021105521/",
+  "note": "2026-12-27有馬記念8着まで含む14戦6勝（netkeiba馬ページは確認時点で有馬記念未反映の13戦6勝表示。有馬記念はJRA公式結果で確認、5着以下で賞金加算なし）。調教師は美浦所属。距離帯は全出走距離の最小-最大。",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:39+09:00",
+  "group_no": null,
+  "sire_sire": "キングカメハメハ",
+  "sire_dam": "エアグルーヴ",
+  "dam_dam": "エンシェントヒル"
  },
  {
   "horse_id": 13,
@@ -378,29 +414,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "杉山 晴紀",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2023-04-09",
+  "coat_color": "黒鹿毛",
+  "sire": "ワールドプレミア",
+  "dam": "ソングライティング",
+  "damsire": "Giant's Causeway",
+  "owner": "フォレストレーシング",
+  "trainer": "杉山晴紀（栗東）",
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
+  "status": "現役",
+  "debut_date": "2025-11-09",
+  "starts": 8,
+  "wins": 5,
+  "earnings_yen": 695132000,
+  "main_surface": "芝",
+  "distance_min": 2000,
+  "distance_max": 2400,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html",
-  "note": "2026年時点3歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023107089/5D",
+  "note": "2026-12-27有馬記念終了時点（6着、賞金加算なし）。earnings_yenはJRA総賞金695,132,000円（本賞金+付加賞）。distanceは勝ち距離の範囲。血統詳細・戦績はnetkeiba https://db.netkeiba.com/horse/2023107089/ および https://db.netkeiba.com/horse/ped/2023107089/ で照合（netkeiba戦績表は有馬前7戦までだったため有馬6着を加算して8戦）。",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:40+09:00",
+  "group_no": null,
+  "sire_sire": "ディープインパクト",
+  "sire_dam": "マンデラ",
+  "dam_dam": "Embur's Song"
  },
  {
   "horse_id": 14,
@@ -409,29 +448,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牝",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "寺島 良",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2023-02-26",
+  "coat_color": "栗毛",
+  "sire": "オルフェーヴル",
+  "dam": "ハッピーヴァリュー",
+  "damsire": "ゼンノロブロイ",
+  "owner": "近藤健介",
+  "trainer": "寺島良（栗東）",
+  "breeder": "飛野牧場",
+  "origin": "新ひだか町",
+  "status": "現役",
+  "debut_date": "2025-09-28",
+  "starts": 8,
+  "wins": 4,
+  "earnings_yen": 213370000,
+  "main_surface": "両方",
+  "distance_min": 1800,
+  "distance_max": 2400,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html",
-  "note": "2026年時点3歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023102979%2F5B",
+  "note": "2026-12-27有馬記念終了時点（15着、賞金加算なし）。starts/winsは地方1戦0勝を含む通算（中央7戦4勝）。earnings_yenはJRA総賞金213,370,000円（本賞金+付加賞、地方賞金0円）。main_surfaceはダート1800mと芝2000-2400mの両方で勝利。distanceは勝ち距離の範囲。血統詳細・戦績はnetkeiba https://db.netkeiba.com/horse/2023102979/ で照合。",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:40+09:00",
+  "group_no": null,
+  "sire_sire": "ステイゴールド",
+  "sire_dam": "オリエンタルアート",
+  "dam_dam": "ネームヴァリュー"
  },
  {
   "horse_id": 15,
@@ -440,29 +482,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "牡",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "斉藤 崇史",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
-  "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "birth_date": "2023-03-28",
+  "coat_color": "鹿毛",
+  "sire": "キタサンブラック",
+  "dam": "マンビア",
+  "damsire": "アルデバランII",
+  "owner": "（有）シルクレーシング",
+  "trainer": "斉藤崇史（栗東）",
+  "breeder": "ノーザンファーム",
+  "origin": "安平町",
+  "status": "現役",
+  "debut_date": "2025-11-30",
+  "starts": 8,
+  "wins": 2,
+  "earnings_yen": 431200000,
+  "main_surface": "芝",
+  "distance_min": 2000,
+  "distance_max": 2000,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html",
-  "note": "2026年時点3歳",
+  "source_url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023107247/99",
+  "note": "2026-12-27有馬記念終了時点（2着）。earnings_yenはJRA総賞金431,200,000円（有馬前230,240,000円+2着本賞金200,000,000円+付加賞960,000円）。distanceは勝ち距離の範囲（2勝とも芝2000m）。血統詳細・戦績はnetkeiba https://db.netkeiba.com/horse/2023107247/ および https://db.netkeiba.com/horse/ped/2023107247 で照合（netkeiba/Wikipedia冒頭の7戦2勝・2億3024万円は有馬前の値）。",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:40+09:00",
+  "group_no": null,
+  "sire_sire": "ブラックタイド",
+  "sire_dam": "シュガーハート",
+  "dam_dam": "Algoa"
  },
  {
   "horse_id": 16,
@@ -471,29 +516,32 @@
   "name_kana": null,
   "name_en": null,
   "sex": "せん",
-  "birth_date": null,
-  "coat_color": null,
-  "sire": null,
-  "dam": null,
-  "damsire": null,
-  "owner": null,
-  "trainer": "F.グラファール",
-  "breeder": null,
-  "origin": null,
-  "status": "不明",
-  "debut_date": null,
-  "starts": null,
-  "wins": null,
+  "birth_date": "2020-02-27",
+  "coat_color": "鹿毛",
+  "sire": "Adlerflug",
+  "dam": "Gouache",
+  "damsire": "Shamardal",
+  "owner": "レゾリュート・ブラッドストック&フィリップウルマン男爵",
+  "trainer": "フランシスアンリ・グラファール",
+  "breeder": "Gestut Schlenderhan",
+  "origin": "ドイツ",
+  "status": "現役",
+  "debut_date": "2023-05-23",
+  "starts": 25,
+  "wins": 10,
   "earnings_yen": null,
-  "main_surface": null,
-  "distance_min": null,
-  "distance_max": null,
+  "main_surface": "芝",
+  "distance_min": 2000,
+  "distance_max": 2400,
   "verified_at": "2026-12-28",
-  "source_url": "https://jra.jp/datafile/seiseki/g1/jc/result/jc2026.html",
-  "note": "2026年時点6歳",
+  "source_url": "https://jra.jp/news/gaikokuba/2026/arima01.html",
+  "note": "2026-12-27有馬記念終了時点（4着）。starts/winsは有馬前24戦10勝（JRA外国馬プロフィール、2026-12-18現在）に有馬1戦を加算。earnings_yenは正確な円額が未確認のためnull：JRA公表は有馬前で約5億2,990万円（約額・外国賞金含む）で、有馬4着本賞金7,500万円を足すと約6億490万円だが付加賞等と換算の正確額は未確認。distanceは勝ち距離の範囲。血統詳細はnetkeiba https://db.netkeiba.com/horse/2020190005/ および https://db.netkeiba.com/horse/ped/2020190005/ で照合。生産者はシュレンダーハン牧場。",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "updated_at": "2026-12-28T11:59:40+09:00",
+  "group_no": null,
+  "sire_sire": "In The Wings",
+  "sire_dam": "Aiyana",
+  "dam_dam": "Guantana"
  },
  {
   "horse_id": 17,
@@ -524,7 +572,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 18,
@@ -555,7 +606,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 19,
@@ -586,7 +640,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 20,
@@ -617,7 +674,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 21,
@@ -648,7 +708,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 22,
@@ -679,7 +742,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 23,
@@ -710,7 +776,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 24,
@@ -741,7 +810,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:36+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 25,
@@ -772,7 +844,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 26,
@@ -803,7 +878,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 27,
@@ -834,7 +912,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 28,
@@ -865,7 +946,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 29,
@@ -896,7 +980,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:30+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 30,
@@ -927,7 +1014,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 31,
@@ -958,7 +1048,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 32,
@@ -989,7 +1082,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 33,
@@ -1020,7 +1116,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 34,
@@ -1051,7 +1150,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 35,
@@ -1082,7 +1184,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 36,
@@ -1113,7 +1218,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 37,
@@ -1144,7 +1252,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 38,
@@ -1175,7 +1286,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 39,
@@ -1206,7 +1320,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:37+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 40,
@@ -1237,7 +1354,10 @@
   "note": "2026年時点9歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 41,
@@ -1268,7 +1388,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 42,
@@ -1299,7 +1422,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 43,
@@ -1330,7 +1456,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 44,
@@ -1361,7 +1490,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 45,
@@ -1392,7 +1524,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:31+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 46,
@@ -1423,7 +1558,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 47,
@@ -1454,7 +1592,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 48,
@@ -1485,7 +1626,10 @@
   "note": "2026年時点9歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 49,
@@ -1516,7 +1660,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 50,
@@ -1547,7 +1694,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 51,
@@ -1578,7 +1728,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 52,
@@ -1609,7 +1762,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 53,
@@ -1640,7 +1796,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 54,
@@ -1671,7 +1830,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 55,
@@ -1702,7 +1864,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 56,
@@ -1733,7 +1898,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:38+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 57,
@@ -1764,7 +1932,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 58,
@@ -1795,7 +1966,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 59,
@@ -1826,7 +2000,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 60,
@@ -1857,7 +2034,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 61,
@@ -1888,7 +2068,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 62,
@@ -1919,7 +2102,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:32+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 63,
@@ -1950,7 +2136,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 64,
@@ -1981,7 +2170,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 65,
@@ -2012,7 +2204,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 66,
@@ -2043,7 +2238,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 67,
@@ -2074,7 +2272,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 68,
@@ -2105,7 +2306,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 69,
@@ -2136,7 +2340,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 70,
@@ -2167,7 +2374,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 71,
@@ -2198,7 +2408,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 72,
@@ -2229,7 +2442,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 73,
@@ -2260,7 +2476,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 74,
@@ -2291,7 +2510,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 75,
@@ -2322,7 +2544,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 76,
@@ -2353,7 +2578,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 77,
@@ -2384,7 +2612,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:33+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 78,
@@ -2415,7 +2646,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 79,
@@ -2446,7 +2680,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 80,
@@ -2477,7 +2714,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 81,
@@ -2508,7 +2748,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 82,
@@ -2539,7 +2782,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 83,
@@ -2570,7 +2816,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 84,
@@ -2601,7 +2850,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 85,
@@ -2632,7 +2884,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 86,
@@ -2663,7 +2918,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:40+09:00",
   "updated_at": "2026-12-28T11:07:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 87,
@@ -2694,7 +2952,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 88,
@@ -2725,7 +2986,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 89,
@@ -2756,7 +3020,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 90,
@@ -2787,7 +3054,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 91,
@@ -2818,7 +3088,10 @@
   "note": "2026年時点9歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 92,
@@ -2849,7 +3122,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 93,
@@ -2880,7 +3156,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 94,
@@ -2911,7 +3190,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 95,
@@ -2942,7 +3224,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 96,
@@ -2973,7 +3258,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 97,
@@ -3004,7 +3292,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 98,
@@ -3035,7 +3326,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 99,
@@ -3066,7 +3360,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 100,
@@ -3097,7 +3394,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 101,
@@ -3128,7 +3428,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 102,
@@ -3159,7 +3462,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:41+09:00",
   "updated_at": "2026-12-28T11:07:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 103,
@@ -3190,7 +3496,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 104,
@@ -3221,7 +3530,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 105,
@@ -3252,7 +3564,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 106,
@@ -3283,7 +3598,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 107,
@@ -3314,7 +3632,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 108,
@@ -3345,7 +3666,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 109,
@@ -3376,7 +3700,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 110,
@@ -3407,7 +3734,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 111,
@@ -3438,7 +3768,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 112,
@@ -3469,7 +3802,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 113,
@@ -3500,7 +3836,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 114,
@@ -3531,7 +3870,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 115,
@@ -3562,7 +3904,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 116,
@@ -3593,7 +3938,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 117,
@@ -3624,7 +3972,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 118,
@@ -3655,7 +4006,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 119,
@@ -3686,7 +4040,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:42+09:00",
   "updated_at": "2026-12-28T11:07:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 120,
@@ -3717,7 +4074,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 121,
@@ -3748,7 +4108,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 122,
@@ -3779,7 +4142,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 123,
@@ -3810,7 +4176,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 124,
@@ -3841,7 +4210,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 125,
@@ -3872,7 +4244,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 126,
@@ -3903,7 +4278,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 127,
@@ -3934,7 +4312,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 128,
@@ -3965,7 +4346,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 129,
@@ -3996,7 +4380,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 130,
@@ -4027,7 +4414,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 131,
@@ -4058,7 +4448,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 132,
@@ -4089,7 +4482,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 133,
@@ -4120,7 +4516,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 134,
@@ -4151,7 +4550,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 135,
@@ -4182,7 +4584,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:43+09:00",
   "updated_at": "2026-12-28T11:07:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 136,
@@ -4213,7 +4618,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 137,
@@ -4244,7 +4652,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 138,
@@ -4275,7 +4686,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 139,
@@ -4306,7 +4720,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 140,
@@ -4337,7 +4754,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 141,
@@ -4368,7 +4788,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 142,
@@ -4399,7 +4822,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 143,
@@ -4430,7 +4856,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 144,
@@ -4461,7 +4890,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 145,
@@ -4492,7 +4924,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 146,
@@ -4523,7 +4958,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 147,
@@ -4554,7 +4992,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 148,
@@ -4585,7 +5026,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 149,
@@ -4616,7 +5060,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:44+09:00",
   "updated_at": "2026-12-28T11:07:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 150,
@@ -4647,7 +5094,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 151,
@@ -4678,7 +5128,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 152,
@@ -4709,7 +5162,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 153,
@@ -4740,7 +5196,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 154,
@@ -4771,7 +5230,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 155,
@@ -4802,7 +5264,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 156,
@@ -4833,7 +5298,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 157,
@@ -4864,7 +5332,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 158,
@@ -4895,7 +5366,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 159,
@@ -4926,7 +5400,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 160,
@@ -4957,7 +5434,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 161,
@@ -4988,7 +5468,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 162,
@@ -5019,7 +5502,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 163,
@@ -5050,7 +5536,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 164,
@@ -5081,7 +5570,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 165,
@@ -5112,7 +5604,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 166,
@@ -5143,7 +5638,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 167,
@@ -5174,7 +5672,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:45+09:00",
   "updated_at": "2026-12-28T11:07:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 168,
@@ -5205,7 +5706,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 169,
@@ -5236,7 +5740,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 170,
@@ -5267,7 +5774,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 171,
@@ -5298,7 +5808,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 172,
@@ -5329,7 +5842,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 173,
@@ -5360,7 +5876,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 174,
@@ -5391,7 +5910,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 175,
@@ -5422,7 +5944,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 176,
@@ -5453,7 +5978,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 177,
@@ -5484,7 +6012,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 178,
@@ -5515,7 +6046,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 179,
@@ -5546,7 +6080,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 180,
@@ -5577,7 +6114,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 181,
@@ -5608,7 +6148,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 182,
@@ -5639,7 +6182,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 183,
@@ -5670,7 +6216,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:46+09:00",
   "updated_at": "2026-12-28T11:07:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 184,
@@ -5701,7 +6250,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 185,
@@ -5732,7 +6284,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 186,
@@ -5763,7 +6318,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 187,
@@ -5794,7 +6352,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 188,
@@ -5825,7 +6386,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 189,
@@ -5856,7 +6420,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 190,
@@ -5887,7 +6454,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 191,
@@ -5918,7 +6488,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 192,
@@ -5949,7 +6522,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 193,
@@ -5980,7 +6556,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 194,
@@ -6011,7 +6590,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 195,
@@ -6042,7 +6624,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 196,
@@ -6073,7 +6658,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 197,
@@ -6104,7 +6692,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 198,
@@ -6135,7 +6726,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:47+09:00",
   "updated_at": "2026-12-28T11:07:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 199,
@@ -6166,7 +6760,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 200,
@@ -6197,7 +6794,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 201,
@@ -6228,7 +6828,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 202,
@@ -6259,7 +6862,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 203,
@@ -6290,7 +6896,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 204,
@@ -6321,7 +6930,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 205,
@@ -6352,7 +6964,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 206,
@@ -6383,7 +6998,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 207,
@@ -6414,7 +7032,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 208,
@@ -6445,7 +7066,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 209,
@@ -6476,7 +7100,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 210,
@@ -6507,7 +7134,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 211,
@@ -6538,7 +7168,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 212,
@@ -6569,7 +7202,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 213,
@@ -6600,7 +7236,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:48+09:00",
   "updated_at": "2026-12-28T11:07:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 214,
@@ -6631,7 +7270,10 @@
   "note": "2026年時点8歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 215,
@@ -6662,7 +7304,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 216,
@@ -6693,7 +7338,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 217,
@@ -6724,7 +7372,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 218,
@@ -6755,7 +7406,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 219,
@@ -6786,7 +7440,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 220,
@@ -6817,7 +7474,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 221,
@@ -6848,7 +7508,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 222,
@@ -6879,7 +7542,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 223,
@@ -6910,7 +7576,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 224,
@@ -6941,7 +7610,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 225,
@@ -6972,7 +7644,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 226,
@@ -7003,7 +7678,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 227,
@@ -7034,7 +7712,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 228,
@@ -7065,7 +7746,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 229,
@@ -7096,7 +7780,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:49+09:00",
   "updated_at": "2026-12-28T11:07:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 230,
@@ -7127,7 +7814,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 231,
@@ -7158,7 +7848,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 232,
@@ -7189,7 +7882,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 233,
@@ -7220,7 +7916,10 @@
   "note": "2026年時点8歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 234,
@@ -7251,7 +7950,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 235,
@@ -7282,7 +7984,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 236,
@@ -7313,7 +8018,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 237,
@@ -7344,7 +8052,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 238,
@@ -7375,7 +8086,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 239,
@@ -7406,7 +8120,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 240,
@@ -7437,7 +8154,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 241,
@@ -7468,7 +8188,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 242,
@@ -7499,7 +8222,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 243,
@@ -7530,7 +8256,10 @@
   "note": "2026年時点8歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 244,
@@ -7561,7 +8290,10 @@
   "note": "2026年時点8歳",
   "created_at": "2026-12-28T11:07:50+09:00",
   "updated_at": "2026-12-28T11:07:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 245,
@@ -7592,7 +8324,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 246,
@@ -7623,7 +8358,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 247,
@@ -7654,7 +8392,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 248,
@@ -7685,7 +8426,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 249,
@@ -7716,7 +8460,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 250,
@@ -7747,7 +8494,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 251,
@@ -7778,7 +8528,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 252,
@@ -7809,7 +8562,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 253,
@@ -7840,7 +8596,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 254,
@@ -7871,7 +8630,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 255,
@@ -7902,7 +8664,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 256,
@@ -7933,7 +8698,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 257,
@@ -7964,7 +8732,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 258,
@@ -7995,7 +8766,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 259,
@@ -8026,7 +8800,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 260,
@@ -8057,7 +8834,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 261,
@@ -8088,7 +8868,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:51+09:00",
   "updated_at": "2026-12-28T11:07:51+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 262,
@@ -8119,7 +8902,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 263,
@@ -8150,7 +8936,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 264,
@@ -8181,7 +8970,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 265,
@@ -8212,7 +9004,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 266,
@@ -8243,7 +9038,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 267,
@@ -8274,7 +9072,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 268,
@@ -8305,7 +9106,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 269,
@@ -8336,7 +9140,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 270,
@@ -8367,7 +9174,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 271,
@@ -8398,7 +9208,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 272,
@@ -8429,7 +9242,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 273,
@@ -8460,7 +9276,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 274,
@@ -8491,7 +9310,10 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 275,
@@ -8522,7 +9344,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 276,
@@ -8553,7 +9378,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 277,
@@ -8584,7 +9412,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:52+09:00",
   "updated_at": "2026-12-28T11:07:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 278,
@@ -8615,7 +9446,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 279,
@@ -8646,7 +9480,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 280,
@@ -8677,7 +9514,10 @@
   "note": "2026年時点8歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 281,
@@ -8708,7 +9548,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 282,
@@ -8739,7 +9582,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 283,
@@ -8770,7 +9616,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 284,
@@ -8801,7 +9650,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 285,
@@ -8832,7 +9684,10 @@
   "note": "2026年時点3歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 286,
@@ -8863,7 +9718,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 287,
@@ -8894,7 +9752,10 @@
   "note": "2026年時点2歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 288,
@@ -8925,7 +9786,10 @@
   "note": "2026年時点5歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 289,
@@ -8956,7 +9820,10 @@
   "note": "2026年時点7歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 290,
@@ -8987,7 +9854,10 @@
   "note": "2026年時点6歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  },
  {
   "horse_id": 291,
@@ -9018,6 +9888,9 @@
   "note": "2026年時点4歳",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T11:07:53+09:00",
-  "group_no": null
+  "group_no": null,
+  "sire_sire": null,
+  "sire_dam": null,
+  "dam_dam": null
  }
 ]

@@ -258,5 +258,35 @@
   "is_primary": 1,
   "captured_at": "2026-12-28",
   "note": null
+ },
+ {
+  "source_id": 27,
+  "url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html",
+  "title": "2026年 有馬記念 JRA公式結果",
+  "target_type": "結果",
+  "target_ref": "有馬記念 2026-12-27",
+  "is_primary": 1,
+  "captured_at": "2026-12-28T11:58:00+09:00",
+  "note": null
+ },
+ {
+  "source_id": 28,
+  "url": "https://regimag.jp/horse_racing/list/?id=243048",
+  "title": "有馬記念2026 結果・払戻",
+  "target_type": "払戻",
+  "target_ref": "有馬記念 2026-12-27",
+  "is_primary": 0,
+  "captured_at": "2026-12-28T11:58:00+09:00",
+  "note": null
+ },
+ {
+  "source_id": 29,
+  "url": "https://umadan.jp/jra/2026-12-27/nakayama/11r",
+  "title": "有馬記念2026 出馬表・単勝オッズ(15:36時点)",
+  "target_type": "オッズ",
+  "target_ref": "有馬記念 2026-12-27",
+  "is_primary": 0,
+  "captured_at": "2026-12-28T11:58:00+09:00",
+  "note": null
  }
 ]
