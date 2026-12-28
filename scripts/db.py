@@ -35,7 +35,7 @@ def init_db() -> None:
 
 HORSE_COLS = [
     "external_id", "name", "name_kana", "name_en", "sex", "birth_date",
-    "coat_color", "sire", "dam", "damsire", "owner", "trainer", "breeder",
+    "coat_color", "sire", "dam", "damsire", "sire_sire", "sire_dam", "dam_dam", "owner", "trainer", "breeder",
     "origin", "status", "debut_date", "starts", "wins", "earnings_yen",
     "main_surface", "distance_min", "distance_max", "verified_at",
     "source_url", "note", "group_no",

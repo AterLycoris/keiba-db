@@ -114,7 +114,7 @@ async function load(){
 document.getElementById('race').addEventListener('change',renderRace);
 document.getElementById('raceGroup').addEventListener('change',()=>{fillRaces();renderRace();});
 function showHorse(name){
- const h=db.exec("SELECT name,sex,note,birth_date,sire,dam,damsire,trainer,owner,breeder,origin,coat_color,debut_date,status,starts,wins,earnings_yen,main_surface,distance_min,distance_max,verified_at,source_url FROM horses WHERE name='"+name.replace(/'/g,"''")+"'")[0].values[0];
+ const h=db.exec("SELECT name,sex,note,birth_date,sire,dam,damsire,trainer,owner,breeder,origin,coat_color,debut_date,status,starts,wins,earnings_yen,main_surface,distance_min,distance_max,verified_at,source_url,sire_sire,sire_dam,dam_dam FROM horses WHERE name='"+name.replace(/'/g,"''")+"'")[0].values[0];
  const lg=loadGroups().horses;
  const hist=db.exec(`SELECT r.race_date,r.race_name,res.finish,e.jockey FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id WHERE hh.name='${name.replace(/'/g,"''")}' ORDER BY r.race_date DESC`);
  const histRows=hist.length?hist[0].values:[];
@@ -127,10 +127,10 @@ function showHorse(name){
  <details open><summary>血統（家系図）</summary><div class="body">
  <table class="ped">
  <tr><td rowspan="4" style="background:#171e26;font-weight:700">${esc(h[0])}</td>
- <td rowspan="2">父<br>${u(h[4])}</td><td style="color:#9fb0c0">父父<br>未確認</td></tr>
- <tr><td style="color:#9fb0c0">父母<br>未確認</td></tr>
+ <td rowspan="2">父<br>${u(h[4])}</td><td>父父<br>${u(h[22])}</td></tr>
+ <tr><td>父母<br>${u(h[23])}</td></tr>
  <tr><td rowspan="2">母<br>${u(h[5])}</td><td>母父<br>${u(h[6])}</td></tr>
- <tr><td style="color:#9fb0c0">母母<br>未確認</td></tr></table></div></details>
+ <tr><td>母母<br>${u(h[24])}</td></tr></table></div></details>
  <details><summary>基本情報</summary><div class="body"><table class="kv">
  <tr><td>生年月日</td><td>${u(h[3])}</td></tr><tr><td>調教師</td><td>${u(h[7])}</td></tr>
  <tr><td>馬主</td><td>${u(h[8])}</td></tr><tr><td>生産者</td><td>${u(h[9])}</td></tr>
