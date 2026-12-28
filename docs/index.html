@@ -70,14 +70,15 @@ const LS_KEY='keiba-groups-v1';
 function loadGroups(){try{return JSON.parse(localStorage.getItem(LS_KEY))||{horses:{},races:{}}}catch(e){return{horses:{},races:{}}}}
 function saveGroup(kind,key,val){const g=loadGroups(); if(val)g[kind][key]=val; else delete g[kind][key]; localStorage.setItem(LS_KEY,JSON.stringify(g));}
 function groupSelect(kind,key,cur){return `<select onchange="saveGroup('${kind}','${key}',this.value);${kind==='horses'?'render()':'fillRaces();renderRace();'}"><option value="">未設定</option>${[1,2,3,4,5].map(n=>`<option value="${n}"${String(cur)===String(n)?' selected':''}>${n}</option>`).join('')}</select>`}
+function ageOf(note,birth){const m=(note||'').match(/(\d+)歳/); if(m)return m[1]+'歳'; if(birth)return (new Date().getFullYear()-Number(birth.slice(0,4)))+'歳'; return ''}
 function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function render(){
  if(!db)return;
  const q=document.getElementById('q').value, sex=document.getElementById('sex').value, st=document.getElementById('status').value, gr=document.getElementById('group').value;
- const res=db.exec("SELECT name,sex,note,sire,damsire,trainer,status,verified_at,source_url,group_no FROM horses ORDER BY name");
+ const res=db.exec("SELECT name,sex,note,sire,damsire,trainer,status,verified_at,source_url,group_no,birth_date FROM horses ORDER BY name");
  const rows=res.length?res[0].values:[];
  const lg=loadGroups().horses; const list=rows.filter(r=>(!q||[r[0],r[3],r[5]].some(v=>v&&v.includes(q)))&&(!sex||r[1]===sex)&&(!st||r[6]===st)&&(!gr||(gr==='none'?!lg[r[0]]:String(lg[r[0]]||'')===gr)));
- document.getElementById('rows').innerHTML=list.map(r=>`<tr><td><a class="horse" onclick="showHorse('${r[0]}')">${esc(r[0])}</a></td><td>${esc(r[1])}</td><td>${esc((r[2]||"").replace("2026年時点",""))}</td><td>${esc(r[6])}</td><td>${groupSelect('horses',r[0],lg[r[0]]||'')}</td></tr>`).join("");
+ document.getElementById('rows').innerHTML=list.map(r=>`<tr><td><a class="horse" onclick="showHorse('${r[0]}')">${esc(r[0])}</a></td><td>${esc(r[1])}</td><td>${esc(ageOf(r[2],r[10]))}</td><td>${esc(r[6])}</td><td>${groupSelect('horses',r[0],lg[r[0]]||'')}</td></tr>`).join("");
  const races=db.exec("SELECT COUNT(*) FROM races")[0].values[0][0];
  document.getElementById('meta').textContent=`${list.length}頭を表示中（全${rows.length}頭／${races}レース）`;
 }
@@ -124,7 +125,7 @@ function showHorse(name){
  document.getElementById('horseDetail').innerHTML=`
  <div style="display:flex;justify-content:space-between;align-items:baseline">
  <div style="font-size:24px;font-weight:700">${esc(h[0])}</div>
- <div style="color:#9fb0c0">${esc(h[1])}・${esc((h[2]||"").replace("2026年時点",""))}・${esc(h[13])}</div></div>
+ <div style="color:#9fb0c0">${esc(h[1])}・${esc(ageOf(h[2],h[3]))}・${esc(h[13])}</div></div>
  <div style="margin-top:10px"><span style="color:#9fb0c0;font-size:13px">グループ</span> ${groupSelect('horses',h[0],lg[h[0]]||'')}</div>
  <details open><summary>血統（家系図）</summary><div class="body">
  <table class="ped">
