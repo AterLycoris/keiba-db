@@ -29,20 +29,20 @@ a{color:#7cc4ff}
 <div class="controls">
 <input id="q" type="search" placeholder="馬名・父・調教師で検索" size="28">
 <select id="sex"><option value="">性別すべて</option><option>牡</option><option>牝</option><option>せん</option></select>
-<select id="group"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option></select>
+<select id="group"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option><option value="none">未設定</option></select>
 <select id="status"><option value="">状態すべて</option><option>現役</option><option>休養中</option><option>引退</option><option>不明</option></select>
 </div>
 </header>
 <main>
 <section id="tabHorses">
 <table>
-<thead><tr><th>馬名</th><th>性別</th><th>年齢</th><th>父</th><th>母父</th><th>調教師</th><th>状態</th><th>確認日時</th><th>出典</th></tr></thead>
+<thead><tr><th>馬名</th><th>性別</th><th>年齢</th><th>父</th><th>母父</th><th>調教師</th><th>状態</th><th>確認日時</th><th>出典</th><th>グループ</th></tr></thead>
 <tbody id="rows"></tbody>
 </table>
 <div class="meta" id="meta">読み込み中…</div>
 </section>
 <section id="tabRaces" hidden>
-<div class="controls"><select id="raceGroup"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option></select><select id="race"></select></div>
+<div class="controls"><select id="raceGroup"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option><option value="none">未設定</option></select><select id="race"></select></div>
 <div class="meta" id="raceInfo"></div>
 <table>
 <thead><tr><th>着順</th><th>馬番</th><th>馬名</th><th>性別</th><th>騎手</th><th>タイム</th><th>着差</th></tr></thead>
@@ -54,27 +54,33 @@ a{color:#7cc4ff}
 <footer><button id="btnHorses" class="active">馬</button><button id="btnRaces">レース</button></footer>
 <script>
 let db=null;
+const LS_KEY='keiba-groups-v1';
+function loadGroups(){try{return JSON.parse(localStorage.getItem(LS_KEY))||{horses:{},races:{}}}catch(e){return{horses:{},races:{}}}}
+function saveGroup(kind,key,val){const g=loadGroups(); if(val)g[kind][key]=val; else delete g[kind][key]; localStorage.setItem(LS_KEY,JSON.stringify(g));}
+function groupSelect(kind,key,cur){return `<select onchange="saveGroup('${kind}','${key}',this.value);${kind==='horses'?'render()':'fillRaces();renderRace();'}"><option value="">未設定</option>${[1,2,3,4,5].map(n=>`<option value="${n}"${String(cur)===String(n)?' selected':''}>${n}</option>`).join('')}</select>`}
 function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function render(){
  if(!db)return;
  const q=document.getElementById('q').value, sex=document.getElementById('sex').value, st=document.getElementById('status').value, gr=document.getElementById('group').value;
  const res=db.exec("SELECT name,sex,note,sire,damsire,trainer,status,verified_at,source_url,group_no FROM horses ORDER BY name");
  const rows=res.length?res[0].values:[];
- const list=rows.filter(r=>(!q||[r[0],r[3],r[5]].some(v=>v&&v.includes(q)))&&(!sex||r[1]===sex)&&(!st||r[6]===st)&&(!gr||String(r[9])===gr));
- document.getElementById('rows').innerHTML=list.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc((r[2]||"").replace("2026年時点",""))}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td><td>${esc((r[7]||"").slice(0,10))}</td><td>${r[8]?`<a href="${esc(r[8])}">出典</a>`:""}</td></tr>`).join("");
+ const lg=loadGroups().horses; const list=rows.filter(r=>(!q||[r[0],r[3],r[5]].some(v=>v&&v.includes(q)))&&(!sex||r[1]===sex)&&(!st||r[6]===st)&&(!gr||(gr==='none'?!lg[r[0]]:String(lg[r[0]]||'')===gr)));
+ document.getElementById('rows').innerHTML=list.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc((r[2]||"").replace("2026年時点",""))}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td><td>${esc((r[7]||"").slice(0,10))}</td><td>${r[8]?`<a href="${esc(r[8])}">出典</a>`:""}</td><td>${groupSelect('horses',r[0],lg[r[0]]||'')}</td></tr>`).join("");
  const races=db.exec("SELECT COUNT(*) FROM races")[0].values[0][0];
  document.getElementById('meta').textContent=`${list.length}頭を表示中（全${rows.length}頭／${races}レース）`;
 }
 function fillRaces(){
  const gr=document.getElementById('raceGroup').value;
- const races=db.exec(`SELECT race_id,race_date,racecourse,race_name,grade,group_no FROM races ${gr?`WHERE group_no=${Number(gr)}`:""} ORDER BY race_date DESC`)[0].values;
- document.getElementById('race').innerHTML=races.map(r=>`<option value="${r[0]}">${esc(r[1])} ${esc(r[2])} ${esc(r[3])}（${esc(r[4])}／G${esc(r[5])}）</option>`).join("");
+ const lg=loadGroups().races;
+ const all=db.exec("SELECT race_id,race_date,racecourse,race_name,grade FROM races ORDER BY race_date DESC")[0].values;
+ const races=all.filter(r=>!gr||(gr==='none'?!lg[r[0]]:String(lg[r[0]]||'')===gr));
+ document.getElementById('race').innerHTML=races.map(r=>`<option value="${r[0]}">${esc(r[1])} ${esc(r[2])} ${esc(r[3])}（${esc(r[4])}${lg[r[0]]?'／G'+lg[r[0]]:''}）</option>`).join("");
 }
 function renderRace(){
  if(!db)return;
  const id=document.getElementById('race').value;
  const info=db.exec(`SELECT race_date,racecourse,race_name,grade,surface,distance_m,weather,going,cushion_value,moisture_goal_pct,moisture_4c_pct,source_url FROM races WHERE race_id=${Number(id)}`)[0].values[0];
- document.getElementById('raceInfo').innerHTML=`${esc(info[0])} ${esc(info[1])} ${esc(info[2])}（${esc(info[3])}）${esc(info[4])}${esc(info[5])}m`+
+ const lgR=loadGroups().races; document.getElementById('raceInfo').innerHTML=`${esc(info[0])} ${esc(info[1])} ${esc(info[2])}（${esc(info[3])}）${esc(info[4])}${esc(info[5])}m`+
   (info[6]?` 天候:${esc(info[6])}`:"")+(info[7]?` 馬場:${esc(info[7])}`:"")+
   (info[8]!=null?` クッション値:${esc(info[8])}`:"")+
   (info[9]!=null?` 含水率ゴール前:${esc(info[9])}%`:"")+
