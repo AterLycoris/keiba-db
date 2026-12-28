@@ -526,14 +526,14 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 546,120,5,1,2:15.1,-0.1,34.5,7-7-7-7,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
 547,121,3,5,1:46.7,0.8,34.0,2-2,,2026-12-28,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
 548,122,2,1,2:27.05,-0.2,,5-5-5-4,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105143,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
-549,123,8,5,,,,,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021103272/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
-550,124,7,8,1:56.8,0.6,34.6,5-6-5-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021106787/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+549,123,8,5,,2.76馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T13:05:50+09:00,2026-12-28T18:55:05+09:00
+550,124,7,8,1:56.8,同着,34.6,5-6-5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T13:05:50+09:00,2026-12-28T18:55:05+09:00
 551,125,4,1,2:39.8,-0.1,34.9,3-3-4-3,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2021105369,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
-552,126,1,2,1:57.3,0.3,34.7,4-4-6-2,,2026-12-28,https://own.netkeiba.com/db/horse.html?id=2022105102,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
-553,126,10,3,1:57.3,0.3,33.9,11-10-14-13,,2026-12-28,https://db.netkeiba.com/horse/result/2022105519/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+552,126,1,2,1:57.3,1 1/2,34.7,4-4-6-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T13:05:50+09:00,2026-12-28T18:55:05+09:00
+553,126,10,3,1:57.3,クビ,33.9,11-10-14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T13:05:50+09:00,2026-12-28T18:55:05+09:00
 554,127,6,1,1:59.9,-0.1,34.5,5-5-4-4,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2020103060/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
-555,128,16,9,2:01.6,,,,,2026-12-28,https://db.netkeiba.com/horse/result/2020190005/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
-556,129,12,1,3:14.0,0.0,35.3,6-7-6-5,,2026-12-28,https://db.netkeiba.com/horse/2021105521/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
+555,128,16,9,2:01.60,6 3/4,,7-7-8-8-9,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T13:05:50+09:00,2026-12-28T18:55:05+09:00
+556,129,12,1,3:14.0,,35.3,6-7-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T13:05:50+09:00,2026-12-28T18:55:05+09:00
 557,130,5,6,2:01.9,0.5,34.7,5-5,,2026-12-28T13:03:53+09:00,https://db.netkeiba.com/horse/result/2021100651/,2026-12-28T13:05:50+09:00,2026-12-28T13:05:50+09:00
 558,132,4,1,2:32.9,,34.5,5-6-6-4,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2025/054.html,2026-12-28T13:05:50+09:00,2026-12-28T18:52:42+09:00
 559,131,1,1,2:23.7,,34.2,4-3-2-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2025.html,2026-12-28T13:05:50+09:00,2026-12-28T18:52:42+09:00
@@ -1077,3 +1077,67 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1581,134,578,5,,短アタマ,,,,2026-12-28,https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf,2026-12-28T18:52:42+09:00,2026-12-28T18:52:42+09:00
 1582,134,577,6,,1 1/2,,,,2026-12-28,https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf,2026-12-28T18:52:42+09:00,2026-12-28T18:52:42+09:00
 1583,134,576,7,,4,,,,2026-12-28,https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf,2026-12-28T18:52:42+09:00,2026-12-28T18:52:42+09:00
+1585,129,191,2,3:14.0,アタマ,34.9,14-14-12-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1586,129,491,3,3:14.5,3,36.0,8-8-6-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1587,129,488,4,3:14.8,2,36.4,4-3-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1588,129,223,5,3:15.0,1 1/4,36.7,2-2-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1589,129,561,6,3:15.1,クビ,36.6,12-12-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1590,129,402,7,3:15.7,3 1/2,36.9,11-10-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1591,129,582,8,3:15.9,1,37.0,9-8-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1592,129,455,9,3:17.0,7,37.1,14-14-14-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1593,129,465,10,3:17.1,1,38.6,2-3-3-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1594,129,512,11,3:17.5,2 1/2,38.9,6-6-3-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1595,129,581,12,3:20.0,大差,37.6,12-12-15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1596,129,584,13,3:20.3,1 1/2,40.5,9-10-13-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1597,129,583,14,3:20.4,1/2,40.8,1-1-6-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1598,129,388,15,3:20.4,アタマ,40.9,5-5-9-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1599,126,237,1,1:57.0,,34.1,8-8-8-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1602,126,129,4,1:57.4,1/2,34.3,6-6-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1603,126,299,5,1:57.4,アタマ,34.5,9-10-8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1604,126,386,6,1:57.6,1,33.8,16-17-17-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1605,126,363,7,1:57.7,1,33.9,14-14-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1606,126,542,8,1:57.9,1,35.5,17-18-3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1607,126,446,9,1:57.9,クビ,34.7,14-14-13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1608,126,295,10,1:58.0,クビ,34.6,12-12-14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1609,126,422,11,1:58.0,ハナ,34.9,9-8-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1610,126,393,12,1:58.0,クビ,35.5,2-2-4-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1611,126,572,13,1:58.1,1/2,35.3,4-4-8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1612,126,586,14,1:58.2,クビ,35.7,3-3-4-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1613,126,197,15,1:58.2,クビ,36.0,18-14-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1614,126,585,16,1:58.6,2,35.1,12-12-14-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1615,126,167,17,1:58.6,1/2,36.0,6-6-6-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1616,126,587,18,1:58.9,1 1/2,36.7,1-1-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1617,124,560,1,1:56.2,,34.1,4-4-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1618,124,563,2,1:56.4,1,33.8,8-9-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1619,124,244,3,1:56.5,1,33.5,14-14-14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1620,124,45,4,1:56.5,ハナ,33.8,8-8-10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1621,124,216,5,1:56.6,クビ,34.8,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1622,124,561,6,1:56.6,クビ,34.2,7-7-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1623,124,106,7,1:56.6,ハナ,34.6,3-3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1624,124,219,8,1:56.8,1 1/4,34.0,12-11-11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1626,124,562,10,1:56.9,1/2,33.5,15-15-15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1627,124,588,11,1:56.9,ハナ,34.4,8-9-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1628,124,589,12,1:57.1,3/4,34.2,12-11-13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1629,124,137,13,1:57.3,1 1/2,34.5,11-11-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1630,124,590,14,1:57.7,2 1/2,36.6,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1631,124,490,15,1:58.3,4,36.1,5-4-5-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1632,128,592,1,2:00.51,,,4-4-3-2-1,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1633,128,591,2,2:00.80,1 3/4,,11-11-10-9-2,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1634,128,559,3,2:00.85,2,,5-5-5-5-3,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1635,128,525,4,2:00.96,2 3/4,,6-6-6-7-4,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1636,128,595,5,2:00.98,3,,2-2-2-1-5,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1637,128,518,6,2:00.99,3,,8-8-9-10-6,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1638,128,523,7,2:01.11,3 3/4,,3-3-4-4-7,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1639,128,594,8,2:01.27,4 3/4,,9-10-11-11-8,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1641,128,593,10,2:01.91,8 3/4,,1-1-1-3-10,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1642,128,596,,,,,10-9-7-6,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2025/04/27&racecourse=ST&RaceNo=8,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1643,123,603,1,1:45.84,,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1644,123,515,2,,0.01馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1645,123,601,3,,1.28馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1646,123,598,4,,2.18馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1648,123,597,6,,3.21馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1649,123,604,7,,3.46馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1650,123,596,8,,3.72馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1651,123,599,9,,3.97馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1652,123,602,10,,5.71馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1653,123,600,11,,10.45馬身,,,,2026-12-28,https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
