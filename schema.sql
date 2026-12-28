@@ -82,7 +82,9 @@ CREATE TABLE IF NOT EXISTS races (
   racecourse     TEXT NOT NULL,
   race_number    INTEGER,
   race_name      TEXT NOT NULL,
-  grade          TEXT,                -- GⅠ / GⅡ / GⅢ / JpnⅠ / OP / L 等
+  grade          TEXT,                -- GⅠ / GⅡ / GⅢ / JpnⅠ / OP / L 等（公式表記）
+  grade_class    TEXT,                -- 集計用正規化: GⅠ/GⅡ/GⅢ/JpnⅠ/JpnⅡ/JpnⅢ/L/OP/3勝クラス/2勝クラス/1勝クラス/未勝利/新馬/条件戦
+  age_condition  TEXT,                -- 2歳/3歳/3歳以上/4歳以上 等
   surface        TEXT CHECK (surface IN ('芝','ダート','障害')),
   distance_m     INTEGER,
   direction      TEXT,                -- 右 / 左 / 直線
@@ -106,7 +108,7 @@ CREATE TABLE IF NOT EXISTS races_history (
   history_id    INTEGER PRIMARY KEY AUTOINCREMENT,
   race_id       INTEGER NOT NULL,
   race_date     TEXT, racecourse TEXT, race_number INTEGER, race_name TEXT,
-  grade TEXT, surface TEXT, distance_m INTEGER, direction TEXT, course_note TEXT,
+  grade TEXT, grade_class TEXT, age_condition TEXT, surface TEXT, distance_m INTEGER, direction TEXT, course_note TEXT,
   weather TEXT, going TEXT, cushion_value REAL,
   moisture_goal_pct REAL, moisture_4c_pct REAL, going_measured_at TEXT,
   post_time TEXT, verified_at TEXT, source_url TEXT,

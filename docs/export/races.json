@@ -21,7 +21,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html",
   "created_at": "2026-12-28T09:53:43+09:00",
   "updated_at": "2026-12-28T13:27:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 2,
@@ -45,7 +47,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html",
   "created_at": "2026-12-28T11:07:53+09:00",
   "updated_at": "2026-12-28T16:03:18+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 3,
@@ -69,7 +73,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T16:03:18+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 4,
@@ -93,7 +99,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T16:03:18+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 5,
@@ -117,7 +125,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T16:00:35+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 6,
@@ -141,7 +151,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T16:00:35+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 7,
@@ -165,7 +177,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T16:00:35+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 8,
@@ -189,7 +203,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T16:00:35+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 9,
@@ -213,7 +229,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T16:00:35+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 10,
@@ -237,7 +255,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:56:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 11,
@@ -261,7 +281,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:56:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 12,
@@ -285,7 +307,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:56:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 13,
@@ -309,7 +333,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:56:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 14,
@@ -333,7 +359,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:56:52+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 15,
@@ -357,7 +385,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:52:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 16,
@@ -381,7 +411,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:52:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 17,
@@ -405,7 +437,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:52:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 18,
@@ -429,7 +463,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:52:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 19,
@@ -453,7 +489,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:52:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 20,
@@ -477,7 +515,9 @@
   "source_url": "https://keiba.jp/db/race/202611290512/raceresult.html",
   "created_at": "2026-12-28T11:07:54+09:00",
   "updated_at": "2026-12-28T15:48:25+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 21,
@@ -501,7 +541,9 @@
   "source_url": "https://pc.keibalab.jp/db/race/202612060711/raceresult.html",
   "created_at": "2026-12-28T11:07:55+09:00",
   "updated_at": "2026-12-28T15:48:25+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 22,
@@ -525,7 +567,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
   "updated_at": "2026-12-28T15:48:25+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 23,
@@ -549,7 +593,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
   "updated_at": "2026-12-28T15:48:25+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 24,
@@ -573,7 +619,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
   "updated_at": "2026-12-28T15:48:25+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 25,
@@ -597,7 +645,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:26+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 26,
@@ -621,7 +671,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:26+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "2歳"
  },
  {
   "race_id": 27,
@@ -645,7 +697,9 @@
   "source_url": "https://www.jra.go.jp/datafile/seiseki/replay/2022/106.html",
   "created_at": "2026-12-28T13:05:26+09:00",
   "updated_at": "2026-12-28T19:20:12+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 28,
@@ -669,7 +723,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html",
   "created_at": "2026-12-28T13:05:26+09:00",
   "updated_at": "2026-12-28T19:20:12+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 29,
@@ -693,7 +749,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
   "created_at": "2026-12-28T13:05:26+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": null
  },
  {
   "race_id": 30,
@@ -717,7 +775,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021106787/",
   "created_at": "2026-12-28T13:05:26+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 31,
@@ -741,7 +801,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "条件戦",
+  "age_condition": null
  },
  {
   "race_id": 32,
@@ -765,7 +827,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 33,
@@ -789,7 +853,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105898/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": null
  },
  {
   "race_id": 34,
@@ -813,7 +879,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 35,
@@ -837,7 +905,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 36,
@@ -861,7 +931,9 @@
   "source_url": "https://www.france-galop.com/en/content/eu80000-prince-dorange-gr3-horizon-dore-now-one-europes-top-3yo-geldings",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T19:20:12+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 37,
@@ -885,7 +957,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021106787/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "2歳"
  },
  {
   "race_id": 38,
@@ -909,7 +983,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021106787/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:39+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "2歳"
  },
  {
   "race_id": 39,
@@ -933,7 +1009,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 40,
@@ -957,7 +1035,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 41,
@@ -981,7 +1061,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 42,
@@ -1005,7 +1087,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105898/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 43,
@@ -1029,7 +1113,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "2歳"
  },
  {
   "race_id": 44,
@@ -1053,7 +1139,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021106787/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "2歳"
  },
  {
   "race_id": 45,
@@ -1077,7 +1165,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 46,
@@ -1101,7 +1191,9 @@
   "source_url": "https://db.netkeiba.com/horse/2021105521/",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": null
  },
  {
   "race_id": 47,
@@ -1125,7 +1217,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
   "created_at": "2026-12-28T13:05:27+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 48,
@@ -1149,7 +1243,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202303071120231125/23",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T19:20:12+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 50,
@@ -1173,7 +1269,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 51,
@@ -1197,7 +1295,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "2歳"
  },
  {
   "race_id": 52,
@@ -1221,7 +1321,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T19:20:12+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 53,
@@ -1245,7 +1347,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105829/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": null
  },
  {
   "race_id": 54,
@@ -1269,7 +1373,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳"
  },
  {
   "race_id": 55,
@@ -1293,7 +1399,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021106787/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:40+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳"
  },
  {
   "race_id": 56,
@@ -1317,7 +1425,9 @@
   "source_url": "https://db.netkeiba.com/horse/2021105521/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": null
  },
  {
   "race_id": 57,
@@ -1341,7 +1451,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/006.html",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T19:20:12+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 58,
@@ -1365,7 +1477,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "3歳"
  },
  {
   "race_id": 59,
@@ -1389,7 +1503,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 60,
@@ -1413,7 +1529,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021103272/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 61,
@@ -1437,7 +1555,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "4歳以上"
  },
  {
   "race_id": 62,
@@ -1461,7 +1581,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/024.html",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T19:15:57+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 63,
@@ -1485,7 +1607,9 @@
   "source_url": "https://db.netkeiba.com/horse/2021105521/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 64,
@@ -1509,7 +1633,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:28+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "4歳以上"
  },
  {
   "race_id": 65,
@@ -1533,7 +1659,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 66,
@@ -1557,7 +1685,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/031.html",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T19:15:57+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 67,
@@ -1581,7 +1711,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/034.html",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T19:15:57+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 68,
@@ -1605,7 +1737,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "4歳以上"
  },
  {
   "race_id": 69,
@@ -1629,7 +1763,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 70,
@@ -1653,7 +1789,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 71,
@@ -1677,7 +1815,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/044.html",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T19:15:57+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 72,
@@ -1701,7 +1841,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:41+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "3歳"
  },
  {
   "race_id": 73,
@@ -1725,7 +1867,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/046.html",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T19:15:57+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 74,
@@ -1749,7 +1893,9 @@
   "source_url": "https://www.france-galop.com/en/content/eu80000-hedouville-gr3-no-rush-goliath",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T19:11:32+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 75,
@@ -1773,7 +1919,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "3歳"
  },
  {
   "race_id": 76,
@@ -1797,7 +1945,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 77,
@@ -1821,7 +1971,9 @@
   "source_url": "https://www.france-galop.com/en/content/eu130000-grand-prix-de-chantilly-gr2-junko-home-again",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T19:11:32+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 78,
@@ -1845,7 +1997,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 79,
@@ -1869,7 +2023,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2022105102",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 80,
@@ -1893,7 +2049,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105829/",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 81,
@@ -1917,7 +2075,9 @@
   "source_url": "https://db.netkeiba.com/horse/2021105521/",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 82,
@@ -1941,7 +2101,9 @@
   "source_url": "https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf",
   "created_at": "2026-12-28T13:05:29+09:00",
   "updated_at": "2026-12-28T19:11:32+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 83,
@@ -1965,7 +2127,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 84,
@@ -1989,7 +2153,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 85,
@@ -2013,7 +2179,9 @@
   "source_url": "https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T19:11:32+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 86,
@@ -2037,7 +2205,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 87,
@@ -2061,7 +2231,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2022105519/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": null
  },
  {
   "race_id": 88,
@@ -2085,7 +2257,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105829/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 89,
@@ -2109,7 +2283,9 @@
   "source_url": "https://db.netkeiba.com/horse/2021105521/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "3勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 90,
@@ -2133,7 +2309,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "3歳"
  },
  {
   "race_id": 91,
@@ -2157,7 +2335,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "3歳"
  },
  {
   "race_id": 92,
@@ -2181,7 +2361,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 93,
@@ -2205,7 +2387,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/084.html",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T19:11:32+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 94,
@@ -2229,7 +2413,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202404051120240916/04",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T19:07:31+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 95,
@@ -2253,7 +2439,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/087.html",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T19:07:31+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 96,
@@ -2277,7 +2465,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2022105519/",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 97,
@@ -2301,7 +2491,9 @@
   "source_url": "https://www.france-galop.com/en/content/eu130000-conseil-de-paris-gr2-goliath-back-war-path",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T19:07:31+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 98,
@@ -2325,7 +2517,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
   "created_at": "2026-12-28T13:05:30+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 99,
@@ -2349,7 +2543,9 @@
   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 100,
@@ -2373,7 +2569,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 101,
@@ -2397,7 +2595,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2024.html",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T19:07:31+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 102,
@@ -2421,7 +2621,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/105.html",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T19:07:31+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 103,
@@ -2445,7 +2647,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 104,
@@ -2469,7 +2673,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T19:01:31+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 105,
@@ -2493,7 +2699,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:43+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 106,
@@ -2517,7 +2725,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2024/110.html",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T19:01:30+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 107,
@@ -2541,7 +2751,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105829/",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 108,
@@ -2565,7 +2777,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2024.html",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T19:01:30+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 109,
@@ -2589,7 +2803,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T19:01:30+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 110,
@@ -2613,7 +2829,9 @@
   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳"
  },
  {
   "race_id": 111,
@@ -2637,7 +2855,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "4歳以上"
  },
  {
   "race_id": 112,
@@ -2661,7 +2881,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202501071120250119/07",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T19:01:30+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 113,
@@ -2685,7 +2907,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/008.html",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T18:57:56+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 114,
@@ -2709,7 +2933,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 115,
@@ -2733,7 +2959,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/016.html",
   "created_at": "2026-12-28T13:05:31+09:00",
   "updated_at": "2026-12-28T18:57:56+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 116,
@@ -2757,7 +2985,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/018.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:57:55+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 117,
@@ -2781,7 +3011,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "4歳以上"
  },
  {
   "race_id": 118,
@@ -2805,7 +3037,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 119,
@@ -2829,7 +3063,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105829/",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "3勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 120,
@@ -2853,7 +3089,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "4歳以上"
  },
  {
   "race_id": 121,
@@ -2877,7 +3115,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202502011120250329/8B",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:57:55+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 122,
@@ -2901,7 +3141,9 @@
   "source_url": "https://jra.jp/keiba/overseas/race/2025dubai/sc/kaiko.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:57:56+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 123,
@@ -2925,7 +3167,9 @@
   "source_url": "https://jra.jp/keiba/overseas/race/2025dubai/turf/kaiko.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:55:05+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 124,
@@ -2949,7 +3193,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2025.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:55:05+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 125,
@@ -2973,7 +3219,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105369",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "OP",
+  "age_condition": null
  },
  {
   "race_id": 126,
@@ -2997,7 +3245,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:55:05+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 127,
@@ -3021,7 +3271,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 128,
@@ -3045,7 +3297,9 @@
   "source_url": "https://jra.jp/keiba/overseas/race/2025hkch/qe2/kaiko.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:55:05+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 129,
@@ -3069,7 +3323,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2025.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:55:05+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 130,
@@ -3093,7 +3349,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 131,
@@ -3117,7 +3375,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/derby/result/derby2025.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:52:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 132,
@@ -3141,7 +3401,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/054.html",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T18:52:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 133,
@@ -3165,7 +3427,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:32+09:00",
   "updated_at": "2026-12-28T13:05:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "3勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 134,
@@ -3189,7 +3453,9 @@
   "source_url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:52:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 135,
@@ -3213,7 +3479,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T13:05:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 136,
@@ -3237,7 +3505,9 @@
   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T13:05:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳以上"
  },
  {
   "race_id": 137,
@@ -3261,7 +3531,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2025.html",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:52:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 138,
@@ -3285,7 +3557,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T13:05:45+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "3勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 139,
@@ -3309,7 +3583,9 @@
   "source_url": "https://www.zone-turf.fr/cheval/junko-1711714/",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:52:42+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 140,
@@ -3333,7 +3609,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021105829/",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T13:05:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 141,
@@ -3357,7 +3635,9 @@
   "source_url": "https://www.france-galop.com/sites/default/files/2025-09/25plat17.pdf",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:48:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 142,
@@ -3381,7 +3661,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/074.html",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:44:06+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 143,
@@ -3405,7 +3687,9 @@
   "source_url": "https://jra.jp/keiba/overseas/race/2025ins/kaiko.html",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:48:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 144,
@@ -3429,7 +3713,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T13:05:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 145,
@@ -3453,7 +3739,9 @@
   "source_url": "https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:48:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 146,
@@ -3477,7 +3765,9 @@
   "source_url": "https://own.jra.jp/datafile/seiseki/replay/2025/083.html",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:40:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 147,
@@ -3501,7 +3791,9 @@
   "source_url": "https://jra.jp/news/202509/091504.html",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:48:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 148,
@@ -3525,7 +3817,9 @@
   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T13:05:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 149,
@@ -3549,7 +3843,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/087.html",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T18:40:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 150,
@@ -3573,7 +3869,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021100651/",
   "created_at": "2026-12-28T13:05:33+09:00",
   "updated_at": "2026-12-28T13:05:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "3勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 151,
@@ -3597,7 +3895,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023102979/",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 152,
@@ -3621,7 +3921,9 @@
   "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:44:06+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 153,
@@ -3645,7 +3947,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/091.html",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:40:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 154,
@@ -3669,7 +3973,9 @@
   "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:44:06+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 155,
@@ -3693,7 +3999,9 @@
   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:46+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "2勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 156,
@@ -3717,7 +4025,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2021106787/",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 157,
@@ -3741,7 +4051,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023102979/",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "JpnⅢ",
+  "age_condition": null
  },
  {
   "race_id": 158,
@@ -3765,7 +4077,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023107089/",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 159,
@@ -3789,7 +4103,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/101.html",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:35:20+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 160,
@@ -3813,7 +4129,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2025.html",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:35:20+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 161,
@@ -3837,7 +4155,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023107247/",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "新馬",
+  "age_condition": "2歳"
  },
  {
   "race_id": 162,
@@ -3861,7 +4181,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2022105102",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 163,
@@ -3885,7 +4207,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/109.html",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:35:20+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 164,
@@ -3909,7 +4233,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2025/111.html",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:32:07+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 165,
@@ -3933,7 +4259,9 @@
   "source_url": "https://jra.jp/keiba/overseas/race/2025hkir/vase/kaiko.html",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T18:44:06+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 166,
@@ -3957,7 +4285,9 @@
   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9",
   "created_at": "2026-12-28T13:05:34+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "3勝クラス",
+  "age_condition": null
  },
  {
   "race_id": 167,
@@ -3981,7 +4311,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023107247/",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "未勝利",
+  "age_condition": "2歳"
  },
  {
   "race_id": 168,
@@ -4005,7 +4337,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023102979/",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "OP",
+  "age_condition": null
  },
  {
   "race_id": 169,
@@ -4029,7 +4363,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202505071120251227/F4",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:32:07+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 170,
@@ -4053,7 +4389,9 @@
   "source_url": "https://own.netkeiba.com/db/horse.html?id=2021105143",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T13:05:47+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 171,
@@ -4077,7 +4415,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023102979/",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T13:05:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "1勝クラス",
+  "age_condition": "3歳"
  },
  {
   "race_id": 172,
@@ -4101,7 +4441,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:32:07+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 173,
@@ -4125,7 +4467,9 @@
   "source_url": "https://jra.jp/news/202602/021506.html",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:48:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 174,
@@ -4149,7 +4493,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2026/017.html",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:32:07+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 175,
@@ -4173,7 +4519,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2026/016.html",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:32:07+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 176,
@@ -4197,7 +4545,9 @@
   "source_url": "https://own.jra.jp/datafile/seiseki/replay/2026/018.html",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:28:00+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 177,
@@ -4221,7 +4571,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2026/026.html",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:28:00+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 178,
@@ -4245,7 +4597,9 @@
   "source_url": "https://own.jra.jp/datafile/seiseki/replay/2026/032.html",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:28:00+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 179,
@@ -4269,7 +4623,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011120260328/07",
   "created_at": "2026-12-28T13:05:35+09:00",
   "updated_at": "2026-12-28T18:28:00+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 180,
@@ -4293,7 +4649,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2023102979/",
   "created_at": "2026-12-28T13:05:48+09:00",
   "updated_at": "2026-12-28T13:05:48+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "L",
+  "age_condition": null
  },
  {
   "race_id": 181,
@@ -4317,7 +4675,9 @@
   "source_url": "https://jra.jp/keiba/overseas/race/2026hkch/qe2/kaiko.html",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:44:06+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 184,
@@ -4341,7 +4701,9 @@
   "source_url": "https://www.thoroughbreddailynews.com/goliath-back-in-the-winning-groove-at-chantilly/",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:40:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 186,
@@ -4365,7 +4727,9 @@
   "source_url": "https://keibadrive.com/race/20260620-ascot-2/",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:40:34+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 187,
@@ -4389,7 +4753,9 @@
   "source_url": "https://own.jra.jp/datafile/seiseki/replay/2026/060.html",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:27:59+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 188,
@@ -4413,7 +4779,9 @@
   "source_url": "https://db.netkeiba.com/horse/result/2020103060/",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T13:05:49+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 190,
@@ -4437,7 +4805,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2026/074.html",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:23:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 191,
@@ -4461,7 +4831,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604041120260913/68",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:23:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 192,
@@ -4485,7 +4857,9 @@
   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604061120260920/71",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:23:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 193,
@@ -4509,7 +4883,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2026/088.html",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:23:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 194,
@@ -4533,7 +4909,9 @@
   "source_url": "https://keibadrive.com/race/20260927-cologne-5/",
   "created_at": "2026-12-28T13:05:49+09:00",
   "updated_at": "2026-12-28T18:35:20+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 195,
@@ -4557,7 +4935,9 @@
   "source_url": "https://jra.jp/keiba/overseas/race/2026arc/kaiko.html",
   "created_at": "2026-12-28T13:05:50+09:00",
   "updated_at": "2026-12-28T18:35:20+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅠ",
+  "age_condition": null
  },
  {
   "race_id": 196,
@@ -4581,7 +4961,9 @@
   "source_url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B9",
   "created_at": "2026-12-28T13:05:50+09:00",
   "updated_at": "2026-12-28T13:05:50+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 198,
@@ -4605,7 +4987,9 @@
   "source_url": "https://jra.jp/datafile/seiseki/replay/2026/101.html",
   "created_at": "2026-12-28T13:05:50+09:00",
   "updated_at": "2026-12-28T18:23:44+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅡ",
+  "age_condition": null
  },
  {
   "race_id": 200,
@@ -4629,7 +5013,9 @@
   "source_url": "https://www.sanspo.com/race/article/general/20261227-JCNPHR27XNH35E3DZTPBTXQQRQ/",
   "created_at": "2026-12-28T15:22:09+09:00",
   "updated_at": "2026-12-28T15:22:09+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 201,
@@ -4653,7 +5039,9 @@
   "source_url": "https://www.sanspo.com/race/article/general/20261227-CSBMXUFG5VDC5BY4A6LBFGE5LM/",
   "created_at": "2026-12-28T15:22:09+09:00",
   "updated_at": "2026-12-28T15:22:09+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 202,
@@ -4677,7 +5065,9 @@
   "source_url": "https://www.keibanomiryoku.com/article/fairy-stakes-2027-entry.html",
   "created_at": "2026-12-28T15:22:09+09:00",
   "updated_at": "2026-12-28T15:22:09+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  },
  {
   "race_id": 203,
@@ -4701,6 +5091,8 @@
   "source_url": "https://www.keibanomiryoku.com/%e3%82%b7%e3%83%b3%e3%82%b6%e3%83%b3%e8%a8%98%e5%bf%b5",
   "created_at": "2026-12-28T15:22:09+09:00",
   "updated_at": "2026-12-28T15:22:09+09:00",
-  "group_no": null
+  "group_no": null,
+  "grade_class": "GⅢ",
+  "age_condition": null
  }
 ]

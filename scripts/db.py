@@ -5,6 +5,7 @@
 推測・評価は入れない。一次情報と出典・確認日時を一緒に保存する。
 """
 import json
+import re
 import sqlite3
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -42,7 +43,7 @@ HORSE_COLS = [
 ]
 
 RACE_COLS = [
-    "race_date", "racecourse", "race_number", "race_name", "grade",
+    "race_date", "racecourse", "race_number", "race_name", "grade", "grade_class", "age_condition",
     "surface", "distance_m", "direction", "course_note", "weather", "going",
     "cushion_value", "moisture_goal_pct", "moisture_4c_pct",
     "going_measured_at", "post_time", "verified_at", "source_url", "group_no",
@@ -84,6 +85,31 @@ def _upsert_with_history(con, table, history_table, id_col, cols, data,
     return old[id_col], "updated"
 
 
+def normalize_grade(grade):
+    """公式表記から集計用 grade_class と age_condition を導く。"""
+    if not grade:
+        return None, None
+    g = grade.strip()
+    age = None
+    m = re.match(r"^(\d歳(?:以上|上)?)", g)
+    if m:
+        age = m.group(1).replace("歳上", "歳以上")
+        rest = g[m.end():]
+    else:
+        rest = g
+    if rest in ("GⅠ","GⅡ","GⅢ","JpnⅠ","JpnⅡ","JpnⅢ","L","OP"):
+        return rest, age
+    if rest in ("3勝クラス","2勝クラス","1勝クラス"):
+        return rest, age
+    if "未勝利" in rest:
+        return "未勝利", age
+    if "新馬" in rest:
+        return "新馬", age
+    if rest in ("条件戦",):
+        return "条件戦", age
+    return rest, age
+
+
 def upsert_horse(data: dict, reason: str = "", changed_by: str = "えーくん"):
     with connect() as con:
         return _upsert_with_history(
@@ -114,6 +140,9 @@ def upsert_race(data: dict, reason: str = "", changed_by: str = "えーくん"):
         else:
             where = "race_date = ? AND racecourse = ? AND race_name = ?"
             params = (data["race_date"], data["racecourse"], data["race_name"])
+        if data.get("grade") and not data.get("grade_class"):
+            gc, age = normalize_grade(data["grade"])
+            data = {**data, "grade_class": gc, "age_condition": age}
         return _upsert_with_history(
             con, "races", "races_history", "race_id", RACE_COLS, data,
             where, params, "更新", reason, changed_by)
