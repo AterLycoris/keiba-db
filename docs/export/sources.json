@@ -15098,5 +15098,735 @@
   "is_primary": 0,
   "captured_at": "2026-12-28",
   "note": "マルキザ（MARQUISAT）の日本語表記確認。"
+ },
+ {
+  "source_id": 1511,
+  "url": "https://jra.jp/datafile/seiseki/replay/2024/084.html",
+  "title": "2024年 関西テレビ放送賞ローズステークス JRA公式結果",
+  "target_type": "結果",
+  "target_ref": "関西TVローズS 2024-09-15",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "発走15:35、天候曇・芝稍重（左回り2000m）、全15頭の着順・枠・馬番・騎手・斤量55.0・タイム・着差・コーナー通過順位・推定上り・馬体重（増減）・調教師・単勝人気、および単勝・複勝・枠連・ワイド・馬連・馬単・3連複・3連単の全払戻金と人気。ワイド2-10は24番人気、3連単は464番人気（netkeibaは22番・465番と表記が異なるためJRA公式を採用）。"
+ },
+ {
+  "source_id": 1512,
+  "url": "https://jra.jp/keiba/baba/archive/2024pdf/chukyo03.pdf",
+  "title": "2024年 第3回中京競馬 含水率・クッション値 JRA公式PDF",
+  "target_type": "馬場",
+  "target_ref": "関西TVローズS 2024-09-15",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第3日・第4日・第5日（2024年9月13日～16日）の日曜日（9月15日）分：芝クッション値9.1、芝含水率ゴール前14.4%・4コーナー14.3%。"
+ },
+ {
+  "source_id": 1513,
+  "url": "https://race.netkeiba.com/race/result.html?race_id=202407030411",
+  "title": "ローズS(G2) 結果・払戻 2024年9月15日 中京11R netkeiba",
+  "target_type": "オッズ",
+  "target_ref": "関西TVローズS 2024-09-15",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全15頭の単勝オッズ（最終）と人気・着順等の照合。払戻人気の一部（ワイド2-10、3連単）はJRA公式と異なるため払戻はJRA公式を採用。"
+ },
+ {
+  "source_id": 1514,
+  "url": "https://pre.smartrc.jp/v4/app/runners/2024091507030411?mode=jra&race_view=result&__smartrc_cookie_check=1",
+  "title": "スマート出馬表 2024年9月15日 中京11R 関西テレビ放送賞ローズステークス",
+  "target_type": "血統",
+  "target_ref": "関西TVローズS 2024-09-15",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全15頭の父・母父の確認（略記のある母父は各馬noteの出典で補完）。"
+ },
+ {
+  "source_id": 1515,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021104865/",
+  "title": "カニキュル スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "カニキュル",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1516,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105472/",
+  "title": "チェレスタ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "チェレスタ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1517,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021106550/",
+  "title": "タガノエルピーダ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "タガノエルピーダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1518,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105228/",
+  "title": "レディーヴァリュー スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "レディーヴァリュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1519,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021104103/",
+  "title": "サンセットビュー スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "サンセットビュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1520,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021102597/",
+  "title": "ラビットアイ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ラビットアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1521,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105581/",
+  "title": "フレミングフープ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "フレミングフープ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1522,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021104905/",
+  "title": "ザブライド スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ザブライド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1523,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105255/",
+  "title": "ハワイアンティアレ スポーツナビ馬ページ",
+  "target_type": "馬",
+  "target_ref": "ハワイアンティアレ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・調教師・馬主・生産者・産地・総合成績・本賞金＋付加賞金・デビュー戦・登録抹消表示の有無。"
+ },
+ {
+  "source_id": 1524,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/",
+  "title": "クイーンズウォーク 既存DB出典",
+  "target_type": "馬",
+  "target_ref": "クイーンズウォーク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存horses登録時の出典URL（DB読み取り）。詳細は既存note参照。"
+ },
+ {
+  "source_id": 1525,
+  "url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021101387/CD",
+  "title": "オーロラエックス 既存DB出典",
+  "target_type": "馬",
+  "target_ref": "オーロラエックス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存horses登録時の出典URL（DB読み取り）。詳細は既存note参照。"
+ },
+ {
+  "source_id": 1526,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021107098/",
+  "title": "ラヴァンダ 既存DB出典",
+  "target_type": "馬",
+  "target_ref": "ラヴァンダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存horses登録時の出典URL（DB読み取り）。詳細は既存note参照。"
+ },
+ {
+  "source_id": 1527,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2021103975/",
+  "title": "セキトバイースト 既存DB出典",
+  "target_type": "馬",
+  "target_ref": "セキトバイースト",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存horses登録時の出典URL（DB読み取り）。詳細は既存note参照。"
+ },
+ {
+  "source_id": 1528,
+  "url": "https://jra.jp/news/202612/121207.html",
+  "title": "サフィラ 既存DB出典",
+  "target_type": "馬",
+  "target_ref": "サフィラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存horses登録時の出典URL（DB読み取り）。詳細は既存note参照。"
+ },
+ {
+  "source_id": 1529,
+  "url": "https://db.netkeiba.com/horse/2021105898/",
+  "title": "レガレイラ 既存DB出典",
+  "target_type": "馬",
+  "target_ref": "レガレイラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "既存horses登録時の出典URL（DB読み取り）。詳細は既存note参照。"
+ },
+ {
+  "source_id": 1530,
+  "url": "https://en.netkeiba.com/db/horse/ped/2021105228/",
+  "title": "Lady Value Pedigree netkeiba",
+  "target_type": "馬",
+  "target_ref": "レディーヴァリュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "母Vegas Night（ベガスナイト）・母父Coronado's Questの確認。"
+ },
+ {
+  "source_id": 1531,
+  "url": "https://en.netkeiba.com/db/horse/ped/2021104103/",
+  "title": "Sunset View Pedigree netkeiba",
+  "target_type": "馬",
+  "target_ref": "サンセットビュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "母Goin to the Window（ゴーイントゥザウィンドウ）・母父Tapitの確認。"
+ },
+ {
+  "source_id": 1532,
+  "url": "https://en.netkeiba.com/db/horse/ped/2021104905/",
+  "title": "The Bride Pedigree netkeiba",
+  "target_type": "馬",
+  "target_ref": "ザブライド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "母Beatrix Kiddo（ビートリックスキッド）・母父Victory Noteの確認。"
+ },
+ {
+  "source_id": 1533,
+  "url": "https://en.netkeiba.com/db/horse/ped/2021105255/",
+  "title": "Hawaiian Tiare Pedigree netkeiba",
+  "target_type": "馬",
+  "target_ref": "ハワイアンティアレ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "母Moani Ke'ala（英語表記のまま）・母父Manhattan Cafeの確認。"
+ },
+ {
+  "source_id": 1534,
+  "url": "https://jra.jp/news/202407/072601.html",
+  "title": "2024キングジョージⅥ世＆クイーンエリザベスステークス（G1）の出馬表が確定",
+  "target_type": "race",
+  "target_ref": "キングジョージ6世＆クイーンエリザベスステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRAによる勝馬投票券の発売なしと明記。このためpayoutsは空配列。"
+ },
+ {
+  "source_id": 1535,
+  "url": "https://www.jairs.jp/contents/regist/2024/img/2024_king_george.pdf",
+  "title": "キングジョージⅥ世＆クイーンエリザベスステークス競走条件",
+  "target_type": "race",
+  "target_ref": "キングジョージ6世＆クイーンエリザベスステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "負担重量：3歳牡・せん56kg、4歳以上牡・せん61kg・牝60kg。"
+ },
+ {
+  "source_id": 1536,
+  "url": "https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf",
+  "title": "QIPCO King George Day 区間タイムPDF",
+  "target_type": "result",
+  "target_ref": "キングジョージ6世＆クイーンエリザベスステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "Weather: Fine、Track Rating: Good。公式タイム・上がり3F（Last 3fur）。passing_textは残り11Fから1Fまでの各地点順位。現地馬場表記はGood/good-to-firm系で揺れるためDB既存値の良を維持。"
+ },
+ {
+  "source_id": 1537,
+  "url": "https://www.skysports.com/racing/news/13185324/ascot-freddy-tylickis-horse-by-horse-guide-to-king-george-vi",
+  "title": "Ascot: Freddy Tylicki's horse-by-horse guide to King George VI",
+  "target_type": "entry",
+  "target_ref": "キングジョージ6世＆クイーンエリザベスステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬番・ゲート（bracket）・騎手・調教師。"
+ },
+ {
+  "source_id": 1538,
+  "url": "https://www.thoroughbreddailynews.com/king-george-shock-as-goliath-prevails-for-france/",
+  "title": "King George Shock as Goliath Prevails for France",
+  "target_type": "result",
+  "target_ref": "キングジョージ6世＆クイーンエリザベスステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "上位着順・着差・SP（分数）・斤量ポンド。Odds欄は分数部分表記。"
+ },
+ {
+  "source_id": 1539,
+  "url": "https://www.attheraces.com/racecard/Ascot/27-July-2024/1540?horsename=Hans%20Andersen&raceid=957462",
+  "title": "At The Races 2024-07-27 Ascot 15:40",
+  "target_type": "result",
+  "target_ref": "キングジョージ6世＆クイーンエリザベスステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全着順の確認。"
+ },
+ {
+  "source_id": 1540,
+  "url": "https://gg.co.uk/horse/luxembourg/",
+  "title": "Luxembourg Horse Form | GG.co.uk",
+  "target_type": "horse",
+  "target_ref": "ルクセンブルク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "SP 11/1、生年月日・血統等。"
+ },
+ {
+  "source_id": 1541,
+  "url": "https://gg.co.uk/horse/middle-earth/",
+  "title": "Middle Earth Horse Form | GG.co.uk",
+  "target_type": "horse",
+  "target_ref": "ミドルアース",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "SP 12/1、生年月日・血統・生産者・通算等。"
+ },
+ {
+  "source_id": 1542,
+  "url": "https://gg.co.uk/horse/dubai-honour/",
+  "title": "Dubai Honour Horse Form | GG.co.uk",
+  "target_type": "horse",
+  "target_ref": "ドバイオナー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "SP 25/1。"
+ },
+ {
+  "source_id": 1543,
+  "url": "https://www.attheraces.com/form/horse/Sunway/FR/3547517",
+  "title": "Sunway | At The Races",
+  "target_type": "horse",
+  "target_ref": "サンウェイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "SP 16/1、勝ち馬から10 1/4馬身、デビュー日・通算。"
+ },
+ {
+  "source_id": 1544,
+  "url": "https://www.attheraces.com/form/horse/Hans-Andersen/3433445?raceid=957462",
+  "title": "Hans Andersen | At The Races",
+  "target_type": "horse",
+  "target_ref": "ハンスアンデルセン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "SP 150/1、血統・デビュー日。"
+ },
+ {
+  "source_id": 1545,
+  "url": "https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852",
+  "title": "Auguste Rodin | At The Races",
+  "target_type": "horse",
+  "target_ref": "オーギュストロダン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "SP 7/4、勝ち馬から11 1/2馬身。"
+ },
+ {
+  "source_id": 1546,
+  "url": "https://www.attheraces.com/form/horse/Luxembourg/IRE/3316790",
+  "title": "Luxembourg | At The Races",
+  "target_type": "horse",
+  "target_ref": "ルクセンブルク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "勝ち馬から14 1/4馬身、通算20戦7勝。"
+ },
+ {
+  "source_id": 1547,
+  "url": "https://www.attheraces.com/form/horse/Dubai-Honour/IRE/3221016",
+  "title": "Dubai Honour | At The Races",
+  "target_type": "horse",
+  "target_ref": "ドバイオナー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "勝ち馬から15 3/4馬身。5〜7着の前馬との着差は勝ち馬からの総着差の差分。"
+ },
+ {
+  "source_id": 1548,
+  "url": "https://www.attheraces.com/form/horse/Middle-Earth/GB/3516177",
+  "title": "Middle Earth | At The Races",
+  "target_type": "horse",
+  "target_ref": "ミドルアース",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "勝ち馬から91馬身のため着差は大差。"
+ },
+ {
+  "source_id": 1549,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/bluestocking-gb/2020",
+  "title": "Bluestocking (GB) | BloodHorse",
+  "target_type": "horse",
+  "target_ref": "ブルーストッキング",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "毛色・血統・馬主・生産者。"
+ },
+ {
+  "source_id": 1550,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/11004639",
+  "title": "Sunway (FR) | BloodHorse",
+  "target_type": "horse",
+  "target_ref": "サンウェイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "血統・馬主・生産者・通算23戦3勝。"
+ },
+ {
+  "source_id": 1551,
+  "url": "https://www.worldofhorses.co.uk/huge-shock-as-goliath-lands-king-george/",
+  "title": "Huge Shock as Goliath Lands King George",
+  "target_type": "odds",
+  "target_ref": "ハンスアンデルセン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "150/1の裏付け（英名はHans Andersonと誤記）。"
+ },
+ {
+  "source_id": 1552,
+  "url": "https://racingbetter.co.uk/royal_ascot/2024/hardwicke_stakes.html",
+  "title": "Isle Of Jura wins Hardwicke Stakes 2024 (RacingBetter)",
+  "target_type": "結果",
+  "target_ref": "ハードウィックステークス 2024-06-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全9頭の着順・枠順（draw）・着差（3 3/4、3/4、1、1/2、8 1/2、1/2、1 1/4、14）・年齢・斤量9-3・調教師・騎手・SP（単勝オッズの出典。16/1、18/1、9/4、14/1、13/8F、66/1、20/1、8/1、11/1を小数換算し+1した値をoddsに記録、is_final=true）。馬場Good to Firm、勝ちタイム2:32.19。人気はSP順で付けた。"
+ },
+ {
+  "source_id": 1553,
+  "url": "https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf",
+  "title": "Royal Ascot Saturday sectional timing report (Race 2 Hardwicke Stakes)",
+  "target_type": "結果",
+  "target_ref": "ハードウィックステークス 2024-06-22",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "公式区間計時PDF。Weather: Fine（晴）、Track Rating: Good to firm（良）。全9頭のゼッケン番号（Nr）・ゲート（Barrier）・公式着順タイム（2:32.19〜2:37.43）・上がり3ハロン（Last 3fur）を記録。passing_textは残り5f-4f-3f-2f地点の順位をこのPDFの区間順位から構成した。海外のためクッション値・含水率は無くnull、馬体重の公表も無くnull。"
+ },
+ {
+  "source_id": 1554,
+  "url": "https://racing.hkjc.com/Racing/Info/MCS/English/racing/prerace/dstr/20240622_S50000_S_DSTR.xml.zip",
+  "title": "HKJC Declared Starters 22/6/2024 S5 Race 2 Hardwicke Stakes",
+  "target_type": "出馬表",
+  "target_ref": "ハードウィックステークス 2024-06-22",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "香港ジョッキークラブ公式出走表。全9頭の馬番（Horse No.=ゼッケン）・枠順（Draw）・調教師・斤量129ポンド（58.5kg換算）・騎手・性齢。entriesのbracketにはdraw、horse_numberにはゼッケン番号を入れた。既存DBのゴリアット行はbracket=6（ゼッケン）・horse_number未登録のため、統合時にこの対応で補完されたい。"
+ },
+ {
+  "source_id": 1555,
+  "url": "https://www.bloodhorse.com/horse-racing/stakes-result/277759/hardwicke-stakes-g2t-isle-of-jura-gb",
+  "title": "Hardwicke Stakes (G2T): Isle of Jura (BloodHorse)",
+  "target_type": "結果",
+  "target_ref": "ハードウィックステークス 2024-06-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "上位3頭の血統・生産者・馬主・調教師と着差、馬場good to firm、斤量129ポンドの裏付け。JRA発売については本レースのJRA海外競馬発売の記録を確認できなかったためpayoutsは空配列とした。"
+ },
+ {
+  "source_id": 1556,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/isle-of-jura-gb/10792614",
+  "title": "Isle of Jura Horse Card (BloodHorse)",
+  "target_type": "馬",
+  "target_ref": "アイルオブジュラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬主・生産者・調教師・血統・通算14戦8勝。"
+ },
+ {
+  "source_id": 1557,
+  "url": "https://www.horseracingnation.com/horse/Candleford",
+  "title": "Candleford (HorseRacingNation)",
+  "target_type": "馬",
+  "target_ref": "キャンドルフォード",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "血統・馬主・調教師・2025年までの出走。"
+ },
+ {
+  "source_id": 1558,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/continuous-jpn/10899359",
+  "title": "Continuous Horse Card (BloodHorse)",
+  "target_type": "馬",
+  "target_ref": "コンティニュアス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬主・生産者名義・調教師・通算21戦5勝。"
+ },
+ {
+  "source_id": 1559,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020",
+  "title": "Crypto Force Profile (BloodHorse)",
+  "target_type": "馬",
+  "target_ref": "クリプトフォース",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "現調教師・馬主・生産者・血統。"
+ },
+ {
+  "source_id": 1560,
+  "url": "https://gg.co.uk/horse/elegant-man/",
+  "title": "Elegant Man Horse Form (GG.co.uk)",
+  "target_type": "馬",
+  "target_ref": "エレガントマン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色Brown表記・血統・調教師・馬主・通算6戦3勝・デビュー日。"
+ },
+ {
+  "source_id": 1561,
+  "url": "https://www.horseracingnation.com/horse/Desert_Hero_1",
+  "title": "Desert Hero (HorseRacingNation)",
+  "target_type": "馬",
+  "target_ref": "デザートヒーロー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "血統・馬主・調教師・生産者・全9走の履歴。"
+ },
+ {
+  "source_id": 1562,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/missed-the-cut/10598937",
+  "title": "Missed the Cut Horse Card (BloodHorse)",
+  "target_type": "馬",
+  "target_ref": "ミストザカット",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "現馬主・生産者・現調教師・血統・通算27戦8勝。"
+ },
+ {
+  "source_id": 1563,
+  "url": "https://www.france-galop.com/en/content/eu130000-grand-prix-de-chantilly-gr2-junko-home-again",
+  "title": "€130,000 Grand Prix de Chantilly (Gr2): Junko at home again | France Galop",
+  "target_type": "結果",
+  "target_ref": "シャンティイ大賞 2024-06-02",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "主催者France Galop公式記事。2024-06-02シャンティイ、G2・芝2400m・賞金総額€130,000。アルカリーム逃げ、ジュンコ1番人気でマルキザに鼻差勝利、ドバイオナー3着、ゴリアット4着、アルカリーム・ガラシールズが続いたこと、全7頭の父名を確認。天気・馬場状態の明記なし。"
+ },
+ {
+  "source_id": 1564,
+  "url": "https://www7.france-galop.com/Casaques/Tracking//20240602CHA04_last_times_fr.pdf",
+  "title": "Tracking segments 20240602CHA04 (France Galop/Longines)",
+  "target_type": "結果",
+  "target_ref": "シャンティイ大賞 2024-06-02",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "France Galop公式トラッキングPDF（C4・2400m）。全7頭の着順・馬番・枠（corde）・騎手・公式タイム（ジュンコ2:32.94、マルキザ2:32.95、ドバイオナー2:33.12、ゴリアット2:33.47、アルカリーム2:33.58、ガラシールズ2:34.10、ジャストライト2:35.03）・ラスト600m（last3fに採用）・残り1000/800/600/400/200m地点の位置（passing_textにこの順で採用）。"
+ },
+ {
+  "source_id": 1565,
+  "url": "https://www.thoroughbreddailynews.com/intellos-junko-back-on-song-in-grand-prix-de-chantilly-thriller/",
+  "title": "Intello's Junko Back On Song in Grand Prix de Chantilly Thriller | TDN",
+  "target_type": "結果",
+  "target_ref": "シャンティイ大賞 2024-06-02",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "G2・芝2400m・勝ちタイム2:32.95・馬場hy（heavy）のためgoingは重とした（既存DB表記とも一致）。1〜3着の血統・馬主・生産者・調教師・斤量126ポンド（57kg）、着差NO/1 1/4/2 1/2（前馬との差）、4着以下ゴリアット・アルカリーム・ガラシールズ・ジャストライトの順を確認。"
+ },
+ {
+  "source_id": 1566,
+  "url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2024/2024-06-02/Kosu/GunlukYarisSonuclari/2024-06-02--979907-GunlukYarisSonuclari-EN.pdf",
+  "title": "Race Result Chantilly 02 June 2024 (TJK)",
+  "target_type": "結果",
+  "target_ref": "シャンティイ大賞 2024-06-02",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全7頭の着順・馬番・性齢・毛色・父・母・母父・斤量57kg・騎手・馬主・調教師・枠（St列）を確認。トルコ式払戻はPick(7)2.80TL・Quinella(4/7)7.90TL・Exacta(7/4)13.85TL・1st Double(4/7)12.80TLで、マルキザ/ガラシールズは同馬主カップリング（ekuri）で単勝2.35と同値。円払戻形式に合わないためpayoutsは空配列とした。JRA発売の払戻は確認できなかった。"
+ },
+ {
+  "source_id": 1567,
+  "url": "https://www.zone-turf.fr/cheval/just-light-1027224/",
+  "title": "Just Light - cheval | Zone-Turf.fr（当レース結果表を含む）",
+  "target_type": "オッズ",
+  "target_ref": "シャンティイ大賞 2024-06-02",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "当レース（Chantilly 02/06/2024・2400m・COLLANT・7頭）の全頭表で、着順・枠・斤量・騎手・個別cote（ジュンコ3.3、ゴリアット3.6、マルキザ5.2、ドバイオナー6.8、アルカリーム8.0、ガラシールズ8.4、ジャストライト49）・前馬との着差（鼻/1 1/4/2 1/2/3/4/3 1/2/7）を確認。単勝オッズと人気はこの個別cote順で採用した（TJKのカップリング値とは異なる）。ジャストライトの最終確認出走2024-11-02も同ページ。"
+ },
+ {
+  "source_id": 1568,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/al-qareem-ire/10658565",
+  "title": "Al Qareem (IRE) - Horse Card | BloodHorse",
+  "target_type": "馬",
+  "target_ref": "アルカリーム",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "アルカリームの血統（Awtaad-Moqla、母父Teofilo）・馬主・生産者Shadwell Estate Company Limited・調教師Karl Burke・通算40戦13勝・賞金$1,086,774・最終確認出走2026-11-14ミラノ3着。"
+ },
+ {
+  "source_id": 1569,
+  "url": "https://www.france-galop.com:443/en/content/april-2022-maiden-winners",
+  "title": "April 2022 maiden winners | France Galop",
+  "target_type": "馬",
+  "target_ref": "ガラシールズ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "ガラシールズのデビュー戦2022-04-07ドーヴィルPrix de Saint-Gatien（未出走3歳戦2500m）勝利、馬主Godolphin SNC・調教師Andre Fabre・生産者Stonethorn Stud Farms LTD・血統Australia-Glenmayne（母父Duke of Marmalade）を確認。"
+ },
+ {
+  "source_id": 1570,
+  "url": "https://www.tattersalls.com/news/galashiels-tops-opening-day-of-tattersalls-february-sale-at-220-000-guineas/",
+  "title": "Galashiels Tops Opening Day of Tattersalls February Sale at 220,000 Guineas",
+  "target_type": "馬",
+  "target_ref": "ガラシールズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ガラシールズはGodolphin所有・Andre Fabre厩舎から2025-01-30タタソールズ2月セールで220,000ギニーで売却（豪州行き予定と報道）。その後障害で2026-12-20フェイクナム勝利が確認できるためstatusは現役。"
+ },
+ {
+  "source_id": 1571,
+  "url": "https://www.france-galop.com/en/content/eu80000-hedouville-gr3-no-rush-goliath",
+  "title": "France Galop: €80,000 Hedouville (Gr3) No rush for Goliath",
+  "target_type": "結果",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "2024-05-05パリロンシャン、Prix d'Hédouville Gr3、賞金総額€80,000。レックスオブサンダーがゲート後方で出走取消となり出走は5頭。ゴリアットが逃げて勝利し、直線ではシャクティが先に抜け出したがガラシールズが交わして2着。ゴリアットは所有者Georg von Ullmannの生産で、母Gouache（父Shamardal）の初仔。天気の記載なし。"
+ },
+ {
+  "source_id": 1572,
+  "url": "https://www7.france-galop.com/Casaques/Tracking//20240505LON06_last_times_fr.pdf",
+  "title": "France Galop公式トラッキングPDF（ParisLongchamp C6 Prix d'Hédouville 2024-05-05）",
+  "target_type": "結果",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "着順・各馬の走破タイム・Derniers 600m（ラスト600m）を採用：ゴリアット2:51.36/33.77、ガラシールズ2:51.78/33.81、シャクティ2:51.84/33.97、トラブコ2:52.28/34.50、ラッシュフォード2:53.11/34.93。last3fにはこのラスト600m実測値を入れた（日本式の上がり3F推定値ではない）。区間順位の列と通過地点の対応が最終確認できなかったためpassing_textはnullとした。ゲート番号はゴリアット6等でTDN出馬表と一致。"
+ },
+ {
+  "source_id": 1573,
+  "url": "https://www.thoroughbreddailynews.com/wp-content/uploads/2024/05/5-4e-Euro-Group-Fields.pdf",
+  "title": "TDN European Group Fields（2024-05-05 ParisLongchamp）",
+  "target_type": "出走表",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬番・ゲート（bracketに採用）・騎手・斤量・調教師・父の根拠。1ゴリアット（ゲート6、M.Guyon、126lb=57kg）、2レックスオブサンダー（4、C.Lecoeuvre、57kg）、3トラブコ（2、H.Lebouc、57kg）、4ガラシールズ（3、A.Pouchin、57kg）、5ラッシュフォード（1、A.Crastus、57kg）、6シャクティ（5、A.Madamet、122lb=55.5kg）。発走は現地16:25。騎手名の日本語表記は音写で公式表記未確認。馬体重の記載なし。"
+ },
+ {
+  "source_id": 1574,
+  "url": "https://www.godolphin.com/news/g3-second-for-galashiels-in-prix-dhedouville",
+  "title": "Godolphin: G3 second for Galashiels in Prix d'Hedouville",
+  "target_type": "結果",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ガラシールズ（André Fabre厩舎、A.Pouchin騎乗）が最後の1ハロンでトラブコとシャクティを交わし、逃げたゴリアットから3馬身差の2着。margin_textのガラシールズ「3」の裏付け。"
+ },
+ {
+  "source_id": 1575,
+  "url": "https://sportily.app/horse-racing/results/crs_5486?page=14",
+  "title": "Sportily: Longchamp results（Prix d'Hédouville 2024-05-05）",
+  "target_type": "結果",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "着差の根拠：ガラシールズ3馬身、シャクティ0.3馬身、トラブコ3馬身、ラッシュフォード6馬身（いずれも前馬との差）、レックスオブサンダーはNR。馬場はVery Soft表記。同サイトの着差換算タイムはFrance Galopトラッキング実測タイムと一致しないため、time_textはトラッキング値を採用し着差のみこちらとGodolphinで裏付けた。"
+ },
+ {
+  "source_id": 1576,
+  "url": "https://en.netkeiba.com/db/horse/result/2020190005/",
+  "title": "netkeiba（英語版）: Goliath競走成績",
+  "target_type": "結果",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ゴリアットは2番人気・1着・M.Guyon・57kg・2:51.36・馬場Sft。人気2の裏付け。オッズ欄は0.0で使用不可。出走頭数は取消馬含め6と表示され、Draw欄1はTDN/トラッキングのゲート6と食い違うためゲートはTDN/トラッキングを採用した。既存DBのsource_urlは日本語版 https://db.netkeiba.com/horse/result/2020190005/ 。goingは既存DBの「重」を維持（At The RacesはHeavy、SportilyはVery Soft、netkeibaはSftと表記が割れる）。"
+ },
+ {
+  "source_id": 1577,
+  "url": "https://www.pronostic-turfiste.fr/partants-cotes-pmu-05-05-2024/",
+  "title": "Pronostic-Turfiste: Partants & cotes PMU 05-05-2024",
+  "target_type": "オッズ",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "エドヴィル賞は16h25発走、5/6頭、「Les plus joués（最も買われた順）」6-1-4-3-5。人気はこの順（シャクティ1、ゴリアット2、ガラシールズ3、トラブコ4、ラッシュフォード5）で付け、ゴリアット2番人気はnetkeibaとも一致。ただし最終PMU coteの数値そのものは確認できなかったためoddsは空配列とした。PMU払戻（ユーロ建て）の金額も確認できず、JRA発売も確認できなかったため、payout_yen形式に合う払戻がなくpayoutsは空配列（原通貨はユーロ想定だが金額未確認）。"
+ },
+ {
+  "source_id": 1578,
+  "url": "https://www.attheraces.com/racecards/Parislongchamp/05-May-2024",
+  "title": "At The Races: ParisLongchamp racecard 05-May-2024",
+  "target_type": "出走表",
+  "target_ref": "エドヴィル賞 2024-05-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "馬場Going: Heavy。各馬の性別・毛色・年齢・父・母・母父・産地の根拠（ガラシールズ栗毛せん・父Australia・母Glenmayne・母父Duke Of Marmalade、シャクティ鹿毛牝・父Zarak・母La Divinandra・母父Le Havre、トラブコ鹿毛せん・父Intello・母Tropa de Elite・母父Street Cry、ラッシュフォード鹿毛牡・父Zarak・母Randium・母父Sinndar）。"
+ },
+ {
+  "source_id": 1579,
+  "url": "https://www.tattersalls.com/cat/february/2025/124.pdf",
+  "title": "Tattersalls February Sale 2025 catalogue Lot 124（Galashiels）",
+  "target_type": "馬",
+  "target_ref": "ガラシールズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ガラシールズはフランスで3歳・5歳時に5勝（Grand Prix de Clairefontaine L、Prix Lord Seymour L含む）、エドヴィル賞G3・2着を含む5回の入着。通算出走数が確定できないためstarts/winsはnullとした。"
+ },
+ {
+  "source_id": 1580,
+  "url": "https://www.france-galop.com:443/en/content/march-2021-maiden-winners",
+  "title": "France Galop: March 2021 maiden winners",
+  "target_type": "馬",
+  "target_ref": "トラブコ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "トラブコは2021-03-25サン=クルーの未出走3歳牡・せん馬限定Prix Suave Dancer（2000m、€27,000）を勝利。馬主・生産者はArthur Mendes。デビュー戦の可能性が高いが断定を避けdebut_dateはnullとした。"
+ },
+ {
+  "source_id": 1581,
+  "url": "https://www.agakhanstuds.com/news/stallions/two-stakes-successes-in-a-day-for-zarak/",
+  "title": "Aga Khan Studs: Two stakes successes in a day for Zarak",
+  "target_type": "馬",
+  "target_ref": "ラッシュフォード",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ラッシュフォードはFriedrich Hodelの所有・生産。フランスでリステッドPrix Vulcain（ドーヴィル）を含むステークス2勝の記録あり。"
+ },
+ {
+  "source_id": 1582,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/rashford-fr/11191179",
+  "title": "BloodHorse: Rashford (FR) horse card",
+  "target_type": "馬",
+  "target_ref": "ラッシュフォード",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "年齢別成績の合計27戦5勝、2026年のリステッド入着記録あり（現役の根拠）。後年の調教師はTim Donworth。賞金はドル建て表示のみのためearnings_yenはnull。"
+ },
+ {
+  "source_id": 1583,
+  "url": "https://www.france-galop.com/sites/default/files/2022-12/22obst25.pdf",
+  "title": "France Galop公式会報PDF（Shaktiの賃借関係）",
+  "target_type": "馬",
+  "target_ref": "シャクティ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "SHAKTI（2020年生まれ）の賃借者としてEcurie Madame Jacques CypresとM.Brasme、賃貸者としてBrasme、Jacques Cypres、Julie Cypres、Kevin Harneが記載。owner表記の根拠だが所有形態の詳細は未確定。"
  }
 ]
