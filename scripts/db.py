@@ -38,14 +38,14 @@ HORSE_COLS = [
     "coat_color", "sire", "dam", "damsire", "owner", "trainer", "breeder",
     "origin", "status", "debut_date", "starts", "wins", "earnings_yen",
     "main_surface", "distance_min", "distance_max", "verified_at",
-    "source_url", "note",
+    "source_url", "note", "group_no",
 ]
 
 RACE_COLS = [
     "race_date", "racecourse", "race_number", "race_name", "grade",
     "surface", "distance_m", "direction", "course_note", "weather", "going",
     "cushion_value", "moisture_goal_pct", "moisture_4c_pct",
-    "going_measured_at", "post_time", "verified_at", "source_url",
+    "going_measured_at", "post_time", "verified_at", "source_url", "group_no",
 ]
 
 

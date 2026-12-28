@@ -8,7 +8,10 @@
 body{font-family:system-ui,sans-serif;margin:0;background:#101418;color:#e8edf2}
 header{padding:20px;max-width:1100px;margin:auto}
 h1{margin:0 0 6px;font-size:26px}.sub{color:#9fb0c0}
-main{max-width:1100px;margin:auto;padding:0 20px 40px}
+main{max-width:1100px;margin:auto;padding:0 20px 110px}
+footer{position:fixed;left:0;right:0;bottom:0;background:#171e26;border-top:1px solid #33404d;display:flex;z-index:10}
+footer button{flex:1;padding:16px;background:none;border:none;color:#9fb0c0;font-size:16px;cursor:pointer}
+footer button.active{color:#fff;background:#22303e;font-weight:700}
 input,select{padding:10px;border-radius:8px;border:1px solid #33404d;background:#171e26;color:#e8edf2}
 .controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 table{width:100%;border-collapse:collapse;background:#171e26;border-radius:12px;overflow:hidden}
@@ -26,36 +29,46 @@ a{color:#7cc4ff}
 <div class="controls">
 <input id="q" type="search" placeholder="馬名・父・調教師で検索" size="28">
 <select id="sex"><option value="">性別すべて</option><option>牡</option><option>牝</option><option>せん</option></select>
+<select id="group"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option></select>
 <select id="status"><option value="">状態すべて</option><option>現役</option><option>休養中</option><option>引退</option><option>不明</option></select>
 </div>
 </header>
 <main>
+<section id="tabHorses">
 <table>
 <thead><tr><th>馬名</th><th>性別</th><th>年齢</th><th>父</th><th>母父</th><th>調教師</th><th>状態</th><th>確認日時</th><th>出典</th></tr></thead>
 <tbody id="rows"></tbody>
 </table>
 <div class="meta" id="meta">読み込み中…</div>
-<h2 style="margin-top:36px">レース</h2>
-<div class="controls"><select id="race"></select></div>
+</section>
+<section id="tabRaces" hidden>
+<div class="controls"><select id="raceGroup"><option value="">グループすべて</option><option value="1">グループ1</option><option value="2">グループ2</option><option value="3">グループ3</option><option value="4">グループ4</option><option value="5">グループ5</option></select><select id="race"></select></div>
 <div class="meta" id="raceInfo"></div>
 <table>
 <thead><tr><th>着順</th><th>馬番</th><th>馬名</th><th>性別</th><th>騎手</th><th>タイム</th><th>着差</th></tr></thead>
 <tbody id="raceRows"></tbody>
 </table>
 <div class="meta" id="payouts"></div>
+</section>
 </main>
+<footer><button id="btnHorses" class="active">馬</button><button id="btnRaces">レース</button></footer>
 <script>
 let db=null;
 function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function render(){
  if(!db)return;
- const q=document.getElementById('q').value, sex=document.getElementById('sex').value, st=document.getElementById('status').value;
- const res=db.exec("SELECT name,sex,note,sire,damsire,trainer,status,verified_at,source_url FROM horses ORDER BY name");
+ const q=document.getElementById('q').value, sex=document.getElementById('sex').value, st=document.getElementById('status').value, gr=document.getElementById('group').value;
+ const res=db.exec("SELECT name,sex,note,sire,damsire,trainer,status,verified_at,source_url,group_no FROM horses ORDER BY name");
  const rows=res.length?res[0].values:[];
- const list=rows.filter(r=>(!q||[r[0],r[3],r[5]].some(v=>v&&v.includes(q)))&&(!sex||r[1]===sex)&&(!st||r[6]===st));
+ const list=rows.filter(r=>(!q||[r[0],r[3],r[5]].some(v=>v&&v.includes(q)))&&(!sex||r[1]===sex)&&(!st||r[6]===st)&&(!gr||String(r[9])===gr));
  document.getElementById('rows').innerHTML=list.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc((r[2]||"").replace("2026年時点",""))}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td><td>${esc((r[7]||"").slice(0,10))}</td><td>${r[8]?`<a href="${esc(r[8])}">出典</a>`:""}</td></tr>`).join("");
  const races=db.exec("SELECT COUNT(*) FROM races")[0].values[0][0];
  document.getElementById('meta').textContent=`${list.length}頭を表示中（全${rows.length}頭／${races}レース）`;
+}
+function fillRaces(){
+ const gr=document.getElementById('raceGroup').value;
+ const races=db.exec(`SELECT race_id,race_date,racecourse,race_name,grade,group_no FROM races ${gr?`WHERE group_no=${Number(gr)}`:""} ORDER BY race_date DESC`)[0].values;
+ document.getElementById('race').innerHTML=races.map(r=>`<option value="${r[0]}">${esc(r[1])} ${esc(r[2])} ${esc(r[3])}（${esc(r[4])}／G${esc(r[5])}）</option>`).join("");
 }
 function renderRace(){
  if(!db)return;
@@ -79,12 +92,21 @@ async function load(){
  const SQL=await initSqlJs({locateFile:f=>`https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/${f}`});
  const buf=await (await fetch('keiba.sqlite3')).arrayBuffer();
  db=new SQL.Database(new Uint8Array(buf));
- const races=db.exec("SELECT race_id,race_date,racecourse,race_name,grade FROM races ORDER BY race_date DESC")[0].values;
- document.getElementById('race').innerHTML=races.map(r=>`<option value="${r[0]}">${esc(r[1])} ${esc(r[2])} ${esc(r[3])}（${esc(r[4])}）</option>`).join("");
+ fillRaces();
  render(); renderRace();
 }
 document.getElementById('race').addEventListener('change',renderRace);
-['q','sex','status'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+document.getElementById('raceGroup').addEventListener('change',()=>{fillRaces();renderRace();});
+function showTab(which){
+ document.getElementById('tabHorses').hidden=which!=='horses';
+ document.getElementById('tabRaces').hidden=which!=='races';
+ document.getElementById('btnHorses').classList.toggle('active',which==='horses');
+ document.getElementById('btnRaces').classList.toggle('active',which==='races');
+ window.scrollTo(0,0);
+}
+document.getElementById('btnHorses').addEventListener('click',()=>showTab('horses'));
+document.getElementById('btnRaces').addEventListener('click',()=>showTab('races'));
+['q','sex','status','group'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 load().catch(e=>{document.getElementById('meta').textContent='読み込み失敗: '+e.message});
 </script>
 </body>

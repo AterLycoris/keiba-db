@@ -31,6 +31,7 @@ CREATE TABLE IF NOT EXISTS horses (
   verified_at   TEXT,                 -- 出典で最後に確認した日時 (ISO8601 JST)
   source_url    TEXT,
   note          TEXT,                 -- 事実の補足のみ。推測・評価は書かない
+  group_no      INTEGER CHECK (group_no BETWEEN 1 AND 5),  -- まとめて確認する単位 1〜5
   created_at    TEXT NOT NULL,
   updated_at    TEXT NOT NULL
 );
@@ -92,6 +93,7 @@ CREATE TABLE IF NOT EXISTS races (
   post_time      TEXT,
   verified_at    TEXT,
   source_url     TEXT,
+  group_no       INTEGER CHECK (group_no BETWEEN 1 AND 5),
   created_at     TEXT NOT NULL,
   updated_at     TEXT NOT NULL,
   UNIQUE (race_date, racecourse, race_name)

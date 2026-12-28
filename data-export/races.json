@@ -20,7 +20,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html",
   "created_at": "2026-12-28T09:53:43+09:00",
-  "updated_at": "2026-12-28T11:07:55+09:00"
+  "updated_at": "2026-12-28T11:07:55+09:00",
+  "group_no": 5
  },
  {
   "race_id": 2,
@@ -43,7 +44,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html",
   "created_at": "2026-12-28T11:07:53+09:00",
-  "updated_at": "2026-12-28T11:07:53+09:00"
+  "updated_at": "2026-12-28T11:07:53+09:00",
+  "group_no": 1
  },
  {
   "race_id": 3,
@@ -66,7 +68,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 1
  },
  {
   "race_id": 4,
@@ -89,7 +92,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 1
  },
  {
   "race_id": 5,
@@ -112,7 +116,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 1
  },
  {
   "race_id": 6,
@@ -135,7 +140,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 1
  },
  {
   "race_id": 7,
@@ -158,7 +164,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 2
  },
  {
   "race_id": 8,
@@ -181,7 +188,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 2
  },
  {
   "race_id": 9,
@@ -204,7 +212,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 2
  },
  {
   "race_id": 10,
@@ -227,7 +236,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/oaks/result/oaks2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 2
  },
  {
   "race_id": 11,
@@ -250,7 +260,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 2
  },
  {
   "race_id": 12,
@@ -273,7 +284,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 3
  },
  {
   "race_id": 13,
@@ -296,7 +308,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 3
  },
  {
   "race_id": 14,
@@ -319,7 +332,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 3
  },
  {
   "race_id": 15,
@@ -342,7 +356,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 3
  },
  {
   "race_id": 16,
@@ -365,7 +380,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/kikka/result/kikka2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 3
  },
  {
   "race_id": 17,
@@ -388,7 +404,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/akiten/result/akiten2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 4
  },
  {
   "race_id": 18,
@@ -411,7 +428,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 4
  },
  {
   "race_id": 19,
@@ -434,7 +452,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 4
  },
  {
   "race_id": 20,
@@ -457,7 +476,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/jc/result/jc2026.html",
   "created_at": "2026-12-28T11:07:54+09:00",
-  "updated_at": "2026-12-28T11:07:54+09:00"
+  "updated_at": "2026-12-28T11:07:54+09:00",
+  "group_no": 4
  },
  {
   "race_id": 21,
@@ -480,7 +500,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/jcd/result/jcd2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T11:07:55+09:00"
+  "updated_at": "2026-12-28T11:07:55+09:00",
+  "group_no": 4
  },
  {
   "race_id": 22,
@@ -503,7 +524,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hjf/result/hjf2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T11:07:55+09:00"
+  "updated_at": "2026-12-28T11:07:55+09:00",
+  "group_no": 5
  },
  {
   "race_id": 23,
@@ -526,7 +548,8 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/afs/result/afs2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T11:07:55+09:00"
+  "updated_at": "2026-12-28T11:07:55+09:00",
+  "group_no": 5
  },
  {
   "race_id": 24,
@@ -549,6 +572,7 @@
   "verified_at": "2026-12-28",
   "source_url": "https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2026.html",
   "created_at": "2026-12-28T11:07:55+09:00",
-  "updated_at": "2026-12-28T11:07:55+09:00"
+  "updated_at": "2026-12-28T11:07:55+09:00",
+  "group_no": 5
  }
 ]
