@@ -27538,5 +27538,455 @@
   "is_primary": 1,
   "captured_at": "2026-12-28",
   "note": "デビュー日（最古出走2021-09-25）と直近出走・登録抹消表示の確認用。全出走履歴の収得賞金も公式馬情報の合計と照合した。"
+ },
+ {
+  "source_id": 2755,
+  "url": "https://db.netkeiba.com/horse/result/2020100809/",
+  "title": "アマイ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "アマイ 全41戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2022-07-17デビュー戦から2026-12-20ディセンバーSまで全41戦の着順・枠・馬番・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 2756,
+  "url": "https://db.netkeiba.com/horse/2020100809",
+  "title": "アマイ 馬ページ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "アマイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日2020-02-29、伊藤大士厩舎、馬主ミルファーム、生産者猿橋義昭、浦河町、父ダノンバラード・母イオ・母父タイキシャトル、獲得賞金8,277万円（2026-11-14時点表示）。horsesは既存DB転記のため未反映。"
+ },
+ {
+  "source_id": 2757,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38556.html",
+  "title": "レインボーS アマイ逃げ切り ラジオNIKKEI",
+  "target_type": "コメント",
+  "target_ref": "アマイ 2026-09-12レインボーS",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "江田照男騎手のレース後コメント「こういう馬場は得意」等。2026-09-12更新。"
+ },
+ {
+  "source_id": 2758,
+  "url": "https://pc.keibalab.jp/db/horse/2019104756/index.html",
+  "title": "オニャンコポン 競走成績 競馬ラボ",
+  "target_type": "競走成績",
+  "target_ref": "オニャンコポン 2021-09-11〜2026-09-26の34戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "デビュー戦からシリウスSまで34戦の着順・人気・騎手・斤量・頭数・枠・馬番・時計・着差（秒）・ペース・上がり・馬体重・通過順・勝ち馬。着差は勝ち馬との秒差のためresults.margin_textはnullとした。"
+ },
+ {
+  "source_id": 2759,
+  "url": "https://tospo-keiba.jp:443/horse/2019104756",
+  "title": "オニャンコポン 戦績詳細 東スポ競馬",
+  "target_type": "競走成績",
+  "target_ref": "オニャンコポン 2026-12-20ディセンバーS",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ディセンバーS 13着・6枠12番・12人気・菅原明良58kg・468kg(+2)・1:54.4・上がり40.0・通過9-11-9-12・勝ち馬シルトホルンから2.4秒差、重馬場・雨。"
+ },
+ {
+  "source_id": 2760,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8B%E3%83%A3%E3%83%B3%E3%82%B3%E3%83%9D%E3%83%B3_(%E7%AB%B6%E8%B5%B0%E9%A6%AC)",
+  "title": "オニャンコポン Wikipedia",
+  "target_type": "経緯・コメント",
+  "target_ref": "オニャンコポン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "京成杯親子制覇、東京優駿後の小島調教師コメント、福島記念後の菅原騎手コメント、2023年右前肢管骨骨折、2024年11月去勢手術の経緯。元出典はnetkeiba・JBISサーチ等。"
+ },
+ {
+  "source_id": 2761,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=301940",
+  "title": "七夕賞 オニャンコポン気性面に変化 netkeibaニュース",
+  "target_type": "コメント",
+  "target_ref": "オニャンコポン 2025-07-11",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "小島茂之調教師「ようやく去勢の効果が表れたみたいです」等。2025-07-11公開、デイリースポーツ提供。"
+ },
+ {
+  "source_id": 2762,
+  "url": "https://www.nikkansports.com/keiba/news/202609240001898.html",
+  "title": "オニャンコポンがダート初挑戦 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "オニャンコポン 2026-09-24",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "シリウスS初ダートについて小島調教師のコメント。"
+ },
+ {
+  "source_id": 2763,
+  "url": "https://keiba.v-select.jp/horses/2022104896",
+  "title": "カラマティアノスの血統（5代）と全成績｜父レイデオロ・中央15戦3勝 | V-Select 競馬",
+  "target_type": "競走成績",
+  "target_ref": "カラマティアノス 全15走",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全15走の日付・開催・レース名・頭数・枠・馬番・人気・着順・騎手・斤量・距離・馬場・タイム・着差・上がり・通過順・馬体重・勝ち馬（2着馬）。2026-11-24更新記録。"
+ },
+ {
+  "source_id": 2764,
+  "url": "https://keiba.v-select.jp/horses/2021102800",
+  "title": "キャントウェイトの血統（5代）と全成績｜父ゴールドシップ・中央25戦4勝 | V-Select 競馬",
+  "target_type": "競走成績",
+  "target_ref": "キャントウェイト 全25走",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全25走の日付・開催・レース名・頭数・枠・馬番・人気・着順・騎手・斤量・距離・馬場・タイム・着差・上がり・通過順・馬体重・勝ち馬（2着馬）。2026-12-20更新記録。"
+ },
+ {
+  "source_id": 2765,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022104896/5C",
+  "title": "競走馬情報 カラマティアノス | JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "カラマティアノス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金134,701,000円、15戦3勝（3-3-3-6）、出走レース一覧との照合。既存DB horsesのsource_urlと同一。"
+ },
+ {
+  "source_id": 2766,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021102800/97",
+  "title": "競走馬情報 キャントウェイト | JRA",
+  "target_type": "競走馬情報",
+  "target_ref": "キャントウェイト",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金118,886,000円、25戦4勝（4-4-2-15）、出走レース一覧との照合。"
+ },
+ {
+  "source_id": 2767,
+  "url": "https://umatoku.hochi.co.jp/articles/20261121-OHT1T51136.html",
+  "title": "【福島記念】トップハンデ58キロのカラマティアノスは3着 津村明秀騎手コメント | 馬トク",
+  "target_type": "コメント",
+  "target_ref": "カラマティアノス 福島記念 2026-11-21",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "津村明秀騎手「ペースが遅くてハミをかむところがありました。枠順もあって4コーナーもスムーズには出せなかったですが、最後は来てくれました。もう少しいい馬場の方がこの馬には合っているかもしれません」。"
+ },
+ {
+  "source_id": 2768,
+  "url": "https://uma-furusato.com/winner_info/entry-67423.html",
+  "title": "2026年01月04日 中山金杯 G3 重賞ウィナーレポート カラマティアノス | 競走馬のふるさと案内所",
+  "target_type": "コメント",
+  "target_ref": "カラマティアノス 中山金杯 2026-01-04",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "佐々木淳史厩舎長の育成時評価（敏感な馬、馬体が薄く手先に軽さ、マイルから中距離向き）と、津村明秀騎手の導きへの評価。"
+ },
+ {
+  "source_id": 2769,
+  "url": "https://www.sanspo.com/race/article/general/20261228-NTCBFOTIT5M6DCPCWRSPLJBXHU/",
+  "title": "【中山金杯】1週前 関係者談話 | サンスポZBAT!",
+  "target_type": "コメント",
+  "target_ref": "カラマティアノス・キャントウェイト 中山金杯2027-01-04前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "奥村武調教師「だいぶ大人になってきて、コンスタントに力を出せるようになっている」、萱野調教師「前走は外枠で外を回る形になったが、もう少しやれても良かったかな。テンションが上がり過ぎなければ」。"
+ },
+ {
+  "source_id": 2770,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=343289&rf=horse_related",
+  "title": "【オールカマー】キャントウェイトは無念2着 萱野調教師コメント | netkeiba",
+  "target_type": "コメント",
+  "target_ref": "キャントウェイト 産経賞オールカマー 2026-09-20",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "萱野浩二調教師「こういう馬場が得意なのもありますけどね、最後は狭くなっちゃいました。スムーズならと思いましたが、これも競馬です」。上がり最速36.5でハナ差2着。"
+ },
+ {
+  "source_id": 2771,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38387.html",
+  "title": "【WASJ第2戦】キャントウェイトが押し切りV | ラジオNIKKEI",
+  "target_type": "コメント",
+  "target_ref": "キャントウェイト WASJ第2戦 2026-08-22",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "萱野浩二調教師「ゴールドシップ産駒の競馬という感じで、ノリが上手く乗ってくれました。しぶとい感じのある馬です」。"
+ },
+ {
+  "source_id": 2772,
+  "url": "https://keiba.sponichi.co.jp/news/20230903s00004000030000c",
+  "title": "【新潟5R・新馬戦】8番人気キャントウェイトが好位から抜け出す | スポニチ競馬Web",
+  "target_type": "コメント",
+  "target_ref": "キャントウェイト 2歳新馬 2023-09-02",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "柴田大知騎手と萱野浩二調教師（気性的にはあてにならない、これからの馬）のデビュー勝ち後コメント。"
+ },
+ {
+  "source_id": 2773,
+  "url": "https://www.sanspo.com/race/article/general/20260914-SE4OIZCGAFLWHD4B3VTHHNM2DI/",
+  "title": "【産経賞オールカマー】1週前 関係者談話 | サンスポZBAT!",
+  "target_type": "コメント",
+  "target_ref": "キャントウェイト オールカマー2026前",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "萱野調教師「前走は強い競馬だった。ゴールドシップ産駒だが、だいぶ落ち着きが出てきて良くなってきた」。"
+ },
+ {
+  "source_id": 2774,
+  "url": "https://db.netkeiba.com/horse/result/2019105302/",
+  "title": "グランディアの競走成績 netkeiba",
+  "target_type": "結果",
+  "target_ref": "グランディア 全28戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全28戦の日付・開催・天気・レース名・頭数・枠番・馬番・オッズ・人気・着順・騎手・斤量・距離・馬場・タイム・着差（秒）・通過順・ペース・上がり・馬体重・勝ち馬（2着馬）。races/entries/results（2026-08-16札幌記念はDB収録済みのため除外）とhorse_race_notesの根拠。margin_textは秒差しか確認できないためnullとした。"
+ },
+ {
+  "source_id": 2775,
+  "url": "https://db.netkeiba.com/horse/result/2020105773/",
+  "title": "コスモフリーゲンの競走成績 netkeiba",
+  "target_type": "結果",
+  "target_ref": "コスモフリーゲン 全10戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全10戦の同上項目。races/entries/resultsとhorse_race_notesの根拠。margin_textは秒差しか確認できないためnullとした。"
+ },
+ {
+  "source_id": 2776,
+  "url": "https://db.netkeiba.com/horse/2019105302",
+  "title": "グランディア 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "グランディア",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・調教師・馬主・生産者・産地・獲得賞金・通算成績・主な勝鞍・近親馬。"
+ },
+ {
+  "source_id": 2777,
+  "url": "https://db.netkeiba.com/horse/2020105773/",
+  "title": "コスモフリーゲン 競走馬データ netkeiba",
+  "target_type": "馬",
+  "target_ref": "コスモフリーゲン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・調教師・馬主・生産者・産地・獲得賞金・通算成績・主な勝鞍・近親馬。"
+ },
+ {
+  "source_id": 2778,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_37668.html",
+  "title": "新潟大賞典 グランディア勝利 レース後コメント ラジオNIKKEI",
+  "target_type": "コメント",
+  "target_ref": "グランディア 2026-05-16 新潟大賞典",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "西村淳也騎手コメント（ソラを使う癖、状態、重賞を勝てると思っていた等）。2026-05-16更新。"
+ },
+ {
+  "source_id": 2779,
+  "url": "https://www.sanspo.com/race/article/general/20250714-3E2P2MTZDZID5GR2KEEYYCIEZI/",
+  "title": "七夕賞 コスモフリーゲン逃げ切り サンスポ",
+  "target_type": "コメント",
+  "target_ref": "コスモフリーゲン 2025-07-13 七夕賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "柴田大知騎手・畠山調教師コメント、血統。2025-07-14公開。"
+ },
+ {
+  "source_id": 2780,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=302195",
+  "title": "七夕賞 コスモフリーゲン重賞初挑戦初制覇 netkeiba",
+  "target_type": "コメント",
+  "target_ref": "コスモフリーゲン 2025-07-13 七夕賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "畠山調教師コメント、体質・長期休養の経緯。"
+ },
+ {
+  "source_id": 2781,
+  "url": "https://tospo-keiba.jp/forecast/61996",
+  "title": "新潟記念 柴田大知騎手に聞くコスモフリーゲン 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "コスモフリーゲン 気質",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "柴田大知騎手の気質・調教に関するコメント。2025-08-29公開。"
+ },
+ {
+  "source_id": 2782,
+  "url": "http://keibalab.jp/column/daichi/679/",
+  "title": "柴田大知の進化論 新潟記念振り返り 競馬ラボ",
+  "target_type": "コメント",
+  "target_ref": "コスモフリーゲン 2025-08-31 新潟記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "柴田大知騎手本人の新潟記念9着の振り返り。2025-09-04公開。"
+ },
+ {
+  "source_id": 2783,
+  "url": "https://db.netkeiba.com/horse/result/2022101420/",
+  "title": "サトノシャイニング 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "サトノシャイニング 全9戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全9戦の日付・開催・天候・レース名・頭数・枠番・馬番・人気・着順・騎手・斤量・距離・馬場・タイム・着差（勝ち馬との秒差）・通過順・ペース・上がり・馬体重・勝ち馬（2着馬）の確認。results.margin_textは本ページの秒差表記をそのまま収録（1着はnull）。DB既収録の東京スポーツ杯2歳S・皐月賞・東京優駿はraces/entries/resultsに追加せず、horse_race_notesのみ作成。"
+ },
+ {
+  "source_id": 2784,
+  "url": "https://db.netkeiba.com/horse/result/2020103075/",
+  "title": "シャンパンカラー 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "シャンパンカラー 全22戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "全22戦（中央21戦・香港1戦）の日付・開催・天候・レース名・頭数・枠番・馬番・人気・着順・騎手・斤量・距離・馬場・タイム・着差（勝ち馬との秒差）・通過順・ペース・上がり・馬体重・勝ち馬（2着馬）の確認。香港チャンピオンズマイルは本ページで枠番・通過順・上がりが欠落のため東スポ競馬・JRA-VAN・Weblioで補完。results.margin_textは秒差表記（1着はnull）。DB既収録の安田記念2026・天皇賞（秋）2026はraces/entries/resultsに追加せず、horse_race_notesのみ作成。"
+ },
+ {
+  "source_id": 2785,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022101420/A9",
+  "title": "JRA競走馬情報 サトノシャイニング",
+  "target_type": "競走馬",
+  "target_ref": "サトノシャイニング",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "DB既存horsesのsource_url。9戦2勝・総賞金155,848,000円などDB現行値の出典。horsesはDB既存値をそのまま転記。"
+ },
+ {
+  "source_id": 2786,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002020103075%2FAF",
+  "title": "JRA競走馬情報 シャンパンカラー",
+  "target_type": "競走馬",
+  "target_ref": "シャンパンカラー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "DB既存horsesのsource_url。22戦3勝・総賞金171,687,000円などDB現行値の出典。horsesはDB既存値をそのまま転記。"
+ },
+ {
+  "source_id": 2787,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=288655&rf=kmatome",
+  "title": "きさらぎ賞レース後コメント サトノシャイニング西村淳也騎手ら",
+  "target_type": "コメント",
+  "target_ref": "サトノシャイニング きさらぎ賞 2025-02-09",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "西村淳也騎手・杉山晴紀調教師のレース後コメント（前に馬を置く形の確認、内にモタれる仕草、ソラ）。"
+ },
+ {
+  "source_id": 2788,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38692.html",
+  "title": "毎日王冠 栗東レポート サトノシャイニング杉山晴紀調教師",
+  "target_type": "コメント",
+  "target_ref": "サトノシャイニング 2026-09-30",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "長期休養（ケガ）の経緯、折り合いの難しさと進境、ポテンシャル評価、中京記念の振り返り。"
+ },
+ {
+  "source_id": 2789,
+  "url": "https://hochi.news/articles/20261205-OHT1T51122.html",
+  "title": "鳴尾記念 サトノシャイニング7着 西村淳也騎手コメント",
+  "target_type": "コメント",
+  "target_ref": "サトノシャイニング 鳴尾記念 2026-12-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "「折り合いはばっちり。今なら距離が延びた方がいい」コメント。"
+ },
+ {
+  "source_id": 2790,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_38343.html",
+  "title": "中京記念 レース後コメント サトノシャイニング3着",
+  "target_type": "コメント",
+  "target_ref": "サトノシャイニング 中京記念 2026-08-16",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "コレット騎手の加速・距離に関するコメント。"
+ },
+ {
+  "source_id": 2791,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_36034.html",
+  "title": "毎日王冠 レース後コメント サトノシャイニング3着",
+  "target_type": "コメント",
+  "target_ref": "サトノシャイニング 毎日王冠 2025-10-05",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "武豊騎手の力み・折り合いに関するコメント。"
+ },
+ {
+  "source_id": 2792,
+  "url": "https://keiba.sponichi.co.jp/news/20250601s00004048286000c",
+  "title": "日本ダービー サトノシャイニング4着 武豊騎手コメント",
+  "target_type": "コメント",
+  "target_ref": "サトノシャイニング 東京優駿 2025-06-01",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "1コーナーでエキサイトした旨のコメント。"
+ },
+ {
+  "source_id": 2793,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_29320.html",
+  "title": "NHKマイルカップ シャンパンカラー優勝 レース後コメント",
+  "target_type": "コメント",
+  "target_ref": "シャンパンカラー NHKマイルカップ 2023-05-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "内田博幸騎手・田中剛調教師のコメント（出遅れ、東京コース適性、手応え）。"
+ },
+ {
+  "source_id": 2794,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_32086.html",
+  "title": "チャンピオンズマイル（香港）レース後コメント シャンパンカラー11着",
+  "target_type": "コメント",
+  "target_ref": "シャンパンカラー チャンピオンズマイル 2024-04-28",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "坂井瑠星騎手・田中剛調教師のコメント（追走の忙しさ、つまずき）。"
+ },
+ {
+  "source_id": 2795,
+  "url": "https://world.jra-van.jp/race/hkcd/2024/championsmile/result/",
+  "title": "香港チャンピオンズマイル 結果 JRA-VAN",
+  "target_type": "結果",
+  "target_ref": "シャンパンカラー チャンピオンズマイル 2024-04-28",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "11着・枠2・馬番7・着差13 1/4馬身の確認。"
+ },
+ {
+  "source_id": 2796,
+  "url": "https://tospo-keiba.jp/horse/2020103075",
+  "title": "シャンパンカラー 戦績詳細 東スポ競馬",
+  "target_type": "競走成績",
+  "target_ref": "シャンパンカラー 全22戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "香港戦の通過順11-11-11・馬体重508kg（-2）・天候曇、出遅れ表記（マイルCS・天皇賞秋）の確認。"
+ },
+ {
+  "source_id": 2797,
+  "url": "https://www.radionikkei.jp/keiba_article/news/post_35136.html",
+  "title": "安田記念 レース後コメント シャンパンカラー6着",
+  "target_type": "コメント",
+  "target_ref": "シャンパンカラー 安田記念 2025-06-08",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "内田博幸騎手のゲートに関するコメント。"
+ },
+ {
+  "source_id": 2798,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=321822",
+  "title": "東京新聞杯レース後コメント シャンパンカラー4着",
+  "target_type": "コメント",
+  "target_ref": "シャンパンカラー 東京新聞杯 2026-02-10",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "岩田康誠騎手の爆発力・難しさに関するコメント。"
+ },
+ {
+  "source_id": 2799,
+  "url": "https://www.nikkansports.com/keiba/news/202511190001792.html",
+  "title": "マイルCS シャンパンカラー ゲート課題 田中剛調教師",
+  "target_type": "コメント",
+  "target_ref": "シャンパンカラー 2025-11-19",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "「まずは普通にゲートを出てほしい」コメントとゲート課題の説明。"
  }
 ]
