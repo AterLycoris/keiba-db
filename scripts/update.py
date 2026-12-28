@@ -78,15 +78,29 @@ def main() -> int:
              n.get("win_reason"), n.get("lose_reason"), n.get("special_note"),
              n.get("author"), n.get("updated_at")))
     for pd in payload.get("pedigree", []):
-        con.execute(
-            "INSERT INTO pedigree VALUES (?,?,?,?,?,?) "
-            "ON CONFLICT(name) DO UPDATE SET "
-            "sire_name=COALESCE(excluded.sire_name, pedigree.sire_name), "
-            "dam_name=COALESCE(excluded.dam_name, pedigree.dam_name), "
-            "verified_at=excluded.verified_at, source_url=excluded.source_url, "
-            "updated_at=excluded.updated_at",
-            (pd["name"], pd.get("sire_name"), pd.get("dam_name"),
-             pd.get("verified_at"), pd.get("source_url"), pd.get("updated_at")))
+        # 同一性: 日本名・英名・生年月日のどれかで同じ馬なら同じ行に寄せる
+        row = con.execute(
+            "SELECT name FROM pedigree WHERE name=? "
+            "OR (? IS NOT NULL AND name_en=?) "
+            "OR (? IS NOT NULL AND name=?) "
+            "OR (? IS NOT NULL AND birth_date=? AND (name=? OR name_en=?))",
+            (pd["name"], pd.get("name_en"), pd.get("name_en"),
+             pd.get("name_en"), pd.get("name_en"),
+             pd.get("birth_date"), pd.get("birth_date"),
+             pd["name"], pd.get("name_en"))).fetchone()
+        key = row[0] if row else pd["name"]
+        cols = ["name", "name_en", "birth_date", "sire_name", "sire_name_en",
+                "sire_birth_date", "dam_name", "dam_name_en",
+                "dam_birth_date", "verified_at", "source_url", "updated_at"]
+        vals = [key] + [pd.get(c) for c in cols[1:]]
+        if row:
+            sets = ", ".join(f"{c}=COALESCE(?, {c})" for c in cols[1:])
+            con.execute(f"UPDATE pedigree SET {sets} WHERE name=?",
+                        vals[1:] + [key])
+        else:
+            con.execute(
+                f"INSERT INTO pedigree ({', '.join(cols)}) "
+                f"VALUES ({', '.join('?' for _ in cols)})", vals)
     con.commit()
     con.close()
     result["horse_profiles"] = len(payload.get("horse_profiles", []))

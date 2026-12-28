@@ -218,9 +218,15 @@ CREATE TABLE IF NOT EXISTS horse_race_notes (
 
 -- 血統テーブル（name/父/母だけ。祖父母は父・母の行をたどる。ゼット指定 2026-12-28）
 CREATE TABLE IF NOT EXISTS pedigree (
-  name TEXT PRIMARY KEY,
-  sire_name TEXT,   -- 父
-  dam_name TEXT,    -- 母
+  name TEXT PRIMARY KEY,  -- 日本名
+  name_en TEXT,           -- 英名
+  birth_date TEXT,        -- 生年月日（不明はNULL）
+  sire_name TEXT,         -- 父（日本名）
+  sire_name_en TEXT,      -- 父（英名）
+  sire_birth_date TEXT,   -- 父（生年月日）
+  dam_name TEXT,          -- 母（日本名）
+  dam_name_en TEXT,       -- 母（英名）
+  dam_birth_date TEXT,    -- 母（生年月日）
   verified_at TEXT,
   source_url TEXT,
   updated_at TEXT
