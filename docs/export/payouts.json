@@ -3914,7 +3914,7 @@
  {
   "payout_id": 332,
   "race_id": 192,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-4-8",
   "payout_yen": 29440,
   "popularity": null,
@@ -3926,7 +3926,7 @@
  {
   "payout_id": 333,
   "race_id": 192,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "8-1-4",
   "payout_yen": 383690,
   "popularity": null,
@@ -4202,7 +4202,7 @@
  {
   "payout_id": 356,
   "race_id": 190,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "8-14-15",
   "payout_yen": 43170,
   "popularity": null,
@@ -4214,7 +4214,7 @@
  {
   "payout_id": 357,
   "race_id": 190,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "15-8-14",
   "payout_yen": 197490,
   "popularity": null,
@@ -4346,7 +4346,7 @@
  {
   "payout_id": 368,
   "race_id": 187,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "2-3-10",
   "payout_yen": 45780,
   "popularity": 180,
@@ -4358,7 +4358,7 @@
  {
   "payout_id": 369,
   "race_id": 187,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "2-10-3",
   "payout_yen": 326840,
   "popularity": 1241,
@@ -4490,7 +4490,7 @@
  {
   "payout_id": 380,
   "race_id": 179,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-14-15",
   "payout_yen": 3560,
   "popularity": 6,
@@ -4502,7 +4502,7 @@
  {
   "payout_id": 381,
   "race_id": 179,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "15>1>14",
   "payout_yen": 18520,
   "popularity": 40,
@@ -4634,7 +4634,7 @@
  {
   "payout_id": 392,
   "race_id": 178,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-4-5",
   "payout_yen": 1540,
   "popularity": 6,
@@ -4646,7 +4646,7 @@
  {
   "payout_id": 393,
   "race_id": 178,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "1-4-5",
   "payout_yen": 8030,
   "popularity": 28,
@@ -4778,7 +4778,7 @@
  {
   "payout_id": 404,
   "race_id": 177,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "4-6-8",
   "payout_yen": 470,
   "popularity": 1,
@@ -4790,7 +4790,7 @@
  {
   "payout_id": 405,
   "race_id": 177,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "8-4-6",
   "payout_yen": 4820,
   "popularity": 13,
@@ -4922,7 +4922,7 @@
  {
   "payout_id": 416,
   "race_id": 176,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-3-13",
   "payout_yen": 14500,
   "popularity": 55,
@@ -4934,7 +4934,7 @@
  {
   "payout_id": 417,
   "race_id": 176,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "13-3-1",
   "payout_yen": 43570,
   "popularity": 118,
@@ -5930,7 +5930,7 @@
  {
   "payout_id": 500,
   "race_id": 160,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-7-12",
   "payout_yen": 8920,
   "popularity": 26,
@@ -5942,7 +5942,7 @@
  {
   "payout_id": 501,
   "race_id": 160,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "7-1-12",
   "payout_yen": 24680,
   "popularity": 52,
@@ -6206,7 +6206,7 @@
  {
   "payout_id": 523,
   "race_id": 195,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-7-16",
   "payout_yen": 19670,
   "popularity": 68,
@@ -6218,7 +6218,7 @@
  {
   "payout_id": 524,
   "race_id": 195,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "1-7-16",
   "payout_yen": 90570,
   "popularity": 299,
@@ -6350,7 +6350,7 @@
  {
   "payout_id": 535,
   "race_id": 153,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "3-5-8",
   "payout_yen": 99940,
   "popularity": 207,
@@ -6362,7 +6362,7 @@
  {
   "payout_id": 536,
   "race_id": 153,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "3-5-8",
   "payout_yen": 470550,
   "popularity": 961,
@@ -6494,7 +6494,7 @@
  {
   "payout_id": 547,
   "race_id": 149,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "4-7-9",
   "payout_yen": 1970,
   "popularity": 5,
@@ -6506,7 +6506,7 @@
  {
   "payout_id": 548,
   "race_id": 149,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "4-9-7",
   "payout_yen": 7740,
   "popularity": 11,
@@ -6638,7 +6638,7 @@
  {
   "payout_id": 559,
   "race_id": 146,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "2-11-12",
   "payout_yen": 3050,
   "popularity": 3,
@@ -6650,7 +6650,7 @@
  {
   "payout_id": 560,
   "race_id": 146,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "11-12-2",
   "payout_yen": 12720,
   "popularity": 13,
@@ -6782,7 +6782,7 @@
  {
   "payout_id": 571,
   "race_id": 142,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "9-14-15",
   "payout_yen": 193350,
   "popularity": 258,
@@ -6794,7 +6794,7 @@
  {
   "payout_id": 572,
   "race_id": 142,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "9-15-14",
   "payout_yen": 1307650,
   "popularity": 1534,
@@ -6914,7 +6914,7 @@
  {
   "payout_id": 582,
   "race_id": 181,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-2-4",
   "payout_yen": 270,
   "popularity": 1,
@@ -6926,7 +6926,7 @@
  {
   "payout_id": 583,
   "race_id": 181,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "2-1-4",
   "payout_yen": 620,
   "popularity": 1,
@@ -7046,7 +7046,7 @@
  {
   "payout_id": 593,
   "race_id": 165,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "3-4-5",
   "payout_yen": 1160,
   "popularity": 2,
@@ -7058,7 +7058,7 @@
  {
   "payout_id": 594,
   "race_id": 165,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "5-3-4",
   "payout_yen": 3780,
   "popularity": 3,
@@ -7178,7 +7178,7 @@
  {
   "payout_id": 604,
   "race_id": 152,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "4-11-17",
   "payout_yen": 14790,
   "popularity": 41,
@@ -7190,7 +7190,7 @@
  {
   "payout_id": 605,
   "race_id": 152,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "11-17-4",
   "payout_yen": 112570,
   "popularity": 366,
@@ -7298,7 +7298,7 @@
  {
   "payout_id": 614,
   "race_id": 143,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-3-6",
   "payout_yen": 5670,
   "popularity": 11,
@@ -7310,7 +7310,7 @@
  {
   "payout_id": 615,
   "race_id": 143,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "3-6-1",
   "payout_yen": 16190,
   "popularity": 51,
@@ -8018,7 +8018,7 @@
  {
   "payout_id": 674,
   "race_id": 126,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "6-10-11",
   "payout_yen": 2730,
   "popularity": 6,
@@ -8030,7 +8030,7 @@
  {
   "payout_id": 675,
   "race_id": 126,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "11-10-6",
   "payout_yen": 22670,
   "popularity": 59,
@@ -8294,7 +8294,7 @@
  {
   "payout_id": 697,
   "race_id": 128,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "2-3-4",
   "payout_yen": 32630,
   "popularity": 95,
@@ -8306,7 +8306,7 @@
  {
   "payout_id": 698,
   "race_id": 128,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "3-2-4",
   "payout_yen": 110750,
   "popularity": 339,
@@ -8570,7 +8570,7 @@
  {
   "payout_id": 720,
   "race_id": 121,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "3-5-7",
   "payout_yen": 14420,
   "popularity": 42,
@@ -8582,7 +8582,7 @@
  {
   "payout_id": 721,
   "race_id": 121,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "7-3-5",
   "payout_yen": 72780,
   "popularity": 194,
@@ -8714,7 +8714,7 @@
  {
   "payout_id": 732,
   "race_id": 116,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "5-8-9",
   "payout_yen": 55370,
   "popularity": 126,
@@ -8726,7 +8726,7 @@
  {
   "payout_id": 733,
   "race_id": 116,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "8-5-9",
   "payout_yen": 209810,
   "popularity": 483,
@@ -8858,7 +8858,7 @@
  {
   "payout_id": 744,
   "race_id": 115,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "2-4-9",
   "payout_yen": 4160,
   "popularity": 17,
@@ -8870,7 +8870,7 @@
  {
   "payout_id": 745,
   "race_id": 115,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "2-4-9",
   "payout_yen": 21280,
   "popularity": 98,
@@ -9134,7 +9134,7 @@
  {
   "payout_id": 767,
   "race_id": 122,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "2-5-6",
   "payout_yen": 3580,
   "popularity": 17,
@@ -9146,7 +9146,7 @@
  {
   "payout_id": 768,
   "race_id": 122,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "6-5-2",
   "payout_yen": 19910,
   "popularity": 91,
@@ -9422,7 +9422,7 @@
  {
   "payout_id": 791,
   "race_id": 109,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-6-11",
   "payout_yen": 140500,
   "popularity": 248,
@@ -9434,7 +9434,7 @@
  {
   "payout_id": 792,
   "race_id": 109,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "6-1-11",
   "payout_yen": 293380,
   "popularity": 642,
@@ -10190,7 +10190,7 @@
  {
   "payout_id": 855,
   "race_id": 101,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-11-16",
   "payout_yen": 44140,
   "popularity": 124,
@@ -10202,7 +10202,7 @@
  {
   "payout_id": 856,
   "race_id": 101,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "11-16-1",
   "payout_yen": 278100,
   "popularity": 668,
@@ -10334,7 +10334,7 @@
  {
   "payout_id": 867,
   "race_id": 95,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "1-11-15",
   "payout_yen": 6000,
   "popularity": 17,
@@ -10346,7 +10346,7 @@
  {
   "payout_id": 868,
   "race_id": 95,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "15-1-11",
   "payout_yen": 33790,
   "popularity": 93,
@@ -10622,7 +10622,7 @@
  {
   "payout_id": 891,
   "race_id": 93,
-  "bet_type": "3連複",
+  "bet_type": "三連複",
   "combination": "2-4-10",
   "payout_yen": 45680,
   "popularity": 117,
@@ -10634,7 +10634,7 @@
  {
   "payout_id": 892,
   "race_id": 93,
-  "bet_type": "3連単",
+  "bet_type": "三連単",
   "combination": "2-4-10",
   "payout_yen": 196350,
   "popularity": 464,
