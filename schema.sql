@@ -211,6 +211,8 @@ CREATE TABLE IF NOT EXISTS horse_race_notes (
   win_reason TEXT,         -- 1着、2-3着で記入
   lose_reason TEXT,        -- 2-16着で記入
   special_note TEXT,       -- 特記
+  lose_tags TEXT,          -- 敗北理由タグ（展開不利/距離不向き/馬場不向き/出遅れ/不利/斤量・輸送/状態不足、カンマ区切り）
+  running_style TEXT,      -- 脚質（逃げ/先行/差し/追込。予測の場合は「（えーくん予測）」を付ける）
   author TEXT,
   updated_at TEXT,
   PRIMARY KEY (horse_name, race_date, racecourse, race_name)

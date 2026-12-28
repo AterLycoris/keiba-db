@@ -144,7 +144,7 @@ function profileText(col){
  return `<div class="txt">${esc(v[0])}</div><div class="meta">${esc(v[1]||'')} ${esc((v[2]||'').slice(0,10))}</div>`;
 }
 function pastRacesHtml(){
- const q=`SELECT r.race_date,r.racecourse,r.race_name,r.grade,r.surface,r.distance_m,r.weather,r.going,res.finish,e.jockey,e.popularity,res.time_text,res.margin_text,res.last3f,res.passing_text,n.win_reason,n.lose_reason,n.special_note
+ const q=`SELECT r.race_date,r.racecourse,r.race_name,r.grade,r.surface,r.distance_m,r.weather,r.going,res.finish,e.jockey,e.popularity,res.time_text,res.margin_text,res.last3f,res.passing_text,n.win_reason,n.lose_reason,n.special_note,n.lose_tags,n.running_style
   FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id
   LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id
   LEFT JOIN horse_race_notes n ON n.horse_name=hh.name AND n.race_date=r.race_date AND n.racecourse=r.racecourse AND n.race_name=r.race_name
@@ -160,8 +160,41 @@ function pastRacesHtml(){
   else if(fin)reason=`<b>敗北理由</b>：${esc(r[16]||'未記入')}`;
   else reason=esc(r[16]||'');
   if(r[17])reason+=`<br><b>特記</b>：${esc(r[17])}`;
+  if(r[18])reason+='<br>'+r[18].split(',').map(x=>`<span style="display:inline-block;background:#3a2a1c;color:#f0c48a;border-radius:999px;padding:1px 7px;font-size:11px;margin:1px">${esc(x.trim())}</span>`).join('');
+  if(r[19])reason+=`<br><b>脚質</b>：${esc(r[19])}`;
   return `<tr><td>${esc(r[0])} ${esc(r[2])}（${esc(r[3]||'')})<br>${esc(r[1])}${esc(r[4]||'')}${r[5]?esc(r[5])+'m':''}${r[7]?'・'+esc(r[7]):''}${r[6]?'・'+esc(r[6]):''}</td><td>${fin?esc(fin)+'着':''}${r[10]?'（'+esc(r[10])+'人気）':''}<br>${esc(r[9]||'')}${r[11]?'<br>'+esc(r[11]):''}${r[13]?'<br>上がり'+esc(r[13]):''}</td><td>${reason}</td></tr>`;
  }).join('')+'</tbody></table>';
+}
+
+
+function aggregateHtml(){
+ const q=`SELECT r.race_date,r.racecourse,r.surface,r.distance_m,r.going,e.jockey,res.finish
+  FROM race_entries e JOIN races r ON r.race_id=e.race_id JOIN horses hh ON hh.horse_id=e.horse_id
+  LEFT JOIN race_results res ON res.race_id=e.race_id AND res.horse_id=e.horse_id
+  WHERE hh.name='${curHorse.replace(/'/g,"''")}' AND res.finish IS NOT NULL ORDER BY r.race_date`;
+ const res=db.exec(q); const rows=res.length?res[0].values:[];
+ if(!rows.length)return '';
+ const RIGHT=['中山','京都','阪神','中京','小倉','福島','函館','札幌'];
+ const LEFT=['東京','新潟'];
+ const groups={};
+ const add=(k,r)=>{if(!k)return; (groups[k]=groups[k]||[]).push(r[6]);};
+ let prev=null;
+ rows.forEach(r=>{
+  add('競馬場: '+r[1],r);
+  if(r[3])add('距離: '+(r[3]<1400?'〜1399m':r[3]<1800?'1400-1799m':r[3]<2200?'1800-2199m':r[3]<2600?'2200-2599m':'2600m〜'),r);
+  add('芝・ダート: '+(r[2]||'不明'),r);
+  if(r[4])add('馬場: '+r[4],r);
+  if(RIGHT.includes(r[1]))add('右回り',r); else if(LEFT.includes(r[1]))add('左回り',r);
+  if(r[5])add('騎手: '+r[5],r);
+  if(prev){const gap=(new Date(r[0])-new Date(prev))/86400000;
+   if(gap>=90)add('休養明け（90日以上）',r);
+   else if(gap<=21)add('連戦（21日以内）',r);}
+  prev=r[0];
+ });
+ const order=k=>k.startsWith('競馬場')?1:k.startsWith('距離')?2:k.startsWith('芝')?3:k.startsWith('馬場')?4:(k==='右回り'||k==='左回り')?5:k.startsWith('騎手')?6:7;
+ const keys=Object.keys(groups).sort((a,b)=>order(a)-order(b)||groups[b].length-groups[a].length);
+ const line=k=>{const v=groups[k];return `<tr><td>${esc(k)}</td><td>${v.length}</td><td>${v.filter(f=>f===1).length}</td><td>${v.filter(f=>f<=2).length}</td><td>${v.filter(f=>f<=3).length}</td></tr>`;};
+ return `<details style="margin-top:12px"><summary style="cursor:pointer;font-weight:700">集計</summary><table><thead><tr><th>区分</th><th>出走</th><th>勝</th><th>連対</th><th>複勝</th></tr></thead><tbody>${keys.map(line).join('')}</tbody></table></details>`;
 }
 
 function pedRow(name){
@@ -249,7 +282,7 @@ function renderHorseDetail(){
   <details><summary>出典・確認日時</summary><div class="body"><table class="kv">
   <tr><td>確認日時</td><td>${u((h[20]||"").slice(0,10))}</td></tr>
   <tr><td>出典</td><td>${h[21]?`<a href="${esc(h[21])}">出典リンク</a>`:"未確認"}</td></tr></table></div></details>`;
- } else if(curDetailTab==='past'){ body='<h3>過去レース戦績一覧</h3>'+pastRacesHtml(); }
+ } else if(curDetailTab==='past'){ body='<h3>過去レース戦績一覧</h3>'+pastRacesHtml()+aggregateHtml(); }
  else if(curDetailTab==='strengths'){ body='<h3>得意不得意</h3>'+profileText('strengths'); }
  else if(curDetailTab==='analysis'){ body='<h3>分析</h3>'+profileText('analysis'); }
  else if(curDetailTab==='remarks'){ body='<h3>備考</h3>'+profileText('remarks'); }

@@ -73,10 +73,11 @@ def main() -> int:
              p.get("remarks"), p.get("author"), p.get("updated_at")))
     for n in payload.get("horse_race_notes", []):
         con.execute(
-            "INSERT OR REPLACE INTO horse_race_notes VALUES (?,?,?,?,?,?,?,?,?)",
+            "INSERT OR REPLACE INTO horse_race_notes VALUES (?,?,?,?,?,?,?,?,?,?,?)",
             (n["horse_name"], n["race_date"], n["racecourse"], n["race_name"],
              n.get("win_reason"), n.get("lose_reason"), n.get("special_note"),
-             n.get("author"), n.get("updated_at")))
+             n.get("author"), n.get("updated_at"),
+             n.get("lose_tags"), n.get("running_style")))
     for pd in payload.get("pedigree", []):
         # 同一性: 日本名・英名・生年月日のどれかで同じ馬なら同じ行に寄せる
         row = con.execute(
