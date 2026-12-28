@@ -9728,5 +9728,765 @@
   "is_primary": 0,
   "captured_at": "2026-12-28",
   "note": "性別・毛色・馬主・調教師A & L Fabre・血統と全成績一覧8戦1勝（最古2025-04-18サンクルー勝利をデビューとした）の確認用。"
+ },
+ {
+  "source_id": 974,
+  "url": "https://jra.jp/datafile/seiseki/replay/2025/074.html",
+  "title": "2025年 札幌記念 JRA公式結果（重賞レース一覧）",
+  "target_type": "結果",
+  "target_ref": "札幌記念 2025-08-17",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全16頭の着順（7着同着あり）・枠・馬番・騎手・斤量・タイム・着差・コーナー通過順位・推定上り・馬体重（増減）・調教師・単勝人気、および単勝・複勝・枠連・ワイド・馬連・馬単・3連複・3連単の全払戻金と人気。passing_textはJRAコーナー通過順位表記を各馬ごとにハイフン区切りへ展開。人気は同オッズ7.0倍のヴェローチェエラ4番人気／ハヤテノフクノスケ5番人気を含めJRA公式表記を採用（dメニューは両馬4位表記）。"
+ },
+ {
+  "source_id": 975,
+  "url": "https://jra.jp/keiba/baba/archive/2025pdf/sapporo01.pdf",
+  "title": "2025年 第1回札幌競馬 クッション値・含水率一覧 JRA公式",
+  "target_type": "馬場",
+  "target_ref": "札幌記念 2025-08-17",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "第8日2025-08-17 Aコース、クッション値7.7（08:20測定）、芝含水率ゴール前12.7%・4コーナー12.2%（04:00測定）。天候曇・芝稍重はJRA公式の札幌記念過去成績表記および当日レース結果で確認。"
+ },
+ {
+  "source_id": 976,
+  "url": "https://sports.smt.docomo.ne.jp/keiba/result/race/2025081701010811/odds/win_place/win_popularity.html#odds",
+  "title": "札幌記念(2025年8月17日) 単勝人気順オッズ dメニュースポーツ",
+  "target_type": "オッズ",
+  "target_ref": "札幌記念 2025-08-17",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2025-08-17 16:30更新の単勝オッズ全16頭分。勝ち馬9番25.6倍は単勝払戻2,560円と一致。"
+ },
+ {
+  "source_id": 977,
+  "url": "https://sports.smt.docomo.ne.jp/keiba/data/horse/2021109070/",
+  "title": "ハヤテノフクノスケ 馬情報 dメニュースポーツ",
+  "target_type": "馬",
+  "target_ref": "ハヤテノフクノスケ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "牡・青鹿毛・現役、父ウインバリアシオン、母サクラインスパイア、調教師中村直也、馬主佐藤範夫、生産者ワールドファーム。"
+ },
+ {
+  "source_id": 978,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021109070/08",
+  "title": "競走馬情報 ハヤテノフクノスケ JRA",
+  "target_type": "馬",
+  "target_ref": "ハヤテノフクノスケ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金84,359,000円、平地15戦4勝、出走レース一覧。"
+ },
+ {
+  "source_id": 979,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102020106402/E9",
+  "title": "競走馬情報 トップナイフ JRA",
+  "target_type": "馬",
+  "target_ref": "トップナイフ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "総賞金196,243,000円、平地19戦3勝、放牧中、出走レース一覧（デビュー戦含む）。プロフィール詳細はapp.jra.jp版検索結果で確認。"
+ },
+ {
+  "source_id": 980,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105399/7F",
+  "title": "競走馬情報 ヴェローチェエラ JRA",
+  "target_type": "馬",
+  "target_ref": "ヴェローチェエラ",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "父リアルスティール、母イプスウィッチ、母父Danehill Dancer、2021-03-05生、鹿毛、馬主(同)TO RACING、調教師須貝尚介、生産者ノーザンファーム、産地安平町、総賞金138,639,000円。"
+ },
+ {
+  "source_id": 981,
+  "url": "https://sports.yahoo.co.jp/keiba/directory/horse/2018101010",
+  "title": "アウスヴァール データベース スポーツナビ",
+  "target_type": "馬",
+  "target_ref": "アウスヴァール",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "せん、2018-02-22生、黒鹿毛、調教師昆貢、馬主株式会社ノルマンディーサラブレッドレーシング、生産者宝寄山拓樹、産地日高町、本賞金1億4694万円・付加賞金173.4万円、全出走一覧（デビュー2020-11-08、障害転向後含む）。"
+ },
+ {
+  "source_id": 982,
+  "url": "https://db.netkeiba.com/horse/ped/2018101010/",
+  "title": "アウスヴァール 血統表 netkeiba",
+  "target_type": "馬",
+  "target_ref": "アウスヴァール",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "父ノヴェリスト、母カネツスペシャル、母父スペシャルウィークの確認。"
+ },
+ {
+  "source_id": 983,
+  "url": "https://jra.jp/keiba/overseas/race/2026hkch/qe2/kaiko.html",
+  "title": "2026年 クイーンエリザベスⅡ世カップ JRA公式結果（海外競馬発売）",
+  "target_type": "結果",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "シャティン9R、3歳以上定量、芝2000m右回り、現地発走16:55、芝・良、賞金総額30,000,000香港ドル・1着16,800,000香港ドル。全8頭の着順・馬番（ゲート）・性齢・斤量57.0kg・騎手・着差（1着馬からの着差）・馬体重・調教師・単勝人気と、単勝・複勝・馬連・ワイド・馬単・3連複・3連単の全払戻金（JRA国内発売分、100円あたり日本円）・人気。ゲート番号は馬番順に6,5,1,2,8,7,3,4でentriesのbracket（枠）とは別物のためbracketは全馬null。馬体重増減の記載がないためbody_weight_diffはnull。天候の公式確定情報は確認できずweatherはnull（既存DBの『晴』は本調査の公式出典では裏付けられなかった）。"
+ },
+ {
+  "source_id": 984,
+  "url": "https://jra.jp/keiba/overseas/race/2026hkch/qe2/syutsuba.html",
+  "title": "2026年 クイーンエリザベスⅡ世カップ JRA公式出馬表（海外競馬発売）",
+  "target_type": "オッズ",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全8頭の馬主・調教師・血統（父・母・母父）・生産国・性齢・毛色・斤量・騎手・ゲート番号・戦績と、JRA発売分の最終単勝オッズ・人気。oddsとentriesのpopularityはこのJRA国内プールの最終値であり、香港HKJCプールの単勝オッズ（馬番順に5.6/1.3/17/8.2/101/35/104/23）とは異なる。"
+ },
+ {
+  "source_id": 985,
+  "url": "https://racing.hkjc.com/en-us/local/information/archive/localresults?racedate=2026/04/26&Racecourse=ST&RaceNo=9",
+  "title": "HKJC公式結果 26/04/2026 Sha Tin Race 9 THE FWD QEII CUP",
+  "target_type": "結果",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "Group One・芝2000m・Aコース、馬場GOOD TO FIRM（JRA表記『良』に対応）。全8頭の着順・馬番・騎手・調教師・斤量126lb・ゲート・着差LBW（1着馬からの馬身差）・通過順位（Running Position 5地点）・各馬の走破タイム・香港プール単勝オッズ。resultsのtime_text・margin_text・passing_textはこちらを採用（margin_textはJRA公式の着差とも一致）。上がり3F（ラスト600m）の個別値は公表資料で確認できずlast3fは全馬null。香港式払戻（HK$10あたり、通貨は香港ドル）はWIN 2番13.00、PLACE 2番10.10/1番13.50/4番18.00、QUINELLA 1,2 27.00、QUINELLA PLACE 1,2 15.50/2,4 17.50/1,4 28.00、FORECAST 2,1 30.00、TIERCE 2,1,4 76.00、TRIO 1,2,4 35.00、FIRST 4 1,2,3,4 54.00、QUARTET 2,1,4,3 235.00で、payoutsには円建てのJRA払戻を採用したため香港式はここに記録のみ。"
+ },
+ {
+  "source_id": 986,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2020_E486",
+  "title": "HKJC公式馬ページ ROMANTIC WARRIOR (E486)",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "ロマンチックウォリアーの生産国IRE・鹿毛せん馬・馬主Peter Lau Pak Fai・血統・通算24-5-0-31・獲得賞金HK$288,745,697・引退表示・全出走歴（デビュー2021-10-20）。"
+ },
+ {
+  "source_id": 987,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H412",
+  "title": "HKJC公式馬ページ RUBYLOT (H412)",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "ルビーロットの生産国AUS・鹿毛せん馬・馬主HK Football Club Horse Racing Syndicate・血統・通算6-4-5-29・獲得賞金HK$20,493,000・引退表示・全出走歴（デビュー2023-09-24）。"
+ },
+ {
+  "source_id": 988,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L080",
+  "title": "HKJC公式馬ページ NUMBERS (L080)",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "ナンバーズの生産国NZ・黒鹿毛せん馬・馬主23/24 Frankie Lor Fu Chuen Trainer Syndicate・調教師F C Lor・血統・香港での出走歴（2026-12-13香港ヴァーズ優勝まで香港10戦3勝）。"
+ },
+ {
+  "source_id": 989,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10443385",
+  "title": "BloodHorse馬カード Royal Champion (IRE)",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ロイヤルチャンピオンの生産者Sheikh Mohammed Obaid Al Maktoum・調教師Karl Burke・血統・年齢別戦績合計27戦10勝・獲得賞金US$4,285,396。"
+ },
+ {
+  "source_id": 990,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/sosie-ire/10993152",
+  "title": "BloodHorse馬カード Sosie (IRE)",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ソジーの馬主・生産者Wertheimer & Frere・調教師Andre Fabre・血統・年齢別戦績合計15戦7勝・獲得賞金US$4,425,954。"
+ },
+ {
+  "source_id": 991,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%81%E3%83%83%E3%82%AF%E3%82%A6%E3%82%A9%E3%83%AA%E3%82%A2%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC)",
+  "title": "ロマンチックウォリアー (競走馬) - Wikipedia",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生誕2018年3月18日・生産者Corduff Stud & T J Rooney・抹消日2026年9月2日・生涯31戦24勝（各出典付き）。"
+ },
+ {
+  "source_id": 992,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%82%B8%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC)",
+  "title": "ソジー (競走馬) - Wikipedia",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生誕2021年3月30日・生産者/馬主Wertheimer & Frere・生涯15戦7勝・デビュー2023年9月20日シャンティイ未勝利戦1着・2026年9月18日引退発表（各出典付き）。"
+ },
+ {
+  "source_id": 993,
+  "url": "https://www.nzb.co.nz/news/numbers-nz-stakes-classic-series-claim-in-centenary-vase",
+  "title": "NZB公式 Numbers (NZ) Stakes Classic Series Claim in Centenary Vase",
+  "target_type": "馬",
+  "target_ref": "QE2世C 2026-04-26",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "ナンバーズ（豪州名King Of Thunder）の生産者P Hay & Waikato Stud Ltd・豪州12戦2勝・香港移籍後の戦績。"
+ },
+ {
+  "source_id": 994,
+  "url": "https://jra.jp/keiba/overseas/race/2025hkir/vase/kaiko.html",
+  "title": "2025年 香港ヴァーズ JRA公式結果（海外競馬）",
+  "target_type": "結果",
+  "target_ref": "香港ヴァーズ 2025-12-14",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "シャティン4R、3歳以上定量、芝2400m右回り、馬場良、現地発走14:15、賞金総額26,000,000香港ドル（1着14,560,000香港ドル）、11頭立て、勝ちタイム2:28.05。全11頭の着順・馬番・ゲート番号・性齢・斤量（全馬57.0kg）・騎手・着差（1着馬からの着差）・馬体重・調教師・JRA単勝人気と、単勝・複勝・馬連・ワイド・馬単・3連複・3連単の全払戻金（日本円、JRA独立プール）・人気。ゲート番号は馬番順に1番10・2番2・3番6・4番4・5番8・6番3・7番7・8番9・9番1・10番5・11番11で、entriesのbracket（枠）とは別物のためbracketは全馬nullとした。馬体重増減は未確認のためnull。天候の公式確定情報は確認できずweatherはnull。HKJCの香港ドル配当は未取得で、payoutsはJRA発売分の円払戻のみ。"
+ },
+ {
+  "source_id": 995,
+  "url": "https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=14/12/2025&RaceNo=4",
+  "title": "HKJC公式 区間タイム・通過順位 2025-12-14 シャティン4R 香港ヴァーズ",
+  "target_type": "結果",
+  "target_ref": "香港ヴァーズ 2025-12-14",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "Group One・2400M・Turf・Aコース・Good。全11頭の確定タイム、6区間の通過順位（passing_text）と区間タイム。last3fはHKJC区間タイムの5区間目後半200m＋最終400mから算出した派生値（例: ソジー11.52+22.73=34.25）。"
+ },
+ {
+  "source_id": 996,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L913",
+  "title": "HKJC公式 馬ページ ソジー",
+  "target_type": "馬",
+  "target_ref": "ソジー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）2.7倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 997,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K923",
+  "title": "HKJC公式 馬ページ ジアヴェロット",
+  "target_type": "馬",
+  "target_ref": "ジアヴェロット",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）4.2倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 998,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K920",
+  "title": "HKJC公式 馬ページ ゴリアット",
+  "target_type": "馬",
+  "target_ref": "ゴリアット",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）20.0倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 999,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L912",
+  "title": "HKJC公式 馬ページ アルリファー",
+  "target_type": "馬",
+  "target_ref": "アルリファー",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）8.6倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1000,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L911",
+  "title": "HKJC公式 馬ページ ロスアンゼルス",
+  "target_type": "馬",
+  "target_ref": "ロスアンゼルス",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）12.0倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1001,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2024_K020",
+  "title": "HKJC公式 馬ページ バンドルアワード",
+  "target_type": "馬",
+  "target_ref": "バンドルアワード",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）14.0倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1002,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H474",
+  "title": "HKJC公式 馬ページ モーメンツインタイム",
+  "target_type": "馬",
+  "target_ref": "モーメンツインタイム",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）51.0倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1003,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J075",
+  "title": "HKJC公式 馬ページ カーインジェネレーション",
+  "target_type": "馬",
+  "target_ref": "カーインジェネレーション",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）42.0倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1004,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H452",
+  "title": "HKJC公式 馬ページ エンスード",
+  "target_type": "馬",
+  "target_ref": "エンスード",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）48.0倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1005,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L914",
+  "title": "HKJC公式 馬ページ アーバンシック",
+  "target_type": "馬",
+  "target_ref": "アーバンシック",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）5.7倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1006,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2025_L915",
+  "title": "HKJC公式 馬ページ エイドン",
+  "target_type": "馬",
+  "target_ref": "エイドン",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "性齢・毛色・父・母・馬主・調教師・産地・香港での戦績/賞金表示と、本レースの最終単勝オッズ（HKJCプール）21.0倍。entriesのpopularityはJRA単勝人気のため、プールが異なりオッズ順と一致しない。"
+ },
+ {
+  "source_id": 1007,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/sosie-ire/2021",
+  "title": "BloodHorse Sosie (IRE)",
+  "target_type": "馬",
+  "target_ref": "ソジー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・血統・馬主/生産者・戦績15戦7勝。"
+ },
+ {
+  "source_id": 1008,
+  "url": "https://www.thoroughbreddailynews.com/four-time-group-1-winner-sosie-to-stand-at-poonawalla-stud-farms-in-india/",
+  "title": "TDN Sosie to Stand at Poonawalla Stud Farms in India",
+  "target_type": "馬",
+  "target_ref": "ソジー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-09-18、2027年からインドで種牡馬入り・引退報道。"
+ },
+ {
+  "source_id": 1009,
+  "url": "https://www.france-galop.com/en/content/september-2023-maiden-winners",
+  "title": "France Galop The September 2023 maiden winners",
+  "target_type": "馬",
+  "target_ref": "ソジー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "デビュー戦2023-09-20シャンティイPrix de Villebon（未出走馬戦）勝利。"
+ },
+ {
+  "source_id": 1010,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/giavellotto-ire/2019",
+  "title": "BloodHorse Giavellotto (IRE)",
+  "target_type": "馬",
+  "target_ref": "ジアヴェロット",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "血統・馬主・生産者・産地。正確な生年月日は未確認。"
+ },
+ {
+  "source_id": 1011,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/al-riffa-fr/2020",
+  "title": "BloodHorse Al Riffa (FR)",
+  "target_type": "馬",
+  "target_ref": "アルリファー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・血統・生産者・戦績。"
+ },
+ {
+  "source_id": 1012,
+  "url": "https://www.thoroughbreddailynews.com/prolific-globetrotter-al-riffa-retired-due-to-injury/",
+  "title": "TDN Al Riffa Retired Due to Injury",
+  "target_type": "馬",
+  "target_ref": "アルリファー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2026-09、故障のため引退報道。"
+ },
+ {
+  "source_id": 1013,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/los-angeles-ire/2021",
+  "title": "BloodHorse Los Angeles (IRE)",
+  "target_type": "馬",
+  "target_ref": "ロスアンゼルス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色Dark Bay or Brown・血統・馬主・生産者・戦績16戦7勝。"
+ },
+ {
+  "source_id": 1014,
+  "url": "https://www.attheraces.com/form/horse/Los-Angeles/3561035?raceid=770894",
+  "title": "At The Races Los Angeles form",
+  "target_type": "馬",
+  "target_ref": "ロスアンゼルス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "デビュー戦2023-09-03ティペラリー未勝利戦勝利。"
+ },
+ {
+  "source_id": 1015,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002021105436/10",
+  "title": "JRA アーバンシック競走馬情報",
+  "target_type": "馬",
+  "target_ref": "アーバンシック",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・毛色・血統・馬主・調教師・生産者・産地・デビュー日・2026-11-29時点15戦4勝・総賞金401,912,000円。"
+ },
+ {
+  "source_id": 1016,
+  "url": "https://secure.keeneland.com/sales/Sep21/pdfs/608.pdf",
+  "title": "Keeneland September 2021 Sale Hip 608 (Ensued)",
+  "target_type": "馬",
+  "target_ref": "エンスード",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生年月日・血統・ケンタッキー生産。生産者は確定できず。"
+ },
+ {
+  "source_id": 1017,
+  "url": "https://racingnews.hkjc.com/english/2026/05/18/ka-ying-generation-chasing-breakthrough-success-in-g1-standard-chartered-champions-chater-cup/",
+  "title": "HKJC Racing News Ka Ying Generation",
+  "target_type": "馬",
+  "target_ref": "カーインジェネレーション",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "旧名Teutates、香港輸入前のアイルランド成績（G3 Gallinule Stakes2着、レパーズタウン2400m2着）、香港での初勝利と2024香港ダービー3着。"
+ },
+ {
+  "source_id": 1018,
+  "url": "https://racingnews.hkjc.com/english/2025/01/07/frankie-lor-prepares-trio-in-bid-to-continue-group-3-january-cup-domination/",
+  "title": "HKJC Racing News Moments In Time等",
+  "target_type": "馬",
+  "target_ref": "モーメンツインタイム",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "チリ時代の成績（旧名Racatan）等の背景情報。"
+ },
+ {
+  "source_id": 1019,
+  "url": "https://wp.tdn.pmadv.com/wp-content/uploads/2026/04/4-29e-Fields.pdf",
+  "title": "TDN Black-Type Entries 2026-04-29 (Jockey Club Stakes)",
+  "target_type": "馬",
+  "target_ref": "エイドン",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "生産者Nawara Stud Limited、馬主Prince A. A. Faisal。"
+ },
+ {
+  "source_id": 1020,
+  "url": "https://www.breednet.com.au/stallions/2026/best-progeny?sire=shamus+award",
+  "title": "Breednet Shamus Award Best Progeny (Bundle Award)",
+  "target_type": "馬",
+  "target_ref": "バンドルアワード",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "2022年Magic Millions Tasmanian Yearling Sale、vendor Alva Stud, Hagley, Tas（生産者と同一か未確認）。"
+ },
+ {
+  "source_id": 1021,
+  "url": "https://jra.jp/news/202511/pdf/110209.pdf",
+  "title": "2025ブリーダーズカップターフ（G1）の結果（JRA報道室）",
+  "target_type": "結果",
+  "target_ref": "ブリーダーズカップターフ 2025-11-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "デルマー8R、3歳以上、芝2400m左回り、賞金等総額5,000,000米ドル・1着賞金2,600,000米ドル、発走現地14:41、芝良。全14頭の着順・日本語馬名/英名・生産国・性齢・負担重量kg・調教師・騎手・勝ちタイム2:25.45・着差（先着馬からの着差）。JRAによる馬券発売は実施していない。斤量はポンドからkgへの換算表示で119lbs＝54kg、122lbs＝55.5kg、126lbs＝57kg（JRA換算表記をそのまま採用）。天候の確定記載はなくweatherはnull。"
+ },
+ {
+  "source_id": 1022,
+  "url": "https://jra.jp/news/202510/pdf/102803.pdf",
+  "title": "2025年11月1日 デルマー8R ブリーダーズカップターフ出馬表（JRA報道室）",
+  "target_type": "出馬表",
+  "target_ref": "ブリーダーズカップターフ 2025-11-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全14頭の馬番・ゲート番（馬番と同番号）・日本語馬名/英名・生産国・性齢・負担重量kg・調教師・騎手。entriesのbracketは日本の枠番とは別物のため全馬nullとし、ゲート番は馬番と同番号であることをここに記録。馬体重・増減の記載はなくnull。斤量換算は119lbs＝54kg、122lbs＝55.5kg、126lbs＝57kg。"
+ },
+ {
+  "source_id": 1023,
+  "url": "https://www1.drf.com/displayChart.do?filepath=%2Fdownload%2Fsimulcastweekly%2Fcharts%2F2511%2FDMR2025110108.pdf",
+  "title": "Del Mar November 1, 2025 Eighth Race Longines Breeders' Cup Turf Chart (DRF/Equibase chart)",
+  "target_type": "結果",
+  "target_ref": "ブリーダーズカップターフ 2025-11-01",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "1 1/2マイル芝、Grade I、賞金総額$5,000,000（Value of Race $4,600,000、1着$2,600,000・2着$850,000・3着$450,000・4着$250,000・5着$150,000・6着$100,000・7〜10着各$50,000）。全14頭の着順・斤量ポンド（126/122/119lbs）・馬番（PP）・騎手・最終単勝オッズ（米国式、$1あたりの利益表示）と、馬主・調教師一覧。Course firm、勝ちタイム2:25.45（コースレコード）、ラップ23.22-47.53-1:11.99-1:37.04-2:01.98-2:25.45。oddsは米国式オッズに1を加えて倍率に換算して記録（例: エシカルダイヤモンド27.70→28.7倍、ミニーホーク1.50→2.5倍。$2単勝払戻$57.40＝2×28.7と一致）。人気順はこの最終オッズ順。現地払戻（$2単勝/複勝［Place］/3着内［Show］: 14番57.40/21.20/16.60、1番-/4.60/4.00、10番-/-/10.00、$1馬単14-1 $141.40、50セント3連単14-1-10 $630.25、10セント4連単14-1-10-3 $576.01、50セント5連単14-1-10-3-9 $55,474.70）は米ドル建てで円払戻に換算せず、payoutsは空配列とした。Equibase公式チャートPDFはアクセス拒否（403）で直接開けなかったため、同一チャートを掲載するDRF版で確認した。"
+ },
+ {
+  "source_id": 1024,
+  "url": "https://breederscup.com/races/BCWC/2025?tab=results/turf",
+  "title": "Breeders' Cup World Championships 2025 Results (Breeders' Cup公式)",
+  "target_type": "結果",
+  "target_ref": "ブリーダーズカップターフ 2025-11-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "Breeders' Cup公式結果ページ。ターフ優勝馬エシカルダイヤモンド（14番、D.マクモナグル騎手、W.マリンズ調教師、H O S Syndicate所有、W J Kennedy生産）の確認用。"
+ },
+ {
+  "source_id": 1025,
+  "url": "https://assets.contentstack.io/v3/assets/blt9b0ea57b1efe7a70/bltb9247b14ba1e9db5/6906972b8d96915522667117/Turf_Recap_(2).pdf",
+  "title": "$5 million Longines Breeders' Cup Turf (G1) Recap (Breeders' Cup公式)",
+  "target_type": "結果",
+  "target_ref": "ブリーダーズカップターフ 2025-11-01",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "主催者公式リキャップ。14頭立て、良馬場（firm）、コースレコード2:25.45、1 1/4馬身差でレベルスロマンス2着、1着賞金$2,600,000、ラップ23.22/47.53/1:11.99等の確認用。"
+ },
+ {
+  "source_id": 1026,
+  "url": "https://www.thoroughbreddailynews.com/diamond-in-the-rough-mullins-runner-causes-major-surprise-in-the-turf/",
+  "title": "Ethical Diamond causes a major upset in the Breeders' Cup Turf (TDN)",
+  "target_type": "結果",
+  "target_ref": "ブリーダーズカップターフ 2025-11-01",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "GⅠ、$4,600,000、1 1/2m芝、2:25.45（NCR）、fm。上位3頭の血統・馬主・生産者・調教師・賞金、着差1 1/4・3/4・1/2、単勝オッズ27.70/2.20/17.80、4着以降の着順（アミロク、ゴールドフェニックス、ミニーホーク、リディストリクティング、レベルレッド、トーニーポート、ヒルロード、ゴリアット、ウィンブルドンホークアイ、シラウィ、ラシャバー）の照合用。"
+ },
+ {
+  "source_id": 1027,
+  "url": "https://keibadrive.com/horse/872595831/",
+  "title": "エシカルダイヤモンド 馬情報",
+  "target_type": "馬",
+  "target_ref": "エシカルダイヤモンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1028,
+  "url": "https://www.godolphin.com/horses/rebels-romance-ire",
+  "title": "レベルスロマンス 馬情報",
+  "target_type": "馬",
+  "target_ref": "レベルスロマンス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1029,
+  "url": "https://www.breederscup.com/horses/el-cordobes-ire?ht=entries&race=juvenile",
+  "title": "エルコルドベス 馬情報",
+  "target_type": "馬",
+  "target_ref": "エルコルドベス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1030,
+  "url": "https://keibadrive.com/horse/499452531/",
+  "title": "アミロク 馬情報",
+  "target_type": "馬",
+  "target_ref": "アミロク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1031,
+  "url": "https://www.equibase.com/profiles/Results.cfm?type=Horse&refno=10510445&registry=T&rbt=TB",
+  "title": "ゴールドフェニックス 馬情報",
+  "target_type": "馬",
+  "target_ref": "ゴールドフェニックス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1032,
+  "url": "https://jra.jp/news/gaikokuba/2026/jc06.html",
+  "title": "ミニーホーク 馬情報",
+  "target_type": "馬",
+  "target_ref": "ミニーホーク",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1033,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/redistricting-gb/10835913",
+  "title": "リディストリクティング 馬情報",
+  "target_type": "馬",
+  "target_ref": "リディストリクティング",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1034,
+  "url": "https://www.breederscup.com/horses/rebel-red-gb?ht=entries&race=juvenile",
+  "title": "レベルレッド 馬情報",
+  "target_type": "馬",
+  "target_ref": "レベルレッド",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1035,
+  "url": "https://www.bloodhorse.com/horse-racing/mobile/horse/tawny-port/2019",
+  "title": "トーニーポート 馬情報",
+  "target_type": "馬",
+  "target_ref": "トーニーポート",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1036,
+  "url": "https://www.americasbestracing.net/horses/hill-road",
+  "title": "ヒルロード 馬情報",
+  "target_type": "馬",
+  "target_ref": "ヒルロード",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1037,
+  "url": "https://keibadrive.com/horse/5089307/",
+  "title": "ゴリアット 馬情報",
+  "target_type": "馬",
+  "target_ref": "ゴリアット",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1038,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/11158787",
+  "title": "ウィンブルドンホークアイ 馬情報",
+  "target_type": "馬",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1039,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10809866",
+  "title": "シラウィ 馬情報",
+  "target_type": "馬",
+  "target_ref": "シラウィ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1040,
+  "url": "https://www.attheraces.com/news/2026/June/11/royal-ascot-winning-rashabar-retired",
+  "title": "ラシャバー 馬情報",
+  "target_type": "馬",
+  "target_ref": "ラシャバー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "基本情報・戦績・状態の確認に使用。詳細と資料差・未確認項目はhorsesのnote参照。"
+ },
+ {
+  "source_id": 1041,
+  "url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
+  "title": "2025年 凱旋門賞 JRA公式結果（海外レース結果）",
+  "target_type": "結果",
+  "target_ref": "凱旋門賞 2025-10-05",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "パリロンシャン5R、芝2400m右回り、発走16:05現地時間、芝重、賞金総額5,000,000ユーロ・1着2,857,000ユーロ。17頭出走＋7番エストレンジ出走取消。全馬の着順・馬番（ゲート）・性齢・負担重量・騎手・着差（先着馬から）・調教師・単勝人気（JRA発売）。ゲート番号は着順に2,1,3,5,15,16,10,6,7,11,12,9,13,17,8,4,14、取消馬18で、entriesのbracket（枠）とは別物のためbracketは全馬null。馬体重欄は空欄のためnull。天候の公式確定情報は確認できずweatherはnull（France Galop記事では直線の強い雨に言及）。勝ちタイム2:29.17。"
+ },
+ {
+  "source_id": 1042,
+  "url": "https://sp.jra.jp/JRADB/accessSS.html?CNAME=sk01sde011052025020105%2FCF",
+  "title": "2025年 凱旋門賞 JRA公式結果・払戻金（スマホ版）",
+  "target_type": "結果",
+  "target_ref": "凱旋門賞 2025-10-05",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "JRA発売分の払戻金（通貨：日本円、100円あたり）。単勝11番2,320円、複勝550/220/290円、馬連6,400円、馬単17,210円、ワイド2,140/1,940/950円、3連複14,790円、3連単112,570円と各人気。payoutsはこの円払戻のみを収録し、現地PMUのユーロ払戻（単勝€17.60等、二次資料確認）は円換算せず収録していない。"
+ },
+ {
+  "source_id": 1043,
+  "url": "https://www.jra.go.jp/keiba/overseas/race/2025arc/syutsuba.html",
+  "title": "出馬表：2025年凱旋門賞 海外競馬発売 JRA",
+  "target_type": "オッズ",
+  "target_ref": "凱旋門賞 2025-10-05",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "全18頭（取消含む）の馬番・単勝オッズと人気（JRA発売、最終値とみられる確定表示）・馬主・調教師・血統（父・母・母父）・生産国・性齢/毛色・負担重量・騎手・ゲート。oddsは単勝17頭分（取消馬を除く）を収録。人気はJRA公式結果の単勝人気と一致。"
+ },
+ {
+  "source_id": 1044,
+  "url": "https://www.france-galop.com/en/content/qatar-prix-de-larc-de-triomphe-daryz-gives-aga-khan-family-record-eighth-victory-arc-and",
+  "title": "France Galop公式 2025年凱旋門賞レポート（Daryz優勝）",
+  "target_type": "結果",
+  "target_ref": "凱旋門賞 2025-10-05",
+  "is_primary": 1,
+  "captured_at": "2026-12-28",
+  "note": "主催者France Galop公式。1着DARYZ（Mickaël Barzalona）2着MINNIE HAUK（Christophe Soumillon）3着SOSIE（Stéphane Pasquier）、タイム2'29''17、着差アタマ–5½–アタマ。ダリズの父Sea The Stars・母Daryakana、馬主Aga Khan Studs、調教師Francis Graffard等を確認。"
+ },
+ {
+  "source_id": 1045,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/sosie-ire/10993152",
+  "title": "ソジー 基本詳細出典",
+  "target_type": "馬",
+  "target_ref": "ソジー",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "英名Sosie。生年月日・生産者は検索確認（Wikipedia/BloodHorse馬カード）。2026-05-21アガ・カーン4世賞3着を確認し現役。凱旋門賞直後は種牡馬入り予定と報じられたが2026年も出走。"
+ },
+ {
+  "source_id": 1046,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10963807",
+  "title": "アヴァンチュール 基本詳細出典",
+  "target_type": "馬",
+  "target_ref": "アヴァンチュール",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "英名Aventure。生産者はBloodHorse馬カード。2026-08-23ジャンロマネ賞優勝・2026-10-04オペラ賞5着を確認し現役。生年月日（2021年生）は日付未確認のためnull。"
+ },
+ {
+  "source_id": 1047,
+  "url": "https://upgrade.thoroughbreddailynews.com/wp-content/uploads/2023/04/0402WHITEBIRCH.pdf",
+  "title": "ホワイトバーチ 基本詳細出典",
+  "target_type": "馬",
+  "target_ref": "ホワイトバーチ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "英名White Birch。生年月日はEquineline血統書（TDN掲載PDF）、生産者はThe Owner Breeder。状態は未確認のため不明。"
+ },
+ {
+  "source_id": 1048,
+  "url": "http://ja.wikipedia.org/wiki/アロヒアリイ",
+  "title": "アロヒアリイ 基本詳細出典",
+  "target_type": "馬",
+  "target_ref": "アロヒアリイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "英名Alohi Alii。生年月日・生産者・産地は検索確認。2026-02-14ネオムターフC7着を確認し現役。"
+ },
+ {
+  "source_id": 1049,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/los-angeles-ire/2021",
+  "title": "ロスアンゼルス 基本詳細出典",
+  "target_type": "馬",
+  "target_ref": "ロスアンゼルス",
+  "is_primary": 0,
+  "captured_at": "2026-12-28",
+  "note": "英名Los Angeles。生年月日はEquineline血統書（TDN掲載PDF）、生産者はBloodHorse。状態は未確認のため不明。"
  }
 ]

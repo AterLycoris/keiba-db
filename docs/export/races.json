@@ -3372,15 +3372,15 @@
   "course_note": null,
   "weather": "曇",
   "going": "稍重",
-  "cushion_value": null,
-  "moisture_goal_pct": null,
-  "moisture_4c_pct": null,
+  "cushion_value": 7.7,
+  "moisture_goal_pct": 12.7,
+  "moisture_4c_pct": 12.2,
   "going_measured_at": null,
   "post_time": null,
-  "verified_at": "2026-12-28T13:03:53+09:00",
-  "source_url": "https://db.netkeiba.com/horse/result/2021106787/",
+  "verified_at": "2026-12-28",
+  "source_url": "https://jra.jp/datafile/seiseki/replay/2025/074.html",
   "created_at": "2026-12-28T13:05:33+09:00",
-  "updated_at": "2026-12-28T13:05:46+09:00",
+  "updated_at": "2026-12-28T18:44:06+09:00",
   "group_no": null
  },
  {
@@ -3618,9 +3618,9 @@
   "going_measured_at": null,
   "post_time": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://own.netkeiba.com/db/horse.html?id=2022105102",
+  "source_url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42",
   "created_at": "2026-12-28T13:05:34+09:00",
-  "updated_at": "2026-12-28T13:05:46+09:00",
+  "updated_at": "2026-12-28T18:44:06+09:00",
   "group_no": null
  },
  {
@@ -3666,9 +3666,9 @@
   "going_measured_at": null,
   "post_time": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "source_url": "https://jra.jp/news/202511/pdf/110209.pdf",
   "created_at": "2026-12-28T13:05:34+09:00",
-  "updated_at": "2026-12-28T13:05:46+09:00",
+  "updated_at": "2026-12-28T18:44:06+09:00",
   "group_no": null
  },
  {
@@ -3930,9 +3930,9 @@
   "going_measured_at": null,
   "post_time": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2020190005/",
+  "source_url": "https://jra.jp/keiba/overseas/race/2025hkir/vase/kaiko.html",
   "created_at": "2026-12-28T13:05:34+09:00",
-  "updated_at": "2026-12-28T13:05:47+09:00",
+  "updated_at": "2026-12-28T18:44:06+09:00",
   "group_no": null
  },
  {
@@ -4314,9 +4314,9 @@
   "going_measured_at": null,
   "post_time": null,
   "verified_at": "2026-12-28",
-  "source_url": "https://db.netkeiba.com/horse/result/2022105519/",
+  "source_url": "https://jra.jp/keiba/overseas/race/2026hkch/qe2/kaiko.html",
   "created_at": "2026-12-28T13:05:49+09:00",
-  "updated_at": "2026-12-28T13:05:49+09:00",
+  "updated_at": "2026-12-28T18:44:06+09:00",
   "group_no": null
  },
  {
