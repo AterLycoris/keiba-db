@@ -642,7 +642,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1097,198,232,18,2:33.1,2 1/2,34.6,18-18-18-17,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022106120/A8,2026-12-28T18:23:44+09:00,2026-12-30T19:38:11+09:00
 1099,193,30,2,2:25.9,ハナ,33.5,8-10-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-30T19:15:38+09:00
 1100,193,121,3,2:26.0,1/2,34.1,10-8-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-30T19:15:38+09:00
-1101,193,365,4,2:26.0,クビ,34.1,1-1-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
+1101,193,365,4,2:26.0,クビ,34.1,1-1-2-2,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-30T20:41:44+09:00
 1102,193,49,5,2:26.0,ハナ,33.6,11-11-11-8,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-30T19:38:11+09:00
 1103,193,86,6,2:26.2,3/4,34.1,5-5-6-4,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-30T19:20:31+09:00
 1104,193,364,7,2:26.3,3/4,34.2,3-3-3-4,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
@@ -681,7 +681,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1140,190,273,3,1:58.8,1 1/4,35.4,3-3-4-5,,2026-12-30,https://db.netkeiba.com/horse/result/2022104416/,2026-12-28T18:23:44+09:00,2026-12-30T19:56:01+09:00
 1141,190,387,4,1:58.8,クビ,35.1,10-10-10-8,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%A0%E3%83%91%E3%83%BC%E3%82%AF,2026-12-28T18:23:44+09:00,2026-12-30T20:19:24+09:00
 1142,190,297,5,1:58.9,アタマ,35.4,10-8-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/074.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
-1143,190,386,6,1:59.0,1/2,35.3,15-13-10-5,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/074.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
+1143,190,386,6,1:59.0,1/2,35.3,15-13-10-5,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-28T18:23:44+09:00,2026-12-30T20:41:44+09:00
 1144,190,116,7,1:59.2,1 1/4,35.9,4-3-2-2,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/074.html,2026-12-28T18:23:44+09:00,2026-12-30T19:26:00+09:00
 1145,190,307,8,1:59.3,１,35.2,13-13-15-10,,2026-12-28,https://pre.smartrc.jp/v4/app/horse/2026010406010111/2020105749?mode=jra&horse_view=history&__smartrc_cookie_check=1,2026-12-28T18:23:44+09:00,2026-12-28T22:54:18+09:00
 1147,190,216,10,1:59.5,クビ,36.4,1-1-1-1,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9B%E3%82%AA%E3%82%A6%E3%82%AA%E3%83%93%E3%82%B9%E3%82%B1%E3%83%83%E3%83%84,2026-12-28T18:23:44+09:00,2026-12-30T19:43:13+09:00
@@ -694,8 +694,8 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1154,187,197,1,1:57.7,,34.5,13-12-8-2,,2026-12-30,https://db.netkeiba.com/horse/result/2022104218/,2026-12-28T18:28:00+09:00,2026-12-30T19:38:11+09:00
 1155,187,80,2,1:57.8,1/2,34.6,10-9-8-10,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%82%A2%E3%82%B9%E3%82%AF,2026-12-28T18:28:00+09:00,2026-12-30T19:31:29+09:00
 1156,187,390,3,1:57.8,アタマ,35.0,2-2-2-2,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021101134/C2,2026-12-28T18:28:00+09:00,2026-12-30T20:28:26+09:00
-1157,187,391,4,1:57.8,クビ,35.3,1-1-1-1,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/060.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
-1158,187,386,5,1:58.1,1 1/2,34.9,8-7-8-10,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/060.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
+1157,187,391,4,1:57.8,クビ,35.3,1-1-1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-28T18:28:00+09:00,2026-12-30T20:41:44+09:00
+1158,187,386,5,1:58.1,1 1/2,34.9,8-7-8-10,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-28T18:28:00+09:00,2026-12-30T20:41:44+09:00
 1159,187,384,6,1:58.2,1/2,35.2,5-4-4-6,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/060.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1160,187,392,7,1:58.3,1/2,35.1,11-11-8-8,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/060.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1161,187,100,8,1:58.3,ハナ,35.0,8-9-12-10,,2026-12-30,https://db.netkeiba.com/horse/result/2019101422/,2026-12-28T18:28:00+09:00,2026-12-30T19:38:11+09:00
@@ -709,7 +709,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1170,179,232,2,2:30.9,1 1/2,35.7,5-5-5-6,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011120260328/07,2026-12-28T18:28:00+09:00,2026-12-30T19:38:11+09:00
 1171,179,387,3,2:30.9,クビ,35.5,10-10-8-6,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%A0%E3%83%91%E3%83%BC%E3%82%AF,2026-12-28T18:28:00+09:00,2026-12-30T20:19:24+09:00
 1172,179,48,4,2:31.1,1 1/4,35.6,8-8-12-12,,2026-12-30,https://db.netkeiba.com/horse/result/2017100464/,2026-12-28T18:28:00+09:00,2026-12-30T19:49:55+09:00
-1173,179,400,5,2:31.2,3/4,36.1,12-12-5-3,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011120260328/07,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
+1173,179,400,5,2:31.2,3/4,36.1,12-12-5-3,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011120260328/07,2026-12-28T18:28:00+09:00,2026-12-30T20:41:44+09:00
 1174,179,399,6,2:31.2,ハナ,35.8,12-12-8-6,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011120260328/07,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1176,179,392,8,2:31.7,ハナ,36.5,14-14-5-3,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011120260328/07,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1177,179,395,9,2:32.2,3,36.8,7-7-8-6,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011120260328/07,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
@@ -729,7 +729,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1193,178,405,10,3:05.4,6,37.1,3-3-5-10,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/032.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1195,177,245,2,2:00.3,3/4,35.4,5-5-5-5,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-30T18:58:55+09:00
 1196,177,25,3,2:00.3,クビ,35.6,3-3-3-2,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-30T18:58:55+09:00
-1197,177,409,4,2:00.5,1,35.5,7-6-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
+1197,177,409,4,2:00.5,1,35.5,7-6-6-5,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023106861/B3,2026-12-28T18:28:00+09:00,2026-12-30T20:41:44+09:00
 1198,177,410,5,2:00.5,クビ,35.0,10-10-10-10,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1199,177,408,6,2:00.6,3/4,35.6,7-6-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1200,177,406,7,2:00.9,1 1/2,36.5,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
@@ -762,7 +762,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1231,175,255,1,1:45.5,,34.1,1-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/016.html,2026-12-28T18:32:07+09:00,2026-12-28T23:10:39+09:00
 1232,175,428,2,1:45.5,,33.0,8-8-8,,2026-12-30,https://db.netkeiba.com/horse/result/2023106983/,2026-12-28T18:32:07+09:00,2026-12-30T20:19:24+09:00
 1234,175,429,4,1:45.7,１,33.4,7-6-6,,2026-12-30,https://db.netkeiba.com/horse/result/2023105238/,2026-12-28T18:32:07+09:00,2026-12-30T20:35:11+09:00
-1235,175,427,5,1:45.9,１,34.1,3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/016.html,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
+1235,175,427,5,1:45.9,１,34.1,3-3-3,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/016.html,2026-12-28T18:32:07+09:00,2026-12-30T20:41:44+09:00
 1236,175,96,6,1:46.4,３,34.0,6-6-6,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023100724/8C,2026-12-28T18:32:07+09:00,2026-12-30T19:08:12+09:00
 1237,175,426,7,1:46.5,３／４,35.3,2-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/016.html,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
 1238,175,425,8,1:46.5,ハナ,34.4,4-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/016.html,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
@@ -773,7 +773,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1244,172,423,5,2:26.2,3/4,34.3,5-4-4-4,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
 1245,172,432,6,2:26.2,クビ,34.0,8-7-6-6,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
 1246,172,434,7,2:26.5,1 1/2,34.6,3-4-4-4,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
-1247,172,400,8,2:26.5,ハナ,33.4,13-13-13-13,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
+1247,172,400,8,2:26.5,ハナ,33.4,13-13-13-13,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-30T20:41:44+09:00
 1248,172,435,9,2:26.5,クビ,33.7,12-10-11-11,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
 1249,172,431,10,2:26.7,1,34.6,6-6-6-6,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
 1250,172,424,11,2:26.8,3/4,34.2,9-10-10-10,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601071120260118/9B,2026-12-28T18:32:07+09:00,2026-12-28T18:32:07+09:00
@@ -934,7 +934,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1420,142,513,1,2:01.5,,36.2,12-11-5-3,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2025/074.html,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
 1421,142,83,2,2:01.7,1,35.5,11-11-12-10,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B3%E3%83%8A%E3%83%83%E3%83%84%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3,2026-12-28T18:44:07+09:00,2026-12-30T19:08:12+09:00
 1422,142,388,3,2:01.8,3/4,35.0,14-14-14-10,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2025/074.html,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
-1423,142,391,4,2:01.8,ハナ,37.0,2-2-2-1,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2025/074.html,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
+1423,142,391,4,2:01.8,ハナ,37.0,2-2-2-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-28T18:44:07+09:00,2026-12-30T20:41:44+09:00
 1424,142,293,5,2:01.9,1/2,35.1,15-16-14-13,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2025/074.html,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
 1425,142,369,6,2:02.2,1 1/2,36.8,4-5-6-6,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002020105633/8D,2026-12-28T18:44:07+09:00,2026-12-30T20:19:24+09:00
 1426,142,464,7,2:02.3,1/2,36.4,9-9-10-10,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2025/074.html,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
@@ -1094,7 +1094,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1599,126,237,1,1:57.0,,34.1,8-8-8-10,,2026-12-30,https://db.netkeiba.com/horse/result/2022103995/,2026-12-28T18:55:05+09:00,2026-12-30T19:26:00+09:00
 1602,126,129,4,1:57.4,1/2,34.3,6-6-11-10,,2026-12-30,https://db.netkeiba.com/horse/result/2022103995/,2026-12-28T18:55:05+09:00,2026-12-30T19:15:38+09:00
 1603,126,299,5,1:57.4,アタマ,34.5,9-10-8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
-1604,126,386,6,1:57.6,1,33.8,16-17-17-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
+1604,126,386,6,1:57.6,1,33.8,16-17-17-13,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-28T18:55:05+09:00,2026-12-30T20:41:44+09:00
 1605,126,363,7,1:57.7,1,33.9,14-14-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
 1606,126,542,8,1:57.9,1,35.5,17-18-3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
 1607,126,446,9,1:57.9,クビ,34.7,14-14-13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2025.html,2026-12-28T18:55:05+09:00,2026-12-28T18:55:05+09:00
@@ -1225,7 +1225,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1744,109,587,13,2:01.9,1/2,36.2,3-3-5-7,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
 1745,109,434,14,2:02.0,クビ,35.9,11-11-11-13,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
 1746,109,637,15,2:02.3,1 3/4,35.7,13-14-16-16,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
-1747,109,386,16,2:02.6,1 3/4,36.6,9-7-9-10,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
+1747,109,386,16,2:02.6,1 3/4,36.6,9-7-9-10,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-28T19:01:31+09:00,2026-12-30T20:41:44+09:00
 1748,109,638,17,2:02.7,1,36.5,9-11-12-16,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
 1749,109,635,18,2:03.1,2,36.4,18-18-18-18,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
 1751,108,639,2,2:31.8,ハナ,35.0,10-9-5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/arima/result/arima2024.html,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
@@ -1248,7 +1248,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1769,106,647,4,1:58.8,アタマ,34.8,12-11-11-12,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/110.html,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
 1770,106,362,5,1:58.9,1/2,34.3,17-17-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/110.html,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
 1772,106,652,7,1:59.4,1 1/2,35.4,8-8-11-12,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/110.html,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
-1773,106,651,8,1:59.5,クビ,35.8,5-5-7-7,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/110.html,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
+1773,106,651,8,1:59.5,クビ,35.8,5-5-7-7,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2024/110.html,2026-12-28T19:01:31+09:00,2026-12-30T20:41:44+09:00
 1774,106,48,9,1:59.7,1 1/4,36.7,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2017100464/,2026-12-28T19:01:31+09:00,2026-12-30T19:49:55+09:00
 1775,106,423,10,1:59.7,クビ,35.7,9-8-11-12,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/110.html,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
 1776,106,653,11,1:59.8,1,36.0,12-13-11-9,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/110.html,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
@@ -1472,7 +1472,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2016,36,558,5,,,34.2,2-2-2-1-3,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf,2026-12-28T19:20:12+09:00,2026-12-28T19:42:21+09:00
 2017,36,766,6,,,34.38,1-1-1-2-6,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf,2026-12-28T19:20:12+09:00,2026-12-28T19:42:21+09:00
 2018,36,767,7,,,34.47,3-3-3-5-7,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf,2026-12-28T19:20:12+09:00,2026-12-28T19:42:21+09:00
-2019,28,778,1,2:01.5,,35.0,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
+2019,28,778,1,2:01.5,,35.0,2-2-2-2,,2026-12-30,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-30T20:41:44+09:00
 2020,28,513,2,2:01.5,ハナ,35.0,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
 2021,28,780,3,2:01.7,1 1/4,34.3,14-14-11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
 2022,28,769,4,2:01.7,クビ,34.6,7-7-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
@@ -1481,7 +1481,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2025,28,770,7,2:02.0,1,34.6,10-10-11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
 2026,28,772,8,2:02.0,クビ,34.9,7-7-7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
 2027,28,771,9,2:02.1,アタマ,35.3,3-3-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
-2028,28,651,10,2:02.3,1 1/4,34.8,10-13-11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
+2028,28,651,10,2:02.3,1 1/4,34.8,10-13-11-11,,2026-12-30,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-30T20:41:44+09:00
 2029,28,774,11,2:02.3,クビ,35.3,6-6-6-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
 2031,28,775,13,2:02.6,クビ,35.1,10-10-11-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
 2032,28,782,14,2:02.6,アタマ,35.5,10-10-7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
@@ -1507,8 +1507,8 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2053,204,801,2,1:27.9,4,38.8,3-3-3-2,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%AC%E3%83%8E%E3%83%9F%E3%82%B9%E3%83%88,2026-12-28T19:40:34+09:00,2026-12-30T20:12:16+09:00
 2054,204,800,3,1:28.3,,37.8,10-10-10-8,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30065408696,2026-12-28T19:40:34+09:00,2026-12-30T20:35:11+09:00
 2055,204,796,4,1:28.5,1,39.3,4-3-3-3,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
-2056,204,802,5,1:29.0,3,39.5,7-7-6-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
-2057,204,804,6,1:29.3,1.3/4,39.3,8-8-8-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
+2056,204,802,5,1:29.0,3,39.5,7-7-6-5,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-30T20:41:44+09:00
+2057,204,804,6,1:29.3,1.3/4,39.3,8-8-8-7,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-30T20:41:44+09:00
 2058,204,798,7,1:29.4,クビ,40.1,6-5-3-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
 2059,204,799,8,1:29.6,1.1/2,39.6,9-9-8-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
 2060,204,805,9,1:30.8,7,40.1,10-10-11-10,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
@@ -1560,7 +1560,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2106,208,827,2,1:29.8,4,39.4,3-3-3-3,,2026-12-30,https://www.keiba.go.jp/furlong/2026/20261126_01/,2026-12-28T19:40:34+09:00,2026-12-30T20:19:24+09:00
 2107,208,850,3,1:30.2,2 1/2,40.1,1-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/2024105363/,2026-12-28T19:40:34+09:00,2026-12-30T20:19:24+09:00
 2108,208,856,4,1:30.7,3,40.3,3-3-3-3,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-30T20:35:11+09:00
-2109,208,846,5,1:31.1,2.1/2,39.3,10-10-10-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
+2109,208,846,5,1:31.1,2 1/2,39.3,10-10-10-11,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30097403117,2026-12-28T19:40:34+09:00,2026-12-30T20:41:44+09:00
 2110,208,848,6,1:31.3,1.1/4,39.3,11-11-10-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
 2111,208,853,7,1:31.4,1/2,40.0,8-8-8-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
 2112,208,847,8,1:31.5,1/2,40.1,7-7-5-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=11&k_babaCode=27,2026-12-28T19:40:34+09:00,2026-12-28T19:40:34+09:00
@@ -1573,7 +1573,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2252,209,817,2,2:06.0,,40.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%AB%E3%82%AB%E3%83%9F,2026-12-28T19:45:51+09:00,2026-12-30T20:19:24+09:00
 2253,209,862,3,2:06.2,1,38.7,4-3-3-3,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/25&k_raceNo=11&k_babaCode=18,2026-12-28T19:45:51+09:00,2026-12-30T20:28:26+09:00
 2254,209,814,4,2:06.3,クビ,38.8,4-3-4-4,,2026-12-30,https://db.netkeiba.com/horse/result/2022100154/,2026-12-28T19:45:51+09:00,2026-12-30T20:35:11+09:00
-2255,209,858,5,2:06.7,2,38.4,6-6-5-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/25&k_raceNo=11&k_babaCode=18,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
+2255,209,858,5,2:06.7,2,38.4,6-6-5-5,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-28T19:45:51+09:00,2026-12-30T20:41:44+09:00
 2256,209,857,6,2:07.3,3,38.8,6-7-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/25&k_raceNo=11&k_babaCode=18,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
 2257,209,861,7,2:07.8,2.1/2,38.7,8-8-8-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/25&k_raceNo=11&k_babaCode=18,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
 2258,209,860,8,2:08.9,5,39.8,8-8-9-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/25&k_raceNo=11&k_babaCode=18,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
@@ -1582,7 +1582,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2261,210,864,2,1:35.3,クビ,35.3,11-11,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8E%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%82%B4,2026-12-28T19:45:51+09:00,2026-12-30T20:12:16+09:00
 2262,210,872,3,1:35.3,ハナ,36.0,2-2,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022105022/6E,2026-12-28T19:45:51+09:00,2026-12-30T20:28:26+09:00
 2263,210,867,4,1:35.4,１／２,35.9,4-4,,2026-12-30,https://db.netkeiba.com/horse/result/2022104865/,2026-12-28T19:45:51+09:00,2026-12-30T20:35:11+09:00
-2264,210,651,5,1:35.5,３／４,35.4,12-11,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/103.html,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
+2264,210,651,5,1:35.5,３／４,35.4,12-11,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/103.html,2026-12-28T19:45:51+09:00,2026-12-30T20:41:44+09:00
 2265,210,871,6,1:35.7,１,35.6,12-11,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%83%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%9F%E3%82%AC%E3%83%B3,2026-12-28T19:45:51+09:00,2026-12-30T20:12:16+09:00
 2266,210,870,7,1:35.8,１／２,36.5,2-2,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/103.html,2026-12-28T19:45:51+09:00,2026-12-30T20:35:11+09:00
 2267,210,184,8,1:35.9,１／２,35.5,15-14,,2026-12-30,https://db.netkeiba.com/horse/result/2019103879/,2026-12-28T19:45:51+09:00,2026-12-30T19:49:55+09:00
@@ -1619,7 +1619,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2298,212,815,7,2:13.5,ハナ,39.1,8-8-6-4,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%87%E3%82%A3%E3%83%AD%E3%83%B3_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-28T19:45:51+09:00,2026-12-30T20:12:16+09:00
 2299,212,890,8,2:14.3,4,39.3,9-9-10-9,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/120210994,2026-12-28T19:45:51+09:00,2026-12-30T20:35:11+09:00
 2300,212,893,9,2:15.7,7,42.1,3-3-2-6,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BC%E3%83%8E%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC,2026-12-28T19:45:51+09:00,2026-12-30T20:12:16+09:00
-2301,212,885,10,2:18.3,大差,44.6,1-1-8-10,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f11%2f03&k_raceNo=9&k_babaCode=22,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
+2301,212,885,10,2:18.3,大差,44.6,1-1-8-10,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106658/D9,2026-12-28T19:45:51+09:00,2026-12-30T20:41:44+09:00
 2302,212,891,11,2:18.5,1,41.1,11-11-11-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f11%2f03&k_raceNo=9&k_babaCode=22,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
 2303,212,813,12,2:18.9,2,41.4,11-11-11-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f11%2f03&k_raceNo=9&k_babaCode=22,2026-12-28T19:45:51+09:00,2026-12-28T19:45:51+09:00
 2304,213,901,1,1:25.5,1.1/2,36.6,8-7-1-2,,2026-12-30,https://db.netkeiba.com/horse/result/2022103264/,2026-12-28T19:45:51+09:00,2026-12-30T20:19:24+09:00
@@ -1672,9 +1672,9 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2351,216,931,11,1:15.4,クビ,38.4,13-14,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/29&k_raceNo=11&k_babaCode=36,2026-12-28T19:48:45+09:00,2026-12-28T19:48:45+09:00
 2352,216,932,12,1:15.6,1,39.2,10-12,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/29&k_raceNo=11&k_babaCode=36,2026-12-28T19:48:45+09:00,2026-12-28T19:48:45+09:00
 2353,217,901,1,1:34.7,3/4,35.3,3-2,,2026-12-30,https://db.netkeiba.com/horse/result/2022103264/,2026-12-28T19:48:45+09:00,2026-12-30T20:19:24+09:00
-2354,217,885,2,1:34.9,3/4,35.7,1-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/12&k_raceNo=12&k_babaCode=10,2026-12-28T19:48:45+09:00,2026-12-28T19:48:45+09:00
+2354,217,885,2,1:34.9,3/4,35.7,1-1,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106658/D9,2026-12-28T19:48:45+09:00,2026-12-30T20:41:44+09:00
 2355,217,39,3,1:35.4,3,35.8,6-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/12&k_raceNo=12&k_babaCode=10,2026-12-28T19:48:45+09:00,2026-12-30T18:53:42+09:00
-2356,217,802,4,1:36.1,4,36.1,8-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/12&k_raceNo=12&k_babaCode=10,2026-12-28T19:48:45+09:00,2026-12-28T19:48:45+09:00
+2356,217,802,4,1:36.1,4,36.1,8-4,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/12&k_raceNo=12&k_babaCode=10,2026-12-28T19:48:45+09:00,2026-12-30T20:41:44+09:00
 2357,217,215,5,1:36.4,1.1/2,37.0,2-3,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/12&k_raceNo=12&k_babaCode=10,2026-12-28T19:48:45+09:00,2026-12-30T19:26:00+09:00
 2358,217,261,6,1:36.6,1,37.2,3-4,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AF%E3%82%BD%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%95%E3%82%A7,2026-12-28T19:48:45+09:00,2026-12-30T19:31:29+09:00
 2359,217,933,7,1:37.2,4,36.2,11-10,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/12&k_raceNo=12&k_babaCode=10,2026-12-28T19:48:45+09:00,2026-12-28T19:48:45+09:00
@@ -1719,7 +1719,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2398,220,866,5,1:53.2,,39.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%83%E3%82%AF,2026-12-28T19:53:23+09:00,2026-12-30T20:35:11+09:00
 2399,220,906,6,1:53.9,3.1/2,38.7,8-8-8-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2400,220,960,7,1:54.4,2.1/2,39.6,6-6-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
-2401,220,958,8,1:54.5,1/2,39.7,9-9-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
+2401,220,958,8,1:54.5,1/2,39.7,9-9-6-6,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-28T19:53:23+09:00,2026-12-30T20:41:44+09:00
 2402,220,957,9,1:54.7,3/4,39.0,13-13-10-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2403,220,912,10,1:55.4,3.1/2,39.6,9-9-10-13,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2404,220,959,11,1:56.1,3.1/2,40.4,12-11-10-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
@@ -1728,7 +1728,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2407,221,816,1,1:53.1,4,39.0,1-1-1-1,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%B3%E3%82%AE%E3%83%B3%E3%82%B0%E3%83%95%E3%82%A9%E3%83%A6%E3%83%BC,2026-12-28T19:53:23+09:00,2026-12-30T20:12:16+09:00
 2408,221,903,2,1:53.9,4,39.6,4-3-2-3,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/01&k_babaCode=19&k_raceNo=11,2026-12-28T19:53:23+09:00,2026-12-30T20:28:26+09:00
 2409,221,963,3,1:54.6,3,40.2,2-3-2-2,,2026-12-30,https://www.nikkansports.com/keiba/news/202612090001350.html,2026-12-28T19:53:23+09:00,2026-12-30T20:12:16+09:00
-2410,221,966,4,1:55.8,6,40.8,6-6-5-5,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/01&k_babaCode=19&k_raceNo=11,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
+2410,221,966,4,1:55.8,6,40.8,6-6-5-5,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/01&k_babaCode=19&k_raceNo=11,2026-12-28T19:53:23+09:00,2026-12-30T20:41:44+09:00
 2411,221,968,5,1:56.0,3/4,40.2,7-7-8-7,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/01&k_babaCode=19&k_raceNo=11,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2412,221,965,6,1:56.7,3,41.1,8-8-7-6,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/01&k_babaCode=19&k_raceNo=11,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2413,221,967,7,1:57.3,3,43.0,2-2-2-4,,2026-12-30,https://www.keiba.go.jp/furlong/2026/20261001_01/,2026-12-28T19:53:23+09:00,2026-12-30T20:19:24+09:00
@@ -1739,7 +1739,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2418,222,970,2,1:52.7,3,37.2,4-4-4-4,,2026-12-30,https://www.keiba.go.jp/furlong/2026/20260930_01/,2026-12-28T19:53:23+09:00,2026-12-30T20:19:24+09:00
 2419,222,283,3,1:53.0,1.1/2,37.3,5-5-5-5,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%89%E3%82%AF%E3%83%AD%E3%83%B3%E3%83%8C,2026-12-28T19:53:23+09:00,2026-12-30T19:08:12+09:00
 2420,222,893,4,1:53.4,2,38.3,2-2-2-1,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BC%E3%83%8E%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC,2026-12-28T19:53:23+09:00,2026-12-30T20:12:16+09:00
-2421,222,972,5,1:53.6,1,38.7,1-1-1-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/30&k_raceNo=11&k_babaCode=19,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
+2421,222,972,5,1:53.6,1,38.7,1-1-1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/30&k_raceNo=11&k_babaCode=19,2026-12-28T19:53:23+09:00,2026-12-30T20:41:44+09:00
 2422,222,971,6,1:53.8,3/4,37.7,6-6-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/30&k_raceNo=11&k_babaCode=19,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2423,222,861,7,1:54.9,5,37.4,7-7-7-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/30&k_raceNo=11&k_babaCode=19,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2424,222,973,8,1:58.5,大差,40.4,8-8-8-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/30&k_raceNo=11&k_babaCode=19,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
@@ -1773,7 +1773,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2452,225,812,2,2:14.4,2.1/2,39.0,1-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2020103387/,2026-12-28T19:56:27+09:00,2026-12-30T20:28:26+09:00
 2453,225,886,3,2:14.6,1,38.9,4-4-3-3,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/22&k_raceNo=11&k_babaCode=22,2026-12-28T19:56:27+09:00,2026-12-29T08:37:16+09:00
 2454,225,888,4,2:15.2,3,39.5,4-4-5-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/22&k_raceNo=11&k_babaCode=22,2026-12-28T19:56:27+09:00,2026-12-28T19:56:27+09:00
-2455,225,984,5,2:15.2,ハナ,39.3,7-7-5-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/22&k_raceNo=11&k_babaCode=22,2026-12-28T19:56:27+09:00,2026-12-28T19:56:27+09:00
+2455,225,984,5,2:15.2,ハナ,39.3,7-7-5-4,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/22&k_raceNo=11&k_babaCode=22,2026-12-28T19:56:27+09:00,2026-12-30T20:41:44+09:00
 2456,225,986,6,2:16.4,6,40.5,7-7-9-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/22&k_raceNo=11&k_babaCode=22,2026-12-28T19:56:27+09:00,2026-12-28T19:56:27+09:00
 2457,225,890,7,2:16.4,アタマ,40.9,1-1-3-6,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/120210994,2026-12-28T19:56:27+09:00,2026-12-30T20:35:11+09:00
 2458,225,815,8,2:17.1,3,41.3,7-7-8-7,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%87%E3%82%A3%E3%83%AD%E3%83%B3_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-28T19:56:27+09:00,2026-12-30T20:12:16+09:00
@@ -1784,7 +1784,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2463,226,902,1,1:27.3,,38.3,1-1-2-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/03&k_raceNo=11&k_babaCode=32,2026-12-28T19:56:27+09:00,2026-12-30T18:50:14+09:00
 2464,226,896,2,1:27.6,1.1/2,38.1,6-6-5-4,,2026-12-30,https://db.netkeiba.com/horse/result/2021110126/,2026-12-28T19:56:27+09:00,2026-12-30T20:28:26+09:00
 2465,226,181,3,1:28.0,2,38.7,4-4-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2022100140/,2026-12-28T19:56:27+09:00,2026-12-30T19:49:55+09:00
-2466,226,885,4,1:28.4,2,39.2,1-3-3-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/03&k_raceNo=11&k_babaCode=32,2026-12-28T19:56:27+09:00,2026-12-28T19:56:27+09:00
+2466,226,885,4,1:28.4,2,39.2,1-3-3-5,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106658/D9,2026-12-28T19:56:27+09:00,2026-12-30T20:41:44+09:00
 2467,226,839,5,1:28.9,,39.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%A4%E3%83%9E%E3%83%8B%E3%83%B3%E3%83%81%E3%82%A7%E3%83%AB%E3%82%AD,2026-12-28T19:56:27+09:00,2026-12-30T20:19:24+09:00
 2468,226,990,6,1:30.2,7,40.9,4-5-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/03&k_raceNo=11&k_babaCode=32,2026-12-28T19:56:27+09:00,2026-12-28T19:56:27+09:00
 2469,226,989,7,1:30.2,クビ,39.3,7-7-7-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/03&k_raceNo=11&k_babaCode=32,2026-12-28T19:56:27+09:00,2026-12-28T19:56:27+09:00
@@ -1815,7 +1815,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2494,229,843,1,1:11.9,,36.5,5-4,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%99%E3%82%B9%E3%83%88%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3,2026-12-28T20:01:01+09:00,2026-12-30T20:12:16+09:00
 2495,229,841,2,1:12.3,2,38.6,1-1,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-28T20:01:01+09:00,2026-12-30T20:12:16+09:00
 2496,229,944,3,1:12.6,,36.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A6%E3%82%AB%E3%82%A4%E3%83%9E%E3%82%B7%E3%82%A7%E3%83%AA,2026-12-28T20:01:01+09:00,2026-12-30T20:19:24+09:00
-2497,229,1009,4,1:13.0,2,37.5,5-7,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F08%2F13&k_babaCode=36&k_raceNo=11,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
+2497,229,1009,4,1:13.0,2,37.5,5-7,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023101148/B6,2026-12-28T20:01:01+09:00,2026-12-30T20:41:44+09:00
 2498,229,1011,5,1:13.1,クビ,38.1,3-2,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F08%2F13&k_babaCode=36&k_raceNo=11,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
 2499,229,1012,6,1:13.3,3/4,38.1,4-5,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F08%2F13&k_babaCode=36&k_raceNo=11,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
 2500,229,1015,7,1:14.8,7,38.8,8-8,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F08%2F13&k_babaCode=36&k_raceNo=11,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
@@ -1826,7 +1826,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2505,230,833,2,1:09.7,クビ,34.1,1-1,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%B3%E3%83%A9%E3%82%A4%E3%82%BA%E3%82%A2%E3%83%A0%E3%83%BC%E3%83%AB,2026-12-28T20:01:01+09:00,2026-12-30T20:28:26+09:00
 2506,230,842,3,1:10.3,,34.3,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/4920261043,2026-12-28T20:01:01+09:00,2026-12-30T20:35:11+09:00
 2507,230,1018,4,1:10.6,1.3/4,34.8,3-4,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=10&k_raceDate=2026/08/11&k_raceNo=10,2026-12-28T20:01:01+09:00,2026-12-30T20:35:11+09:00
-2508,230,804,5,1:10.6,ハナ,34.9,2-2,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=10&k_raceDate=2026/08/11&k_raceNo=10,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
+2508,230,804,5,1:10.6,ハナ,34.9,2-2,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=10&k_raceDate=2026/08/11&k_raceNo=10,2026-12-28T20:01:01+09:00,2026-12-30T20:41:44+09:00
 2509,230,1021,6,1:12.0,9,35.2,7-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=10&k_raceDate=2026/08/11&k_raceNo=10,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
 2510,230,1019,7,1:12.0,クビ,35.6,8-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=10&k_raceDate=2026/08/11&k_raceNo=10,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
 2511,230,1016,8,1:12.1,1/2,35.6,9-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=10&k_raceDate=2026/08/11&k_raceNo=10,2026-12-28T20:01:01+09:00,2026-12-28T20:01:01+09:00
@@ -1873,9 +1873,9 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2552,234,238,2,2:02.5,1.1/4,36.3,2-2-3-2,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-30T19:26:00+09:00
 2553,234,977,3,2:03.4,6,37.0,6-6-6-4,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022103267/8A,2026-12-28T20:02:50+09:00,2026-12-30T20:35:11+09:00
 2554,234,881,4,2:03.6,,37.2,3-5-4-5,,2026-12-30,https://db.netkeiba.com/horse/result/2022103686/,2026-12-28T20:02:50+09:00,2026-12-30T20:19:24+09:00
-2555,234,778,5,2:03.6,クビ,37.3,4-4-2-3,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
+2555,234,778,5,2:03.6,クビ,37.3,4-4-2-3,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-30T20:41:44+09:00
 2556,234,1042,6,2:04.0,2.1/2,37.3,7-8-8-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
-2557,234,858,7,2:04.2,3/4,37.6,7-7-5-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
+2557,234,858,7,2:04.2,3/4,37.6,7-7-5-6,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-28T20:02:50+09:00,2026-12-30T20:41:44+09:00
 2558,234,1043,8,2:04.8,4,38.1,10-10-9-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
 2559,234,933,9,2:04.9,3/4,37.7,9-8-10-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
 2560,234,1039,10,2:07.1,大差,39.7,12-12-11-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/20&k_babaCode=10&k_raceNo=12,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
@@ -1886,8 +1886,8 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2565,235,801,1,1:41.6,,39.5,2-2-1-1,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%AC%E3%83%8E%E3%83%9F%E3%82%B9%E3%83%88,2026-12-28T20:02:50+09:00,2026-12-30T20:12:16+09:00
 2566,235,903,2,1:41.9,1.1/2,38.7,8-8-6-5,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/08&k_babaCode=21&k_raceNo=11,2026-12-28T20:02:50+09:00,2026-12-30T20:28:26+09:00
 2567,235,866,3,1:41.9,,39.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%83%E3%82%AF,2026-12-28T20:02:50+09:00,2026-12-30T20:35:11+09:00
-2568,235,1050,4,1:42.6,3,39.6,7-7-7-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/08&k_babaCode=21&k_raceNo=11,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
-2569,235,958,5,1:43.1,2.1/2,40.8,3-3-2-2,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/08&k_babaCode=21&k_raceNo=11,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
+2568,235,1050,4,1:42.6,3,39.6,7-7-7-5,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/08&k_babaCode=21&k_raceNo=11,2026-12-28T20:02:50+09:00,2026-12-30T20:41:44+09:00
+2569,235,958,5,1:43.1,2 1/2,40.8,3-3-2-2,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-28T20:02:50+09:00,2026-12-30T20:41:44+09:00
 2570,235,1048,6,1:43.2,3/4,41.3,1-1-2-2,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/08&k_babaCode=21&k_raceNo=11,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
 2571,235,1049,7,1:44.2,5,40.7,9-9-8-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/08&k_babaCode=21&k_raceNo=11,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
 2572,235,1047,8,1:44.7,2.1/2,41.5,3-5-8-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/08&k_babaCode=21&k_raceNo=11,2026-12-28T20:02:50+09:00,2026-12-28T20:02:50+09:00
@@ -1951,7 +1951,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2630,240,283,1,1:56.9,,37.7,2-2-2-2,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%83%89%E3%82%AF%E3%83%AD%E3%83%B3%E3%83%8C,2026-12-28T20:06:52+09:00,2026-12-30T19:08:12+09:00
 2631,240,289,2,1:57.5,３ 1/2,37.2,12-12-10-7,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A1%E3%83%AB%E3%82%BA%E3%82%A1%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%AB,2026-12-28T20:06:52+09:00,2026-12-30T19:38:11+09:00
 2632,240,1077,3,1:57.7,１ 1/4,36.5,16-16-14-14,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2020102750/,2026-12-28T20:06:52+09:00,2026-12-30T20:28:26+09:00
-2633,240,984,4,1:58.0,１ 3/4,37.3,14-15-13-12,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/052.html,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
+2633,240,984,4,1:58.0,１ 3/4,37.3,14-15-13-12,,2026-12-30,https://own.jra.jp/datafile/seiseki/replay/2026/052.html,2026-12-28T20:06:52+09:00,2026-12-30T20:41:44+09:00
 2634,240,1075,5,1:58.0,クビ,37.5,13-12-10-11,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/052.html,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
 2635,240,88,6,1:58.3,１ 3/4,38.3,11-11-7-6,,2026-12-30,https://db.netkeiba.com/horse/result/2020104497/,2026-12-28T20:06:52+09:00,2026-12-30T19:49:55+09:00
 2636,240,1071,7,1:58.3,ハナ,38.0,7-8-10-8,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/052.html,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
@@ -1976,7 +1976,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2655,242,944,2,1:28.2,1/2,37.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A6%E3%82%AB%E3%82%A4%E3%83%9E%E3%82%B7%E3%82%A7%E3%83%AA,2026-12-28T20:06:52+09:00,2026-12-30T20:19:24+09:00
 2656,242,899,3,1:28.5,2,38.0,7-7-5-4,,2026-12-30,https://www.nikkansports.com/keiba/column/nandemo/news/202606280001087.html,2026-12-28T20:06:52+09:00,2026-12-30T20:12:16+09:00
 2657,242,841,4,1:28.6,クビ,39.6,1-1-1-1,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B3%E3%83%AD%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-28T20:06:52+09:00,2026-12-30T20:12:16+09:00
-2658,242,1083,5,1:29.0,2.1/2,38.8,5-5-5-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/06&k_raceNo=11&k_babaCode=27,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
+2658,242,1083,5,1:29.0,2.1/2,38.8,5-5-5-4,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/06&k_raceNo=11&k_babaCode=27,2026-12-28T20:06:52+09:00,2026-12-30T20:41:44+09:00
 2659,242,1012,6,1:30.9,大差,41.1,3-3-4-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/06&k_raceNo=11&k_babaCode=27,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
 2660,242,1081,7,1:31.0,1/2,40.1,9-9-9-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/06&k_raceNo=11&k_babaCode=27,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
 2661,242,1086,8,1:31.4,2.1/2,40.1,10-10-10-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/06&k_raceNo=11&k_babaCode=27,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
@@ -1992,7 +1992,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2671,243,1088,7,1:41.0,3/4,37.9,10-11-11-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
 2672,243,172,8,1:41.1,クビ,40.5,2-2-2-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-30T19:20:31+09:00
 2673,243,971,9,1:41.3,3/4,38.8,8-10-10-10,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
-2674,243,972,10,1:42.2,4,41.8,1-1-1-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
+2674,243,972,10,1:42.2,4,41.8,1-1-1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-30T20:41:44+09:00
 2675,243,1087,11,1:42.4,3/4,41.3,4-5-5-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
 2676,243,973,12,1:43.2,4,38.5,13-13-13-12,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
 2677,243,969,13,1:46.6,大差,42.3,12-12-12-13,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F05%2F05&k_raceNo=11&k_babaCode=19,2026-12-28T20:06:52+09:00,2026-12-28T20:06:52+09:00
@@ -2037,13 +2037,13 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2716,247,238,1,1:50.3,,35.8,2-1-1-1,,2026-12-30,https://own.jra.jp/datafile/seiseki/replay/2026/041.html,2026-12-28T20:11:06+09:00,2026-12-30T19:26:00+09:00
 2717,247,862,2,1:50.5,１ 1/2,35.8,4-3-3-4,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602071120260418/87,2026-12-28T20:11:06+09:00,2026-12-30T20:28:26+09:00
 2718,247,1074,3,1:51.0,３,36.4,1-2-2-2,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022106925/6F,2026-12-28T20:11:06+09:00,2026-12-30T20:28:26+09:00
-2719,247,1108,4,1:51.0,ハナ,35.7,12-9-10-8,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/041.html,2026-12-28T20:11:06+09:00,2026-12-28T20:11:06+09:00
+2719,247,1108,4,1:51.0,ハナ,35.7,12-9-10-8,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-28T20:11:06+09:00,2026-12-30T20:41:44+09:00
 2720,247,1044,5,1:51.2,３／４,36.5,3-3-3-3,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020104136/E9,2026-12-28T20:11:06+09:00,2026-12-30T20:12:16+09:00
 2721,247,204,6,1:51.3,３／４,36.3,7-6-5-6,,2026-12-30,https://db.netkeiba.com/horse/result/2020106565/,2026-12-28T20:11:06+09:00,2026-12-30T19:08:12+09:00
 2722,247,182,7,1:51.3,クビ,35.7,13-13-13-13,,2026-12-30,https://db.netkeiba.com/horse/result/2019100630/,2026-12-28T20:11:06+09:00,2026-12-30T19:43:13+09:00
 2723,247,1076,8,1:51.4,クビ,35.5,15-16-16-13,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/041.html,2026-12-28T20:11:06+09:00,2026-12-28T20:11:06+09:00
 2724,247,1092,9,1:51.6,１ 1/2,36.7,6-6-5-5,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/041.html,2026-12-28T20:11:06+09:00,2026-12-28T20:11:06+09:00
-2725,247,651,10,1:51.7,クビ,36.2,10-12-13-13,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/041.html,2026-12-28T20:11:06+09:00,2026-12-28T20:11:06+09:00
+2725,247,651,10,1:51.7,クビ,36.2,10-12-13-13,,2026-12-30,https://own.jra.jp/datafile/seiseki/replay/2026/041.html,2026-12-28T20:11:06+09:00,2026-12-30T20:41:44+09:00
 2726,247,1109,11,1:52.4,４,37.0,7-9-10-11,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/041.html,2026-12-28T20:11:06+09:00,2026-12-28T20:11:06+09:00
 2727,247,974,12,1:52.4,,37.3,10-9-8-6,,2026-12-29,https://db.netkeiba.com/horse/result/2020100912/,2026-12-28T20:11:06+09:00,2026-12-29T08:37:16+09:00
 2728,247,814,13,1:52.4,ハナ,37.0,15-15-10-11,,2026-12-30,https://db.netkeiba.com/horse/result/2022100154/,2026-12-28T20:11:06+09:00,2026-12-30T20:35:11+09:00
@@ -2066,19 +2066,19 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2745,248,1115,14,1:15.0,大差,39.8,7-10,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/15&k_raceNo=11&k_babaCode=20,2026-12-28T20:11:06+09:00,2026-12-28T20:11:06+09:00
 2746,248,1111,,,,,,競走除外（疾病）。公式競走成績で除外表示、馬体重は計不、タイム・着差・上がり3F・コーナー通過順・人気・単勝オッズの表示なし。,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/15&k_raceNo=11&k_babaCode=20,2026-12-28T20:11:06+09:00,2026-12-28T20:11:06+09:00
 2747,249,893,1,2:14.6,,38.4,1-1-1-1,,2026-12-30,https://www.nikkansports.com/keiba/news/202604080001675.html,2026-12-28T20:15:17+09:00,2026-12-30T20:12:16+09:00
-2748,249,778,2,2:15.0,2,38.6,2-2-1-2,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
+2748,249,778,2,2:15.0,2,38.6,2-2-1-2,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-30T20:41:44+09:00
 2749,249,886,3,2:15.1,1/2,38.5,3-4-3-3,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-29T08:37:16+09:00
 2750,249,892,4,2:15.9,4,38.5,11-11-8-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-29T08:37:16+09:00
 2751,249,1053,5,2:16.0,クビ,39.2,5-5-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-29T08:37:16+09:00
 2752,249,889,6,2:16.3,1.1/2,39.5,7-7-3-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-29T08:37:16+09:00
 2753,249,158,7,2:16.4,1/2,39.6,8-7-5-4,,2026-12-30,https://db.netkeiba.com/horse/result/2021102729/,2026-12-28T20:15:17+09:00,2026-12-30T19:26:00+09:00
 2754,249,1116,8,2:17.3,4,39.6,10-10-9-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
-2755,249,1117,9,2:17.4,1/2,39.7,8-9-9-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
+2755,249,1117,9,2:17.4,1/2,39.7,8-9-9-9,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-28T20:15:17+09:00,2026-12-30T20:41:44+09:00
 2756,249,933,10,2:18.1,3,40.7,5-6-9-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=11&k_babaCode=21,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
 2757,249,216,11,2:18.7,3,41.9,3-3-7-8,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9B%E3%82%AA%E3%82%A6%E3%82%AA%E3%83%93%E3%82%B9%E3%82%B1%E3%83%83%E3%83%84,2026-12-28T20:15:17+09:00,2026-12-30T19:43:13+09:00
 2758,250,1118,9,2:07.9,1/2,41.7,7-6-6-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/01&k_babaCode=27&k_raceNo=11,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
 2759,250,1119,8,2:07.8,1.3/4,41.5,9-8-9-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/01&k_babaCode=27&k_raceNo=11,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
-2760,250,1120,5,2:05.5,2.1/2,39.1,8-8-8-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/01&k_babaCode=27&k_raceNo=11,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
+2760,250,1120,5,2:05.5,2 1/2,39.1,8-8-8-5,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-28T20:15:17+09:00,2026-12-30T20:41:44+09:00
 2761,250,907,1,2:03.6,,37.7,5-3-2-2,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%A2%E3%82%AB%E3%83%95%E3%82%A7,2026-12-28T20:15:17+09:00,2026-12-30T20:12:16+09:00
 2762,250,1121,7,2:07.5,5,41.6,3-3-5-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/01&k_babaCode=27&k_raceNo=11,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
 2763,250,1122,6,2:06.6,7,40.5,5-5-6-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/01&k_babaCode=27&k_raceNo=11,2026-12-28T20:15:17+09:00,2026-12-28T20:15:17+09:00
@@ -2126,7 +2126,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2805,254,63,3,2:37.5,1,39.3,11-11-7-5,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BA%E3%82%BF%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC,2026-12-28T20:18:11+09:00,2026-12-30T19:38:11+09:00
 2806,254,1043,4,2:38.3,4,39.9,9-9-8-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/11&k_babaCode=19&k_raceNo=11,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2807,254,817,5,2:38.9,,41.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%AB%E3%82%AB%E3%83%9F,2026-12-28T20:18:11+09:00,2026-12-30T20:19:24+09:00
-2808,254,1117,6,2:39.0,1/2,41.6,3-3-3-3,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/11&k_babaCode=19&k_raceNo=11,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
+2808,254,1117,6,2:39.0,1/2,41.6,3-3-3-3,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-28T20:18:11+09:00,2026-12-30T20:41:44+09:00
 2809,254,1143,7,2:39.3,1.1/2,41.1,8-10-6-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/11&k_babaCode=19&k_raceNo=11,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2810,254,1142,8,2:39.7,2,41.5,5-4-4-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/11&k_babaCode=19&k_raceNo=11,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2811,254,933,9,2:40.4,3,41.1,12-12-12-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/11&k_babaCode=19&k_raceNo=11,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
@@ -2156,7 +2156,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2835,256,951,9,1:55.8,ハナ,38.1,9-9-10-10,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f02%2f18&k_raceNo=11&k_babaCode=20,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2836,256,1148,10,1:56.5,3.1/2,39.0,7-7-8-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f02%2f18&k_raceNo=11&k_babaCode=20,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2837,256,1152,11,1:56.6,クビ,39.4,5-5-4-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f02%2f18&k_raceNo=11&k_babaCode=20,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
-2838,256,1153,12,1:56.9,1.3/4,39.4,8-8-7-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f02%2f18&k_raceNo=11&k_babaCode=20,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
+2838,256,1153,12,1:56.9,1.3/4,39.4,8-8-7-9,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-28T20:18:11+09:00,2026-12-30T20:41:44+09:00
 2839,256,1151,13,1:57.2,1.1/2,38.8,16-16-16-16,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f02%2f18&k_raceNo=11&k_babaCode=20,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2840,256,860,14,1:57.3,クビ,39.5,13-13-12-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f02%2f18&k_raceNo=11&k_babaCode=20,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2841,256,1149,15,1:58.3,5,40.4,12-12-13-14,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f02%2f18&k_raceNo=11&k_babaCode=20,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
@@ -2165,7 +2165,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2844,257,1045,2,2:08.5,,39.0,1-1-2-3,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/4920250425,2026-12-28T20:18:11+09:00,2026-12-30T20:35:11+09:00
 2845,257,890,3,2:08.7,1,38.3,5-5-5-5,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/120210994,2026-12-28T20:18:11+09:00,2026-12-30T20:35:11+09:00
 2846,257,63,4,2:08.9,3/4,39.2,4-3-4-2,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BA%E3%82%BF%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC,2026-12-28T20:18:11+09:00,2026-12-30T19:38:11+09:00
-2847,257,1117,5,2:09.3,2,39.7,3-4-3-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/12&k_raceNo=10&k_babaCode=32,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
+2847,257,1117,5,2:09.3,2,39.7,3-4-3-4,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-28T20:18:11+09:00,2026-12-30T20:41:44+09:00
 2848,257,986,6,2:09.8,2.1/2,39.3,6-6-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/12&k_raceNo=10&k_babaCode=32,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2849,257,1155,7,2:09.9,クビ,38.7,8-9-9-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/12&k_raceNo=10&k_babaCode=32,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2850,257,794,8,2:10.1,1.1/4,38.5,10-10-10-9,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/12&k_raceNo=10&k_babaCode=32,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
@@ -2177,7 +2177,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2856,258,1080,2,1:55.3,2.1/2,39.4,4-5-3-3,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/11&k_raceNo=11&k_babaCode=19,2026-12-28T20:18:11+09:00,2026-12-30T20:28:26+09:00
 2857,258,907,3,1:55.6,1.1/2,39.9,2-2-1-1,,2026-12-30,https://www.nikkansports.com/keiba/news/202602110001572.html,2026-12-28T20:18:11+09:00,2026-12-30T20:12:16+09:00
 2858,258,866,4,1:56.2,,40.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%94%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%83%E3%82%AF,2026-12-28T20:18:11+09:00,2026-12-30T20:35:11+09:00
-2859,258,1050,5,1:56.9,3,40.4,7-8-7-7,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/11&k_raceNo=11&k_babaCode=19,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
+2859,258,1050,5,1:56.9,3,40.4,7-8-7-7,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/11&k_raceNo=11&k_babaCode=19,2026-12-28T20:18:11+09:00,2026-12-30T20:41:44+09:00
 2860,258,1161,6,1:57.5,3,39.8,13-13-12-11,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/11&k_raceNo=11&k_babaCode=19,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2861,258,1163,7,1:57.7,1.1/2,40.6,12-10-10-10,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/11&k_raceNo=11&k_babaCode=19,2026-12-28T20:18:11+09:00,2026-12-28T20:18:11+09:00
 2862,258,1123,8,1:58.1,,41.8,,,2026-12-30,http://ja.wikipedia.org/wiki/ライオットガール_(競走馬),2026-12-28T20:18:11+09:00,2026-12-30T20:35:11+09:00
@@ -2208,7 +2208,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2887,260,204,4,1:51.2,クビ,36.4,8-7-8-7,,2026-12-30,https://db.netkeiba.com/horse/result/2020106565/,2026-12-28T20:20:32+09:00,2026-12-30T19:08:12+09:00
 2888,260,889,5,1:51.5,１ 3/4,36.0,14-14-15-13,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/009.html,2026-12-28T20:20:32+09:00,2026-12-29T08:37:16+09:00
 2889,260,182,6,1:51.6,１／２,35.9,16-16-16-16,,2026-12-30,https://db.netkeiba.com/horse/result/2019100630/,2026-12-28T20:20:32+09:00,2026-12-30T19:43:13+09:00
-2890,260,651,7,1:51.6,クビ,36.3,11-12-12-10,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/009.html,2026-12-28T20:20:32+09:00,2026-12-28T20:20:32+09:00
+2890,260,651,7,1:51.6,クビ,36.3,11-12-12-10,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/009.html,2026-12-28T20:20:32+09:00,2026-12-30T20:41:44+09:00
 2891,260,1109,8,1:51.8,１ 1/4,36.5,13-12-13-13,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/009.html,2026-12-28T20:20:32+09:00,2026-12-28T20:20:32+09:00
 2892,260,88,9,1:51.9,１／２,37.3,4-5-4-5,,2026-12-30,https://db.netkeiba.com/horse/result/2020104497/,2026-12-28T20:20:32+09:00,2026-12-30T19:49:55+09:00
 2893,260,1031,10,1:52.0,１／２,37.1,10-9-8-9,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021102236/C8,2026-12-28T20:20:32+09:00,2026-12-30T20:28:26+09:00
@@ -2221,7 +2221,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2900,261,952,1,1:55.4,,37.6,4-4-4-3,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f01%2f21&k_babaCode=19&k_raceNo=11,2026-12-28T20:20:32+09:00,2026-12-29T08:37:16+09:00
 2901,261,1132,2,1:55.7,1.1/2,38.0,2-2-3-1,,2026-12-30,https://www.keiba.go.jp/furlong/2026/20260121_01/,2026-12-28T20:20:32+09:00,2026-12-30T20:19:24+09:00
 2902,261,1179,3,1:56.4,3,38.5,6-6-5-4,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023105351/BF,2026-12-28T20:20:32+09:00,2026-12-30T20:35:11+09:00
-2903,261,1153,4,1:56.9,2.1/2,39.3,3-3-2-2,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f01%2f21&k_babaCode=19&k_raceNo=11,2026-12-28T20:20:32+09:00,2026-12-28T20:20:32+09:00
+2903,261,1153,4,1:56.9,2.1/2,39.3,3-3-2-2,,2026-12-30,https://contents.oricon.co.jp/article/3151040/,2026-12-28T20:20:32+09:00,2026-12-30T20:41:44+09:00
 2904,261,1177,5,1:58.4,7,40.4,10-8-7-6,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f01%2f21&k_babaCode=19&k_raceNo=11,2026-12-28T20:20:32+09:00,2026-12-28T20:20:32+09:00
 2905,261,961,6,1:58.4,ハナ,40.2,9-9-9-8,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f01%2f21&k_babaCode=19&k_raceNo=11,2026-12-28T20:20:32+09:00,2026-12-28T20:20:32+09:00
 2906,261,1173,7,1:58.8,2,40.7,5-5-8-9,,2026-12-28,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f01%2f21&k_babaCode=19&k_raceNo=11,2026-12-28T20:20:32+09:00,2026-12-28T20:20:32+09:00
@@ -7814,3 +7814,344 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 9433,2623,876,11,1:54.4,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106610/01,2026-12-30T20:35:11+09:00,2026-12-30T20:35:11+09:00
 9435,3578,876,5,1:50.1,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106610/01,2026-12-30T20:35:11+09:00,2026-12-30T20:35:11+09:00
 9437,1107,876,1,1:50.2,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106610/01,2026-12-30T20:35:11+09:00,2026-12-30T20:35:11+09:00
+9439,4026,885,2,1:27.1,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=2&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9440,4027,885,1,1:25.3,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=2&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9441,4028,885,3,1:25.6,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=2&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9442,2176,885,4,1:53.8,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=2&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9443,4029,885,8,1:25.8,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=2&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9444,4030,885,8,1:44.7,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9445,4031,885,1,1:24.2,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9446,4032,885,5,1:23.7,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9447,4033,885,1,1:23.9,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9448,4034,885,4,1:26.1,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9449,4035,885,3,1:24.0,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9450,4036,885,2,1:24.7,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9451,4037,885,2,1:23.4,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9452,4038,885,3,1:23.0,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9453,4039,885,3,1:24.1,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=1&k_pageNum=1&k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9454,4040,885,2,1:11.2,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9455,4041,885,12,1:10.6,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9456,3774,885,6,1:24.4,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9457,3597,885,1,1:23.4,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9458,4042,885,13,1:24.2,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9459,1171,885,10,1:24.3,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30038403586,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9460,4043,885,1,1:43.8,1 1/2,,,,2026-12-30,https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-128267,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9464,4044,1117,6,1:51.0,,34.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9465,4045,1117,4,1:49.6,,34.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9466,4046,1117,3,1:47.0,,39.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9467,4047,1117,1,1:53.8,,38.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9468,4048,1117,1,1:55.3,,37.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9469,2214,1117,1,1:43.3,アタマ,40.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9470,4049,1117,3,1:39.21,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9471,2216,1117,1,1:55.81,,37.31,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9472,4050,1117,6,,8,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9473,4051,1117,,,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9474,4052,1117,2,2:03.07,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9475,1333,1117,,,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9476,4053,1117,5,1:49.9,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9477,1334,1117,6,2:05.2,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9478,4054,1117,5,1:54.6,,40.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9479,934,1117,13,,,,,,2026-12-30,https://jra.jp/keiba/overseas/race/2024bc/classic/kaiko.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9480,935,1117,6,2:06.7,,38.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9481,3845,1117,5,2:10.9,,39.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9482,1201,1117,14,1:37.9,,37.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9483,977,1117,8,1:49.6,,37.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9484,905,1117,3,2:07.5,,37.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9485,2620,1117,3,2:06.8,,38.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%AB%E3%83%9E%E3%82%BD%E3%83%88%E3%82%AC%E3%82%B1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9489,4055,1153,1,1:30.0,,39.2,1-1-1,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9490,4056,1153,1,1:45.1,,38.4,2-2-1-1,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9491,3310,1153,2,1:41.9,2 1/2,38.9,8-8-6-5,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9494,4057,1153,5,1:47.0,,40.4,9-9-8-7,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9495,4058,1153,6,1:56.2,1 1/2,39.4,8-8-7-6,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9496,4059,1153,7,1:56.7,8,39.0,9-9-9-9,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9497,4060,1153,11,2:11.7,4,42.6,7-7-3-5,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30056403907,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9498,4061,409,1,2:08.1,4,,,,2026-12-30,https://www.nikkansports.com/m/keiba/news/amp/202507060000560.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9499,3275,409,6,2:00.7,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023106861/B3,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9500,615,409,4,1:59.6,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023106861/B3,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9502,1304,409,2,2:23.1,3/4,,,,2026-12-30,https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-122391,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9503,11,409,,,,,,,2026-12-30,https://www.nikkansports.com/keiba/news/202605080000048.html?mode=all&utm_source=AMPbutton&utm_medium=referral,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9504,2232,409,,,,,,,2026-12-30,https://www.nikkansports.com/keiba/news/202609090000282.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9505,1080,1009,1,1:39.6,3,36.4,2-2-2-1,,2026-12-30,https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-310697,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9506,3417,1009,3,1:30.3,,40.1,8-7-7-6,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023101148/B6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9507,4016,1009,8,1:38.7,,37.1,9-9,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023101148/B6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9508,1082,1009,1,1:36.7,クビ,37.0,5-5,,2026-12-30,https://www.oricon.co.jp/article/3180360/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9509,1083,1009,9,1:55.1,,41.3,4-4-4-6,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023101148/B6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9510,2939,1009,6,1:35.5,,35.6,7-8,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023101148/B6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9512,4062,1009,6,1:37.0,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023101148/B6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9513,1134,386,1,1:54.0,,35.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9514,2569,386,1,1:50.3,ハナ,36.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9517,737,386,2,1:31.7,アタマ,33.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9518,131,386,,,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9519,415,386,10,1:32.9,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9520,4063,386,8,1:32.1,,32.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9521,417,386,12,1:32.9,,33.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9522,329,386,6,1:45.6,,34.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9523,331,386,4,1:45.5,,33.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9526,492,386,4,1:32.5,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9527,419,386,3,1:32.9,,34.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9528,4044,778,5,1:50.9,,35.0,3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9529,4064,778,2,1:49.4,,35.0,1-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9530,4065,778,1,1:46.6,,37.8,2-2-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9531,4066,778,4,1:46.0,,35.0,2-1-2,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9533,2216,778,2,,5 1/2,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/articles/267411/derma-sotogake-wins-uae-derby-targets-kentucky-derby,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9534,4050,778,,,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E7%AC%AC90%E5%9B%9E%E6%9D%B1%E4%BA%AC%E5%84%AA%E9%A7%BF,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9535,457,778,,,,,,,2026-12-30,https://www.nikkansports.com/keiba/news/202305280000689.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9536,4067,778,10,2:12.3,,36.5,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9537,1920,778,8,2:12.5,,35.5,1-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9538,953,778,3,1:50.9,,37.5,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9539,4068,778,,,,,,,2026-12-30,回避（経緯）: 有馬記念と東京大賞典の両方に登録し、有馬記念を回避して東京大賞典を選択した。着順なしのためwin_reason/lose_reasonはともにnull。,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9540,1333,778,3,2:07.5,,37.8,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9541,408,778,12,1:36.8,,38.5,4-4,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9542,1334,778,5,2:04.7,短アタマ,,,,2026-12-30,https://jra.jp/keiba/overseas/race/2024dubai/wc/kaiko.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9543,4069,778,2,1:44.1,,37.0,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9544,4070,778,10,2:01.0,,35.4,10-10-10-11,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9545,972,778,11,1:51.9,,39.2,3-3-6-6,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9546,957,778,3,1:50.4,,36.4,13-11-13-10,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9547,882,778,3,1:50.7,,36.9,3-3-4-3,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9548,1201,778,11,1:37.1,,37.0,7-7,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9549,491,778,7,1:44.7,,37.4,6-6-8-5,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9550,1078,778,5,1:53.0,6,,,,2026-12-30,https://japanracing.jp/_news2025/250909.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9551,977,778,5,1:48.6,,37.1,4-3-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9552,327,778,14,1:45.8,,36.2,3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9554,914,778,13,2:07.5,,42.2,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9556,919,778,4,1:53.9,,40.3,7-7-4-4,,2026-12-30,https://db.netkeiba.com/horse/result/2020103626/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9557,4071,984,1,1:56.1,,39.0,3-5-6-4,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9558,4072,984,3,1:54.3,,38.3,2-2-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9559,4073,984,5,1:55.2,,39.3,7-8-9-10,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9560,4074,984,4,1:54.1,,38.0,9-6-5-5,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9561,4075,984,4,1:46.2,,37.5,5-5-4-3,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9562,4076,984,1,1:52.9,,37.6,7-7-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9563,4077,984,3,1:54.5,,38.2,6-5-6-6,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9564,4078,984,1,1:52.7,,38.0,7-7-7-7,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9565,4079,984,1,1:51.4,,37.2,5-5-4-4,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9567,4043,984,3,1:44.1,,37.7,4-4-5-5,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9568,3567,984,,,,,,,2026-12-30,回避（経緯）: 登録馬17頭のうちオニャンコポン、シンビリーブとともに回避し、14頭立てとなった。着順なしのためwin_reason/lose_reasonはともにnull。,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9570,1108,984,4,1:57.8,,36.6,8-8-8-9,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9571,3485,984,8,1:51.9,,38.5,10-9-8-8,,2026-12-30,https://db.netkeiba.com/horse/result/2022100394/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9572,4080,651,1,2:01.6,,33.8,1-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9574,4081,651,3,1:48.2,,33.7,4-5-5,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9575,2711,651,5,2:00.0,,34.4,5-5-5,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9576,4082,651,1,1:47.6,,33.6,4-3-5,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9577,4083,651,1,1:46.2,,33.7,3-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9578,4084,651,1,1:44.8,,33.9,7-8-6,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9579,1412,651,12,1:33.0,,33.7,13-12,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9581,444,651,14,1:59.1,,35.9,7-6-6-6,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9582,398,651,6,1:44.6,,33.6,7-6-6,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9583,354,651,1,1:32.9,,34.8,10-10,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9586,3794,651,7,1:36.2,,36.6,8-7,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9587,466,651,1,1:35.1,1/2,35.1,14-14,,2026-12-30,https://db.netkeiba.com/horse/result/2020103331/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9589,4085,802,1,1:27.3,,39.2,2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9590,4086,802,4,1:24.6,,37.0,5-5,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9591,3700,802,1,1:45.5,,38.1,1-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9592,4087,802,10,1:25.9,,38.4,2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9593,4088,802,2,1:12.6,,36.2,13-9,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9594,4089,802,1,1:11.7,,36.2,8-8,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9595,3376,802,1,1:10.2,,35.4,10-10,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9596,3753,802,4,1:11.4,,35.7,11-11,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9597,3378,802,8,1:10.7,,35.2,13-13,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9598,4090,802,3,1:10.5,,35.0,13-11,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9599,2909,802,6,1:11.0,,35.1,11-10,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9600,4091,802,1,1:23.6,,35.4,11-12,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9601,4042,802,3,1:22.6,,35.2,10-11,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9602,1957,802,1,1:22.2,,35.6,10-9,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9603,3794,802,6,1:36.1,,36.5,8-7,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9605,2272,802,13,1:25.4,,36.4,8-8,,2026-12-30,https://db.netkeiba.com/horse/result/2021100505/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9607,4092,1050,2,1:08.6,,38.4,3-3,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30026400996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9608,4093,1050,9,1:17.5,,40.5,6-5,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30026400996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9609,4094,1050,1,1:31.7,大差,39.2,1-1-1-1,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2024%2F10%2F07&k_raceNo=1&k_babaCode=21,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9610,4095,1050,1,1:36.0,,39.7,1-1-1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2024/11/15&k_babaCode=21&k_raceNo=4,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9611,2048,1050,9,1:46.0,8,44.2,1-1-1-3,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2024%2F12%2F11&k_raceNo=11&k_babaCode=21,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9612,880,1050,1,1:35.6,,40.1,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30026400996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9613,4096,1050,2,1:33.8,1 1/2,37.9,4-4-5-3,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2025%2f03%2f20&k_raceNo=10&k_babaCode=18,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9614,4097,1050,8,1:57.3,4,43.0,1-1-1-1,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2025%2f04%2f30&k_babaCode=20&k_raceNo=11,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9615,4098,1050,2,1:49.9,アタマ,37.5,3-3-3-3,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2025%2F08%2F28&k_raceNo=11&k_babaCode=19,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9616,3955,1050,1,1:29.0,クビ,,,,2026-12-30,https://www.nikkansports.com/keiba/news/202511060000699.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9617,4099,1050,1,1:41.2,3 1/2,,,,2026-12-30,https://www.nikkansports.com/keiba/news/202512300000872.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9619,4100,1050,4,1:28.7,1/2,38.6,6-7-4-5,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/22&k_raceNo=11&k_babaCode=18,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9621,4101,1050,2,1:36.0,クビ,37.3,4-4-4-4,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/11&k_babaCode=22&k_raceNo=9,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9622,4102,1050,1,1:41.0,1 1/2,39.9,2-1-1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/19&k_babaCode=20&k_raceNo=11,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9623,3811,1050,2,1:41.2,1 1/2,,,,2026-12-30,https://hochi.news/articles/20261230-OHT1T51177.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9624,161,365,1,1:47.0,,33.6,2-1-1,,2026-12-30,https://db.netkeiba.com/horse/2023107056/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9625,2960,365,1,1:33.2,,34.3,5-5,,2026-12-30,https://db.netkeiba.com/horse/2023107056/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9626,682,365,6,1:34.0,,34.4,5-6-7,,2026-12-30,https://db.netkeiba.com/horse/2023107056/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9627,4103,365,1,1:57.9,,34.4,1-1-1,,2026-12-30,https://db.netkeiba.com/horse/2023107056/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9629,1808,365,1,1:57.8,,34.5,1-1-1,,2026-12-30,https://db.netkeiba.com/horse/2023107056/,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9630,4104,966,1,1:57.1,,39.7,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30059405207,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9631,4105,966,2,1:50.1,,37.3,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30059405207,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9632,4106,966,,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30059405207,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9633,4107,966,1,1:57.1,,40.6,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30059405207,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9634,3550,966,1,1:54.6,,38.6,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30059405207,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9636,3551,966,1,2:21.7,,38.7,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30059405207,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9637,2597,427,1,1:34.4,3 1/2,34.0,2-2,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103452/9E,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9639,4108,427,2,1:46.8,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103452/9E,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9640,4109,427,7,1:51.5,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103452/9E,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9641,4110,400,2,2:02.5,アタマ,34.1,7-7-7-7,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202401060420240310/3F,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9642,2565,400,2,2:00.4,1 1/4,35.5,11-9-5-5,,2026-12-30,https://pre.smartrc.jp/v4/app/runners/2024040609020504?mode=jra&race_view=result&__smartrc_cookie_check=1,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9643,4111,400,1,2:24.5,1 1/4,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021110077/AD,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9644,4112,400,1,2:12.4,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021110077/AD,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9645,4113,400,1,2:25.0,1,34.2,7-7-6-2,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202501050920250215/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9646,389,400,3,2:10.8,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021110077/AD,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9647,482,400,2,2:24.4,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021110077/AD,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9648,150,400,3,2:15.0,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021110077/AD,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9649,4114,400,1,2:26.7,,33.9,5-4-7-5,,2026-12-30,https://app.jra.jp/JRADB/accessS.html?CNAME=sw01sde1005202504051020251013/27,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9652,4115,400,2,2:23.1,アタマ,33.4,10-10-9-7,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602061020260510/CA,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9653,395,400,11,1:58.7,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021110077/AD,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9654,1887,1083,1,1:25.0,3 1/2,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002023106940/F5,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9655,3281,1083,4,1:37.9,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002023106940/F5,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9656,4116,1083,1,1:25.5,クビ,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002023106940/F5,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9657,3419,1083,4,1:23.0,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002023106940/F5,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9659,4117,1083,1,1:23.8,2 1/2,36.9,6-6,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602010620260725/0C,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9660,4118,1083,6,1:24.2,,37.1,7-7,,2026-12-30,https://pre.smartrc.jp/v4/app/runners/2026091909040511?mode=jra&race_view=result,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9661,3498,1083,14,1:37.4,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002023106940/F5,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9662,4119,804,9,1:51.1,,34.8,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9663,4120,804,5,1:34.1,,37.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9664,4121,804,3,1:37.7,,36.4,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9665,4122,804,1,1:37.1,,36.8,2-2,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9666,4123,804,1,1:35.6,,36.2,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9667,4124,804,1,1:45.3,,36.9,3-3-3-3,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9668,4125,804,15,1:55.8,,40.9,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9669,4126,804,3,1:36.2,,35.8,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9670,4127,804,5,1:36.4,,36.2,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9671,4128,804,9,1:37.0,,36.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9672,4129,804,1,1:34.5,,35.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9673,4130,804,4,1:52.5,,37.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9674,1069,804,1,1:50.2,,36.5,2-2-2-2,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9675,2903,804,5,1:23.7,,36.8,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9676,1978,804,2,1:43.6,,36.4,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9677,1979,804,4,1:43.3,,36.5,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9678,1862,804,13,1:36.2,,36.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9679,2904,804,11,1:45.7,,39.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9680,971,804,13,1:56.4,,41.4,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9681,2219,804,13,1:36.4,,38.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9682,4131,804,3,1:43.8,,41.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9683,4132,804,10,1:44.6,,39.1,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9684,4133,804,7,1:44.3,,40.1,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9685,4134,804,2,1:27.3,,38.0,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9686,3270,804,8,2:12.2,,39.8,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9687,1042,804,4,2:08.6,,38.9,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9688,3749,804,6,1:26.2,,37.4,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9689,4135,804,11,2:13.1,,41.1,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9690,4136,804,8,1:44.5,,40.3,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9691,4137,804,1,1:18.7,2 1/2,37.6,5-6-6-5,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9692,4138,804,4,1:28.4,,38.7,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9693,4139,804,1,1:30.7,,38.3,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9694,4140,804,1,1:45.4,,38.1,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9695,4141,804,1,1:22.0,,38.2,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9696,4142,804,2,1:23.8,,39.2,5-3-3-2,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9697,4143,804,1,1:29.2,,37.6,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9698,4144,804,1,1:27.9,,38.4,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9699,4145,804,1,1:37.0,3/4,35.9,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9700,4146,804,1,1:28.3,クビ,37.9,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9701,4147,804,1,1:10.5,,34.7,4-2,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9703,4148,804,,,,,,,2026-12-30,https://www.keiba.go.jp/topics/2026/10/5378,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9704,4149,804,3,1:27.2,,37.4,,,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2720240340,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9706,4150,972,1,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30098409996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9707,4151,972,1,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30098409996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9708,4152,972,1,1:36.4,9,,,,2026-12-30,https://www.nikkansports.com/m/keiba/news/amp/202409060000003.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9709,874,972,1,1:44.3,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30098409996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9710,4153,972,1,1:13.6,3,,,,2026-12-30,https://www.nikkansports.com/keiba/news/202506040001499.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9711,4154,972,7,,,,,,2026-12-30,https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-100341,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9712,4155,972,5,,,,,,2026-12-30,https://keiba.rakuten.co.jp/odds/tanfuku/RACEID/202602261800000011,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9713,4156,972,1,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30098409996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9715,4157,972,12,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/TodayRaceInfo/S_DebaTable_ipat?k_raceDate=2026/05/27&k_raceNo=11&k_babaCode=18,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9716,4158,972,1,,5,,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RefundMoneyList?k_raceDate=2026/07/09&k_babaCode=21,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9717,4159,972,1,1:40.7,2,,,,2026-12-30,https://www.nikkansports.com/keiba/news/202608190001602.html,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9719,1000,972,13,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30098409996,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9720,4160,858,1,0:49.6,,36.6,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9721,4161,858,2,1:25.1,,39.5,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9722,4162,858,1,1:30.7,4,39.0,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9723,4163,858,2,1:29.1,,39.1,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9724,4164,858,1,2:06.2,,39.8,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9725,4165,858,1,1:49.9,5,40.4,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9726,4166,858,2,1:50.7,,39.4,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9727,4167,858,1,1:47.9,,40.4,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9728,4168,858,2,1:53.8,,36.5,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9729,4169,858,1,2:10.0,,40.0,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9730,4170,858,1,2:07.6,,38.4,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9731,3516,858,6,2:02.9,,35.3,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9732,4171,858,1,1:53.2,,36.1,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9733,4172,858,3,2:50.6,,38.6,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9734,4173,858,2,2:45.5,,40.4,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9735,4174,858,2,2:06.5,,39.1,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9736,4175,858,4,1:42.5,,38.0,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9737,4176,858,2,1:51.6,,37.1,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9738,4177,858,1,2:04.2,,38.7,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9740,4178,858,1,1:50.8,2 1/2,35.9,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054405596,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9742,4179,846,7,1:54.9,1,38.1,5-8-10-11,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30097403117,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9743,4180,846,1,1:52.0,クビ,36.6,1-1-1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30097403117,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9745,4181,1108,1,1:38.9,2,36.2,7-7,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9746,2047,1108,6,1:37.6,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9747,3978,1108,2,1:37.5,2,35.5,10-11,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9748,4182,1108,8,1:37.4,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9749,4183,1108,2,1:35.6,1/2,35.8,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9750,4184,1108,1,1:53.0,,37.1,7-7-7-5,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9751,3573,1108,1,1:52.6,,37.0,5-4-4-3,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9752,3986,1108,1,1:57.6,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9753,2748,1108,4,1:49.8,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9754,4185,1108,2,1:51.7,ハナ,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9756,3795,1108,4,2:08.9,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9757,2642,1108,2,1:52.1,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9758,1107,1108,14,1:53.5,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106553/6A,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9759,4186,391,3,1:51.3,,35.4,4-4-3-3,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9760,4187,391,5,2:03.3,,35.5,3-2-2-2,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9761,4188,391,,,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9762,4189,391,11,1:22.7,,35.0,18-16,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9763,4190,391,1,1:47.3,,34.6,1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9764,2083,391,2,1:44.3,1 1/2,33.8,1-1-1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9765,4191,391,1,1:50.6,,35.2,1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9766,4192,391,1,1:44.8,,34.2,1-1-1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9767,4193,391,11,1:45.1,,36.5,2-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9768,4194,391,3,1:46.6,,35.8,2-2-2-2,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9769,4195,391,2,1:47.0,,34.2,1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9770,4196,391,11,1:48.8,,35.0,3-3,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9771,4197,391,4,1:47.0,,36.5,11-12-12-12,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9772,488,391,4,1:44.4,,33.8,4-4,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9773,4198,391,1,1:44.0,,34.6,1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9774,1097,391,8,2:00.2,,36.2,3-2-2-2,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9775,388,391,3,1:59.9,,36.5,1-1-1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9776,324,391,6,1:46.1,,36.6,1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9777,4199,391,1,1:44.8,,34.7,3-3-3-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9779,355,391,12,2:01.0,1,35.2,2-2-3-5,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9780,449,391,2,1:45.3,クビ,35.2,1-1-1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9781,731,391,10,1:34.3,1 3/4,36.0,3-4-7,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019100318/D6,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9783,4200,1120,2,1:02.3,,37.4,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9784,4201,1120,1,1:15.4,,39.1,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9785,4202,1120,4,1:01.2,,36.7,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9786,4203,1120,3,1:45.5,,40.6,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9787,4204,1120,2,1:50.9,,38.5,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9788,4205,1120,3,1:43.3,,39.3,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9789,4206,1120,2,1:42.7,,38.7,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9790,3934,1120,3,1:29.8,,39.3,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9791,4207,1120,6,1:45.7,,36.0,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9792,4208,1120,9,1:27.0,,38.5,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9793,4072,1120,15,1:56.2,,38.5,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9794,4209,1120,1,1:50.1,,39.1,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9795,4210,1120,3,2:14.0,,38.1,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9796,4211,1120,1,1:52.0,8,39.8,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9797,3271,1120,2,2:18.4,,39.9,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9798,3276,1120,5,1:55.1,,39.5,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9799,4212,1120,1,2:06.1,,38.8,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9800,4213,1120,5,1:27.4,,36.5,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9801,4214,1120,5,2:48.8,,42.6,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9802,4215,1120,6,2:19.3,,39.6,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9804,4216,1120,1,1:37.5,,39.3,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9805,4217,1120,3,1:52.3,,38.7,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9806,3804,1120,5,1:49.4,,40.3,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30004409296,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9807,4218,958,1,1:14.1,,37.4,5-6,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9808,4219,958,11,1:26.9,,37.2,14-15,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9809,4220,958,2,1:34.1,,35.4,2-2,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9810,4221,958,14,1:35.7,,36.3,10-7-7,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9811,4222,958,1,1:53.7,,38.5,1-1-1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9812,4223,958,12,1:55.2,,41.6,1-1-1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9813,3706,958,3,1:24.3,,38.6,1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9814,4224,958,2,1:24.9,,36.9,3-3,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9815,4087,958,3,1:25.1,,37.7,1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9816,3373,958,2,1:24.0,,36.8,2-2,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9817,4225,958,4,1:12.2,1 1/2,37.1,3-4,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9818,4226,958,10,1:25.3,,36.4,1-1,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9819,4227,958,1,1:23.0,,36.4,2-2,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9820,4228,958,7,1:23.1,,36.8,7-7,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9821,4229,958,11,1:56.2,,41.2,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9822,4230,958,12,1:12.7,,38.0,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9823,4231,958,1,1:28.4,アタマ,38.6,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
+9824,4100,958,2,1:28.4,1/2,38.3,,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30053407476,2026-12-30T20:41:44+09:00,2026-12-30T20:41:44+09:00
