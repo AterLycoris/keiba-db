@@ -3054,5 +3054,141 @@
   "remarks": "父ST Mark's Basilica（既存DB表記。St Mark's Basilica）、母Prudenzia（母父Dansili）、A.オブライエン厩舎、馬主TABOR/SMITH/MAGNIER/WESTERBERG、生産者Ecurie Des Monceaux & Skymarc Farm Inc（既存DBでは産地アイルランド、ノルマンディー生産と紹介する資料もある）、2023-02-08生まれ鹿毛牝馬（2023-02-09とする資料もある）、通算9戦6勝、賞金$3,045,952（円換算未確認のためearnings_yenはnull）。2025-08-09カラのフィリーズジュベナイルレースでデビュー勝ち（既存DBのdebut_dateはnullのまま転記し、ここに確認結果を記す）。2026年は仏1000ギニー・仏オークス・ナッソーSを勝ち、ロマネ賞2着、凱旋門賞3着、2026-10-31ブリーダーズカップターフ3着が最新戦。Ryan Moore騎手はディアヌ賞後に「現時点で彼女にできないことは何もない。もっと長い距離もこなせるかもしれない。スピードもあるし、選択肢はたくさんある」と語り、O'Brien調教師は「彼女は2400メートルも走れます」と語った（日刊スポーツ、2026-06-15、https://www.nikkansports.com/keiba/news/202606150000577.html）。戦績はBloodHorseで確認（https://www.bloodhorse.com/horse-racing/horses/card/11319583）。",
   "author": "えーくん",
   "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ホッホケーニヒ",
+  "strengths": "2400mで後方から長く脚を使える持続力と、直線で一気に進出する決め手が武器。独ダービーでは17頭立て後方内めからConvergentを短クビ差で捕らえ、2026年オイロパ賞でも後方からDubai Honourに1/2馬身差の3着に入った。2200mメイデンを逃げて7馬身差で勝ったように、少頭数では前でも運べる。ケルン巧者で、2025年春はケルンで3着・2着・1着・ウニオンレネン2着と安定していた。",
+  "analysis": "最大の課題は負傷明けの状態。2025年バーデン大賞を蹄の膿瘍で取消して後半を全休し、2026年はGⅡで4着・2着・4着、ベルリン大賞9着と、独ダービー時の状態に戻り切れていないというHKJC／TPD評価がある。距離不足の1850m以下では3着止まりで、2200〜2400mが本質（推測）。後方待機が基本のため、展開と進路に左右されやすい（推測）。",
+  "remarks": "父Polish Vulcano、母Halinara（母父Kallisto）、Stall Cloverleaf所有、Yasmin Almenräder厩舎、Stall Marcruehl.Com生産、2022-03-13生まれ鹿毛牡馬、通算12戦2勝（取消1件を除く）。生産者は写真家Marc Ruehl夫妻で、馬主は調教馬2頭のみという小規模陣営の快挙だった（Thoroughbred Daily News、2025-07-06、https://www.thoroughbreddailynews.com/historic-first-as-nina-baltromei-claims-deutsches-derby-glory-aboard-hochkonig/）。Nina Baltromeiは独ダービー初の女性騎手優勝で、この勝利が通算50勝目だった（同）。2025年はドイツのGalopper des Jahres（ファン投票41.7%）に選ばれた（Deutscher Galopp、2026-03-25、https://www.deutscher-galopp.de/gr/aktuelles/meldungen/20260325-vom-derbysieger-zum-publikumsliebling-hochkoenig-ist-galopper-des-jahres-2025.php）。2026年オイロパ賞前4戦はHKJCコメントで「独ダービー時の内容を再現できていない」と評された（HKJC、2026-09-25、https://racingnews.hkjc.com/english/2026/09/25/s3-1-preis-von-europa-form-comments/）。デビュー戦（2024-09-06、3着）の競馬場・距離・勝ち馬は未確認。バイエルン大賞（2026-11-07）の正確な着順も未確認。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ロイヤルチャンピオン",
+  "strengths": "2000m前後での安定感と遠征適性、休み明けで走るフレッシュさが武器。7〜8歳でネオムターフカップとバーレーン国際トロフィー（2026年はGⅠ）を制し、バーレーンでは111日ぶりでも勝ち切った。芝だけでなくAWでもウィンターダービーを制し、逃げ（カナディアンインターナショナル2着）から中団差し（バーレーン連覇）まで脚質の幅がある。",
+  "analysis": "英GⅠではチャンピオンS9着、プリンスオブウェールズS7着と壁があり、トップレベルでは相手と条件を選ぶ（推測）。豪州移籍時は結果が出ず、Karl Burke厩舎へ移ってから本格化した。香港遠征後は体調を崩し、ヨークS4着は調整途上だったように、遠征明けの反動には注意が要る（推測）。1600mでは決め手で一歩足りず、2000m前後が最適（推測）。",
+  "remarks": "父Shamardal、母Emirates Queen（母父Street Cry）、祖母ZomaradahはDubawiの母。半兄OutboxはGⅡジョッキークラブS勝ち馬。通算27戦10勝、賞金US$4,285,396（BloodHorse馬カード、https://www.bloodhorse.com/horse-racing/horses/card/10443385）。生年月日は一部資料で2018-02-28とあるが、既存DBのbirth_date=nullを上書き回避のため転記した。デビューは2020-09-24ニューマーケットと確認できたが、DB debut_date=nullも転記した。馬主・生産者Sheikh Mohammed Obaid Al Maktoumは2025-12-29に死去し、現在は遺言執行者名義（TDN、2026-11-13バーレーン記事、https://www.thoroughbreddailynews.com/absolutely-bolted-up-royal-champion-repeats-in-bahrain-international-trophy/）。2024-11-09チャンピオンズSの正確な着順は未確認。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ストレイト",
+  "strengths": "2200〜2400mでの持続力と、GⅠでも上位に食い込む堅実さが武器。ウニオンレネンを後方から5馬身差で圧勝し、ジョッキークラブ大賞も制した。GⅠではオイロパ賞2着（レベルスロマンスに0.25馬身差）、バーデン大賞3着2回と、トップレベルでも大きくは負けない。",
+  "analysis": "勝ち切る決め手に欠け、GⅠではあと一歩届かない場面が多い。独ダービー1番人気15着、ハンザ賞・バイエルン大賞での大敗のように、崩れる時は大きく崩れる。3200mは長すぎ、2000mのGⅠでも力負けしており、2200〜2400mが本質（推測）。健康問題で長期不在もあり、2025年バーデン大賞3着後は2026年オイロパ賞まで出走できなかった（HKJC、2026-09-25）。",
+  "remarks": "父Zarak、母Seductive（母父Henrythenavigator）、祖母SortilegeはGⅠプレミオ・リディア・テシオ勝ち馬。通算21戦3勝（keibadrive、https://keibadrive.com/horse/5036787/）。当初Andreas Wöhler厩舎、後にMarian Falk Weissmeier厩舎を経てHenk Grewe厩舎。2025年はドイツの最優秀古馬と報じられた（TDN、2026-11-29、https://www.thoroughbreddailynews.com/tag/straight/）。2026年11月に引退し、2027年からGestüt Karlshofで種牡馬入り、種付料€6,500と報じられている（同）。ただし既存DB status=現役は上書き回避のため転記したため、引退報道と食い違う。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "フレンドリーソウル",
+  "strengths": "逃げ／先行して長いストライドを使う形が最大の武器。オペラ賞、ヴェルメイユ賞（2400m逃げ切り・レースレコード）、アレックヘッド賞をいずれも前で運んで制した。1600〜2400mで勝ち、特に2000m前後と2400mでも通用した。良〜重まで馬場も問わない。",
+  "analysis": "抑えられると良くないという陣営コメントがあり、ムシドラS大敗は乗り方が原因とされた。3歳時に負傷して2025年を全休し、引退もあり得たが、馬主が1年休ませて5歳で復帰させた。復帰戦の競走中止は排水溝陥没による事故で、能力とは無関係。1600mは短く、2000〜2400mが本質（推測）。",
+  "remarks": "父Kingman、母In Clover（母父Inchinor）。母はPrix de Flore勝ち馬で、GⅠ勝ち馬We Are、With You、Call The Windの母。Friendly Soulはその半妹。通算11戦6勝、賞金£1 million超、BHAレーティング最高120（BloodHorse引退記事、https://www.bloodhorse.com/horse-racing/articles/295408/prix-vermeille-winner-friendly-soul-retired）。凱旋門賞4着後に引退し繁殖入り、Breeders' Cupには出走しなかった（同）。John Gosdenは「ストライドを使いたがり、抑えられるのが嫌い」と評した（TDNアレックヘッド記事、https://www.thoroughbreddailynews.com/kingmans-friendly-soul-wins-again-at-deauville/）。デビューは2023-12-20ケンプトンと確認できたが、既存DB debut_date=nullを転記した。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ノーブルリップス",
+  "strengths": "未勝利のままGⅠ独オークス3着、GⅢハンブルガーシュツテンプレイス3着に入った素質が武器。ドルトムントでは後の独ダービー馬Dardanosに僅差で敗れる好内容だった。2200〜2400mで上位に入れる持続力がある。",
+  "analysis": "まだ未勝利で、勝ち切る決め手が不足している（推測）。古馬相手のGⅡ・GⅠでは上位に数ポンド足りない評価で、ヘルプストシュツテンプレイスでは3番人気9着と崩れた。血統的には想定より柔らかい馬場を好むはずとHKJCコメントがあり、馬場適性の見極めが課題（推測）。",
+  "remarks": "父Gleneagles、母North Sun（母父Monsun）、Stall Lintec所有、Andreas Suborics厩舎、Gestüt Schlenderhan生産、アイルランド産、2023年生まれ栗毛牝馬、通算8戦0勝（keibadrive、https://keibadrive.com/horse/965759100/）。独オークスでは勝ち馬ソレアンガがLapotheoseに3½馬身差、本馬はさらに3馬身差の3着、勝ちタイム2:12.42（HKJCディアナ賞コメント、2026-07-31、https://racingnews.hkjc.com/english/2026/07/31/s1-5-preis-der-diana-german-oaks-form-comments/）。オイロパ賞の騎手はDBではS.フォークト、keibadriveではR.ピーヒュレクと食い違うため、DB値を転記した。生年月日は2023年のみ確認でき、DB birth_date=nullを転記した。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "モルティーズクロス",
+  "strengths": "得意は芝2400m前後で、折り合って長く脚を使い、狭い所を割って差し切る勝負根性と瞬発力が武器である。パリ大賞では後方で包まれながら直線で馬群を割ってアタマ差でGⅠを制し、マーカンド騎手は「狭い隙間を通るタフさがあり、2400mでもスピード不足はない」と語った（TDN、2026-07-14、https://www.thoroughbreddailynews.com/it-was-an-awesome-performance-marquand-gets-up-on-maltese-cross-for-grand-prix-glory/）。重馬場の英ダービー2着、稍重のパリ大賞1着と道悪もこなすが、Haggas師はニューベリー戦後に「速い馬場を好む流れるような動きで、距離が伸びるほど良い」と評価しており（TDN、2026-04-17、https://www.thoroughbreddailynews.com/derby-bound-maltese-cross-another-tdn-rising-star-for-sea-the-stars/）、本質は速い馬場向きと陣営は見ている。ダート出走はなく適性は未確認。",
+  "analysis": "2歳時は1600mで2着・1着、3歳で2011mノービス、リングフィールドダービートライアル（L）を連勝し、重馬場の英ダービーでChristmas Dayに2 3/4馬身差2着。パリ大賞でGⅠ初制覇、グレートヴォルティジュールS（GⅡ）でダービーの雪辱を果たしたが、古馬相手の凱旋門賞では6着で決め手に一歩劣った。弱みはまだふわふわする幼さ（Haggas師、TDN、2026-04-17）と、包まれると位置取りが後ろになる点で、古馬GⅠでは展開に左右されると推測する。Maureen Haggas師は「4歳で本格化すると思っていた」と述べており（TDN、2026-07-14）、Haggas師は凱旋門賞後に来年のキングジョージと凱旋門賞再挑戦を目標に挙げた（Bury Times、2026-10頃、https://www.burytimes.co.uk/sport/national/26629997.maltese-cross-major-targets-next-season/）。2026年は凱旋門賞で終了し休養に入った。",
+  "remarks": "英名Maltese Cross。父Sea The Stars、母Nabatea（母父Camelot、独ダービー馬Nutan・Nympheaの半妹）、William Haggas厩舎、馬主George Waud（映画プロデューサー）、350,000gnsで購入された。半妹Namouriaはリステッド入着。通算8戦5勝・2着2回（2026-10-04凱旋門賞6着時点、DBのstarts8・wins5と一致）。2歳初勝利後にAt The Races（2025-09-25、https://www.attheraces.com/news/2025/September/25/maltese-cross-makes-an-impression-in-shedding-maiden-tag）はHaggas師の「1マイル半が欲しい馬だが2歳で長くは使いたくない」趣旨の談話を伝えた。英ダービー2着後にマーカンド騎手は「全て完璧だったが勝ち馬が強かった」と語った（The Jockey Club公式、2026-06-06、https://www.thejockeyclub.co.uk/epsom/media/press-releases/2026/06/christmas-day-comes-in-june-as-aidan-obrien-notches-up-classic-half-century-with-12th-betfred-derby-success/）。パリ大賞は日刊スポーツ（2026-07-15、https://www.nikkansports.com/keiba/news/202607150000114.html）も報じた。DB既存値（sex・status・血統・馬主・調教師等）はそのまま転記し、debut_dateとearnings_yenはDBでnullのためnullのままである。出走取消・除外は確認できなかった。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "アルターマイスター",
+  "strengths": "芝2000mでデビュー勝ちと独ダービートライアル（L）3着があり、2000mではリステッドでも掲示板に届く。デビュー戦の2着Swift Magicは後にシャンティイで2.5馬身差勝ちした馬で、GaloppDaily（2026-05-14頃、https://www.galoppdaily.com/en/post/a-free-for-all-derby-dozen-ii）は「fine styleのデビュー勝ち」と評価し、2021年独ダービー2着Alter Adlerの半弟であることにも触れた。一方2400mはラヴル賞（L）4着、オイロパ賞（GⅠ）6着と結果が出ておらず、距離延長への対応が課題である。ダート出走はなく適性は未確認。",
+  "analysis": "通算4戦1勝で、2000mでは1勝・3着、2400mでは4着・6着という対照的な成績である。独ダービー本番（2026-07-05）には出走せず、秋に古馬GⅠオイロパ賞へ挑んで6着に敗れた。現時点の材料からは2000m前後が適距離と推測するが、コメント出典はGaloppDailyが中心で薄く、脚質の明示根拠も乏しいため全戦のrunning_styleは「（えーくん予測）」付きとした。今後の路線は未確認である。",
+  "remarks": "英名Alter Meister。父Japan、母Artemisia（母父Peintre Celebre）、Waldemar Hickst厩舎、馬主Stall Nizza、2021年独ダービー2着Alter Adlerの半弟。通算4戦1勝（2026-09-27オイロパ賞6着時点、DBのstarts4・wins1と一致し、それ以降の出走は確認できていない）。生産者はDB表記「Juergen & Ursula Imm」に対しGaloppDailyは「Stall Nizza」と表記しており食い違いがあるため、DB値を転記しここに明記する。デビュー戦の馬番7・56kg・単勝7.60はTJK結果PDF（2026-04-13、https://medya-cdn.tjk.org/raporftp/TJKPDF/2026/2026-04-13/PDF/GunlukYarisSonuclari/13.04.2026-LyonParillyFransa-GunlukYarisSonuclari-EN.pdf）で確認した。ラヴル賞・ドルトムント戦はkeibadrive馬ページ（https://keibadrive.com/horse/209222075/）の骨格のみで詳細の多くが未確認である。earnings_yenはDBでnull（賞金の円換算未確定）のためnullのまま。出走取消・除外は確認できなかった。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ルビーロット",
+  "strengths": "後方から鋭く伸びる差し・追込の末脚が武器で、1000mから2400mまでこなす多才さを持つ。距離別では1400mで3勝が最多、1800mの香港クラシックカップをラスト400m22.30のレース最速の上がりで制し、2400mのチャンピオンズ＆チャターカップGⅠでも三冠馬Voyage Bubbleに3 1/2馬身差2着に入った。ボウマン騎手は「勇敢な走り。1000mで勝った馬が2400mで好走したことは多才さを示した」と語った（The Standard、2025-05-26頃、https://www.thestandard.com.hk/hong-kong-racing/article/303253/A-ringside-seat-to-history-Triple-Crown-hero-Voyage-Bubble-leaves-jockeys-in-awe）。稍重の1400mで135lbを背負って3 3/4馬身差圧勝した実績もあり道悪もこなす。ダート出走はなく適性は未確認。",
+  "analysis": "通算29戦6勝・2着4回・3着5回。弱みは出遅れ気味で後方に置かれ、展開と枠に左右される点で、大外ゲートからの追込が届かないレースが目立つ。1600mは3戦未勝利、2000mは3戦未勝利（香港ダービー5着、QE2世C6着2回）と勝ち切れていない。2025年秋以降は右前繋靭帯損傷（2025-11-10記録、SCMP）を繰り返し、復帰後も10着・12着・6着と精彩を欠き、2026-11-14のパナソニックカップ9着の後に右前繋靭帯損傷が再記録された（2026-11-16、SCMP）。Hayes師は復帰前に「国際競走への試走で、リハビリは完了している」と語っていた（HKJC Racing News、2026-11-13、https://racingnews.hkjc.com/english/?p=114181）。DBのstatusは「引退」で再損傷と整合するが、引退発表自体は未確認である。",
+  "remarks": "英名Rubylot。父Rubick、母Emirates Comfort（母父Dubawi）、David Hayes厩舎、馬主HK Football Club Horse Racing Syndicate、オーストラリア産せん馬。香港クラシックカップ制覇時にアヴドゥラ騎手は「250mで勝てると確信した」、Hayes師は「最後が一番強かった。Dubawiの母系でスタミナはある」と語った（Racing.com、2025-03-03、https://www.racing.com/news/2025/03/03/news-international-avdulla-hayes-salute-in-classic-cup）。通算29戦6勝はDBのstarts29・wins6と一致し、全29戦はSCMP馬ページ（https://www.scmp.com/sport/racing/stats/horses/H412/rubylot、2026-12-30取得）の表で確認した。斤量・馬体重は同表のlb表記をkg換算し原文を各notesに残した。ラスト400mは上がり3Fではないためlast3fには入れていない。一般ハンデの正式レース名と多くの馬番・人気は未確認のためnullとし、馬番確認分のみオッズ行を作成した。QE2世Cの単勝はDB値（20.1／287.2）を優先しSCMP表との食い違いをnotesに明記した。birth_date・breeder・earnings_yenはDBでnullのためnullのまま。出走取消・除外は確認できなかった。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "セグロ",
+  "strengths": "得意は芝2000mで、独ダービートライアル（GⅢ）と古馬相手のロットハンブルグ大賞（GⅢ）を連勝し、ダルマイヤー大賞（GⅠ）でもドイツ勢最先着の4着に入った。Total Performance Data（2026-06-06頃、https://www.totalperformancedata.com/blogs/japan-racing-association-derby-trial/）は「1700mから2000mへの延長が明らかに向いた」と分析し、バーデンバーデンでは逃げ馬の後ろで待機して残り300mで進出し、上がり速度61.9km/hのレース最速の末脚を見せた。1400〜1700mでは重賞で入着止まり、2400mはオイロパ賞で大敗しており、2000mが適距離と推測する。ダート出走はなく適性は未確認。",
+  "analysis": "2歳時は1400mで1勝・2着の後、ツークンフツレネン（GⅢ）5着、グランクリテリウム（GⅢ）4着と重賞では入着止まりだった。3歳で2000mに延ばしてGⅢ連勝しGⅠ4着まで進んだが、2400mのオイロパ賞では7着と大敗した。事前にSuborics師は「準備は完璧で、7月末以来の間隔は意図的。2400mへの延長が最大の疑問だが馬場含め他は完璧」と語っており（HKJC Racing News、2026-09-25、https://racingnews.hkjc.com/english/2026/09/25/major-international-achievers-dubai-honour-and-goliath-set-the-bar-high-in-cologne/）、結果として距離適性に疑問が残ったと推測する。直線で大きく右へよれる癖（バーデンバーデン戦）も課題である。今後の路線は未確認である。",
+  "remarks": "英名Seguro。父Romanised、母Sister Lulu（母父Jukebox Jury）、Andreas Suborics厩舎（ケルン拠点）、馬主Stall Simply Red。通算9戦3勝（2026-09-27オイロパ賞7着時点、DBのstarts9・wins3と一致し、それ以降の出走は確認できていない）。初期戦とリステッド・重賞の骨格はkeibadrive馬ページ（https://keibadrive.com/horse/282113604/）による。ミュンヘン戦の4馬身差はTDN（2025-09-02、https://www.thoroughbreddailynews.com/black-type-analysis-two-year-olds-take-centre-stage-at-baden-baden/）とTotal Performance Data（2025-09-04）で確認した。ダルマイヤー大賞のドイツ勢最先着はDeutscher Galopp公式プレスリリース（2026-07-26）による。オイロパ賞のDB margin_text「40」は転記したがTDN（2026-09-27）の着差表記からは直接裏付けられず要再確認である。earnings_yenはDBでnull（賞金の円換算未確定）のためnullのまま。出走取消・除外は確認できなかった。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ナンバーズ",
+  "strengths": "最大の武器は2400mで先行して押し切れるスタミナと粘り。2026-12-13香港ヴァーズ（GⅠ、シャティン芝2400m）では速い流れを2番手で追走し、残り300mで先頭に立ってWinning Wingを3/4馬身差で退けてGⅠ初制覇（HKJC公式レポート、2026-12-13、https://www.horseracingonly.com.au/racing-article.aspx?id=13547 ）。2026-05-24チャンピオンズ&チャターC（GⅠ、2400m）でもロマンティックウォリアーに1/2馬身差の2着と、王者相手に勝ち負けに持ち込んだ（HKJC公式、2026-05-24、https://racingnews.hkjc.com/english/2026/05/24/romantic-warrior-seals-immortality-with-g1-standard-chartered-champions-chater-cup-triumph/ ）。香港では逃げ・先行策が定着し、2025-12-27ロンケーハンデキャップと2026-02-08センテナリーヴァーズ（GⅢ）は逃げ切り勝ち、2026-03-22香港ダービーも逃げて2着だった。K.リョン騎手は「とてもタフで正直な馬」と評している（Waikato Stud、2026-12-13、https://waikatostud.com/numbers-add-up-to-international-g1-success-for-waikato-stud/ ）。豪州時代（King Of Thunder名義）も2025-06-07クイーンズランドダービー（GⅠ、2400m）2着と、2400mのGⅠで勝ち負けできる土台があった（BloodHorse、2025-06-07、https://www.bloodhorse.com/horse-racing/articles/285008/maison-louis-in-fine-form-to-take-queensland-derby ）。馬場はGoodからGood to Yieldingまで対応し、豪州では重馬場のタラックS（GⅡ）3着、ラフハビットプレート（GⅢ）3着もある。",
+  "analysis": "通算22戦5勝（豪州12戦2勝、香港10戦3勝）。血統はTivaci産駒、母Sheezababe（Zabeel産駒）はステークス入着馬で、Impecuniousの半弟に当たる。NZB Ready to RunセールでNZ$50,000でJohn O'Shea陣営に落札された（Waikato Stud、2026-12-13）。豪州ではO'Shea/Charlton厩舎、香港ではF.ロー厩舎で全戦K.リョン騎手。弱点は1800-2000mのスピード勝負での決め手不足で、2026-04-26QE2世C（GⅠ、2000m）は逃げて7着、2026-11-08ササレディスパース（GⅢ、1800m）は休み明け6着だった。2024-11-02ヴィクトリアダービー（2500m）7着は道中で掛かったことが敗因とされ、折り合いを欠くと脆い（推測を含む）。2026-05-24チャンピオンズ&チャターCでもカバーを取ろうとして掛かる面を見せており、自分のリズムで先行できるかどうかが鍵になる（推測）。香港ヴァーズ制覇時点の賞金は約HK$31.6m（約NZ$7.4m）と報じられたが（Waikato Stud、2026-12-13）、円換算が確定できないためDBのearnings_yenはnullのまま転記した。生年月日はkeibadriveで2021-11-09とされるが、DBでは未確認のためnullであり、本断片でもDB値を転記して上書きしていない。デビュー日もDBはnullだが、実際のデビュー戦は2024-08-03ニューカッスルと確認できた。",
+  "remarks": "2021年生まれのセン馬。豪州時代の名前はKing Of Thunder、香港でNumbersに改名。香港調教馬の香港ヴァーズ勝利は2018年のExultant以来で、F.ロー調教師にとって大きな勝利となった。2026-12-13香港ヴァーズでは直線で内へ寄れて他馬を妨害し、K.リョン騎手が不注意騎乗を認めている。次走予定は未確認。脚質は逃げ・先行が基本で、豪州時代は差しに回ることもあった。2400mの先行押し切りが最も信頼できる形で、1800m以下のスピード勝負では割引が必要（推測）。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ヴァランディール",
+  "strengths": "後方から鋭く伸びる決め手と2400mのスタミナが武器。2026-05-24オカール賞（GⅢ、2200m）では6頭立ての最後方から残り100mで一気に差し切り（JRA-VAN、2026-05-24）、2026-09-06ニエル賞（GⅡ、2400m）では直線5番手から残り100mで先頭に立ってAlamに1 1/4馬身差で勝利した（France Galop、2026-09-06、https://www.france-galop.com/en/content/all-chantilly-podium-qatar-prix-niel ）。2026-10-04凱旋門賞（GⅠ）でも直線で進路に苦しみながら上がり3F33.44で7着まで追い上げ、目を引く内容だった（At The Races、2026-10-12、https://www.attheraces.com/news/2026/October/12/improving-varandir-to-stay-in-training-next-season ）。馬場は不良（デビュー戦ジュイニェ賞勝利）から稍重まで対応し、道悪でも崩れない。6戦4勝とキャリアが浅く、伸びしろが大きい。",
+  "analysis": "Zarak産駒、母Varkesha（Pivotal産駒）はステークス勝ち馬で、VadeniやValyraの牝系に属する初仔（Aga Khan Studs公式、https://www.agakhanstuds.com/horses/current-stars/varandir/ ）。2歳時は使われず、2026年4月5日にパリロンシャンのジュイニェ賞でデビューして勝利。なお同レースは前年にDaryzが勝った新馬戦でもある。F.グラファール調教師は「精神的にも肉体的にも未熟で、少し柔らかい面があり、汗をかきやすい」としつつ、夏を越して大きく変わり、よりアスリートらしく成熟したと語っている（At The Races、2026-10-12）。弱点は多頭数での立ち回りと位置取りで、凱旋門賞では直線入り口でほぼ最後方から進路に苦しんだ。2026-07-14パリ大賞（GⅠ）4着ではトップスピードに乗るまでに時間がかかり、道中で掛かる面も指摘された（France Galop・TDN、2026-07-14）。落ち着きすぎる気質で最後に伸びるタイプのため、展開に左右されやすい（推測）。天井はまだ未知数で、古馬GⅠでの勝ち負けは2027年以降の課題（推測）。DBのdebut_dateは未確認のためnullだが、実際のデビュー日は2026-04-05と確認できた。生産者はDBでnullのためそのまま転記した。",
+  "remarks": "2023-02-12生まれの牡馬、馬主AGA KHAN STUDS SCEA、F.グラファール厩舎。2026年は凱旋門賞7着で終了し、2027年も現役継続と報じられている（At The Races、2026-10-12）。主戦はM.バルザローナ騎手で、凱旋門賞のみC.ルクーヴル騎手。脚質は差し・追込。少頭数での決め手は確かで、多頭数のGⅠで位置取りを改善できれば上位争いが可能とみられる（推測）。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "サンダリングオン",
+  "strengths": "後方から一気に差し切る爆発的な末脚が最大の武器。2026-06-05英オークス（GⅠ、2410m）では後方から馬なりのまま進出し、Legacy Linkに3 3/4馬身差、3着にはさらに6馬身差をつける圧勝だった（Jockey Club公式、2026-06-05、https://www.thejockeyclub.co.uk/epsom/media/press-releases/2026/06/there-was-never-a-moments-worry---thundering-on-so-impressive-in-betfred-oaks/ ）。2026-09-13ブランドフォードS（GⅡ、2012m）でも直線入り口で後方2番手から一気に差し切った（TDN、2026-09-13、https://www.thoroughbreddailynews.com/oaks-heroine-thundering-on-electric-in-the-blandford/ ）。2000-2400mで安定して末脚が使え、稍重から不良までの道悪でも崩れない（2025-10-21スタフォーズタウンスタッドS、GⅢ、不良で2着）。",
+  "analysis": "Frankel産駒で、母Thundering Nights（GⅠプリティポリーステークス勝ち馬）の唯一の産駒と報じられている。馬主・生産者はShapoor Mistry、J.オブライエン厩舎。調教師は「非常に才能のある特別な牝馬」と評し、英オークス前は母が2000mまでしか持たなかったことから距離不安があったが、2410mを余力十分に勝ち切って払拭した（TDN、2026-06-05）。弱点は速い馬場と古馬・牡馬混合戦での決め手で、2026-06-27プリティポリーステークス（GⅠ、良馬場）では古馬牝馬相手に4着、レース後に咳をしていたと報じられた。その後予定していた愛オークスは当日の朝に飼い葉を残したため回避している（TDN、2026-09-13頃、https://www.thoroughbreddailynews.com/whats-next-for-this-years-classic-winners/ ）。2026-10-04凱旋門賞は8着で、主戦D.B.マクモナグル騎手の負傷によりP.ブドー騎手が代打だった。後方待機の脚質上、展開と進路に左右されやすい（推測）。調教師は「少し道悪寄りの馬場が合うが、速い馬場でもブランドフォードSを勝てた。雨が降っても困らない」とし、2027年夏以降の芝キャンペーンを目標に挙げている（TDN）。DBのdebut_dateは未確認のためnullだが、実際のデビュー日は2025-10-04カラと確認できた。賞金は2026-09-13時点で$699,038とされたが最終額未確認のためearnings_yenはnullのまま転記した。",
+  "remarks": "2023-01-17生まれの牝馬。通算8戦3勝（4-2-2-1-1-4-1-8の着順推移）。2027年も現役継続予定。脚質は差し・追込で、直線で進路が開けば一気に伸びる。牝馬限定戦ではトップ級で、混合GⅠでは展開の助けが必要とみられる（推測）。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ベンヴェヌートチェッリーニ",
+  "strengths": "2400mのGⅠを勝ち切る力と、馬群の隙間を突く決め手が武器。2026-06-28愛ダービー（GⅠ、2400m）では後方から早めに進出してChristmas Dayに1 3/4馬身差で勝利（BloodHorse、2026-06-28、https://www.bloodhorse.com/horse-racing/articles/292819/benvenuto-cellini-bounces-back-in-irish-derby ）。2026-10-31ブリーダーズカップターフ（GⅠ、2400m）では直線で進路が塞がれながら隙間を突いてMap Of Starsに3/4馬身差で勝利した（Past The Wire、2026-10-31、https://pastthewire.com/benvenuto-cellini-carves-out-longines-breeders-cup-turf-victory/ ）。2026-07-25キングジョージ（GⅠ）でも古馬相手に3着と、世代を超えた実力を示した。速い馬場での決め手が鋭く、2026-05-06チェスターヴェースS（GⅢ）は4 1/4馬身差の圧勝だった。",
+  "analysis": "Frankel産駒、母Newspaperofrecord（Lope de Vega産駒）はブリーダーズカップ・ジュベナイルフィリーズターフ勝ち馬で、本馬のブリーダーズカップターフ制覇は親子制覇となった。生産者はCoolmore and White Birch Farm、馬主はBRANT/MAGNIER/TABOR/SMITH（Westerbergを含む表記もある）、A.オブライエン厩舎。調教師は「速い馬場の馬で、道悪は合わない」と明言しており、2025-10-25フューチュリティT（GⅠ、不良）3着、2026-09-06ニエル賞（稍重）5着、2026-10-04凱旋門賞（稍重）9着と、道悪・稍重のフランス戦で結果が出ていない。2026-06-06英ダービーはゲート事故で非出走扱いとなり公式戦績に含まれないため、公式11戦5勝に無効1件を加えた12件を記録した。弱点はスタートの遅さと直線での斜行で、ニエル賞では左へ大きく寄れた。2026-12-13香港ヴァーズ（GⅠ）は1番人気で4着、勝ち馬ナンバーズの斜行の影響も僅かに受けた。幼さが残る面もあり、4歳での成長が鍵になる（推測）。賞金£2,953,120は2026-11-07時点の資料で香港ヴァーズ分を含まない可能性があり、earnings_yenはnullのまま転記した。",
+  "remarks": "2023-04-17生まれの牡馬。公式11戦5勝、2着1回、3着2回。4歳でも現役継続予定と報じられている。主戦はR.ムーア騎手。脚質は差しが基本で、キラーニーのメイデンでは逃げ切り勝ちもある。速い馬場の2400mが最も信頼できる条件で、道悪では割引が必要（調教師談に基づく）。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "アローイーグル",
+  "strengths": "半兄に2023年凱旋門賞馬Ace Impactを持つ血統で、2400〜3100mの距離延長と重・不良馬場で真価を発揮する。2025年春はエドヴィル賞（GⅢ）・シャンティイ大賞（GⅡ）でSibayanを連破し、同年秋は3100mロワイヤルオーク賞（GⅠ）を重馬場で制してGⅠ初制覇（Thoroughbred Daily News、2025-10-26、https://www.thoroughbreddailynews.com/arrow-eagle-takes-the-prix-royal-oak-for-the-rouget-stable/）。Reynier調教師は香港ヴァーズ前に「みんな道悪馬と言うがシャンティイ大賞は稍重で勝っており、どんな馬場でもこなせる。良い切れ味があり扱いやすい。スタミナ豊富で多才」と評した（HKJC、2026-12-11、https://racingnews.hkjc.com/english/2026/12/11/arrow-eagle-on-target-for-longines-hong-kong-vase/）。凱旋門賞でも2025年17番人気6着と人気以上の走りを見せた。",
+  "analysis": "2026年はガネー賞4着、ヴィコントスヴィジエ賞7着、凱旋門賞12着、ドニジ賞2着、香港ヴァーズ8着と未勝利で、5歳になって決め手の衰えが見える（推測）。2100mの速い流れ（ジョッケクルブ賞10着、ガネー賞4着）や2400mGⅠの決め手勝負では不足し、3100m級の消耗戦か道悪でこそ上位に来るタイプとみられる（推測）。香港ヴァーズでは後方待機から限られた進出にとどまり「脅威なし」と評された（SCMP、2026-12-13、https://www.scmp.com/sport/racing/stats/horses/M923/arrow-eagle）。凱旋門賞後にRouget厩舎からReynier厩舎へ移籍しており、環境変化への適応も今後の鍵になる（推測）。将来はサウジアラビア、ドバイ、メルボルンカップも視野とReynier調教師が語った（HKJC、2026-12-11、上記URL）。",
+  "remarks": "父Gleneagles、母Absolutly Me（母父Anabaa Blue、リステッド入着）、フランス生産、鹿毛牡馬。通算19戦7勝2着2回3着2回、賞金$522,847（BloodHorse集計、https://www.bloodhorse.com/horse-racing/horses/card/11196343）。デビューは2024-01-27カーニュ＝シュル＝メール勝利。既存DBのtrainer表記JC.ルジェは転記のままで、実際は2026年凱旋門賞後にJérôme Reynier厩舎へ移籍している。戦績詳細はAt The Races（https://www.attheraces.com/form/horse/Arrow-Eagle/3615834?raceid=1378089）。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "チェスナットロケット",
+  "strengths": "ポーランドの下級条件から上がってきた異色の経歴で、2025年ポーランドダービー（2400m）を含むポーランド重賞2勝を挙げた（PKWK公式記録 Biuletyn 7/2025、https://pkwk.org/wp-content/uploads/2026/02/Biuletyn_7_2025_PKWK.pdf）。フランス移籍後は不良馬場のトゥールーズ・マックスシカール賞（L）を3馬身半差で完勝し、2026年ドーヴィル大賞（GⅡ）でも不良馬場でAl Aasyにクビ差2着、アローイーグルを抑えた（Turf Rating、2026-08-30、https://www.turfrating.com/articles/al-aasy-rolls-back-the-years-in-epic-grand-prix-de-deauville-finish.html）。重・不良の2400〜2500mで実績が集中し、道悪の消耗戦が最大の武器である。",
+  "analysis": "At The Races凱旋門賞ガイドでは「最も風変わりな経歴」「凱旋門賞では力不足」と評価され、実際に凱旋門賞13着、ジョッキークラブ大賞8着とGⅠ・GⅡの速い流れでは不足した（At The Races、2026-10-04、https://www.attheraces.com/arc/horse-by-horse-guide-qatar-prix-de-l'arc-de-triomphe）。良馬場リヨン大賞5着、重馬場エドヴィル賞6着（19馬身差）と、馬場が軽い場合や先行して脚を溜められない展開では脆い（推測）。1歳時に€22,000で売却された馬であり、血統的な裏付けよりも実戦で鍛えられたタフさが持ち味とみられる（推測）。",
+  "remarks": "父Intello、母Rocaille（母父Anabaa）、Haras du Quesnay生産、フランス産栗毛牡馬。母Rocailleはトレヴの勝負服で勝ったことがある（LinkedIn、2026-10-01頃、https://www.linkedin.com/pulse/arc-outsiders-three-stories-worth-backing-your-hunch-chris-wigg-u70ne）。通算17戦4勝2着4回3着3回、賞金$193,496（BloodHorse集計、https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/chestnut-rocket-fr/11247225）。ポーランド時代9戦はPKWK Biuletyn 7/2024（https://www.pkwk.org/wp-content/uploads/2025/02/Biuletyn_7_2024_PKWK.pdf）と7/2025で全て特定した。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "サダッド",
+  "strengths": "父Pinatubo、母Talmada（GⅠE.P.テイラーS2着）という良血で、半兄Almaqamはタタソールズゴールドカップ（GⅠ）勝ち馬。気性が非常に穏やかで、Varian調教師はゴードンリチャーズS後に「絶対に愛らしい馬でパドックでは眠っていた。素晴らしい気性」と評し、Dawson騎手も「どこからでも乗れる。前でも中団でも後方でもよい」と語った（Thoroughbred Daily News、2026-04-24、https://www.thoroughbreddailynews.com/pinatubos-saddadd-too-good-for-gordon-richards-rivals/）。2026年バーデン大賞では2400m初挑戦でGⅠ初制覇し、父Pinatubo産駒初のGⅠ勝利、Jack Mitchell騎手にとっても初のGⅠ勝利となった（Thoroughbred Daily News、2026-09-06、https://www.thoroughbreddailynews.com/group-1-first-for-pinatubo-as-saddadd-strikes-in-baden-baden-feature/）。距離延長で開花した晩成型である。",
+  "analysis": "弱点はゲートの出の遅さと、速い流れで位置を落とすこと。エクリプスSではスタートが遅く厳しいペースで後手に回り4着、凱旋門賞でもゲートの出が速くなく15着に終わった（DAZN、2026年10月、https://www.dazn.com/en-CA/news/horse-racing/varian-excited-for-next-season-with-saddadd/qbfbnqjffuvy1qoq4tfhi8f8t）。Varian調教師は良〜稍重が最適とみて固い馬場を避けて慎重に使ってきた経緯があり、固い馬場と速いペースが重なると後手に回る（推測）。凱旋門賞後は翌シーズン現役予定で、Dawson騎手は2800mも試せると述べたと報じられている（DAZN、上記URL）。",
+  "remarks": "2022-04-22生まれ鹿毛牡馬、アイルランド生産、Godolphin生産、Sheikh Ahmed Al Maktoum所有、Roger Varian厩舎。通算11戦5勝2着1回3着3回。デビューは2024-12-14サウスウェル勝利（Varian厩舎公式、https://www.varianstable.com/news/saddadd-strikes-on-debut）。凱旋門賞前10戦5勝・賞金€454,806（2026-09-06時点、既存DB記録）。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
+ },
+ {
+  "horse_name": "ブライトライト",
+  "strengths": "2026年4月ストラスブールでデビュー勝利後、アーヴル賞（L）2着、伊ダービー（GⅡ）4着、ベルリン大賞（GⅠ）でTiffanyにクビ差2着、バーデン大賞（GⅠ）3着と急成長した3歳馬。1歳時に€5,000で主取りだった馬が、2026-10-03 Arqana Arc SaleでAce Studに€1.9 millionで売却された（Thoroughbred Daily News、2026-10-03、https://www.thoroughbreddailynews.com/ace-stud-buys-arc-entry-bright-light-for-e1-9m-at-arqana/）。Suborics調教師はバーデン大賞前に「ドイツ最高の3歳牡馬」「まだ限界に達していない」と評価した。後方から終いを伸ばす脚が武器で、バーデン大賞では最後の300mで最速だった（Equi Pages、2026-09-06、https://equi-pages.de/en/news/other-equestrian-sports/british-victory-at-the-baden-grand-prix-two-accidents-cast-a-shadow-over-race-week/）。",
+  "analysis": "位置取りとペースに左右される面が大きく、伊ダービー・バーデン大賞では後方待機から届かず、凱旋門賞では早めに進出して直線で止まり16着に終わった。Suborics調教師は柔らかい馬場が合う可能性を示唆したが、ベルリン大賞・バーデン大賞は良馬場で好走しており道悪専用とは断定できない（推測）。父City Lightは短距離色が強く、スタミナは母系由来とみられる（LinkedIn、2026-10-01頃、https://www.linkedin.com/pulse/arc-outsiders-three-stories-worth-backing-your-hunch-chris-wigg-u70ne）。凱旋門賞後の出走・引退発表は未確認で、Ace Stud購入後の動向が今後の鍵になる（推測）。",
+  "remarks": "父City Light、母Brighton Blues（母父Sakhee）、Alexander Rom生産、フランス産栗毛牡馬、2023年生。英語名Bright Light。通算7戦1勝2着2回3着1回。売却前はStall Melfi所有・Andreas Suborics厩舎で、レーティング114（Thoroughbred Daily News、2026-10-03、上記URL）。既存DBのowner=ACE STUD、status=不明を転記した。",
+  "author": "えーくん",
+  "updated_at": "2026-12-30"
  }
 ]
