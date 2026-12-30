@@ -910,7 +910,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1393,146,493,7,1:58.3,クビ,35.2,3-3-3-3,,2026-12-30,https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105236/95,2026-12-28T18:40:34+09:00,2026-12-30T22:42:13+09:00
 1394,146,145,8,1:58.5,1 1/4,35.3,6-6-6-4,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2025/083.html,2026-12-28T18:40:34+09:00,2026-12-28T18:40:34+09:00
 1396,146,126,10,1:58.7,3/4,34.5,13-14-14-13,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2025/083.html,2026-12-28T18:40:34+09:00,2026-12-30T19:20:31+09:00
-1397,146,495,11,1:58.8,クビ,34.5,13-13-15-15,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2025/083.html,2026-12-28T18:40:34+09:00,2026-12-28T18:40:34+09:00
+1397,146,495,11,1:58.8,クビ,34.5,13-13-15-15,,2026-12-30,https://own.jra.jp/datafile/seiseki/replay/2025/083.html,2026-12-28T18:40:34+09:00,2026-12-31T00:03:32+09:00
 1398,146,450,12,1:59.0,,35.1,15-15-13-13,,2026-12-30,https://db.netkeiba.com/horse/result/2020103082/,2026-12-28T18:40:34+09:00,2026-12-30T22:49:36+09:00
 1399,146,423,13,1:59.2,1,35.5,10-11-11-11,,2026-12-30,https://own.jra.jp/datafile/seiseki/replay/2025/083.html,2026-12-28T18:40:34+09:00,2026-12-30T20:57:04+09:00
 1400,146,448,14,2:00.2,,37.9,2-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2021105623/,2026-12-28T18:40:34+09:00,2026-12-30T22:33:04+09:00
@@ -955,7 +955,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1443,181,126,8,2:01.58,6,33.74,8-7-7-7-8,,2026-12-28,https://www.ma288.com/has/en_US/result/showResult.do?raceDate=2026/04/26&raceId=24119,2026-12-28T18:44:07+09:00,2026-12-30T19:20:31+09:00
 1444,165,517,1,2:28.05,3/4,34.25,4-5-6-4-3-1,,2026-12-30,https://jra.jp/keiba/overseas/race/2025hkir/vase/kaiko.html,2026-12-28T18:44:07+09:00,2026-12-30T19:03:10+09:00
 1445,165,498,2,2:28.19,3/4,34.19,6-7-7-7-5-2,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A2%E3%83%B4%E3%82%A7%E3%83%AD%E3%83%83%E3%83%88,2026-12-28T18:44:07+09:00,2026-12-30T20:19:24+09:00
-1447,165,520,4,2:28.28,1 1/2,34.2,9-9-9-9-6-4,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=14/12/2025&RaceNo=4,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
+1447,165,520,4,2:28.28,1 1/2,34.2,9-9-9-9-6-4,,2026-12-30,https://jra.jp/keiba/overseas/race/2025hkir/vase/kaiko.html,2026-12-28T18:44:07+09:00,2026-12-31T00:03:32+09:00
 1448,165,521,5,2:29.03,6 1/4,35.47,2-2-3-2-1-5,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=14/12/2025&RaceNo=4,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
 1449,165,522,6,2:29.08,6 1/2,34.8,11-10-10-10-7-6,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=14/12/2025&RaceNo=4,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
 1450,165,523,7,2:29.49,9,35.41,8-8-8-8-8-7,,2026-12-28,https://racing.hkjc.com/en-us/local/information/archive/displaysectionaltime?racedate=14/12/2025&RaceNo=4,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
@@ -984,15 +984,15 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1474,152,471,6,,3/4,35.68,17-17-17-16-9,,2026-12-30,https://www.attheraces.com/form/horse/Arrow-Eagle/3615834?raceid=1378089,2026-12-28T18:44:07+09:00,2026-12-30T20:04:51+09:00
 1475,152,473,7,,短クビ,36.24,10-12-12-7-5,,2026-12-30,https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42,2026-12-28T18:44:07+09:00,2026-12-30T19:03:10+09:00
 1476,152,536,8,,短アタマ,36.12,15-13-13-12-11,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-30T23:07:30+09:00
-1477,152,537,9,,2 1/2,36.91,5-5-6-9-10,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-28T19:42:21+09:00
+1477,152,537,9,,2 1/2,36.91,5-5-6-9-10,,2026-12-30,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-31T00:03:32+09:00
 1478,152,538,10,,アタマ,37.34,2-2-2-4-12,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-28T19:42:21+09:00
 1479,152,539,11,,1/2,36.81,8-8-9-8-7,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-30T23:07:30+09:00
 1480,152,540,12,,クビ,36.65,14-14-14-13-13,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-28T19:42:21+09:00
-1481,152,541,13,,ハナ,36.54,16-16-15-15-15,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-28T19:42:21+09:00
+1481,152,541,13,,ハナ,36.54,16-16-15-15-15,,2026-12-30,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-31T00:03:32+09:00
 1483,152,508,15,,3/4,36.7,13-15-16-17-14,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/11187085,2026-12-28T18:44:07+09:00,2026-12-30T20:35:11+09:00
 1484,152,542,16,,3 1/2,37.63,7-9-10-14-16,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-30T23:07:30+09:00
 1485,152,521,17,,7,39.45,3-3-3-11-17,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20251005LON05_last_times_fr.pdf,2026-12-28T18:44:07+09:00,2026-12-28T19:42:21+09:00
-1486,152,543,,,,,,,2026-12-28,https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42,2026-12-28T18:44:07+09:00,2026-12-28T18:44:07+09:00
+1486,152,543,,,,,,,2026-12-30,https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011052025020105/42,2026-12-28T18:44:07+09:00,2026-12-31T00:03:32+09:00
 1487,173,487,1,2:26.43,,,3-3-3-4,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%87%E3%82%A3%E3%83%BC%E3%83%97%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC,2026-12-28T18:48:34+09:00,2026-12-30T20:19:24+09:00
 1489,173,498,3,,1馬身,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A2%E3%83%B4%E3%82%A7%E3%83%AD%E3%83%83%E3%83%88,2026-12-28T18:48:34+09:00,2026-12-30T20:19:24+09:00
 1490,173,431,4,2:26.87,,,,,2026-12-30,https://db.netkeiba.com/horse/result/2020103473/,2026-12-28T18:48:34+09:00,2026-12-30T20:57:04+09:00
@@ -1009,7 +1009,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1503,145,550,3,,1 3/4,,,,2026-12-28,https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf,2026-12-28T18:48:34+09:00,2026-12-28T18:48:34+09:00
 1504,145,551,4,,1 1/4,,,,2026-12-30,https://www.deutscher-galopp.de/gr/news/?pageIdecf83086=29,2026-12-28T18:48:34+09:00,2026-12-30T23:16:12+09:00
 1505,145,552,5,,2 3/4,,,,2026-12-28,https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf,2026-12-28T18:48:34+09:00,2026-12-28T18:48:34+09:00
-1506,145,553,6,,17,,,,2026-12-28,https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf,2026-12-28T18:48:34+09:00,2026-12-28T18:48:34+09:00
+1506,145,553,6,,17,,,,2026-12-30,https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf,2026-12-28T18:48:34+09:00,2026-12-31T00:03:32+09:00
 1507,145,526,,,,,,,2026-12-28,https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf,2026-12-28T18:48:34+09:00,2026-12-28T18:48:34+09:00
 1508,145,482,,,,,,,2026-12-30,https://www.deutscher-galopp.de/gr/news/?pageIdecf83086=29,2026-12-28T18:48:34+09:00,2026-12-30T20:04:51+09:00
 1509,143,61,1,2:07.90,,34.15,,,2026-12-30,https://jra.jp/keiba/overseas/race/2025ins/kaiko.html,2026-12-28T18:48:34+09:00,2026-12-30T19:03:10+09:00
@@ -1070,10 +1070,10 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1572,139,68,1,2:28.28,3 1/2,33.67,4-4-4-4,,2026-12-28,https://www.france-galop.com/fr/content/grand-prix-de-saint-cloud-2025-calandagan-eteint-le-duel-annonce-et-fait-parler-les,2026-12-28T18:52:42+09:00,2026-12-30T19:03:10+09:00
 1573,139,539,2,,3 1/2,34.48,3-3-3-3-2,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-30T23:07:30+09:00
 1574,139,574,3,,2 1/2,35.43,1-1-1-1-3,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-28T19:42:21+09:00
-1575,139,575,4,,3,34.86,5-5-5-5-4,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-28T19:42:21+09:00
-1578,134,580,2,,1 3/4,33.24,3-3-3-2-2,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-28T19:42:21+09:00
+1575,139,575,4,,3,34.86,5-5-5-5-4,,2026-12-30,https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-31T00:03:32+09:00
+1578,134,580,2,,1 3/4,33.24,3-3-3-2-2,,2026-12-30,https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-31T00:03:32+09:00
 1579,134,579,3,,2 1/2,33.83,2-2-2-3-4,,2026-12-30,https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf,2026-12-28T18:52:42+09:00,2026-12-30T23:16:12+09:00
-1580,134,575,4,,短アタマ,33.3,6-6-6-5-5,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-28T19:42:21+09:00
+1580,134,575,4,,短アタマ,33.3,6-6-6-5-5,,2026-12-30,https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf,2026-12-28T18:52:42+09:00,2026-12-31T00:03:32+09:00
 1581,134,578,5,,短アタマ,33.57,4-4-4-4-3,,2026-12-30,https://www.zone-turf.fr/cheval/casapueblo-1946462/,2026-12-28T18:52:42+09:00,2026-12-30T23:16:12+09:00
 1582,134,577,6,,1 1/2,33.3,7-7-7-7-6,,2026-12-30,https://www.zone-turf.fr/cheval/wakaburn-1661384/,2026-12-28T18:52:42+09:00,2026-12-30T23:16:12+09:00
 1583,134,576,7,,4,34.11,5-5-5-6-7,,2026-12-30,https://www.zone-turf.fr/cheval/saint-etienne-1873982/,2026-12-28T18:52:42+09:00,2026-12-30T23:16:12+09:00
@@ -1227,7 +1227,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1746,109,637,15,2:02.3,,35.7,13-14-16-16,,2026-12-30,https://db.netkeiba.com/horse/result/2022105773/,2026-12-28T19:01:31+09:00,2026-12-30T22:54:10+09:00
 1747,109,386,16,2:02.6,1 3/4,36.6,9-7-9-10,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B5%E3%83%B3%E3%82%BA,2026-12-28T19:01:31+09:00,2026-12-30T20:41:44+09:00
 1748,109,638,17,2:02.7,,36.5,9-11-12-16,,2026-12-30,https://db.netkeiba.com/horse/result/2022104615/,2026-12-28T19:01:31+09:00,2026-12-30T22:42:13+09:00
-1749,109,635,18,2:03.1,2,36.4,18-18-18-18,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
+1749,109,635,18,2:03.1,2,36.4,18-18-18-18,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202405091120241228/90,2026-12-28T19:01:31+09:00,2026-12-31T00:03:32+09:00
 1751,108,639,2,2:31.8,ハナ,35.0,10-9-5-5,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%95%E3%83%AA%E3%83%A4%E3%83%BC%E3%83%AB_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-28T19:01:31+09:00,2026-12-30T23:25:57+09:00
 1753,108,560,4,2:32.1,1/2,35.5,2-2-2-2,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%A9%E3%82%B8%E3%82%AA%E3%82%AA%E3%83%9A%E3%83%A9,2026-12-28T19:01:31+09:00,2026-12-30T23:25:57+09:00
 1754,108,561,5,2:32.3,3/4,35.1,9-9-11-10,,2026-12-30,http://ja.wikipedia.org/wiki/ジャスティンパレス,2026-12-28T19:01:31+09:00,2026-12-30T23:25:57+09:00
@@ -1265,7 +1265,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1787,104,153,4,2:25.9,2 1/2,33.4,3-3-6-4,,2026-12-30,https://db.netkeiba.com/horse/result/2021105643/,2026-12-28T19:01:31+09:00,2026-12-30T19:43:13+09:00
 1788,104,561,5,2:26.0,アタマ,33.3,7-7-7-7,,2026-12-30,http://ja.wikipedia.org/wiki/ジャスティンパレス,2026-12-28T19:01:31+09:00,2026-12-30T23:25:57+09:00
 1790,104,643,7,2:26.1,1/2,33.8,3-3-2-2,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19,2026-12-28T19:01:31+09:00,2026-12-30T23:25:57+09:00
-1791,104,655,8,2:26.2,1/2,33.5,7-7-7-7,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
+1791,104,655,8,2:26.2,1/2,33.5,7-7-7-7,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19,2026-12-28T19:01:31+09:00,2026-12-31T00:03:32+09:00
 1792,104,641,9,2:26.2,ハナ,33.4,3-7-9-7,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19,2026-12-28T19:01:31+09:00,2026-12-30T23:25:57+09:00
 1793,104,464,10,2:26.3,1/2,33.4,14-12-12-12,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19,2026-12-28T19:01:31+09:00,2026-12-30T23:30:38+09:00
 1794,104,656,11,2:26.5,1 1/2,33.5,11-12-12-14,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19,2026-12-28T19:01:31+09:00,2026-12-28T19:01:31+09:00
@@ -1278,8 +1278,8 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1802,102,634,5,1:47.3,1/2,33.3,8-7-7,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022110054/A7,2026-12-28T19:07:31+09:00,2026-12-30T22:42:13+09:00
 1803,102,657,6,1:47.7,,33.9,3-3-5,,2026-12-30,https://db.netkeiba.com/horse/result/2022104715/,2026-12-28T19:07:31+09:00,2026-12-30T22:49:36+09:00
 1804,102,210,7,1:47.7,アタマ,33.7,6-7-7,,2026-12-30,https://db.netkeiba.com/horse/result/2022104859/,2026-12-28T19:07:31+09:00,2026-12-30T19:43:13+09:00
-1805,102,658,8,1:48.0,1 1/2,33.8,9-9-9,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/105.html,2026-12-28T19:07:31+09:00,2026-12-28T19:07:31+09:00
-1806,102,659,9,1:48.4,2 1/2,34.7,3-5-3,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/105.html,2026-12-28T19:07:31+09:00,2026-12-28T19:07:31+09:00
+1805,102,658,8,1:48.0,1 1/2,33.8,9-9-9,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2024/105.html,2026-12-28T19:07:31+09:00,2026-12-31T00:03:32+09:00
+1806,102,659,9,1:48.4,2 1/2,34.7,3-5-3,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-28T19:07:31+09:00,2026-12-31T00:03:32+09:00
 1807,101,640,1,2:11.1,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%AD%E3%83%BC%E3%82%BA,2026-12-28T19:07:31+09:00,2026-12-30T23:30:38+09:00
 1808,101,588,2,2:11.5,2,34.1,8-8-8-9,,2026-12-30,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2024.html,2026-12-28T19:07:31+09:00,2026-12-30T23:30:38+09:00
 1809,101,395,3,2:11.6,3/4,34.4,5-5-5-5,,2026-12-30,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2024.html,2026-12-28T19:07:31+09:00,2026-12-30T21:36:48+09:00
@@ -1319,8 +1319,8 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1847,94,679,10,2:13.3,,34.8,11-10-13-13,,2026-12-30,https://db.netkeiba.com/horse/result/2021105662/,2026-12-28T19:07:31+09:00,2026-12-30T22:49:36+09:00
 1848,94,680,11,2:13.5,1 1/4,35.9,5-5-5-5,,2026-12-30,https://db.netkeiba.com/horse/result/2021103976/,2026-12-28T19:07:31+09:00,2026-12-30T22:42:13+09:00
 1849,94,681,12,2:13.8,,35.6,6-8-10-11,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105040/91,2026-12-28T19:07:31+09:00,2026-12-30T23:43:42+09:00
-1850,94,682,13,2:14.0,1 1/4,35.4,13-13-14-13,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202404051120240916/04,2026-12-28T19:07:31+09:00,2026-12-28T19:07:31+09:00
-1851,94,683,14,2:14.1,3/4,35.9,6-9-10-11,,2026-12-28,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202404051120240916/04,2026-12-28T19:07:31+09:00,2026-12-28T19:07:31+09:00
+1850,94,682,13,2:14.0,1 1/4,35.4,13-13-14-13,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202404051120240916/04,2026-12-28T19:07:31+09:00,2026-12-31T00:03:32+09:00
+1851,94,683,14,2:14.1,3/4,35.9,6-9-10-11,,2026-12-30,https://db.netkeiba.com/horse/result/2021110090/,2026-12-28T19:07:31+09:00,2026-12-31T00:03:32+09:00
 1853,97,686,2,,1/2,,,,2026-12-30,https://www.france-galop.com/en/content/eu130000-conseil-de-paris-gr2-goliath-back-war-path,2026-12-28T19:07:31+09:00,2026-12-30T23:25:57+09:00
 1854,97,685,3,,1強,36.3,5-5-5-5-3,,2026-12-30,https://www.godolphin.com/news/marquisat-third-in-g2-prix-du-conseil-de-paris,2026-12-28T19:07:31+09:00,2026-12-30T23:16:12+09:00
 1855,97,687,4,,6 1/2,37.21,3-3-4-6-6,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf,2026-12-28T19:07:31+09:00,2026-12-28T19:42:21+09:00
@@ -1343,17 +1343,17 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1874,85,701,2,2:27.85,2 1/4,37.58,9-9-9-9-9-9-8-7-5-4-3,,2026-12-28,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
 1875,85,526,3,2:28.41,3 1/4,38.6,3-4-4-4-3-3-3-3-2-1-2,,2026-12-28,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
 1876,85,702,4,2:29.23,4 3/4,,,,2026-12-30,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-30T23:25:57+09:00
-1877,85,655,5,2:29.43,1 1/4,39.26,4-3-3-3-4-4-4-4-4-5-4,,2026-12-28,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
+1877,85,655,5,2:29.43,1 1/4,39.26,4-3-3-3-4-4-4-4-4-5-4,,2026-12-30,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-31T00:03:32+09:00
 1878,85,699,6,2:29.94,2 3/4,40.22,1-2-2-2-2-2-2-1-1-2-6,,2026-12-28,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
 1879,85,481,7,2:30.23,1 1/2,39.82,8-8-8-8-8-8-9-9-7-7-7,,2026-12-28,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-30T19:03:10+09:00
 1880,85,700,8,2:42.78,大差,,,,2026-12-30,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-30T23:25:57+09:00
 1881,85,698,9,2:49.36,大差,,,,2026-12-30,https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf,2026-12-28T19:11:32+09:00,2026-12-30T23:25:57+09:00
-1882,82,703,1,2:32.19,,35.89,4-4-3-2,,2026-12-28,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
+1882,82,703,1,2:32.19,,35.89,4-4-3-2,,2026-12-30,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-31T00:03:32+09:00
 1884,82,700,3,2:32.96,3/4,,,,2026-12-30,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-30T23:25:57+09:00
-1885,82,704,4,2:33.13,1,37.04,1-1-1-1,,2026-12-28,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
-1886,82,705,5,2:33.23,1/2,36.8,5-5-5-4,,2026-12-28,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
-1887,82,706,6,2:34.72,8 1/2,38.35,8-8-8-8,,2026-12-28,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
-1888,82,707,7,2:34.80,1/2,38.77,2-2-2-5,,2026-12-28,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
+1885,82,704,4,2:33.13,1,37.04,1-1-1-1,,2026-12-30,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-31T00:03:32+09:00
+1886,82,705,5,2:33.23,1/2,36.8,5-5-5-4,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-28T19:11:32+09:00,2026-12-31T00:03:32+09:00
+1887,82,706,6,2:34.72,8 1/2,38.35,8-8-8-8,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-28T19:11:32+09:00,2026-12-31T00:03:32+09:00
+1888,82,707,7,2:34.80,1/2,38.77,2-2-2-5,,2026-12-30,https://gg.co.uk/horse/elegant-man/,2026-12-28T19:11:32+09:00,2026-12-31T00:03:32+09:00
 1889,82,708,8,2:35.04,1 1/4,38.3,6-6-7-7,,2026-12-28,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
 1890,82,709,9,2:37.43,14,,,,2026-12-30,https://media-cdn.incrowdsports.com/b70a3afe-0d8a-4cb8-a9fd-f0d275ad307e.pdf,2026-12-28T19:11:32+09:00,2026-12-30T23:25:57+09:00
 1891,77,574,1,2:32.94,,35.17,2-2-2-2-2,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20240602CHA04_last_times_fr.pdf,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
@@ -1385,7 +1385,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1920,71,723,3,2:24.3,,33.5,9-11-12-12,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021104887/8F,2026-12-28T19:15:57+09:00,2026-12-30T23:43:42+09:00
 1921,71,724,4,2:24.4,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021104810/FA,2026-12-28T19:15:57+09:00,2026-12-30T23:43:42+09:00
 1922,71,725,5,2:24.4,,34.6,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2021106211/,2026-12-28T19:15:57+09:00,2026-12-30T22:54:10+09:00
-1923,71,726,6,2:24.6,1 1/4,33.8,11-11-12-12,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/044.html,2026-12-28T19:15:57+09:00,2026-12-28T19:15:57+09:00
+1923,71,726,6,2:24.6,1 1/4,33.8,11-11-12-12,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2024/044.html,2026-12-28T19:15:57+09:00,2026-12-31T00:03:32+09:00
 1924,71,372,7,2:24.7,3/4,34.7,4-4-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2021106782/,2026-12-28T19:15:57+09:00,2026-12-30T21:30:07+09:00
 1926,71,727,9,2:24.8,,33.5,17-17-17-17,,2026-12-30,https://db.netkeiba.com/horse/result/2021105499/,2026-12-28T19:15:57+09:00,2026-12-30T22:54:10+09:00
 1927,71,492,10,2:24.8,ハナ,34.8,3-3-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2021104882/,2026-12-28T19:15:57+09:00,2026-12-30T23:43:42+09:00
@@ -1404,7 +1404,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1941,67,735,7,1:47.7,2 1/2,35.7,4-4,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2024/034.html,2026-12-28T19:15:57+09:00,2026-12-30T23:55:11+09:00
 1942,67,738,8,1:48.3,3 1/2,36.1,7-7,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021104810/FA,2026-12-28T19:15:57+09:00,2026-12-30T23:55:11+09:00
 1943,67,737,9,1:48.5,1 1/4,36.8,2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2021101603/,2026-12-28T19:15:57+09:00,2026-12-30T22:42:13+09:00
-1944,67,736,10,1:48.5,アタマ,36.3,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/034.html,2026-12-28T19:15:57+09:00,2026-12-28T19:15:57+09:00
+1944,67,736,10,1:48.5,アタマ,36.3,7-7,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2024/034.html,2026-12-28T19:15:57+09:00,2026-12-31T00:03:32+09:00
 1945,66,739,10,1:50.6,2,33.4,9-10-10-10,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/031.html,2026-12-28T19:15:57+09:00,2026-12-29T08:37:16+09:00
 1946,66,681,3,1:50.1,,33.9,4-4-4-4,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105040/91,2026-12-28T19:15:57+09:00,2026-12-30T23:43:42+09:00
 1947,66,41,9,1:50.3,クビ,33.5,9-8-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/031.html,2026-12-28T19:15:57+09:00,2026-12-28T19:15:57+09:00
@@ -1445,7 +1445,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1985,52,120,2,2:00.3,3/4,35.7,3-4-3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html,2026-12-28T19:20:12+09:00,2026-12-30T19:20:31+09:00
 1986,52,758,13,2:02.0,,36.4,15-14-15-15,,2026-12-30,https://db.netkeiba.com/horse/result/2021105637/,2026-12-28T19:20:12+09:00,2026-12-30T22:54:10+09:00
 1987,52,722,8,2:01.0,クビ,36.3,6-7-5-5,,2026-12-30,https://sports.smt.docomo.ne.jp/keiba/result/race/2023122806050911/odds/win_place/,2026-12-28T19:20:12+09:00,2026-12-30T23:25:57+09:00
-1988,52,759,,,,,6-7-5-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html,2026-12-28T19:20:12+09:00,2026-12-28T19:42:21+09:00
+1988,52,759,,,,,6-7-5-10,,2026-12-30,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2023.html,2026-12-28T19:20:12+09:00,2026-12-31T00:03:32+09:00
 1989,52,117,6,2:00.8,クビ,35.8,9-10-10-8,,2026-12-30,https://db.netkeiba.com/horse/result/2021104094/,2026-12-28T19:20:12+09:00,2026-12-30T19:43:13+09:00
 1990,52,491,7,2:01.0,1 1/4,36.5,3-2-3-2,,2026-12-30,https://db.netkeiba.com/horse/result/2021105195/,2026-12-28T19:20:12+09:00,2026-12-30T22:33:04+09:00
 1991,52,760,9,2:01.1,クビ,36.2,11-10-8-8,,2026-12-30,https://db.netkeiba.com/horse/result/2021102920/,2026-12-28T19:20:12+09:00,2026-12-30T23:43:42+09:00
@@ -1470,7 +1470,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2013,36,768,2,,2 1/2,33.36,7-6-6-6-4,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf,2026-12-28T19:20:12+09:00,2026-12-28T19:42:21+09:00
 2014,36,554,3,,短アタマ,33.64,4-4-4-3-2,,2026-12-30,https://www.france-galop.com/en/content/eu80000-prince-dorange-gr3-horizon-dore-now-one-europes-top-3yo-geldings,2026-12-28T19:20:12+09:00,2026-12-30T23:16:12+09:00
 2016,36,558,5,,アタマ,34.2,2-2-2-1-3,,2026-12-30,https://www.zone-turf.fr/cheval/woodchuck-1876316/,2026-12-28T19:20:12+09:00,2026-12-30T23:16:12+09:00
-2017,36,766,6,,,34.38,1-1-1-2-6,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf,2026-12-28T19:20:12+09:00,2026-12-28T19:42:21+09:00
+2017,36,766,6,,,34.38,1-1-1-2-6,,2026-12-30,https://www7.france-galop.com/Casaques/Tracking//20230903LON03_last_times_fr.pdf,2026-12-28T19:20:12+09:00,2026-12-31T00:03:32+09:00
 2018,36,767,7,,,34.47,3-3-3-5-7,,2026-12-30,https://medya-cdn.tjk.org/raporftp/TJKPDF/2023/2023-09-03/Kosu/GunlukYarisSonuclari/2023-09-03--542467-GunlukYarisSonuclari-EN.pdf,2026-12-28T19:20:12+09:00,2026-12-30T23:25:57+09:00
 2019,28,778,1,2:01.5,,35.0,2-2-2-2,,2026-12-30,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-30T20:41:44+09:00
 2020,28,513,2,2:01.5,ハナ,35.0,1-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2020106402/,2026-12-28T19:20:12+09:00,2026-12-30T22:33:04+09:00
@@ -1479,7 +1479,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2023,28,783,5,2:01.8,1/2,35.1,3-3-3-3,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020103466/BD,2026-12-28T19:20:12+09:00,2026-12-30T23:55:11+09:00
 2024,28,776,6,2:01.9,,34.7,9-9-10-8,,2026-12-30,https://db.netkeiba.com/horse/result/2020103521/,2026-12-28T19:20:12+09:00,2026-12-30T22:33:04+09:00
 2025,28,770,7,2:02.0,,34.6,10-10-11-11,,2026-12-30,https://db.netkeiba.com/horse/result/2020105681/,2026-12-28T19:20:12+09:00,2026-12-30T22:33:04+09:00
-2026,28,772,8,2:02.0,クビ,34.9,7-7-7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-28T19:20:12+09:00
+2026,28,772,8,2:02.0,クビ,34.9,7-7-7-8,,2026-12-30,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-31T00:03:32+09:00
 2027,28,771,9,2:02.1,アタマ,35.3,3-3-4-4,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020101695/FE,2026-12-28T19:20:12+09:00,2026-12-30T22:42:13+09:00
 2028,28,651,10,2:02.3,1 1/4,34.8,10-13-11-11,,2026-12-30,https://jra.jp/datafile/seiseki/g1/hopeful/result/hopeful2022.html,2026-12-28T19:20:12+09:00,2026-12-30T20:41:44+09:00
 2029,28,774,11,2:02.3,クビ,35.3,6-6-6-4,,2026-12-30,https://db.netkeiba.com/horse/result/2020102194/,2026-12-28T19:20:12+09:00,2026-12-30T23:43:42+09:00
@@ -20727,3 +20727,313 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 23825,11288,610,10,1:35.1,3 1/2,40.9,10-10-10-10,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_flag=-1&k_pageNum=2&k_lineageLoginCode=30029404096,2026-12-30T23:55:11+09:00,2026-12-30T23:55:11+09:00
 23826,6711,610,11,1:34.7,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_flag=-1&k_pageNum=2&k_lineageLoginCode=30029404096,2026-12-30T23:55:11+09:00,2026-12-30T23:55:11+09:00
 23827,11289,610,8,1:35.4,3 1/2,43.5,3-3-5-8,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_flag=-1&k_pageNum=2&k_lineageLoginCode=30029404096,2026-12-30T23:55:11+09:00,2026-12-30T23:55:11+09:00
+23828,11290,682,2,1:56.2,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105212/A9,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23829,11291,682,2,1:54.7,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105212/A9,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23830,11292,682,1,1:55.0,,38.8,2-2-2-1,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202402080320240317/EE,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23832,11293,682,7,2:09.6,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105212/A9,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23833,11294,682,6,1:55.5,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105212/A9,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23834,11295,682,6,1:46.7,クビ,37.4,,,2026-12-30,https://sp.jra.jp/JRADB/accessS.html?CNAME=sw01sde1010202501021220250126/50,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23835,9251,736,5,1:37.3,,34.0,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23836,9651,736,1,1:47.5,,33.4,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23837,9703,736,6,1:49.3,,34.0,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23839,11296,736,9,1:35.4,,33.8,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23840,11297,736,10,1:21.5,,33.2,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23841,11298,736,4,1:38.7,,37.3,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23842,11299,736,8,1:37.6,,37.6,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23843,11300,736,15,1:43.1,,41.7,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23844,11301,736,11,1:47.1,,34.7,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23845,11302,736,1,1:34.2,,38.5,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23846,11303,736,1,1:34.3,,40.3,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23847,11304,736,3,1:34.6,,41.1,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23848,11305,736,1,1:41.2,,38.6,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23849,11306,736,3,1:39.6,,41.6,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23850,11307,736,3,1:32.1,,40.4,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23851,11308,736,3,1:38.9,,40.6,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23852,11309,736,1,1:32.9,,40.0,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23853,11310,736,3,1:32.6,,38.9,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23854,11311,736,5,1:39.0,,38.7,,,2026-12-30,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23855,11312,635,1,1:04.0,,38.8,3-3,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23856,11313,635,8,1:16.5,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23857,11314,635,8,1:17.2,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23858,11315,635,11,1:16.5,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23859,1177,635,7,1:08.5,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23861,9212,635,14,1:35.3,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23862,2581,635,13,1:14.3,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23863,3978,635,13,1:41.6,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23864,11316,635,6,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30055403396,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23865,11317,635,4,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30055403396,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23866,11318,495,4,1:37.3,,33.3,8-11,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23867,6839,495,1,1:36.6,,35.7,13-13,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202001010520200105/B0,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23868,11319,495,,,,,,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202001060720200315/F3,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23869,11320,495,4,1:35.0,,34.8,3-2,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23870,11321,495,2,1:34.8,,33.5,8-8,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23871,11322,495,2,1:35.2,,34.5,14-12,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23872,11323,495,4,1:35.2,,33.7,14-12,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23873,11324,495,1,1:34.8,,34.1,7-8-8,,2026-12-30,https://sp.jra.jp/JRADB/accessS.html?CNAME=sw01sde1007202101090720210130/59,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23874,11325,495,1,1:33.7,,33.4,7-7,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23875,6275,495,5,1:33.4,,32.8,17-18,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23876,11326,495,9,1:44.9,,33.6,16-16-16,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23877,11327,495,2,1:34.0,クビ,34.4,9-9,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202104051020210828/FF,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23878,11328,495,1,1:33.4,,32.8,8-6,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23879,11329,495,5,1:33.5,,33.8,13-16,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23880,7423,495,1,1:31.9,,33.3,11-10,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23881,10625,495,11,1:34.9,,35.6,14-14,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23882,1433,495,5,1:33.3,,33.8,15-15,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23883,1434,495,9,1:34.1,,32.9,11-11,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23884,10670,495,4,1:46.4,,33.2,7-8,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23885,501,495,5,1:58.0,,35.3,6-7-7-8,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23886,4286,495,2,1:44.9,,33.7,11-10,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23887,11330,495,1,1:45.9,,33.0,6-5,,2026-12-30,https://www.jbis.or.jp/race/result/2023/05/13/108/r2023051310811.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23888,7839,495,11,1:46.2,,34.8,15-16-15,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23889,11331,495,3,1:33.7,,33.1,8-8,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23890,504,495,5,1:44.9,,34.2,11-10,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23891,10964,495,14,1:32.4,,33.3,16-16-16,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23892,644,495,14,1:45.9,,33.4,12-12-12,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23893,579,495,3,1:58.6,,34.8,14-14-14-15,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23894,444,495,8,1:58.7,,34.4,18-18-18-18,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23895,445,495,11,1:47.0,,34.5,12-11-13-13,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23896,516,495,7,1:32.3,,33.1,10-10,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23898,729,495,1,1:32.5,,33.5,11-11,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23899,448,495,18,1:34.9,,33.8,18-18,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23900,449,495,8,1:45.9,,,,,2026-12-30,https://jradb.com/race/20/card/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23901,11332,537,1,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/11195844,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23902,11333,537,1,,,,,,2026-12-30,https://www.irace.com.sg/2023/06/23/france-compiegne-race-card-form-guide-race-previews-saturday-june-24/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23903,11334,537,3,2:21.79,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/11195844,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23904,11335,537,5,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/11195844,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23905,11336,537,1,2:27.39,5,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/11195844,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23906,11337,537,1,,,,,,2026-12-30,https://www.attheraces.com/racecards/Compiegne/09-June-2025,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23907,11338,537,1,2:11.43,,,,,2026-12-30,https://www7.france-galop.com/Casaques/Tracking//20250720CHA05_last_times_fr.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23908,11339,537,1,2:05.73,1 3/4,,,,2026-12-30,https://www.thoroughbreddailynews.com/le-havres-legacy-lives-on-as-quisisana-wins-the-jean-romanet-for-perelle/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23910,1720,537,3,2:32.67,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/11195844,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23911,1619,537,3,2:02.29,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/11195844,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23912,11340,541,4,,,,,,2026-12-30,https://www.zeturf.com/en/course-du-jour/2024-07-23/R1C2-dieppe-prix-des-ateliers-dhsl-bois-prix-trevise,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23913,11341,541,1,,,,,,2026-12-30,https://www.france-galop.com/en/content/eu80000-darley-prix-des-reservoirs-gr3-gezora-finds-her-good-spot,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23914,11342,541,2,,クビ,,,,2026-12-30,https://www.france-galop.com/en/content/eu80000-conde-gr3-lazy-griff-works-harder,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23915,11343,541,1,1:51.51,約2,,,,2026-12-30,https://www.france-galop.com/en/content/eu80000-darley-prix-des-reservoirs-gr3-gezora-finds-her-good-spot,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23916,11344,541,3,,,,,,2026-12-30,https://www.thoroughbreddailynews.com/tag/gezora-fr/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23917,11345,541,1,,,,,,2026-12-30,https://www.thoroughbreddailynews.com/tag/gezora-fr/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23918,11346,541,1,2:06.57,1,,,,2026-12-30,https://billetterie.france-galop.com/app/uploads/2025/06/PR-France-Galop-Prix-de-Diane-Longines-Result-and-quotes-from-the-winners.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23919,9980,541,2,,1 1/2,,,,2026-12-30,https://www.breederscup.com/horses/gezora-fr?ht=hoc,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23921,10038,541,1,2:12.54,1/2,,,,2026-12-30,https://www.breederscup.com/horses/gezora-fr?ht=hoc,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23922,11347,541,2,,1 1/4,,,,2026-12-30,https://www.AmericasBestRacing.net/horses/gezora-fr,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23923,11348,541,8,,12 1/4,,,,2026-12-30,https://www.AmericasBestRacing.net/horses/gezora-fr,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23924,11349,541,6,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/articles/293532/survie-takes-glens-falls-in-united-states-debut,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23925,11350,541,6,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/articles/294762/sunlit-uplands-kathynmarissa-clash-in-flower-bowl,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23926,9216,772,2,2:03.7,1 1/2,34.2,3-3-3-2,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202204030520221010/C7,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23927,11351,772,1,2:01.0,,34.7,10-10-8-5,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202205030320221112/83,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23929,11352,772,5,2:03.4,1 1/4,34.4,5-5-3-4,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202301071020230121/B6,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23930,456,772,8,1:47.4,1,36.4,1-1,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202302011120230325/68,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23931,10872,772,6,2:03.4,1 1/4,36.8,8-8-5-5,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202301050920230805/BC,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23932,11185,772,8,1:33.8,クビ,34.8,9-8,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202403041220240609/37,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23933,11353,772,6,1:48.7,3/4,35.7,8-6-6-3,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202402060820240714/68,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23934,11354,772,10,1:33.6,クビ,33.5,12-8-7,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202404020720240908/B7,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23935,11355,772,9,1:10.3,3/4,34.5,14-14,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202403050820241116/D6,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23936,11356,759,1,1:48.9,,33.4,9-8-9,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202304010520231007/91,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23938,11357,703,5,,9 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23939,11358,703,7,,8 1/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23940,11359,703,4,,2 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23941,11360,703,1,,2,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23942,11361,703,1,,1 3/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23943,11362,703,6,,5 1/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23944,11363,703,1,2:06.28,1 3/4,,,,2026-12-30,https://bahrainturfclub.com/racecard/2023-12-08/results/pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23945,11364,703,2,,ハナ,,,,2026-12-30,https://www.thoroughbreddailynews.com/isle-of-jura-miles-best-in-crown-princes-cup/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23946,11365,703,1,2:03.01,3 3/4,,,,2026-12-30,https://www.thoroughbreddailynews.com/isle-of-jura-miles-best-in-crown-princes-cup/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23947,11366,703,1,,4,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23948,11367,703,1,2:31.50,2 1/2,,,,2026-12-30,https://www.thoroughbreddailynews.com/isle-of-jura-victorious-in-kings-cup-to-complete-bahrain-sweep/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23949,11368,703,,,,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23950,11369,703,1,2:06.82,1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23952,4545,703,2,2:30.34,7,,,,2026-12-30,https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23953,11370,543,1,,5 1/2,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23954,11371,543,7,,4,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23955,11372,543,1,2:16.32,1 3/4,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23956,11373,543,1,2:31.55,4 1/4,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23957,11374,543,1,2:36.15,1/4,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23958,2293,543,2,2:26.67,3 1/2,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23960,1720,543,2,2:32.67,2 1/2,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23961,11375,543,1,2:22.58,1 1/2,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23962,3207,543,1,2:02.89,1 1/2,,,,2026-12-30,https://kickthebookies.com/horse/estrange/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23963,11376,704,5,2:12.88,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23964,11377,704,3,,,,,,2026-12-30,https://myracing.com/results/794988/2021-10-27/kempton-aw/unibet-extra-place-offers-every-day-handicap/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23965,11378,704,1,,,,,,2026-12-30,https://www.ridgemont.co.za/royal-ascot-joy-for-barnane-stud/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23966,11379,704,1,2:28.72,6,,,,2026-12-30,https://pastthewire.com/candleford-shines-brightest-in-duke-of-edinburgh-handicap/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23967,11380,704,8,,,,,,2026-12-30,https://www.twinspires.com/edge/racing/great-britainireland-preview-candleford-can-bounce-back-in-ebor/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23968,11381,704,10,2:58.30,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23969,11382,704,4,2:32.70,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23970,11383,704,3,2:36.94,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23971,11384,704,3,2:35.62,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23972,11385,704,3,2:38.12,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23973,10392,704,3,2:41.74,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23974,5249,704,1,2:25.26,,,,,2026-12-30,https://www.turftalk.co.za/the-kieswetters-candleford-wins-stakes-race-at-windsor/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23975,11386,704,2,2:30.87,3 3/4,,,,2026-12-30,https://horseracingfreetips.com/tag/james-wigan/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23976,5252,704,5,2:29.43,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23977,11387,704,1,2:32.55,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23979,10311,704,12,2:28.23,28 3/4,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23980,11388,704,1,2:35.24,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23981,11389,704,3,2:37.54,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23982,11390,704,3,2:51.96,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23983,1719,704,4,2:31.13,,,,,2026-12-30,https://www.horseracingnation.com/horse/Candleford,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23984,11391,766,1,,,,,,2026-12-30,https://www.tattersalls.com/cat/autumnhit/2023/1077.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23985,11392,766,1,,,,,,2026-12-30,https://www.tattersalls.com/cat/autumnhit/2023/1077.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23986,11393,766,3,,,,,,2026-12-30,https://www.tattersalls.com/cat/autumnhit/2023/1077.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23988,11394,766,1,,,,,,2026-12-30,https://www.tattersalls.com/cat/autumnhit/2023/1077.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23989,11395,766,1,,,,,,2026-12-30,https://www.zeturf.fr/en/course-du-jour/2024-09-22/R5C4-fontainebleau-prix-label-equures/3/infos,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23990,11396,766,1,1:23.23,クビ,,,,2026-12-30,https://www.sportinglife.com/racing/results/2026-06-05/epsom-downs/920738/debenhams-handicap,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23991,11397,766,12,,,,,,2026-12-30,https://ascot.wathnan-racing.com/2026/buckingham-palace,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23992,11398,766,5,,,,,,2026-12-30,https://m.attheraces.com/qatar-goodwood-festival/talking-horses,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23993,11399,766,6,,,,,,2026-12-30,https://m.attheraces.com/qatar-goodwood-festival/talking-horses,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23994,11400,766,,,7,,,,2026-12-30,https://www.attheraces.com/images/atrform/racecards/20261104/20261104kmp1700atrformquantumracecard.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23995,11401,766,1,1:24.09,,,,,2026-12-30,https://horse-racing-tips.co.uk/5-00-kempton-tips-4-november-2026/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23996,11402,659,3,1:51.3,2 1/2,34.1,1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23997,342,659,1,1:49.1,,35.0,1-1-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+23999,9520,659,5,1:50.0,,36.7,5-3-3-3,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24000,530,659,11,2:17.3,,35.2,5-5-4-7,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24001,11403,659,7,1:51.7,,37.6,2-2-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24002,9333,659,9,2:01.2,,36.0,9-9-10-10,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24003,6655,659,10,2:00.7,,36.1,5-5-7-6,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24004,11404,659,10,2:03.0,,37.7,3-3-9-10,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24005,11405,659,16,1:22.1,,33.6,14-15,,2026-12-30,https://db.netkeiba.com/horse/result/2022107202/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24006,53,683,12,2:04.1,,37.4,6-6-5-6,,2026-12-30,https://db.netkeiba.com/horse/result/2021110090/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24007,11406,683,9,2:16.9,,36.0,10-9-10-10,,2026-12-30,https://db.netkeiba.com/horse/result/2021110090/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24008,9631,683,4,2:27.5,,33.7,11-10-10-10,,2026-12-30,https://db.netkeiba.com/horse/result/2021110090/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24009,9632,683,1,2:26.7,,34.4,1-2-1-1,,2026-12-30,https://db.netkeiba.com/horse/result/2021110090/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24011,11407,683,13,2:27.2,,38.7,4-3-2-2,,2026-12-30,https://db.netkeiba.com/horse/result/2021110090/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24012,10402,520,2,,,,,,2026-12-30,https://www.horseracingnation.com/horse/Al_Riffa,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24013,11408,520,1,1:25.99,,,,,2026-12-30,https://www.horseracingnation.com/horse/Al_Riffa,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24014,10404,520,1,1:29.31,,,,,2026-12-30,https://www.horseracingnation.com/horse/Al_Riffa,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24015,11409,520,2,,4 3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24016,3106,520,2,,3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24017,10052,520,4,,,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24018,11410,520,6,,3 3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24019,10032,520,2,,1,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24020,11411,520,1,2:30.29,5,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24021,1701,520,11,,11,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24022,2041,520,3,,2 1/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24023,1702,520,4,,3,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24024,10311,520,2,,1 3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24025,11412,520,1,3:01.81,5,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24026,5317,520,1,2:59.87,4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24027,4291,520,7,,9 1/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24029,4549,520,6,,5 1/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74134,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24030,7806,520,3,,短アタマ,,,,2026-12-30,https://www.thoroughbreddailynews.com/caballo-de-mar-edges-vicomtesse-vigier-thriller/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24031,11413,520,4,,1 1/2,,,,2026-12-30,https://www.sportinglife.com/racing/results/2026-06-18/royal-ascot/915244/gold-cup-group-1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24032,11414,520,3,,3/4,,,,2026-12-30,https://www.leighjournal.co.uk/sport/national/26292929.trustyourinstinct-flies-home-land-curragh-cup/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24033,11415,707,1,,,,,,2026-12-30,https://gg.co.uk/horse/elegant-man/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24034,11416,707,2,,1 1/4,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/horses/card/10455608,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24035,11417,707,1,,,,,,2026-12-30,https://news.paddypower.com/horse-racing/2024/01/26/horse-racing-tips-fran-berrys-friday-night-fancies-at-dundalk-january-26/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24036,11418,707,1,,1 1/2,,,,2026-12-30,https://www.skysports.com/racing/news/13103754/easter-classic-elegant-man-beats-penzance-and-hooking-to-net-100-000-prize-at-newcastle,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24037,10410,707,4,,,,,,2026-12-30,https://gg.co.uk/horse/elegant-man/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24039,11419,706,1,1:29.11,2 1/2,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24040,10318,706,7,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24041,11420,706,1,1:44.30,2 1/4,,,,2026-12-30,https://www.kentuckyderby.com/horses/news/european-road-upsets-the-foxes-gets-up-in-royal-lodge-crypto-force-takes-beresford/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24042,10410,706,3,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24044,11421,706,4,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24045,11422,706,4,2:04.76,4,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24046,11423,706,,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24047,11424,706,,,,,,,2026-12-30,https://kickthebookies.com/results/2025/03/07/dundalk-aw/0730-william-hill-best-odds-guaranteed-race/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24048,11425,706,6,,9 1/2,,,,2026-12-30,https://www.sportinglife.com/racing/racecards/2025-05-25/curragh/racecard/859272/tattersalls-gold-cup-group-1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24049,1716,706,8,2:10.41,12,,,,2026-12-30,https://www.sportinglife.com/racing/racecards/2025-05-25/curragh/racecard/859272/tattersalls-gold-cup-group-1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24050,11426,706,9,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24051,11427,706,1,2:04.57,2,,,,2026-12-30,https://kickthebookies.com/results/2025/07/26/gowran-park/0540-get-galway-races-ready-with-the-tote-race/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24052,11428,706,2,,2 1/4,,,,2026-12-30,https://kickthebookies.com/results/2025/08/08/tipperary/0732-cregan-electrical-ltd-race/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24053,11429,706,5,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24054,11430,706,7,,,,,,2026-12-30,https://myracing.com/results/905224/2025-10-10/dundalk-aw/bar-one-racing-bet-10-get-50-handicap/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24055,11431,706,,,,,,,2026-12-30,https://www.attheraces.com/images/atrform/racecards/20251205/20251205dun2030atrformquantumracecard.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24056,11432,706,5,,,,,,2026-12-30,https://www.hri.ie/statistics/jockey/data/?jid=8157,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24057,11433,706,13,,1,,,,2026-12-30,https://www.sportinglife.com/racing/results/2026-03-15/curragh/906418/nua-healthcare-irish-lincolnshire-premier-handicap,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24058,11434,706,13,,,,,,2026-12-30,https://www.sportinglife.com/racing/results/2026-08-15/dundalk/933436/irish-stallion-farms-ebf-red-god-handicap-premier-handicap,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24059,11435,705,1,1:24.70,1 1/2,,,,2026-12-30,https://www.thoroughbreddailynews.com/continuous-a-first-winner-in-ireland-for-hearts-cry/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24060,11436,705,1,1:45.86,3/4,,,,2026-12-30,https://www.thoroughbreddailynews.com/pattern-race-success-for-hearts-cry-in-france/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24061,11437,705,3,,1 1/2,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24062,11438,705,8,,15 1/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24063,11439,705,2,,3 1/2,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24064,11440,705,1,2:27.45,3 3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24065,10431,705,1,3:06.95,2 3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24066,11441,705,5,,3 1/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24068,11422,705,1,2:04.09,1/2,,,,2026-12-30,https://www.thoroughbreddailynews.com/hearts-crys-continuous-back-to-winning-ways-at-the-curragh/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24069,11442,705,3,,2 3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24070,1701,705,15,,20 1/2,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24071,1632,705,10,,8 3/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24072,1665,705,9,,6 1/2,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24073,2790,705,3,,3 1/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24074,3115,705,9,,8 1/4,,,,2026-12-30,https://emiratesracing.com/horses/h-74042,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24075,11443,705,5,,,,,,2026-12-30,https://www.sportinglife.com/racing/news/romance-shines-in-yorkshire-cup/225600,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24076,1716,705,9,,15 1/2,,,,2026-12-30,https://www.attheraces.com/news/2025/May/25/los-angeles-finds-plenty-to-see-off-anmaat-in-tattersalls-gold-cup,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24077,1633,705,4,,5 1/2,,,,2026-12-30,https://www.thoroughbreddailynews.com/ten-up-for-obrien-as-galileos-jan-brueghel-wins-coronation-cup-thriller/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24078,10297,705,8,,20,,,,2026-12-30,https://www.sportinglife.com/racing/racecards/2025-06-18/royal-ascot/racecard/859125/prince-of-waless-stakes-group-1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24079,1718,705,5,,14,,,,2026-12-30,https://www.horseracingnation.com/news/Ascot_Calandagan_overhauls_Kalpana_to_win_King_George_123,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24080,6908,726,2,2:01.9,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105174/BE,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24081,11444,726,1,2:00.3,,33.8,,,2026-12-30,https://sp.jra.jp/JRADB/accessS.html?CNAME=sw01sde1005202305030320231111/32,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24082,2705,726,8,1:49.3,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105174/BE,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24084,79,658,6,1:49.1,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24085,11445,658,1,1:48.2,,35.6,6-6-6-4,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202402020120240630/EE,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24086,9404,658,10,1:52.9,,38.9,9-9-8-12,,2026-12-30,https://own.jra.jp/datafile/seiseki/replay/2024/pdf/077.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24087,11160,658,7,2:04.1,1/2,35.3,,,2026-12-30,https://sp.jra.jp/JRADB/accessS.html?CNAME=sw01sde1005202405020920241103/24,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24089,9520,658,9,1:50.3,,,,,2026-12-30,https://jra.jp/datafile/seiseki/report/2025/2025-1nakayama9.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24090,2676,658,8,1:36.1,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24091,11446,658,13,1:56.9,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24092,11447,658,13,1:12.7,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24093,11448,658,13,1:26.1,,38.1,10-10,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24094,11449,658,13,0:56.0,,32.2,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24095,11450,658,11,1:20.9,,34.0,9-8,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24096,11451,658,12,1:09.4,,34.0,16-16,,2026-12-30,https://jra.jp/datafile/seiseki/report/2025/2025-3fukushima6.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24097,11452,658,9,1:23.6,3 1/2,42.2,9-9-9-9,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/30&k_raceNo=10&k_babaCode=27,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24098,11453,658,11,1:34.6,3/4,41.7,6-5-6-7,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/29&k_raceNo=10&k_babaCode=27,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24099,11454,658,8,1:21.3,クビ,39.3,7-7-7-7,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F11%2F11&k_raceNo=11&k_babaCode=27,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24100,8396,658,12,1:22.6,4,40.4,11-10-12-12,,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/04&k_raceNo=11&k_babaCode=27,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24101,11455,575,1,,0.8,,,,2026-12-30,https://www.attheraces.com/racecards/Vichy/13-August-2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24102,11456,575,1,,,,,,2026-12-30,https://www.attheraces.com/racecards/Lyon-Parilly/09-September-2020,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24103,11457,575,1,,,,,,2026-12-30,https://www.attheraces.com/racecards/Lyon-Parilly/20-March-2021,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24104,11458,575,1,,3,,,,2026-12-30,https://www.zone-turf.fr/cheval/soleil-d-octobre-538424/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24105,11459,575,1,2:33.92,,,,,2026-12-30,https://www.zone-turf.fr/cheval/dawn-intello-809748/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24106,11460,575,1,2:06.25,3/4,,,,2026-12-30,https://www.france-galop.com/en/content/la-coupe-iresine-litterally-nowhere,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24107,11461,575,4,2:07.20,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/iresine-fr/10365125,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24108,10652,575,3,2:31.82,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/iresine-fr/10365125,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24109,11462,575,1,2:41.22,1/2,,,,2026-12-30,https://www.zone-turf.fr/cheval/good-question-652016/archives-3.html,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24110,11463,575,1,2:39.02,,,,,2026-12-30,https://www.zone-turf.fr/cheval/folamour-667478/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24111,11464,575,3,2:44.89,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/iresine-fr/10365125,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24112,11465,575,1,2:36.46,1 1/4,,,,2026-12-30,https://www.france-galop.com/fr/content/qatar-foy-iresine-la-plus-belle-de-marie-velon,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24113,10511,575,1,3:31.34,3,,,,2026-12-30,https://www.france-galop.com/en/content/eu350000-royal-oak-iresine-leads-marie-velon-top,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24114,11466,575,2,2:03.5,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102017190002/32,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24115,11467,575,1,2:13.3,1,,,,2026-12-30,https://www.france-galop.com/en/content/eu300000-ganay-iresine-also-big-shorter,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24116,11468,575,2,2:35.6,,,,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102017190002/32,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24117,11469,575,1,2:17.9,1,,,,2026-12-30,https://www.france-galop.com/en/content/eu130000-conseil-de-paris-gr2-iresine-welcomes-home,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24118,10535,575,9,2:23.5,1 1/2,34.2,8-8-10-10,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202305081220231126/8C,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24119,11470,575,1,2:40.73,2 1/2,,,,2026-12-30,https://www.zone-turf.fr/cheval/mika-d-o-897800/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24120,1662,575,4,2:30.30,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/iresine-fr/10365125,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24121,11442,575,1,2:34.15,短クビ,,,,2026-12-30,https://www.francegalop-live.com/app/uploads/2024/09/PR-France-Galop-Qatar-Prix-Foy-Result-and-quotes-from-the-winners.pdf,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24122,11471,575,4,2:08.96,,,,,2026-12-30,https://www.attheraces.com/racecard/Ascot/19-October-2024/1555,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24123,1665,575,8,,4 3/4,,,,2026-12-30,https://jra.jp/keiba/overseas/race/2024hkir/vase/kaiko.html,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24124,11472,575,1,2:35.61,,,,,2026-12-30,https://www.zone-turf.fr/cheval/lord-achilles-809772/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24127,1705,575,5,2:28.32,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/iresine-fr/10365125,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24128,11473,575,1,2:39.25,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/iresine-fr/10365125,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24129,11474,655,2,,2 1/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24130,11475,655,1,1:31.53,2,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24131,11476,655,1,1:45.25,1 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24132,10322,655,1,1:44.76,3 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24133,10324,655,12,,22,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24134,11477,655,1,2:33.88,1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24135,11478,655,1,2:33.24,1 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24136,11479,655,10,,127,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24137,11480,655,1,2:02.68,1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24138,9864,655,1,2:24.30,3/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24139,10640,655,12,,22,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24140,11481,655,2,2:11.61,3,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24141,10411,655,1,2:03.12,3/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24143,2040,655,2,2:03.20,クビ,,,,2026-12-30,https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24145,11482,580,4,,2 1/2,,,,2026-12-30,https://www.france-galop.com/en/content/2024-april-maiden-winners,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24146,11483,580,1,,1,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24147,11484,580,1,,3 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24148,11485,580,7,,7 1/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24149,11486,580,1,,4,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24150,11487,580,4,,3 1/4,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24151,11488,580,3,,1 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24153,11339,580,3,,ハナ,,,,2026-12-30,https://www.france-galop.com/en/content/sumbe-prix-morny-and-sumbe-pri-jean-romanet,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24154,11489,580,5,,1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24155,11490,580,4,,2 1/2,,,,2026-12-30,https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24156,11491,553,1,2:25.065,1/2頭,,,,2026-12-30,https://en.wikipedia.org/wiki/Grande_Pr%C3%AAmio_Derby_Paulista,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24157,11492,553,1,,,,,,2026-12-30,https://hipismomundial.com/san-isidro-argentina-se-corre-el-sabado-el-kodigo-va-por-su-consagracion-definitiva-en-el-gran-premio-internacional-carlos-pellegrini-g1/2024/12/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24158,11493,553,6,,,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/race/arg/si/2024/12/14/14/carlos-pellegrini-internacional-g1t,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24159,11494,553,7,,,,,,2026-12-30,https://www.thoroughbreddailynews.com/black-type-analysis-classic-action-takes-centre-stage-at-chantilly/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24160,11495,553,3,,,,,,2026-12-30,https://www.horise.com/horse/augustus/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24161,11496,553,3,,2 3/4,,,,2026-12-30,https://www.bloodhorse.com/horse-racing/race/ger/hop/2025/8/10/8/westminster-135th-grosser-preis-von-berlin-g1,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00
+24163,11497,553,8,,,,,,2026-12-30,https://www.thoroughbreddailynews.com/bay-city-roller-makes-all-for-group-1-glory-in-munich/,2026-12-31T00:03:32+09:00,2026-12-31T00:03:32+09:00

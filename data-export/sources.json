@@ -73838,5 +73838,1135 @@
   "is_primary": 0,
   "captured_at": "2026-12-30",
   "note": "horse_profilesのremarksに引用したコメントの出典。"
+ },
+ {
+  "source_id": 7385,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105212/A9",
+  "title": "アスクハッピーモア 競走馬情報・馬情報",
+  "target_type": "競走成績",
+  "target_ref": "アスクハッピーモア",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "全7戦の日付・場・レース名・距離・馬場状態・頭数・人気・着順・騎手・負担重量・馬体重・タイム・勝ち馬（2着馬）。"
+ },
+ {
+  "source_id": 7386,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105555/D5",
+  "title": "トラジェクトワール 競走馬情報・馬情報",
+  "target_type": "競走成績",
+  "target_ref": "トラジェクトワール",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "JRA10戦と抹消年月日2026-02-26、総賞金7,420,000円。"
+ },
+ {
+  "source_id": 7387,
+  "url": "https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30037400486",
+  "title": "トラジェクトワール 地方競馬データ情報・出走履歴詳細",
+  "target_type": "競走成績",
+  "target_ref": "トラジェクトワール",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "JRA10戦と金沢10戦の枠・馬番・人気・着順・タイム・差・上がり3F・体重・騎手・重量・調教師・勝ち馬（2着馬）。2026-09-18地方競馬登録抹消。"
+ },
+ {
+  "source_id": 7388,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022103478/CB",
+  "title": "アリオーンスマイル 競走馬情報・馬情報",
+  "target_type": "競走成績",
+  "target_ref": "アリオーンスマイル",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "門別4戦とJRA5戦、2024-11-07JRA転入、抹消年月日2025-02-19。"
+ },
+ {
+  "source_id": 7389,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30055403396",
+  "title": "アリオーンスマイル 地方競馬情報サイト出走履歴",
+  "target_type": "競走成績",
+  "target_ref": "アリオーンスマイル",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2025-03-16金沢7R6着、2025-03-24金沢8R4着を含む出走履歴。抹消表示。"
+ },
+ {
+  "source_id": 7390,
+  "url": "https://sp.keiba.go.jp/KeibaWeb/DataRoom/RaceHorseInfo?k_lineageLoginCode=30055403396&k_activeCode=2",
+  "title": "アリオーンスマイル 地方競馬データ情報・馬情報",
+  "target_type": "馬",
+  "target_ref": "アリオーンスマイル",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "生涯11戦1勝、地方6戦1勝、JRA5戦、調教師加藤和義（退厩）、地方収得賞金2,557,000円。"
+ },
+ {
+  "source_id": 7391,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102017110138/4A",
+  "title": "エアファンディタ 競走馬情報・馬情報",
+  "target_type": "競走成績",
+  "target_ref": "エアファンディタ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "JRA34戦と出走取消1件の骨格。"
+ },
+ {
+  "source_id": 7392,
+  "url": "https://pre.smartrc.jp/v4/app/horse/2026022210011011/2017110138?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1",
+  "title": "エアファンディタ スマート出馬表・過去戦詳細",
+  "target_type": "競走成績",
+  "target_ref": "エアファンディタ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "馬番・人気・着順・騎手・斤量・時計・秒差・通過順・上がり3F・馬体重・増減・勝ち馬（2着馬）。"
+ },
+ {
+  "source_id": 7393,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/11195844",
+  "title": "Quisisana Horse Card - BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "キジサナ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "通算11戦6勝・3着3回と、香港カップ・アスコット・ジャンロマネ賞・ペピニエール賞・ポーニーズ賞・ザルカヴァ賞の日付・時計。"
+ },
+ {
+  "source_id": 7394,
+  "url": "https://www.bloodhorse.com/horse-racing/articles/289185/pretty-special-quisisana-might-not-be-done-racing",
+  "title": "Quisisana Might Not Be Done Racing - BloodHorse",
+  "target_type": "備考",
+  "target_ref": "キジサナ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "香港カップが11戦目であること、繁殖入り予定だが年明けにもう1戦する可能性は未決定とされたこと。"
+ },
+ {
+  "source_id": 7395,
+  "url": "https://www.AmericasBestRacing.net/horses/gezora-fr",
+  "title": "Gezora - America's Best Racing",
+  "target_type": "競走成績",
+  "target_ref": "ゲゾラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2022-02-16生まれと伝わること、2026年アメリカ転戦の骨格。"
+ },
+ {
+  "source_id": 7396,
+  "url": "https://www.breederscup.com/horses/gezora-fr?ht=hoc",
+  "title": "Gezora - Breeders' Cup",
+  "target_type": "競走成績",
+  "target_ref": "ゲゾラ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "BCフィリー＆メアターフ勝利、ヴェルメイユ賞2着、凱旋門賞13着の詳細。"
+ },
+ {
+  "source_id": 7397,
+  "url": "https://www.jra.go.jp/keiba/overseas/race/2025arc/syutsuba.html",
+  "title": "2025年凱旋門賞 出馬表 - JRA",
+  "target_type": "レース結果",
+  "target_ref": "凱旋門賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "キジサナ・ゲゾラの馬番・人気・単勝オッズ等。"
+ },
+ {
+  "source_id": 7398,
+  "url": "https://www.nikkansports.com/keiba/news/202512310000542.html",
+  "title": "エアファンディタ 京都金杯へ - 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "エアファンディタ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "池添学調教師のコメント。"
+ },
+ {
+  "source_id": 7399,
+  "url": "https://www.nikkansports.com/keiba/news/202510010000097.html",
+  "title": "キジサナ 凱旋門賞へ - 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "キジサナ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Francis-Henri Graffard調教師のコメント。"
+ },
+ {
+  "source_id": 7400,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102020103420/56",
+  "title": "セレンディピティ 競走馬情報",
+  "target_type": "競走成績",
+  "target_ref": "セレンディピティ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "全10戦の場・レース名・距離・馬場・頭数・人気・着順・騎手・斤量・馬体重・時計・勝ち馬と条件別成績。"
+ },
+ {
+  "source_id": 7401,
+  "url": "https://www.nikkansports.com/keiba/news/202310080000209.html",
+  "title": "タリフライン新馬勝ち ルメール談話",
+  "target_type": "コメント",
+  "target_ref": "タリフライン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2023-10-08日刊スポーツ。デビュー戦の内容と騎手コメント。"
+ },
+ {
+  "source_id": 7402,
+  "url": "https://www.attheraces.com/form/horse/Isle-Of-Jura/3479867?raceid=1402198",
+  "title": "Isle Of Jura Horse Profile",
+  "target_type": "競走成績",
+  "target_ref": "アイルオブジュラ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "At The Races馬プロフィール。英国・バーレーン戦の日付・距離・馬場・斤量・着順・着差・SP・騎手・枠。"
+ },
+ {
+  "source_id": 7403,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/isle-of-jura-gb/10792614",
+  "title": "Isle Of Jura Horse Card",
+  "target_type": "競走成績",
+  "target_ref": "アイルオブジュラ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "通算14戦8勝・2着2回の年齢別成績。"
+ },
+ {
+  "source_id": 7404,
+  "url": "https://www.thoroughbreddailynews.com/isle-of-jura-miles-best-in-crown-princes-cup/",
+  "title": "Isle Of Jura Crown Prince Cup",
+  "target_type": "競走成績",
+  "target_ref": "アイルオブジュラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2024-02-02クラウンプリンスカップと2023-12-29バーレーンターフシリーズ2着（ハナ差）の報道。"
+ },
+ {
+  "source_id": 7405,
+  "url": "https://www.thoroughbreddailynews.com/isle-of-jura-victorious-in-kings-cup-to-complete-bahrain-sweep/",
+  "title": "Isle Of Jura King Cup",
+  "target_type": "競走成績",
+  "target_ref": "アイルオブジュラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2024-03-08キングズカップとバーレーン三冠の報道。"
+ },
+ {
+  "source_id": 7406,
+  "url": "https://www.irishracing.com/news/isle-of-jura-heading-for-happy-retirement/260285",
+  "title": "Isle Of Jura Retirement",
+  "target_type": "コメント",
+  "target_ref": "アイルオブジュラ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-10-22引退報道。"
+ },
+ {
+  "source_id": 7407,
+  "url": "https://kickthebookies.com/horse/estrange/",
+  "title": "Estrange Horse Page",
+  "target_type": "競走成績",
+  "target_ref": "エストレンジ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "全9戦の日付・場・レース名・距離・馬場・頭数・SP・着順・着差・斤量・騎手・時計。"
+ },
+ {
+  "source_id": 7408,
+  "url": "https://www.bloodhorse.com/horse-racing/articles/294067/pretty-polly-stakes-winner-estrange-retired",
+  "title": "Estrange Retired",
+  "target_type": "コメント",
+  "target_ref": "エストレンジ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-08-28引退報道。骨の打撲と繁殖入り。"
+ },
+ {
+  "source_id": 7409,
+  "url": "https://www.horseracingnation.com/horse/Candleford",
+  "title": "Candleford Horse Page",
+  "target_type": "競走成績",
+  "target_ref": "キャンドルフォード",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "主要レースの日付・着順・距離・時計・上位馬。"
+ },
+ {
+  "source_id": 7410,
+  "url": "https://pastthewire.com/candleford-shines-brightest-in-duke-of-edinburgh-handicap/",
+  "title": "Candleford Duke Of Edinburgh",
+  "target_type": "コメント",
+  "target_ref": "キャンドルフォード",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2022-06-17勝利報道とHaggas調教師コメント。"
+ },
+ {
+  "source_id": 7411,
+  "url": "https://www.thoroughbreddailynews.com/kieswetters-enjoy-a-lark-with-the-rise-of-candleford/",
+  "title": "Rise of Candleford",
+  "target_type": "コメント",
+  "target_ref": "キャンドルフォード",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2022-07-07。ウィンザーメイデン勝利と生産経緯。"
+ },
+ {
+  "source_id": 7412,
+  "url": "https://www.tattersalls.com/cat/autumnhit/2023/1077.pdf",
+  "title": "Colombier Tattersalls Catalogue",
+  "target_type": "競走成績",
+  "target_ref": "コロンビエ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "フランス時代の戦績とデビュー戦。"
+ },
+ {
+  "source_id": 7413,
+  "url": "https://www.sportinglife.com/racing/results/2026-06-05/epsom-downs/920738/debenhams-handicap",
+  "title": "Debenhams Handicap Result",
+  "target_type": "競走成績",
+  "target_ref": "コロンビエ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-06-05エプソム勝利の詳細。"
+ },
+ {
+  "source_id": 7414,
+  "url": "https://m.attheraces.com/qatar-goodwood-festival/talking-horses",
+  "title": "Talking Horses Goodwood",
+  "target_type": "コメント",
+  "target_ref": "コロンビエ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-07-28。バンベリーカップとグッドウッドの内容。"
+ },
+ {
+  "source_id": 7415,
+  "url": "https://db.netkeiba.com/horse/result/2022107202/",
+  "title": "ニシノイストワール 競走成績（netkeiba）",
+  "target_type": "競走成績",
+  "target_ref": "ニシノイストワール",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全10戦の日付・場・レース名・距離・馬場・頭数・枠番・人気・着順・騎手・斤量・馬体重・時計・通過順・上がり・勝ち馬。JRA競走馬情報 https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022107202/03 と照合。"
+ },
+ {
+  "source_id": 7416,
+  "url": "https://db.netkeiba.com/horse/result/2021110090/",
+  "title": "サルヴェージワーク 競走成績（netkeiba）",
+  "target_type": "競走成績",
+  "target_ref": "サルヴェージワーク",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全6戦の詳細。JRA競走馬情報 https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021110090/04 と照合。"
+ },
+ {
+  "source_id": 7417,
+  "url": "https://emiratesracing.com/horses/h-74134",
+  "title": "Al Riffa（Emirates Racing）",
+  "target_type": "競走成績",
+  "target_ref": "アルリファー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2023-07-01〜2026-03-28の15走の着順・頭数・勝ち馬・着差・騎手・枠番・斤量。2022年3走と2026年5〜7月3走はHorse Racing Nation・TDN・Sporting Life・Leigh Journalで補完。"
+ },
+ {
+  "source_id": 7418,
+  "url": "https://www.horseracingnation.com/horse/Al_Riffa",
+  "title": "Al Riffa（Horse Racing Nation）",
+  "target_type": "競走成績",
+  "target_ref": "アルリファー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全21走のリスト（2026年はドバイ・ヴィコンテスヴィジエ・ゴールドカップ・カラカップの4走で、2026年ネオムターフカップ出走は確認できなかった）。"
+ },
+ {
+  "source_id": 7419,
+  "url": "https://www.bloodhorse.com/horse-racing/articles/294412/three-time-group-1-winner-al-riffa-retired-at-age-6",
+  "title": "Three-Time Group 1 Winner Al Riffa Retired at Age 6（BloodHorse）",
+  "target_type": "備考",
+  "target_ref": "アルリファー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "引退理由（懸垂靱帯の故障）と2026年の出走概要。"
+ },
+ {
+  "source_id": 7420,
+  "url": "https://gg.co.uk/horse/elegant-man/",
+  "title": "Elegant Man（GG.co.uk）",
+  "target_type": "競走成績",
+  "target_ref": "エレガントマン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "通算6戦3勝。個別レースはSky Sports・At The Races・BloodHorse等で補完。ダンダーク2勝の詳細は未確認が多い。"
+ },
+ {
+  "source_id": 7421,
+  "url": "https://www.attheraces.com/festivals/cheltenham/news/2024/April/02/exciting-big-race-options-are-open-to-elegant-man",
+  "title": "Exciting big-race options are open to Elegant Man（At The Races、2024-04-02）",
+  "target_type": "備考",
+  "target_ref": "エレガントマン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Adrian Murray調教師・David Egan騎手のコメント。"
+ },
+ {
+  "source_id": 7422,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/crypto-force-gb/2020",
+  "title": "Crypto Force（BloodHorse）",
+  "target_type": "競走成績",
+  "target_ref": "クリプトフォース",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "血統・基本情報。個別レースはSporting Life・Kick The Bookies・HRI・TDN・myracing等で補完。特定できない出走（2024年春、2025年秋の1走、2026年春〜夏等）は未収録。"
+ },
+ {
+  "source_id": 7423,
+  "url": "https://emiratesracing.com/horses/h-74042",
+  "title": "Continuous（Emirates Racing）",
+  "target_type": "競走成績",
+  "target_ref": "コンティニュアス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "15走の詳細。デビュー戦・2025年5月以降はTDN・Sporting Life・At The Races・Horse Racing Nationで補完し全21戦を収録。"
+ },
+ {
+  "source_id": 7424,
+  "url": "https://en.wikipedia.org/wiki/Continuous_(horse)",
+  "title": "Continuous (horse)（Wikipedia）",
+  "target_type": "競走成績",
+  "target_ref": "コンティニュアス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "通算21戦5勝と各シーズンの概要照合。"
+ },
+ {
+  "source_id": 7425,
+  "url": "https://sports.smt.docomo.ne.jp/keiba/data/horse/2021105174/",
+  "title": "フォスターボンド 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "フォスターボンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "既存DBの馬情報出典。"
+ },
+ {
+  "source_id": 7426,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022100540/67",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "既存DBの馬情報出典。"
+ },
+ {
+  "source_id": 7427,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/iresine-fr/10365125",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "既存DBの馬情報出典。"
+ },
+ {
+  "source_id": 7428,
+  "url": "https://www.attheraces.com/form/horse/Auguste-Rodin/IRE/3421852",
+  "title": "オーギュストロダン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "オーギュストロダン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "既存DBの馬情報出典。"
+ },
+ {
+  "source_id": 7429,
+  "url": "https://invest.newsells-park.com/wp-content/uploads/2025/01/Grand-Stars-pedigree-updated-Feb26.pdf",
+  "title": "グランドスターズ 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "グランドスターズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "既存DBの馬情報出典。"
+ },
+ {
+  "source_id": 7430,
+  "url": "https://www.bloodhorse.com/horse-racing/race/ger/hop/2025/8/10/8/westminster-135th-grosser-preis-von-berlin-g1",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "既存DBの馬情報出典。"
+ },
+ {
+  "source_id": 7431,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105174/BE",
+  "title": "フォスターボンド 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "フォスターボンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7432,
+  "url": "https://sp.jra.jp/JRADB/accessS.html?CNAME=sw01sde1005202305030320231111/32",
+  "title": "フォスターボンド 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "フォスターボンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7433,
+  "url": "https://jra.jp/datafile/seiseki/replay/2024/044.html",
+  "title": "フォスターボンド 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "フォスターボンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7434,
+  "url": "https://db.netkeiba.com/horse/result/2021103557/",
+  "title": "フォスターボンド 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "フォスターボンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7435,
+  "url": "https://sports.smt.docomo.ne.jp/keiba/result/race/2024042705020311/odds/win_place/win_popularity.html#odds",
+  "title": "フォスターボンド 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "フォスターボンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7436,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202402020120240630/EE",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7437,
+  "url": "https://own.jra.jp/datafile/seiseki/replay/2024/pdf/077.pdf",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7438,
+  "url": "https://sp.jra.jp/JRADB/accessS.html?CNAME=sw01sde1005202405020920241103/24",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7439,
+  "url": "https://jra.jp/datafile/seiseki/replay/2024/105.html",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7440,
+  "url": "https://db.netkeiba.com/horse/result/2022104715/",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7441,
+  "url": "https://own.jra.jp/datafile/seiseki/replay/2024/pdf/105.pdf",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7442,
+  "url": "https://jra.jp/datafile/seiseki/report/2025/2025-1nakayama9.pdf",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7443,
+  "url": "https://jra.jp/datafile/seiseki/report/2025/2025-3fukushima6.pdf",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7444,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/30&k_raceNo=10&k_babaCode=27",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7445,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/29&k_raceNo=10&k_babaCode=27",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7446,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F11%2F11&k_raceNo=11&k_babaCode=27",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7447,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/04&k_raceNo=11&k_babaCode=27",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7448,
+  "url": "https://www.attheraces.com/racecards/Vichy/13-August-2020",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7449,
+  "url": "https://www.attheraces.com/racecards/Lyon-Parilly/09-September-2020",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7450,
+  "url": "https://www.attheraces.com/racecards/Lyon-Parilly/20-March-2021",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7451,
+  "url": "https://www.zone-turf.fr/cheval/soleil-d-octobre-538424/",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7452,
+  "url": "https://www.zone-turf.fr/cheval/dawn-intello-809748/",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7453,
+  "url": "https://www.france-galop.com/en/content/la-coupe-iresine-litterally-nowhere",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7454,
+  "url": "https://www.zone-turf.fr/cheval/good-question-652016/archives-3.html",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7455,
+  "url": "https://www.zone-turf.fr/cheval/folamour-667478/",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7456,
+  "url": "https://www.france-galop.com/fr/content/qatar-foy-iresine-la-plus-belle-de-marie-velon",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7457,
+  "url": "https://www.france-galop.com/en/content/eu350000-royal-oak-iresine-leads-marie-velon-top",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7458,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102017190002/32",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7459,
+  "url": "https://www.france-galop.com/en/content/eu300000-ganay-iresine-also-big-shorter",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7460,
+  "url": "https://www.france-galop.com/en/content/eu130000-conseil-de-paris-gr2-iresine-welcomes-home",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7461,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202305081220231126/8C",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7462,
+  "url": "https://www.zone-turf.fr/cheval/mika-d-o-897800/",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7463,
+  "url": "https://www.francegalop-live.com/app/uploads/2024/09/PR-France-Galop-Qatar-Prix-Foy-Result-and-quotes-from-the-winners.pdf",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7464,
+  "url": "https://www.attheraces.com/racecard/Ascot/19-October-2024/1555",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7465,
+  "url": "https://jra.jp/keiba/overseas/race/2024hkir/vase/kaiko.html",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7466,
+  "url": "https://www.zone-turf.fr/cheval/lord-achilles-809772/",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7467,
+  "url": "https://www.france-galop.com/sites/default/files/2025-07/25plat12.pdf",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7468,
+  "url": "https://www7.france-galop.com/Casaques/Tracking//20250608LON06_last_times_fr.pdf",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7469,
+  "url": "https://www.attheraces.com/form/owner/B-Milliere/1472621?raceid=1421784",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7470,
+  "url": "https://www.zone-turf.fr/cheval/junko-1711714/",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7471,
+  "url": "https://www7.france-galop.com/Casaques/Tracking//20250629SAI07_last_times_fr.pdf",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7472,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-29-06-2025/reunion-saint-cloud-45082/course-grand-de-saint-335253.html",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7473,
+  "url": "https://media-cdn.incrowdsports.com/1bec1937-d676-46af-ae3f-cb1cb24720c2.pdf",
+  "title": "オーギュストロダン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "オーギュストロダン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7474,
+  "url": "https://www.skysports.com/racing/news/13185324/ascot-freddy-tylickis-horse-by-horse-guide-to-king-george-vi",
+  "title": "オーギュストロダン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "オーギュストロダン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7475,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202405081220241124/19",
+  "title": "オーギュストロダン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "オーギュストロダン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7476,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%83%86_(%E7%AB%B6%E8%B5%B0%E9%A6%AC)",
+  "title": "オーギュストロダン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "オーギュストロダン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7477,
+  "url": "https://japanracing.jp/en/japancup/news_results/news2024/pdf/241124-02.pdf",
+  "title": "オーギュストロダン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "オーギュストロダン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7478,
+  "url": "https://www.france-galop.com/en/content/2024-april-maiden-winners",
+  "title": "グランドスターズ 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "グランドスターズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7479,
+  "url": "https://www.attheraces.com/form/horse/Grand-Stars/3647022?raceid=1240563",
+  "title": "グランドスターズ 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "グランドスターズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7480,
+  "url": "https://www.canalturf.com:8443/resultats-PMU/2025-06-08/longchamp/373876_la-coupe.html",
+  "title": "グランドスターズ 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "グランドスターズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7481,
+  "url": "https://www.france-galop.com/en/content/sumbe-prix-morny-and-sumbe-pri-jean-romanet",
+  "title": "グランドスターズ 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "グランドスターズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7482,
+  "url": "https://en.wikipedia.org/wiki/Grande_Pr%C3%AAmio_Derby_Paulista",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7483,
+  "url": "https://hipismomundial.com/san-isidro-argentina-se-corre-el-sabado-el-kodigo-va-por-su-consagracion-definitiva-en-el-gran-premio-internacional-carlos-pellegrini-g1/2024/12/",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7484,
+  "url": "https://www.bloodhorse.com/horse-racing/race/arg/si/2024/12/14/14/carlos-pellegrini-internacional-g1t",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7485,
+  "url": "https://www.thoroughbreddailynews.com/black-type-analysis-classic-action-takes-centre-stage-at-chantilly/",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7486,
+  "url": "https://www.horise.com/horse/augustus/",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7487,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-07-09-2025/reunion-baden-baden-allemagne-45599/course-wettstar-de-339230.html",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7488,
+  "url": "https://www.deutscher-galopp.de/gr/news/?pageIdecf83086=29",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7489,
+  "url": "https://galopponline.de/wp-content/uploads/2025/09/vbStatistik282.pdf",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7490,
+  "url": "https://www.thoroughbreddailynews.com/bay-city-roller-makes-all-for-group-1-glory-in-munich/",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績の確認出典。"
+ },
+ {
+  "source_id": 7491,
+  "url": "https://www.nikkansports.com/keiba/news/202402050000815.html",
+  "title": "フォスターボンド 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "フォスターボンド",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "備考欄コメント・戦績集計の出典。"
+ },
+ {
+  "source_id": 7492,
+  "url": "https://www.nikkansports.com/keiba/news/202406300000436.html",
+  "title": "ニシノタンギー 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "ニシノタンギー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "備考欄コメント・戦績集計の出典。"
+ },
+ {
+  "source_id": 7493,
+  "url": "https://www.nikkansports.com/keiba/news/202605060002039.html",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "備考欄コメント・戦績集計の出典。"
+ },
+ {
+  "source_id": 7494,
+  "url": "https://japanracing.jp/en/japancup/news_results/news2023/231126.html",
+  "title": "イレジン 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "イレジン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "備考欄コメント・戦績集計の出典。"
+ },
+ {
+  "source_id": 7495,
+  "url": "https://www.hkjc.com/english/pressrelease/mcs01_showhtml.asp?SelType=NEWS&filename=20250808_161036_E_NEWS.htm",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "備考欄コメント・戦績集計の出典。"
+ },
+ {
+  "source_id": 7496,
+  "url": "https://racingnews.hkjc.com/english/2025/09/05/stars-from-abroad-set-the-locals-a-supreme-challenge-at-baden-baden/",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "備考欄コメント・戦績集計の出典。"
+ },
+ {
+  "source_id": 7497,
+  "url": "https://deturfunpoco.com/2024/11/30/se-inscribieron-ocho-extranjeros-para-la-ji2024/",
+  "title": "コールドハート 競走成績出典",
+  "target_type": "競走成績",
+  "target_ref": "コールドハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "備考欄コメント・戦績集計の出典。"
  }
 ]
