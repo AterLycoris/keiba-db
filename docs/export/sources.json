@@ -67088,5 +67088,745 @@
   "is_primary": 1,
   "captured_at": "2026-12-30",
   "note": "天候晴・芝稍重を確認。既存DBの山吹賞weather=曇と食い違うため、JRA・netkeibaの晴を採用した。"
+ },
+ {
+  "source_id": 6710,
+  "url": "https://db.netkeiba.com/horse/result/2023102820/",
+  "title": "ウイナーズナイン 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ウイナーズナイン 全6戦2勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全出走（競走除外含む）の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textはnullとし、秒差をhorse_race_notes本文に記した。既存DBレースはDBのrace_name・race_number・surface・distance_mを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。騎手名はnetkeibaの略記を正式名に展開した（石川裕紀→石川裕紀人、永島まな→永島まなみ、ルメール→C.ルメール、ムーア→R.ムーア、キングス→R.キングスコート、ビュイッ→W.ビュイック、モリス→L.モリス）。"
+ },
+ {
+  "source_id": 6711,
+  "url": "https://db.netkeiba.com/horse/result/2022104596/",
+  "title": "ガルダイア 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ガルダイア 全10戦1勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全出走（競走除外含む）の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textはnullとし、秒差をhorse_race_notes本文に記した。既存DBレースはDBのrace_name・race_number・surface・distance_mを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。騎手名はnetkeibaの略記を正式名に展開した（石川裕紀→石川裕紀人、永島まな→永島まなみ、ルメール→C.ルメール、ムーア→R.ムーア、キングス→R.キングスコート、ビュイッ→W.ビュイック、モリス→L.モリス）。"
+ },
+ {
+  "source_id": 6712,
+  "url": "https://db.netkeiba.com/horse/result/2021105647/",
+  "title": "ペッレグリーニ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ペッレグリーニ 全14戦2勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全出走（競走除外含む）の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textはnullとし、秒差をhorse_race_notes本文に記した。既存DBレースはDBのrace_name・race_number・surface・distance_mを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。騎手名はnetkeibaの略記を正式名に展開した（石川裕紀→石川裕紀人、永島まな→永島まなみ、ルメール→C.ルメール、ムーア→R.ムーア、キングス→R.キングスコート、ビュイッ→W.ビュイック、モリス→L.モリス）。"
+ },
+ {
+  "source_id": 6713,
+  "url": "https://db.netkeiba.com/horse/result/2020106439/",
+  "title": "ボーンイングランデ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ボーンイングランデ 全21戦2勝＋競走除外1件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全出走（競走除外含む）の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textはnullとし、秒差をhorse_race_notes本文に記した。既存DBレースはDBのrace_name・race_number・surface・distance_mを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。騎手名はnetkeibaの略記を正式名に展開した（石川裕紀→石川裕紀人、永島まな→永島まなみ、ルメール→C.ルメール、ムーア→R.ムーア、キングス→R.キングスコート、ビュイッ→W.ビュイック、モリス→L.モリス）。"
+ },
+ {
+  "source_id": 6714,
+  "url": "https://db.netkeiba.com/horse/result/2022104397/",
+  "title": "トッピボーン 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "トッピボーン 全5戦2勝＋競走除外1件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全出走（競走除外含む）の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textはnullとし、秒差をhorse_race_notes本文に記した。既存DBレースはDBのrace_name・race_number・surface・distance_mを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。騎手名はnetkeibaの略記を正式名に展開した（石川裕紀→石川裕紀人、永島まな→永島まなみ、ルメール→C.ルメール、ムーア→R.ムーア、キングス→R.キングスコート、ビュイッ→W.ビュイック、モリス→L.モリス）。"
+ },
+ {
+  "source_id": 6715,
+  "url": "https://db.netkeiba.com/horse/result/2022104533/",
+  "title": "チョングク 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "チョングク 全27戦1勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全出走（競走除外含む）の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textはnullとし、秒差をhorse_race_notes本文に記した。既存DBレースはDBのrace_name・race_number・surface・distance_mを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。騎手名はnetkeibaの略記を正式名に展開した（石川裕紀→石川裕紀人、永島まな→永島まなみ、ルメール→C.ルメール、ムーア→R.ムーア、キングス→R.キングスコート、ビュイッ→W.ビュイック、モリス→L.モリス）。"
+ },
+ {
+  "source_id": 6716,
+  "url": "https://www.nikkansports.com/keiba/news/202509280000214.html",
+  "title": "ウイナーズナイン2連勝「まだまだこれからの馬」横山武騎手はさらなる成長に期待／芙蓉S",
+  "target_type": "コメント",
+  "target_ref": "ウイナーズナイン 芙蓉S",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "横山武史騎手・小栗実師のコメント。2025-09-28掲載。"
+ },
+ {
+  "source_id": 6717,
+  "url": "https://www.nikkansports.com/keiba/news/202410060000445.html",
+  "title": "アエロリット半弟ガルダイアV！ゴール後も止まらず「能力はあるけど、乗りづらい」／新馬戦",
+  "target_type": "コメント",
+  "target_ref": "ガルダイア 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "C.ルメール騎手・国枝栄師のコメント。2024-10-06掲載。"
+ },
+ {
+  "source_id": 6718,
+  "url": "https://www.nikkansports.com/keiba/news/202503300000089.html",
+  "title": "ガルダイア、脚色衰えず2着「能力のある馬です」藤岡佑騎手は将来性に太鼓判／毎日杯",
+  "target_type": "コメント",
+  "target_ref": "ガルダイア 毎日杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "藤岡佑介騎手のコメント。2025-03-30掲載。"
+ },
+ {
+  "source_id": 6719,
+  "url": "https://www.jra.go.jp/keiba/thisweek/2025/0329_2/horse.html",
+  "title": "出走馬情報：毎日杯 今週の注目レース JRA",
+  "target_type": "分析記事",
+  "target_ref": "ガルダイア 京成杯・毎日杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "京成杯の折り合い・前半1000m58秒3と、デビュー戦のC.ルメール騎手コメントへの言及。"
+ },
+ {
+  "source_id": 6720,
+  "url": "https://www.chunichi.co.jp/article/844727?rct=race",
+  "title": "ペッレグリーニ、クビ差とらえる 手塚師は皐月賞トライアルに照準【東京9Rセントポーリア賞】",
+  "target_type": "コメント",
+  "target_ref": "ペッレグリーニ セントポーリア賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "R.キングスコート騎手・手塚貴久師のコメント。2024-01-28掲載。"
+ },
+ {
+  "source_id": 6721,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202504250000462.html",
+  "title": "「全部がうまく運べばダービーに間に合うかも」武豊騎手がトッピボーンに期待寄せる",
+  "target_type": "コメント",
+  "target_ref": "トッピボーン 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "武豊騎手のコメント。2025-04-25掲載。"
+ },
+ {
+  "source_id": 6722,
+  "url": "https://www.nikkansports.com/keiba/news/202505100000803.html",
+  "title": "1番人気トッピボーンは4着、武豊騎手「さすがにあまり伸びなかったね」／京都新聞杯",
+  "target_type": "コメント",
+  "target_ref": "トッピボーン 京都新聞杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "武豊騎手のコメントとレース内容。2025-05-10掲載。"
+ },
+ {
+  "source_id": 6723,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202408250000214.html",
+  "title": "チョングクが2歳世代最初の直線競馬を制す 小林脩「うまく立ち回ってくれた」／新潟3R",
+  "target_type": "コメント",
+  "target_ref": "チョングク 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "小林脩斗騎手のコメントとレース内容。2024-08-25掲載。"
+ },
+ {
+  "source_id": 6724,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202203030520221112/CF",
+  "title": "レース結果 2022年11月12日 福島5レース JRA",
+  "target_type": "レース結果",
+  "target_ref": "ボーンイングランデ 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "勝馬紹介で2020年4月5日生を確認。DB既存birth_dateはnullのため上書きしていない。"
+ },
+ {
+  "source_id": 6725,
+  "url": "https://db.netkeiba.com/horse/result/2021106785/",
+  "title": "競走成績 コスモエスメラルダ netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "コスモエスメラルダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全過去レースの着順・通過順位・上がり・単勝オッズ・人気・馬体重の出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6726,
+  "url": "https://db.netkeiba.com/horse/result/2023106694/",
+  "title": "競走成績 ノーウェアマン netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ノーウェアマン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全過去レースの着順・通過順位・上がり・単勝オッズ・人気・馬体重の出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6727,
+  "url": "https://db.netkeiba.com/horse/result/2023104676/",
+  "title": "競走成績 マテンロウゼロ netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "マテンロウゼロ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全過去レースの着順・通過順位・上がり・単勝オッズ・人気・馬体重の出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6728,
+  "url": "https://db.netkeiba.com/horse/result/2021100136/",
+  "title": "競走成績 ロードヴェスパー netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ロードヴェスパー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全過去レースの着順・通過順位・上がり・単勝オッズ・人気・馬体重の出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6729,
+  "url": "https://db.netkeiba.com/horse/result/2023105642/",
+  "title": "競走成績 オルフセン netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "オルフセン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全過去レースの着順・通過順位・上がり・単勝オッズ・人気・馬体重の出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6730,
+  "url": "https://db.netkeiba.com/horse/result/2021105552/",
+  "title": "競走成績 ロジルーラー netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ロジルーラー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全過去レースの着順・通過順位・上がり・単勝オッズ・人気・馬体重の出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6731,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30068400686",
+  "title": "競走馬情報 コスモエスメラルダ 地方競馬公式",
+  "target_type": "競走成績",
+  "target_ref": "コスモエスメラルダ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "地方移籍後の出走履歴・正式レース名の照合出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6732,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_flag=-1&k_pageNum=2&k_lineageLoginCode=30012401086",
+  "title": "競走馬情報 ロードヴェスパー 地方競馬公式",
+  "target_type": "競走成績",
+  "target_ref": "ロードヴェスパー",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "地方移籍後の出走履歴・正式レース名の照合出典。2026-12-30取得。"
+ },
+ {
+  "source_id": 6733,
+  "url": "https://www.nikkansports.com/keiba/news/202311050000546.html",
+  "title": "コスモエスメラルダ新馬勝ち 柴田大知騎手・畠山師コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "コスモエスメラルダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日刊スポーツ2023-11-05。柴田大知騎手「まだ遊び遊び。これから上がってくる」、畠山吉宏師「距離はもっとあった方がいい」。"
+ },
+ {
+  "source_id": 6734,
+  "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20251224-0023",
+  "title": "ホープフルS ノーウェアマン浅利師コメント スポニチアネックス",
+  "target_type": "コメント",
+  "target_ref": "ノーウェアマン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "スポニチアネックス／dメニューニュース2025-12-24。浅利英明師「追いかけるよりも、追われている方が頑張れるみたい」。"
+ },
+ {
+  "source_id": 6735,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20251226-OHT1T51125",
+  "title": "ホープフルS ノーウェアマン浅利師コメント スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "ノーウェアマン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "スポーツ報知／dメニューニュース2025-12-26。浅利英明師「馬もやる気になっています」。"
+ },
+ {
+  "source_id": 6736,
+  "url": "https://www.nikkansports.com/keiba/news/202512250000579.html",
+  "title": "ホープフルS ノーウェアマン浅利師コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ノーウェアマン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日刊スポーツ2025-12-25。浅利英明師「枠にはこだわりはなかった。引き続き体調はいい。現状の力は出せる」。"
+ },
+ {
+  "source_id": 6737,
+  "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20251228-0038",
+  "title": "ホープフルS戦い終えて マテンロウゼロ松永幹夫師コメント スポニチアネックス",
+  "target_type": "コメント",
+  "target_ref": "マテンロウゼロ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "スポニチアネックス／dメニューニュース2025-12-28。松永幹夫師「上手に競馬ができました。重賞を考えれば、よく頑張っています」。"
+ },
+ {
+  "source_id": 6738,
+  "url": "https://www.nikkansports.com/keiba/news/202401100000625.html",
+  "title": "京成杯 ロードヴェスパー横山和生騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ロードヴェスパー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日刊スポーツ2024-01-10。横山和生騎手「調教では気が抜けるようですが、レースではそんなに悪さを見せないようです」。"
+ },
+ {
+  "source_id": 6739,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20251223-OHT1T51116",
+  "title": "ホープフルS オルフセン相田助手コメント スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "オルフセン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "スポーツ報知／dメニューニュース2025-12-23。相田助手「大幅に緩さは残っているが、徐々に良くなっています。先々とんでもない馬になるかもしれません」。"
+ },
+ {
+  "source_id": 6740,
+  "url": "https://topics.smt.docomo.ne.jp/article/spaia/sports/spaia-column_33764",
+  "title": "オルフセン未勝利勝ち内容分析 SPAIA",
+  "target_type": "分析記事",
+  "target_ref": "オルフセン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "SPAIA／dメニューニュース2025-11-18。上がり33.6秒で馬群を割った内容の評価。"
+ },
+ {
+  "source_id": 6741,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260422-OHT1T51203",
+  "title": "オルフセン弥生賞回避・青葉賞へ スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "オルフセン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "スポーツ報知／dメニューニュース2026-04-22。フレグモーネで弥生賞回避、斎藤誠師コメント。実際はプリンシパルSに出走。"
+ },
+ {
+  "source_id": 6742,
+  "url": "https://www.nikkansports.com/keiba/news/202605060001340.html",
+  "title": "オルフセン白百合Sへ 日刊スポーツ",
+  "target_type": "レース記事",
+  "target_ref": "オルフセン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日刊スポーツ2026-05-06。プリンシパルS9着後に白百合Sへ向かう報道。"
+ },
+ {
+  "source_id": 6743,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202307160000240.html",
+  "title": "ロジルーラー初勝利 戸崎圭太騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ロジルーラー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日刊スポーツ2023-07-16。戸崎圭太騎手「1度使って良くなりそうだと思っていました。長いところで良さそうです」。"
+ },
+ {
+  "source_id": 6744,
+  "url": "http://www.nikkansports.com/keiba/news/202312250000308.html",
+  "title": "ロジルーラー稲垣師コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ロジルーラー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日刊スポーツ2023-12-25。稲垣幸雄師「気持ちも前向きで順調ですよ」。ホープフルS抽選組として。"
+ },
+ {
+  "source_id": 6745,
+  "url": "https://www.punters.com.au/horses/teutates_1065246/",
+  "title": "Punters Teutates/Ka Ying Generation 成績",
+  "target_type": "競走成績",
+  "target_ref": "カーインジェネレーション",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6746,
+  "url": "https://www.thoroughbreddailynews.com/saxon-warriors-brother-awarded-the-gallinule/",
+  "title": "TDN Gallinule Stakes 2023-05-28",
+  "target_type": "競走成績",
+  "target_ref": "カーインジェネレーション",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6747,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2023_J075",
+  "title": "HKJC Ka Ying Generation 馬プロフィール・成績",
+  "target_type": "競走成績",
+  "target_ref": "カーインジェネレーション",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6748,
+  "url": "https://www.racingzone.com.au/horse/992361-ensued/",
+  "title": "Racingzone Ensued 成績",
+  "target_type": "競走成績",
+  "target_ref": "エンスード",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6749,
+  "url": "https://racing.hkjc.com/en-us/local/information/horse?horseid=HK_2022_H452",
+  "title": "HKJC Ensued 馬プロフィール・成績",
+  "target_type": "競走成績",
+  "target_ref": "エンスード",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6750,
+  "url": "https://www.attheraces.com/form/horse/Gold-Phoenix/IRE/3280259",
+  "title": "At The Races Gold Phoenix フォーム",
+  "target_type": "競走成績",
+  "target_ref": "ゴールドフェニックス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6751,
+  "url": "https://www.americasbestracing.net/horses/gold-phoenix-ire",
+  "title": "America's Best Racing Gold Phoenix",
+  "target_type": "競走成績",
+  "target_ref": "ゴールドフェニックス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6752,
+  "url": "https://www.equibase.com/profiles/Results.cfm?type=Horse&refno=10510445&registry=T&rbt=TB",
+  "title": "Equibase Gold Phoenix プロフィール・成績",
+  "target_type": "競走成績",
+  "target_ref": "ゴールドフェニックス",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6753,
+  "url": "https://m.attheraces.com/us-racing-news/gold-phoenix-getting-a-vacation,-as-damato-targets-key-races-next-year",
+  "title": "DRF(At The Races転載) Gold Phoenix 放牧 2026-12-05",
+  "target_type": "競走成績",
+  "target_ref": "ゴールドフェニックス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6754,
+  "url": "https://www.bloodhorse.com/horse-racing/articles/296292/gold-phoenix-glitters-once-again-at-del-mar-in-turf-cup",
+  "title": "BloodHorse Gold Phoenix ハリウッドターフC 2026-11-27",
+  "target_type": "競走成績",
+  "target_ref": "ゴールドフェニックス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6755,
+  "url": "https://www.americasbestracing.net/horses/tawny-port",
+  "title": "America's Best Racing Tawny Port",
+  "target_type": "競走成績",
+  "target_ref": "トーニーポート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6756,
+  "url": "https://www.attheraces.com/form/horse/Tawny-Port/USA/3378235?raceid=1380870",
+  "title": "At The Races Tawny Port フォーム",
+  "target_type": "競走成績",
+  "target_ref": "トーニーポート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6757,
+  "url": "https://www.brisnet.com/racing/news/channel-maker-wires-bowling-green-mullen-to-hospital-after-rebels-romance-spill/",
+  "title": "BRISnet ボウリンググリーンS 2023-07-30",
+  "target_type": "競走成績",
+  "target_ref": "トーニーポート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6758,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10599784",
+  "title": "BloodHorse Tawny Port 馬カード",
+  "target_type": "競走成績",
+  "target_ref": "トーニーポート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6759,
+  "url": "https://www.attheraces.com/form/horse/Hill-Road/3655804?raceid=1635966",
+  "title": "At The Races Hill Road フォーム",
+  "target_type": "競走成績",
+  "target_ref": "ヒルロード",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6760,
+  "url": "https://www.americasbestracing.net/horses/hill-road",
+  "title": "America's Best Racing Hill Road",
+  "target_type": "競走成績",
+  "target_ref": "ヒルロード",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6761,
+  "url": "https://www.thoroughbreddailynews.com/kameko-colt-wimbledon-hawkeye-outlasts-burnham-square-in-nashville-derby/",
+  "title": "TDN ナッシュビルダービー 2025-08-30",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6762,
+  "url": "https://www.breederscup.com/horses/wimbledon-hawkeye-gb-contender-2024",
+  "title": "Breeders' Cup Wimbledon Hawkeye 2024年紹介",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6763,
+  "url": "https://www.thoroughbreddailynews.com/kamekos-wimbledon-hawkeye-makes-black-type-breakthrough-in-the-royal-lodge/",
+  "title": "TDN ロイヤルロッジS 2024-09-28",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6764,
+  "url": "https://www.horseracingnation.com/horse/Wimbledon_Hawkeye",
+  "title": "Horse Racing Nation Wimbledon Hawkeye",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6765,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/11158787",
+  "title": "BloodHorse Wimbledon Hawkeye 馬カード",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6766,
+  "url": "https://www.attheraces.com/bahrain/horse-by-horse-guide-bahrain-international-trophy",
+  "title": "At The Races バーレーン国際トロフィー 馬別ガイド",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6767,
+  "url": "https://www.thoroughbreddailynews.com/hotazhell-wins-irish-champion-thriller-constitution-river-third/",
+  "title": "TDN アイリッシュチャンピオンS 2026-09-12",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6768,
+  "url": "https://www.sportinglife.com/racing/news/rest-of-longchamp-saturday-review-as-amy-murphy-wins-with-jabracadabra/234626",
+  "title": "Sporting Life プランスドランジュ賞 2026-10-03",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6769,
+  "url": "https://tenfurlongsmagazine.com/index.php/reviews/royal-champion-retains-bahrain-international-trophy",
+  "title": "Ten Furlongs Magazine バーレーン国際トロフィー 2026-11-13",
+  "target_type": "競走成績",
+  "target_ref": "ウィンブルドンホークアイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "第39弾C班で各馬の過去レース・プロフィール確認に使用。馬番未確認のレースはodds行を作らず、単勝オッズはhorse_race_notes本文に記した。"
+ },
+ {
+  "source_id": 6770,
+  "url": "https://www.zone-turf.fr/cheval/silawi-1797384/",
+  "title": "Silawi 競走成績 Zone-Turf",
+  "target_type": "競走成績",
+  "target_ref": "シラウィ フランス・カタール・サウジ・英国・米国・ドイツ戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場・斤量・騎手・単勝オッズ・着差。Cordeは枠順であり馬番ではないためhorse_numberには使っていない。2024年秋2戦とヤスミーンカップ詳細は同ページに無く未確認。"
+ },
+ {
+  "source_id": 6771,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10809866",
+  "title": "Silawi 馬カード BloodHorse",
+  "target_type": "通算成績",
+  "target_ref": "シラウィ 全33戦4勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別集計（2歳2戦・3歳9戦1勝・4歳9戦・5歳7戦3勝・6歳6戦）で総数を確認。"
+ },
+ {
+  "source_id": 6772,
+  "url": "https://www.breederscup.com/horses/silawi-ire?ht=entries&race=juvenile",
+  "title": "Silawi プロフィール Breeders Cup",
+  "target_type": "競走成績",
+  "target_ref": "シラウィ ヤスミーンカップ・去勢移籍",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2025-01-02ヤスミーンカップ着外と去勢・移籍の経緯。"
+ },
+ {
+  "source_id": 6773,
+  "url": "https://www.attheraces.com/form/horse/Leffard/FR/3733423?raceid=1611861",
+  "title": "Leffard 全成績 At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ルファール 全11戦3勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場・斤量（ストーン換算）・SP・着差。括弧内は枠順で馬番ではない。"
+ },
+ {
+  "source_id": 6774,
+  "url": "https://www.attheraces.com/form/horse/Aventure/IRE/3578138?raceid=1623138",
+  "title": "Aventure 全成績 At The Races",
+  "target_type": "競走成績",
+  "target_ref": "アヴァンチュール 全18戦8勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場・斤量（ストーン換算）・SP・着差。括弧内は枠順で馬番ではない。"
+ },
+ {
+  "source_id": 6775,
+  "url": "http://ja.wikipedia.org/wiki/アロヒアリイ",
+  "title": "アロヒアリイ Wikipedia",
+  "target_type": "競走成績",
+  "target_ref": "アロヒアリイ 全7戦2勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "netkeiba・JBIS・Racing Post・France Galopを出典とする戦績表。凱旋門賞の枠・オッズ・人気はDBと食い違いDB値を転記した。"
+ },
+ {
+  "source_id": 6776,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/nahraan-gb/11171683",
+  "title": "Nahraan 馬カード BloodHorse",
+  "target_type": "通算成績",
+  "target_ref": "ナフラーン 全8戦3勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "重賞・リステッド成績と勝ち時計。"
+ },
+ {
+  "source_id": 6777,
+  "url": "https://www.attheraces.com/form/horse/Uthred/FR/3764136?raceid=1541797",
+  "title": "Uthred 全成績 At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ウスレッド 全9戦3勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場・斤量（ストーン換算）・SP・着差。括弧内は枠順で馬番ではない。"
+ },
+ {
+  "source_id": 6778,
+  "url": "https://www.thoroughbreddailynews.com/silawi-steals-the-canadian-international-on-the-front-end/",
+  "title": "Silawi カナディアンインターナショナル TDN 2025-10-04",
+  "target_type": "レース報道",
+  "target_ref": "シラウィ 2025-10-04",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "逃げ切り・コースレコード・単勝10/1。"
+ },
+ {
+  "source_id": 6779,
+  "url": "https://database.grandeippicaitaliana.it/partenti/corsa/G/IT10/2026-10-25/546",
+  "title": "ジョッキークラブ大賞公式結果 Grande Ippica Italiana",
+  "target_type": "レース結果",
+  "target_ref": "シラウィ 2026-10-25",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "馬番7・斤量59・単勝8.85・着差。"
+ },
+ {
+  "source_id": 6780,
+  "url": "https://www.thoroughbreddailynews.com/emotions-run-high-as-leffard-wins-the-grand-prix-de-paris-for-rouget/",
+  "title": "Leffard パリ大賞 TDN 2025-07-13",
+  "target_type": "レース報道",
+  "target_ref": "ルファール 2025-07-13",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "短アタマ差のGⅠ勝利。"
+ },
+ {
+  "source_id": 6781,
+  "url": "https://www.thoroughbreddailynews.com/super-smooth-aventure-gets-her-group-1-in-the-vermeille/",
+  "title": "Aventure ヴェルメイユ賞 TDN 2025-09-07",
+  "target_type": "レース報道",
+  "target_ref": "アヴァンチュール 2025-09-07",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "GⅠ初制覇と調教師コメント。"
+ },
+ {
+  "source_id": 6782,
+  "url": "https://jra.jp/news/202508/081702.html",
+  "title": "アロヒアリイ ギヨームドルナノ賞 JRA",
+  "target_type": "レース結果",
+  "target_ref": "アロヒアリイ 2025-08-16",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "JRA公式結果。"
+ },
+ {
+  "source_id": 6783,
+  "url": "https://www.sportinglife.com/racing/results/2025-05-27/wolverhampton/859471/attheracescommarketmovers-novice-stakes-gbb-race",
+  "title": "Nahraan デビュー戦 Sporting Life",
+  "target_type": "レース結果",
+  "target_ref": "ナフラーン 2025-05-27",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "馬番9・SP12/1・道中評。オールウェザーのためsurface null。"
  }
 ]
