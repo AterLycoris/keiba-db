@@ -6,7 +6,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 5,1,13,6,2:33.9,1,37.3,6-6-7-7,,2026-12-28T11:58:00+09:00,https://jra.jp/datafile/seiseki/g1/arima/result/arima2026.html,2026-12-28T09:53:43+09:00,2026-12-28T11:59:40+09:00
 6,2,84,1,1:35.4,,35.2,10-12,,2026-12-30,https://db.netkeiba.com/horse/result/2020103307/,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
 7,2,39,2,1:35.5,1/2,35.7,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
-8,2,152,3,1:35.6,1/2,36.0,6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+8,2,152,3,1:35.6,1/2,36.0,6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 9,2,204,4,1:35.7,3/4,35.6,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
 10,2,58,5,1:36.2,3,36.7,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
 11,2,214,6,1:36.2,ハナ,36.9,3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
@@ -21,11 +21,11 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 20,2,88,15,1:37.8,ハナ,37.8,7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
 21,2,181,16,1:39.1,8,39.5,4-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/feb/result/feb2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
 22,3,95,1,1:06.3,,32.4,10-10,,2026-12-30,https://db.netkeiba.com/horse/result/2019101700/,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
-23,3,271,2,1:06.6,２,32.5,13-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
-24,3,40,3,1:06.6,クビ,33.2,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
-25,3,189,4,1:06.7,アタマ,33.2,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+23,3,271,2,1:06.6,２,32.5,13-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
+24,3,40,3,1:06.6,クビ,33.2,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
+25,3,189,4,1:06.7,アタマ,33.2,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 26,3,267,5,1:07.0,２,33.4,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
-27,3,173,6,1:07.1,１／２,32.7,14-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
+27,3,173,6,1:07.1,１／２,32.7,14-15,,2026-12-30,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 28,3,151,7,1:07.2,クビ,33.0,14-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
 29,3,56,8,1:07.2,クビ,33.5,8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
 30,3,231,9,1:07.3,３／４,32.8,16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takamatsu/result/takamatsu2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
@@ -55,7 +55,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 54,4,3,15,2:08.4,大差,45.4,3-3-3-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/osaka/result/osaka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:03:18+09:00
 55,5,135,1,1:31.5,,33.7,9-9,,2026-12-30,https://db.netkeiba.com/horse/result/2023106920/,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
 56,5,75,2,1:31.9,２ 1/2,34.4,5-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
-57,5,122,3,1:32.0,３／４,33.7,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+57,5,122,3,1:32.0,３／４,33.7,17-17,,2026-12-30,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 58,5,18,4,1:32.1,クビ,34.7,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 59,5,28,5,1:32.1,アタマ,33.8,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 60,5,174,6,1:32.1,クビ,34.1,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
@@ -63,7 +63,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 62,5,53,8,1:32.3,１／２,34.3,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 63,5,168,9,1:32.3,クビ,34.4,11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
 64,5,111,10,1:32.6,１ 1/2,35.1,5-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
-65,5,259,11,1:32.6,クビ,34.4,16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+65,5,259,11,1:32.6,クビ,34.4,16-16,,2026-12-30,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 66,5,160,12,1:32.8,１,35.0,9-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 67,5,132,13,1:32.8,クビ,34.7,13-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 68,5,264,14,1:33.0,１,35.8,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
@@ -73,19 +73,19 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 72,5,278,18,1:34.5,５,37.3,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/ouka/result/ouka2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 73,6,13,1,1:56.5,,34.2,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 74,6,255,2,1:56.7,3/4,34.4,2-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T23:10:39+09:00
-75,6,245,3,1:56.8,3/4,33.8,10-9-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+75,6,245,3,1:56.8,3/4,33.8,10-9-9-8,,2026-12-30,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 76,6,24,4,1:56.8,クビ,34.2,5-5-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 77,6,201,5,1:57.0,1 1/4,33.4,17-16-15-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 78,6,89,6,1:57.0,ハナ,34.1,8-6-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
-79,6,78,7,1:57.0,ハナ,33.6,13-14-13-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+79,6,78,7,1:57.0,ハナ,33.6,13-14-13-10,,2026-12-30,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 80,6,254,8,1:57.1,1/2,34.2,6-6-7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 81,6,96,9,1:57.3,1 1/4,33.9,13-13-13-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 82,6,228,10,1:57.5,1,33.8,15-17-17-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 83,6,15,11,1:57.5,アタマ,33.6,18-18-18-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 84,6,143,12,1:57.5,クビ,34.0,15-14-15-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
-85,6,70,13,1:57.6,クビ,35.0,3-3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+85,6,70,13,1:57.6,クビ,35.0,3-3-3-3,,2026-12-30,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 86,6,190,14,1:57.8,1 1/4,34.5,12-12-11-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
-87,6,25,15,1:57.9,1/2,35.4,3-3-3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+87,6,25,15,1:57.9,1/2,35.4,3-3-3-3,,2026-12-30,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 88,6,21,16,1:58.0,3/4,35.2,6-6-6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 89,6,284,17,1:58.0,ハナ,34.8,8-9-11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 90,6,30,18,1:58.8,5,35.8,10-9-9-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/satsuki/result/satsuki2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
@@ -106,16 +106,16 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 105,7,48,15,3:16.3,１ 1/2,37.4,3-4-5-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/haruten/result/haruten2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 106,8,277,1,1:31.5,,33.3,14-14,,2026-12-30,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
 107,8,23,2,1:31.5,ハナ,33.5,11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
-108,8,25,3,1:31.7,1 1/4,34.2,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+108,8,25,3,1:31.7,1 1/4,34.2,7-7,,2026-12-30,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 109,8,285,4,1:31.9,1 1/2,34.1,10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
-110,8,148,5,1:32.0,1/2,34.8,4-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+110,8,148,5,1:32.0,1/2,34.8,4-5,,2026-12-30,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 111,8,268,6,1:32.0,クビ,35.0,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T23:10:39+09:00
 112,8,101,7,1:32.1,アタマ,34.8,6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 113,8,32,8,1:32.2,1/2,34.2,13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
-114,8,43,9,1:32.2,ハナ,33.7,15-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+114,8,43,9,1:32.2,ハナ,33.7,15-16,,2026-12-30,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 115,8,185,10,1:32.3,3/4,33.5,16-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 116,8,76,11,1:32.3,アタマ,34.6,11-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
-117,8,70,12,1:32.4,クビ,35.0,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+117,8,70,12,1:32.4,クビ,35.0,7-7,,2026-12-30,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 118,8,131,13,1:32.4,クビ,34.9,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 119,8,59,14,1:32.5,クビ,34.2,17-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 120,8,202,15,1:33.1,3 1/2,34.3,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
@@ -124,7 +124,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 123,8,180,18,1:33.7,1,36.7,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/nmc/result/nmc2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 124,9,55,1,1:30.9,,33.0,6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
 125,9,67,2,1:31.1,1 1/4,33.1,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
-126,9,77,3,1:31.4,1 1/2,33.1,8-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
+126,9,77,3,1:31.4,1 1/2,33.1,8-10,,2026-12-30,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 127,9,50,4,1:31.4,ハナ,34.1,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 128,9,83,5,1:31.4,アタマ,32.9,11-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
 129,9,176,6,1:31.5,3/4,34.1,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/victoria/result/victoria2026.html,2026-12-28T11:07:55+09:00,2026-12-28T16:00:35+09:00
@@ -165,7 +165,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 164,11,228,5,2:23.0,1,33.4,3-4-8-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 165,11,30,6,2:23.1,1/2,33.1,13-10-17-15,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 166,11,255,7,2:23.1,ハナ,34.6,2-2-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T23:10:39+09:00
-167,11,245,8,2:23.1,ハナ,33.8,3-3-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+167,11,245,8,2:23.1,ハナ,33.8,3-3-6-5,,2026-12-30,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 168,11,86,9,2:23.1,アタマ,33.6,6-9-9-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 169,11,24,10,2:23.2,3/4,33.9,3-4-4-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 170,11,19,11,2:23.3,1/2,33.2,17-17-15-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
@@ -173,14 +173,14 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 172,11,239,13,2:23.7,クビ,34.9,1-1-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 173,11,49,14,2:23.7,クビ,34.7,6-6-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 174,11,81,15,2:24.2,2 1/2,34.4,9-6-9-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
-175,11,78,16,2:24.2,ハナ,34.4,11-10-12-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+175,11,78,16,2:24.2,ハナ,34.4,11-10-12-11,,2026-12-30,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 176,11,112,17,2:24.2,ハナ,34.1,15-14-17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 177,11,124,18,2:24.6,2 1/2,34.7,13-14-12-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/derby/result/derby2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 178,12,106,1,1:32.1,,33.9,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
-179,12,288,2,1:32.1,クビ,34.2,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
-180,12,71,2,1:32.1,同着,33.0,8-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+179,12,288,2,1:32.1,クビ,34.2,1-1,,2026-12-30,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
+180,12,71,2,1:32.1,同着,33.0,8-9,,2026-12-30,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 181,12,139,4,1:32.1,クビ,33.7,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
-182,12,189,5,1:32.2,クビ,33.4,6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+182,12,189,5,1:32.2,クビ,33.4,6-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 183,12,57,6,1:32.3,1/2,33.3,8-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 184,12,275,7,1:32.6,2,33.9,4-4,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 185,12,167,8,1:32.7,クビ,33.4,11-11,,2026-12-28,https://jra.jp/datafile/seiseki/g1/yasuda/result/yasuda2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
@@ -212,11 +212,11 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 211,13,110,17,2:15.3,3/4,38.0,3-3-5-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 212,13,225,,,,,10-10-14-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/takara/result/takara2026.html,2026-12-28T11:07:55+09:00,2026-12-28T19:42:21+09:00
 213,14,195,1,1:09.2,,35.6,1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
-214,14,288,2,1:09.2,クビ,35.3,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+214,14,288,2,1:09.2,クビ,35.3,3-3,,2026-12-30,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 215,14,90,3,1:09.2,ハナ,35.2,5-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 216,14,135,4,1:09.4,1 1/4,35.1,10-10,,2026-12-30,https://db.netkeiba.com/horse/result/2023106920/,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
-217,14,271,5,1:09.6,1 1/4,35.0,14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
-218,14,40,6,1:09.6,クビ,35.6,5-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+217,14,271,5,1:09.6,1 1/4,35.0,14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
+218,14,40,6,1:09.6,クビ,35.6,5-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 219,14,56,7,1:09.7,クビ,35.2,14-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 220,14,127,8,1:09.7,アタマ,35.6,7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 221,14,213,8,1:09.7,同着,35.9,3-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
@@ -225,7 +225,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 224,14,203,12,1:09.9,3/4,36.2,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 225,14,267,13,1:10.6,4,36.0,14-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
 226,14,260,14,1:10.8,1 1/4,36.5,10-10,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
-227,14,189,15,1:11.9,7,37.8,7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
+227,14,189,15,1:11.9,7,37.8,7-8,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 228,14,205,16,1:12.6,4,38.2,13-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/sprint/result/sprint2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:56:52+09:00
 229,15,240,1,1:56.1,,34.5,5-5-5-4,,2026-12-30,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
 230,15,75,2,1:56.1,クビ,35.2,3-2-2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/shuka/result/shuka2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
@@ -286,7 +286,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 285,18,140,5,2:15.1,クビ,35.0,2-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 286,18,291,6,2:15.2,クビ,34.8,1-2-2-3,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 287,18,128,7,2:15.3,1/2,34.5,8-8-7-6,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
-288,18,77,8,2:15.3,ハナ,34.7,6-6-5-5,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+288,18,77,8,2:15.3,ハナ,34.7,6-6-5-5,,2026-12-30,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 289,18,108,9,2:15.3,ハナ,34.0,14-13-13-14,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 290,18,80,10,2:15.3,アタマ,34.3,8-9-8-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 291,18,14,11,2:15.3,クビ,33.6,16-16-16-16,,2026-12-28,https://jra.jp/datafile/seiseki/g1/eliza/result/eliza2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
@@ -302,7 +302,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 301,19,135,3,1:31.9,クビ,33.5,6-5,,2026-12-30,https://db.netkeiba.com/horse/result/2023106920/,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
 302,19,57,4,1:31.9,アタマ,32.8,17-17,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 303,19,133,5,1:32.0,3/4,32.6,18-18,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
-304,19,71,6,1:32.1,1/2,33.5,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+304,19,71,6,1:32.1,1/2,33.5,10-9,,2026-12-30,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 305,19,277,7,1:32.3,1,33.9,5-5,,2026-12-30,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:53:42+09:00
 306,19,41,8,1:32.3,ハナ,33.5,13-12,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 307,19,126,9,1:32.4,1/2,33.6,12-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
@@ -311,7 +311,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 310,19,44,12,1:32.4,アタマ,33.8,10-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 311,19,83,13,1:32.6,1 1/4,33.6,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 312,19,194,14,1:32.7,クビ,34.1,7-9,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
-313,19,288,15,1:32.7,アタマ,34.4,3-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
+313,19,288,15,1:32.7,アタマ,34.4,3-2,,2026-12-30,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 314,19,26,16,1:32.7,クビ,34.2,7-7,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 315,19,33,17,1:33.0,1 1/2,34.1,13-13,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-28T15:52:45+09:00
 316,19,106,18,1:33.5,3 1/2,35.3,2-2,,2026-12-28,https://jra.jp/datafile/seiseki/g1/mile/result/mile2026.html,2026-12-28T11:07:55+09:00,2026-12-30T18:50:14+09:00
@@ -345,7 +345,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 344,21,238,10,1:51.1,1/2,36.9,3-3-3-3,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
 345,21,63,11,1:51.2,クビ,36.1,15-15-16-13,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
 346,21,289,12,1:51.5,2,36.6,12-11-13-13,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
-347,21,152,13,1:51.6,クビ,37.3,5-6-5-3,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
+347,21,152,13,1:51.6,クビ,37.3,5-6-5-3,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-30T18:58:55+09:00
 348,21,182,14,1:51.8,1 1/2,36.8,15-15-15-13,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
 349,21,184,15,1:51.8,クビ,37.0,12-13-13-16,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
 350,21,262,16,1:53.8,大差,39.5,3-3-5-9,,2026-12-28,https://pc.keibalab.jp/db/race/202612060711/raceresult.html,2026-12-28T11:07:55+09:00,2026-12-28T15:48:25+09:00
@@ -646,7 +646,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1102,193,49,5,2:26.0,ハナ,33.6,11-11-11-8,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
 1103,193,86,6,2:26.2,3/4,34.1,5-5-6-4,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
 1104,193,364,7,2:26.3,3/4,34.2,3-3-3-4,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
-1105,193,78,8,2:26.3,クビ,33.7,8-8-9-11,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
+1105,193,78,8,2:26.3,クビ,33.7,8-8-9-11,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-30T18:58:55+09:00
 1106,193,366,9,2:26.6,1 1/2,34.4,2-2-3-7,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
 1107,193,114,10,2:26.8,1 1/4,34.8,7-5-5-3,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
 1108,193,367,11,2:27.0,1 1/2,34.6,3-3-6-8,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/088.html,2026-12-28T18:23:44+09:00,2026-12-28T18:23:44+09:00
@@ -727,8 +727,8 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1190,178,359,7,3:03.8,3 1/2,36.0,8-8-5-3,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/032.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1191,178,404,8,3:03.9,1/2,35.7,10-10-9-8,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/032.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1193,178,405,10,3:05.4,6,37.1,3-3-5-10,,2026-12-28,https://own.jra.jp/datafile/seiseki/replay/2026/032.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
-1195,177,245,2,2:00.3,3/4,35.4,5-5-5-5,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
-1196,177,25,3,2:00.3,クビ,35.6,3-3-3-2,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
+1195,177,245,2,2:00.3,3/4,35.4,5-5-5-5,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-30T18:58:55+09:00
+1196,177,25,3,2:00.3,クビ,35.6,3-3-3-2,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-30T18:58:55+09:00
 1197,177,409,4,2:00.5,1,35.5,7-6-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1198,177,410,5,2:00.5,クビ,35.0,10-10-10-10,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
 1199,177,408,6,2:00.6,3/4,35.6,7-6-6-5,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2026/026.html,2026-12-28T18:28:00+09:00,2026-12-28T18:28:00+09:00
@@ -1326,7 +1326,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 1855,97,687,4,,6 1/2,37.21,3-3-4-6-6,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf,2026-12-28T19:07:31+09:00,2026-12-28T19:42:21+09:00
 1856,97,684,5,,,37.39,6-6-6-4-5,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf,2026-12-28T19:07:31+09:00,2026-12-28T19:42:21+09:00
 1857,97,688,6,,,38.85,1-1-1-1-4,,2026-12-28,https://www7.france-galop.com/Casaques/Tracking//20241020LON03_last_times_fr.pdf,2026-12-28T19:07:31+09:00,2026-12-28T19:42:21+09:00
-1858,93,77,1,1:59.9,,33.5,7-6-6-6,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/084.html,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
+1858,93,77,1,1:59.9,,33.5,7-6-6-6,,2026-12-30,https://jra.jp/datafile/seiseki/replay/2024/084.html,2026-12-28T19:11:32+09:00,2026-12-30T18:58:55+09:00
 1859,93,690,2,2:00.1,1 1/2,34.3,3-3-3-2,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/084.html,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
 1860,93,140,3,2:00.1,アタマ,35.8,1-1-1-1,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/084.html,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
 1861,93,691,4,2:00.2,1/2,34.2,5-5-4-4,,2026-12-28,https://jra.jp/datafile/seiseki/replay/2024/084.html,2026-12-28T19:11:32+09:00,2026-12-28T19:11:32+09:00
@@ -1715,7 +1715,7 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 2394,220,907,1,1:51.6,,37.5,4-4-4-4,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2395,220,956,2,1:52.3,3.1/2,38.7,1-1-1-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2396,220,158,3,1:52.5,3/4,38.7,3-3-2-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
-2397,220,152,4,1:52.5,アタマ,38.7,2-2-2-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
+2397,220,152,4,1:52.5,アタマ,38.7,2-2-2-1,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-30T18:58:55+09:00
 2398,220,866,5,1:53.2,3.1/2,39.0,5-5-4-5,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2399,220,906,6,1:53.9,3.1/2,38.7,8-8-8-8,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
 2400,220,960,7,1:54.4,2.1/2,39.6,6-6-6-6,,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,2026-12-28T19:53:23+09:00,2026-12-28T19:53:23+09:00
@@ -3608,3 +3608,195 @@ result_id,race_id,horse_id,finish,time_text,margin_text,last3f,passing_text,note
 4416,1359,23,1,1:35.7,,33.9,,,2026-12-30,https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023105267/DB,2026-12-30T18:53:42+09:00,2026-12-30T18:53:42+09:00
 4417,1360,23,1,1:34.1,,33.7,,,2026-12-30,https://www.jra.go.jp/JRADB/accessU.html?CNAME=pw01dud102023105267/DB,2026-12-30T18:53:42+09:00,2026-12-30T18:53:42+09:00
 4419,1361,23,5,1:35.27,,35.77,,,2026-12-30,https://www.nikkansports.com/keiba/news/202611010000028.html,2026-12-30T18:53:42+09:00,2026-12-30T18:53:42+09:00
+4420,90,152,1,1:53.2,,37.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4421,1397,152,1,1:51.2,,36.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4422,1398,152,1,1:52.6,,36.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4423,1399,152,1,1:52.2,,36.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4424,1400,152,1,1:50.0,,37.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4425,1401,152,2,2:07.0,,40.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4426,977,152,1,1:47.5,,36.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4427,961,152,1,1:50.2,,37.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9C%E3%83%B3%E3%83%89,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4431,1402,271,2,2:03.4,,34.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4432,1403,271,1,1:50.3,,34.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4433,497,271,6,1:48.7,,34.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4434,1404,271,1,1:35.4,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4435,1405,271,1,1:32.6,,33.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4436,1406,271,2,1:32.0,,33.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4437,1407,271,1,1:33.6,,33.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4438,1408,271,7,1:33.6,,33.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4439,1409,271,1,1:20.3,,32.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4440,407,271,6,1:32.0,,33.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4441,1410,271,2,1:31.6,,33.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4442,505,271,9,1:33.0,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4443,574,271,15,1:50.9,,37.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4444,1411,271,2,1:19.7,,32.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4445,642,271,14,1:33.2,,33.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4446,1412,271,9,1:32.8,,32.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4447,490,271,3,1:32.5,,34.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4448,411,271,16,1:21.0,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4449,1413,271,7,1:08.0,,32.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4450,1414,271,4,1:18.9,,32.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4451,414,271,15,1:33.9,,35.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4452,739,271,9,1:19.3,,33.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4453,1415,271,2,1:19.9,,32.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4454,417,271,8,1:32.5,,32.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4456,1258,271,16,1:09.5,,34.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4458,1259,271,6,1:09.2,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%83%E3%83%89%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%BC%E3%83%B4,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4459,1416,40,2,1:51.4,,33.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4460,1417,40,1,1:49.5,,35.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4461,1418,40,7,1:36.4,,33.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4462,1419,40,2,2:03.3,,34.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4463,1420,40,6,1:47.6,,34.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4464,1421,40,8,2:04.0,,37.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4465,1422,40,1,1:50.0,,34.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4466,1423,40,4,2:01.6,,36.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4467,1424,40,17,2:26.2,,36.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4468,1425,40,5,2:00.9,,35.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4469,1426,40,1,1:47.6,,35.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4470,1427,40,4,1:49.3,,35.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4471,1428,40,2,1:33.4,,35.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4472,1429,40,1,1:31.8,,34.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4473,1430,40,,,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4474,1431,40,6,1:34.3,,35.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4475,1432,40,1,1:33.6,,33.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4476,1433,40,1,1:32.9,,34.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4477,1434,40,1,1:33.3,,32.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4478,1435,40,12,1:33.4,,34.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4479,1436,40,1,1:31.8,,34.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4480,1437,40,6,1:37.55,,39.24,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4481,407,40,8,1:32.1,,34.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4482,641,40,5,1:45.6,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4483,1438,40,11,1:33.17,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4484,1439,40,2,1:32.3,,34.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4485,409,40,4,1:09.6,,34.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4486,642,40,14,1:33.3,,34.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4487,1440,40,6,1:20.8,,35.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4488,1441,40,2,1:07.8,,34.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4489,1245,40,3,1:08.6,,35.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4490,1247,40,2,1:07.87,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4491,1183,40,5,1:08.4,,34.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4492,1218,40,1,1:06.9,,33.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4493,1219,40,11,1:09.9,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4495,1442,40,3,1:08.0,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%8D%E3%83%AA%E3%82%A2%E3%83%B3,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4497,1443,189,1,1:09.7,,34.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4498,1444,189,1,1:21.2,,33.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4499,734,189,12,1:35.8,,35.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4500,1445,189,4,1:21.1,,34.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4501,737,189,1,1:31.7,,34.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4502,1183,189,1,1:08.2,,33.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4503,1446,189,5,1:32.3,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4504,1447,189,5,,,,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4507,1442,189,2,1:07.9,,33.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%A3%E3%82%BF%E3%83%AF%E3%83%BC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4509,1448,173,3,1:36.1,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4510,1449,173,1,1:10.8,,36.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4511,1450,173,1,1:07.9,,33.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4512,1451,173,2,1:21.2,,34.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4513,1452,173,5,1:34.3,,34.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4514,1453,173,2,1:19.9,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4515,1454,173,3,1:33.0,,33.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4516,1455,173,1,1:07.2,,34.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4517,1456,173,3,1:07.1,,33.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4518,1457,173,5,1:08.0,,34.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4519,1458,173,1,1:07.3,,32.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4520,1459,173,2,1:11.6,,35.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4521,1460,173,8,1:32.9,,33.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4522,1461,173,1,1:09.9,,35.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4523,1462,173,3,1:08.2,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4524,1463,173,2,1:20.3,,33.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4525,409,173,2,1:08.9,,33.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4526,1212,173,5,1:08.3,,34.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4527,1213,173,3,1:07.1,,33.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4528,411,173,1,1:20.1,,33.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4529,1215,173,2,1:08.0,,33.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4530,1464,173,8,1:07.2,,33.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4531,1218,173,3,1:07.2,,32.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4532,1469,173,2,1:19.0,,33.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%A0%E3%83%A9%E3%82%AF%E3%83%AC%E3%82%A2,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4534,1507,122,2,1:23.4,1/2,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103434/64,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4535,1468,122,1,1:34.6,,36.1,3-2-2,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103434/64,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4536,1339,122,2,1:32.9,１ 1/2,33.8,6-6,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103434/64,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4538,1349,122,10,2:05.4,,38.4,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103434/64,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4539,693,122,6,1:33.7,ハナ,33.6,4-4,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023103434/64,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4540,1465,259,1,1:29.4,,35.2,4-2-2,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023105312/0B,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4541,1467,259,1,1:20.5,,34.2,1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023105312/0B,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4542,1470,259,1,1:20.7,,34.2,1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023105312/0B,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4544,399,259,14,1:32.2,クビ,35.3,1-1-1,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023105312/0B,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4545,1472,259,1,1:06.7,,32.8,10-10,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023105312/0B,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4546,1190,259,3,1:08.4,,,,,2026-12-30,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023105312/0B,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4547,1466,245,1,1:51.5,,33.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%92%E3%82%B9%E3%82%A2%E3%83%89%E3%83%A9%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4548,1352,245,3,1:46.2,,32.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%92%E3%82%B9%E3%82%A2%E3%83%89%E3%83%A9%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4552,1471,245,1,1:44.8,,32.7,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%92%E3%82%B9%E3%82%A2%E3%83%89%E3%83%A9%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4553,400,245,5,1:45.9,,33.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%92%E3%82%B9%E3%82%A2%E3%83%89%E3%83%A9%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4554,395,245,1,1:58.1,,35.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%92%E3%82%B9%E3%82%A2%E3%83%89%E3%83%A9%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4555,1473,78,3,1:47.7,,34.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4556,1474,78,1,2:01.2,,32.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4557,615,78,1,1:59.3,,33.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4561,1475,70,1,1:34.2,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%AA%E3%83%83%E3%83%84%E3%82%A9,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4562,1476,70,2,1:33.1,,34.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%AA%E3%83%83%E3%83%84%E3%82%A9,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4563,748,70,1,1:33.2,,34.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%AA%E3%83%83%E3%83%84%E3%82%A9,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4566,419,70,1,1:32.7,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%AA%E3%83%83%E3%83%84%E3%82%A9,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4567,1260,70,3,1:21.3,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%AA%E3%83%83%E3%83%84%E3%82%A9,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4568,1508,25,1,1:34.1,,33.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%9E%E3%82%A4%E3%83%A4%E3%82%AF%E3%83%AF%E3%83%83%E3%82%BA,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4569,1476,25,1,1:33.1,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%9E%E3%82%A4%E3%83%A4%E3%82%AF%E3%83%AF%E3%83%83%E3%82%BA,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4570,748,25,3,1:33.5,,34.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%9E%E3%82%A4%E3%83%A4%E3%82%AF%E3%83%AF%E3%83%83%E3%82%BA,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4574,400,25,17,1:46.6,,34.0,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%9E%E3%82%A4%E3%83%A4%E3%82%AF%E3%83%AF%E3%83%83%E3%82%BA,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4575,419,25,14,1:34.1,,35.9,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%89%E3%83%9E%E3%82%A4%E3%83%A4%E3%82%AF%E3%83%AF%E3%83%83%E3%82%BA,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4576,1477,148,3,1:10.8,,35.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4577,1225,148,4,1:09.7,,36.5,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4578,1478,148,1,1:20.7,,34.4,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4579,1467,148,2,1:20.6,,33.3,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4580,1479,148,1,1:20.9,,33.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4581,748,148,2,1:33.3,,35.1,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4582,1480,148,1,1:19.8,,33.6,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4584,1258,148,8,1:07.7,,34.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4585,745,148,1,1:19.2,,33.8,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4586,1260,148,1,1:21.3,,34.2,,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89%E3%83%8E%E3%83%83%E3%83%88,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4587,684,43,1,1:21.3,,34.0,9-9,,2026-12-30,https://own.jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202502010320250726/C5,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4588,1481,43,1,1:33.8,1 1/2,33.2,8-8,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2023103184/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4589,748,43,4,1:33.5,,34.7,7-8,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202505061120251221/F1,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4591,450,43,3,1:33.3,,33.9,16-14,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603061120260621/6A,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4592,492,43,3,1:32.4,,34.9,3-3,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604061120261017/BD,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4593,1482,43,1,1:20.4,2,32.6,17-17,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2023103184/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4594,1483,77,2,1:50.5,,33.6,4-2,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4595,1484,77,1,1:48.3,,33.7,5-4,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4596,1485,77,1,1:33.1,,33.4,11-11,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4597,1486,77,8,1:32.8,,34.1,8-8,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4598,1487,77,4,2:24.4,,34.7,5-5-5-4,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4600,1488,77,15,1:59.6,,36.5,14-14-9-7,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4601,1489,77,6,1:58.7,,36.2,6-6-4-2,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4602,581,77,1,2:01.3,ハナ,36.3,3-3-3-3,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026010406010111/2020105749?mode=jra&horse_view=history&__smartrc_cookie_check=1,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4603,1490,77,2,1:32.1,クビ,33.6,13-12,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4604,391,77,,,,,,,2026-12-30,https://db.netkeiba.com/horse/result/2020105773/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4605,156,77,9,1:59.0,,32.8,7-6-6,,2026-12-30,https://db.netkeiba.com/horse/result/2021106787/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4606,1491,77,3,1:58.2,,34.1,5-5-6-6,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105414/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4608,1345,77,8,1:45.3,,34.5,6-7-6,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2022105402/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4610,1492,288,1,1:36.9,,34.8,4-4,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105864/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4611,475,288,4,1:34.2,,32.1,12-13,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021106548/98,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4612,1493,288,1,1:32.3,,34.1,3-3,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105864/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4613,1494,288,2,1:34.5,,34.3,2-2-2,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105864/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4614,1495,288,1,1:33.1,,33.9,2-1,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105864/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4615,1496,288,2,1:34.5,,36.2,1-1-2,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105864/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4616,1497,288,1,1:19.1,,33.2,1-1,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2021105864/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4617,739,288,8,1:19.2,,34.3,1-1,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202503051120251013/FC,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4618,741,288,2,1:31.9,,33.5,3-3,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202505031120251213/B8,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4619,669,288,1,1:18.9,アタマ,33.4,1-1,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602031120260502/46,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4623,1498,71,2,1:50.3,,34.3,3-3-3-2,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4624,1499,71,1,2:00.4,,34.8,4-4-4-4,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4625,1500,71,2,1:59.8,,34.4,2-2-2-2,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4626,1501,71,1,1:56.8,,35.4,2-2-2-1,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4627,310,71,1,2:11.8,,34.7,6-6-5-4,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026041109020510/2019104658?mode=jra&race_view=result&horse_view=history&__smartrc_cookie_check=1,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4628,500,71,8,3:04.0,,38.0,6-6-7-4,,2026-12-30,https://db.netkeiba.com/horse/result/2019101348/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4629,1502,71,5,2:14.0,,35.2,6-4-4-6,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4630,502,71,2,1:31.5,,33.2,8-9,,2026-12-30,https://db.netkeiba.com/horse/result/2019101348/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4631,407,71,4,1:31.6,,33.3,9-9,,2026-12-30,https://db.netkeiba.com/horse/result/2020103075/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4632,1503,71,5,2:12.4,,35.7,3-3-3-3,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4633,1504,71,5,1:56.2,,35.5,2-2-2,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4634,603,71,6,1:59.2,,35.3,3-3-3-3,,2026-12-30,https://pre.smartrc.jp/v4/app/horse/2026010406010111/2019103823?mode=jra&horse_view=history&__smartrc_cookie_check=1,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4635,408,71,2,1:35.9,,37.2,8-8,,2026-12-30,https://db.netkeiba.com/horse/result/2020103075/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4636,642,71,4,1:32.6,,33.5,8-7,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%83%88%E3%83%B3%E3%83%90%E3%83%AD%E3%83%BC%E3%82%BA,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4637,957,71,15,1:53.7,,40.0,13-13-6-10,,2026-12-30,https://db.netkeiba.com/horse/result/2020103400/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4638,1201,71,7,1:36.5,,35.9,11-12,,2026-12-30,https://db.netkeiba.com/horse/result/2020103307/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4639,1505,71,9,1:33.9,4 1/2,,,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4640,414,71,2,1:32.9,,33.9,8-8,,2026-12-30,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002021105557/5F,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4641,415,71,1,1:31.7,1/2,33.3,2-2,,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202504061120251018/73,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4642,416,71,2,1:31.6,,33.2,4-4,,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AB%E3%83%88%E3%83%B3%E3%83%90%E3%83%AD%E3%83%BC%E3%82%BA,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
+4643,1506,71,6,1:48.1,3.95,,,,2026-12-30,https://sports.yahoo.co.jp/keiba/directory/horse/2019104476/,2026-12-30T18:58:55+09:00,2026-12-30T18:58:55+09:00
