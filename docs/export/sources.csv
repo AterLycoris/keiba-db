@@ -6080,3 +6080,83 @@ source_id,url,title,target_type,target_ref,is_primary,captured_at,note
 6079,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002020101025/81,JRA 競走馬情報 アスクドゥポルテ,horse,アスクドゥポルテ,1,2026-12-30,総賞金・出走レース一覧・30戦4勝の照合出典。
 6080,https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-85575,東スポ競馬 関門橋Sアスクドゥポルテ記事,horse,アスクドゥポルテ,0,2026-12-30,河内洋調教師・西塚洸二騎手コメントの出典。
 6081,https://www.chunichi.co.jp/article/1037778,中日スポーツ 金鯱賞アスクドゥポルテ記事,horse,アスクドゥポルテ,0,2026-12-30,梅田智之調教師の道悪歓迎コメントの出典。
+6082,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30087406076,ウイングランブルー 出走履歴（地方競馬公式）,horse,ウイングランブルー,1,2026-12-30,全32行（除外1回含む）の日時・競馬場・R・競走名・距離・天候・馬場・頭数・枠・馬番・人気・着順・タイム・差・上3F・体重・騎手・重量・勝ち馬の主出典。
+6083,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30034406586,ギガース 出走履歴（地方競馬公式）,horse,ギガース,1,2026-12-30,全23戦の日時・競馬場・R・競走名・距離・天候・馬場・頭数・枠・馬番・人気・着順・タイム・差・上3F・体重・騎手・重量・勝ち馬の主出典。
+6084,https://www.nikkansports.com/keiba/news/202401100001171.html,ギガース重賞初挑戦V ニューイヤーC（日刊スポーツ2024-01-10）,horse,ギガース,0,2026-12-30,森泰斗騎手・佐藤裕太調教師のコメントとレース内容の出典。
+6085,https://www.nikkansports.com/keiba/news/202403150000140.html,ギガース重賞2勝目 ネクストスター東日本（日刊スポーツ2024-03-15）,horse,ギガース,0,2026-12-30,佐藤裕太調教師のコメントとレース内容の出典。
+6086,https://www.nikkansports.com/keiba/news/202405290001894.html,ギガース地力V 若潮スプリント（日刊スポーツ2024-05-29）,horse,ギガース,0,2026-12-30,森泰斗騎手・佐藤裕太調教師のコメントとレース内容の出典。
+6087,https://www.f-keiba.com/race/dirtgrade/funabashikinen2026.html,船橋記念2026 重賞競走特集（船橋ケイバ公式）,horse,ギガース,0,2026-12-30,去勢効果による復調と習志野きらっとスプリントの内容の出典。
+6088,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30025407326,ゴールドギア 出走履歴（地方競馬公式）,horse,ゴールドギア,1,2026-12-30,取消・取止含む85行の日時・競馬場・R・競走名・距離・天候・馬場・頭数・枠・馬番・人気・着順・タイム・差・上3F・体重・騎手・重量・勝ち馬の主出典。2026-12-23名古屋大賞典は取得時点のキャッシュに未掲載のため既存DB値を転記した。
+6089,https://www.chunichi.co.jp/article/1106492,盛岡競馬・せきれい賞 10歳馬ゴールドギアが重賞初V（中日スポーツ2025-07-27）,horse,ゴールドギア,0,2026-12-30,高橋悠里騎手・伊藤和忍調教師のコメントとレース内容の出典。
+6090,https://www.oricon.co.jp/article/2990906/,盛岡・せきれい賞 10歳ゴールドギアが地元で重賞初制覇（ORICON NEWS 2025-07-27）,horse,ゴールドギア,0,2026-12-30,コメントと全着順の出典。
+6091,https://www.nikkansports.com/keiba/news/202507280001075.html,10歳馬ゴールドギアが重賞初制覇 せきれい賞（日刊スポーツ2025-07-28）,horse,ゴールドギア,0,2026-12-30,伊藤和忍調教師のコメントと経歴の出典。
+6092,https://sports.yahoo.co.jp/keiba/directory/horse/2020106062/,ジュンウィンダム データベース（スポーツナビ）,horse,ジュンウィンダム,1,2026-12-30,全24戦（中止1回含む）の日付・レース・着順・馬番・騎手・斤量・人気・オッズ・馬体重・タイム・差・通過順位・上3Fの主出典。
+6093,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020106062/FA,ジュンウィンダム 競走馬情報（JRA）,horse,ジュンウィンダム,0,2026-12-30,プロフィール・総賞金・抹消年月日2026-07-29の出典。出走レース一覧は取得時に表示されなかった。
+6094,https://news.yahoo.co.jp/articles/c6f7c003e7809f2e1fa0aef3f004c763f6522c90,天王山S ジュンウィンダム豪快に差し切った（スポニチアネックス2026-04-25、Yahoo!ニュース配信）,horse,ジュンウィンダム,0,2026-12-30,国分優作騎手のコメントの出典。
+6095,https://www.chunichi.co.jp/article/1242643,天王山S 後方から圧巻の末脚でジュンウィンダムが快勝（中日スポーツ2026-04-25）,horse,ジュンウィンダム,0,2026-12-30,レース内容の出典。
+6096,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30035407466,ダテボレアス 出走履歴（地方競馬公式）,horse,ダテボレアス,1,2026-12-30,全31戦の日時・競馬場・R・競走名・距離・天候・馬場・頭数・枠・馬番・人気・着順・タイム・差・上3F・体重・騎手・重量・勝ち馬の主出典。
+6097,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/720250057,ダテボレアスの競走馬情報（楽天競馬）,horse,ダテボレアス,0,2026-12-30,出走履歴の照合に使用した。
+6098,https://sports.yahoo.co.jp/keiba/directory/horse/2023104103/,パラダイスフェイス データベース（スポーツナビ）,horse,パラダイスフェイス,1,2026-12-30,全10戦の日付・レース・着順・馬番・騎手・斤量・人気・オッズ・馬体重・タイム・差・通過順位・上3Fの主出典。性別は「せん」と表示されていた。
+6099,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023104103/04,パラダイスフェイス 競走馬情報（JRA）,horse,パラダイスフェイス,0,2026-12-30,出走レースの馬場状態・頭数・勝ち馬・条件別成績の出典。
+6100,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30075404086,ローリエフレイバー 出走履歴（地方競馬情報サイト）,horse,ローリエフレイバー,1,2026-12-30,全25戦の日時・競走名・距離・天候馬場・頭数・枠馬番・人気・着順・タイム・秒差・上3F・体重・騎手・斤量・勝ち馬（2着馬）の主出典。競走名の途中切れ表記は正式名に整え、格組はgradeへ分離した。
+6101,https://www.nikkansports.com/keiba/news/202411140000200.html,ローリエフレイバー ロジータ記念（日刊スポーツ 2024-11-14）,horse,ローリエフレイバー,0,2026-12-30,ロジータ記念の展開と野畑凌騎手コメントの出典。
+6102,https://www.keiba.go.jp/furlong/2024/20241113_01/,第35回ロジータ記念（web Furlong）,horse,ローリエフレイバー,0,2026-12-30,ロジータ記念の公式レースレポート。
+6103,https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-91658,エンプレス杯2025プレビュー（東スポ競馬）,horse,ローリエフレイバー,0,2026-12-30,月岡健二調教師の「長い距離の方がいい」旨のコメント出典。
+6104,https://www.chunichi.co.jp/article/1129050?rct=horse,ビューチフルドリーマーカップ2025（中日スポーツ）,horse,ローリエフレイバー,0,2026-12-30,盛岡2000m勝利時の展開・野畑凌騎手コメントの出典。
+6105,https://www.oricon.co.jp/article/3180675/,レジーナディンヴェルノ賞2026（ORICON）,horse,ローリエフレイバー,0,2026-12-30,高知1900m勝利の報道出典。
+6106,https://www.nikkansports.com/keiba/column/nandemo/news/202608270000765.html,南関東競馬コラム（日刊スポーツ 2026-08-28）,horse,ローリエフレイバー,0,2026-12-30,気分を害するとやめてしまう性格、佐賀ヴィーナスカップ後の月岡調教師コメントの出典。
+6107,https://nankandamasii.jugem.jp/?eid=21305,ローリエフレイバー引退・繁殖入り（南関魂 2026-12-06）,horse,ローリエフレイバー,0,2026-12-30,引退・丸幸小林牧場への帰還と月岡調教師コメントの出典。
+6108,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30054402607,ストゥディア 出走履歴（地方競馬情報サイト）,horse,ストゥディア,1,2026-12-30,全24戦の主出典。競走名の途中切れ表記は正式名に整え、格組はgradeへ分離した。
+6109,https://db.netkeiba.com/horse/result/2023102777/,ストゥディア 競走成績（netkeiba）,horse,ストゥディア,0,2026-12-30,通過順・単勝オッズ・馬体重増減・騎手フルネームの補完出典。
+6110,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/04&k_raceNo=6&k_babaCode=36,門別6R JRA認定フレッシュチャレンジ2歳牝馬新馬 成績表（地方競馬情報サイト）,horse,イコロ,1,2026-12-30,イコロのデビュー戦（8着）の公式成績表。
+6111,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/15&k_raceNo=1&k_babaCode=36,門別1R 2歳未勝利 成績表（地方競馬情報サイト）,horse,イコロ,1,2026-12-30,イコロ2着（勝ち馬スマートウェイン）の公式成績表。
+6112,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_babaCode=36&k_raceDate=2026%2F08%2F25&k_raceNo=1,門別1R 2歳未勝利 成績表（地方競馬情報サイト）,horse,イコロ,1,2026-12-30,イコロ初勝利の公式成績表。
+6113,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/08&k_raceNo=4&k_babaCode=19,船橋4R 2歳四 成績表（地方競馬情報サイト）,horse,イコロ,1,2026-12-30,イコロ出走取消の公式成績表。天候晴・馬場重・ダート1200m、取消理由は馬体故障（当日メニュー）。
+6114,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_raceDate=2026/12/08&k_raceNo=4&k_babaCode=19,船橋4R 出馬表（地方競馬情報サイト）,horse,イコロ,1,2026-12-30,イコロの門別での過去5走と転入初戦予定だったことの確認出典。
+6115,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30022406496,タカマキファイブ 出走履歴（地方競馬情報サイト）,horse,タカマキファイブ,1,2026-12-30,全39戦＋競走取止め1件の主出典。2026-08-09登録抹消の表示を含む。
+6116,https://db.netkeiba.com/horse/result/2022100551/,タカマキファイブ 競走成績（netkeiba）,horse,タカマキファイブ,0,2026-12-30,通過順・単勝オッズ・馬体重増減・騎手フルネームの補完出典。
+6117,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30073401707,リノカ 出走履歴（地方競馬情報サイト）,horse,リノカ,1,2026-12-30,2026-11-17までの9戦の主出典。取得ページのクロールが2026-12-03時点のため、2026-12-25檜坂賞は公式成績表で補った。
+6118,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/25&k_raceNo=11&k_babaCode=20,大井11R 檜坂賞 成績表（地方競馬情報サイト）,horse,リノカ,1,2026-12-30,リノカ5着の公式成績表（通過順・単勝オッズ・着差を含む）。
+6119,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/17&k_raceNo=9&k_babaCode=20,大井9R ひいらぎ特別 成績表（地方競馬情報サイト）,horse,リノカ,1,2026-12-30,リノカ勝利時の通過順・単勝オッズの出典。
+6120,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020102724/3B,クールブロン 競走馬情報（JRA公式）,horse,クールブロン,1,2026-12-30,全32戦と基本情報の公式出典。
+6121,https://db.netkeiba.com/horse/result/2020102724/,クールブロン 競走成績（netkeiba）,horse,クールブロン,0,2026-12-30,枠・馬番・単勝オッズ・通過順・馬体重増減の補完出典。
+6122,https://topics.smt.docomo.ne.jp/article/spaia/sports/spaia-column_36441,武蔵野ステークス2026枠順（SPAIA）,horse,クールブロン,0,2026-12-30,武蔵野S出走時の枠順報道。騎手・調教師コメントは未確認。
+6123,https://sports.yahoo.co.jp/keiba/directory/horse/2020103439/,サスツルギ 競走成績（スポーツナビ）,horse,サスツルギ,0,2026-12-30,全16戦の馬番・人気・単勝オッズ・馬体重増減・秒差・通過順・上がり3Fの主出典。
+6124,https://own.jra.jp/JRADB/accessU.html?CNAME=pw01dud102020103439/71,サスツルギ 競走馬情報（JRA公式）,horse,サスツルギ,1,2026-12-30,馬場状態・勝ち馬・頭数・2026-08-07登録抹消の確認。
+6125,https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202602040920260802/14,2026-08-02中京障害3歳上未勝利 結果（JRA公式）,horse,サスツルギ,1,2026-12-30,競走中止の経緯（発進不良・前進気勢を欠く）の出典。
+6126,https://jra.jp/news/202608/080203.html,サスツルギ出走停止（JRAニュース）,horse,サスツルギ,1,2026-12-30,出走停止期間と障害調教再審査の出典。
+6127,https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-311616,サスツルギ アルゼンチン共和国杯前記事（netkeiba、dメニュー転載）,horse,サスツルギ,0,2026-12-30,陣営・媒体コメント出典。
+6128,https://sports.yahoo.co.jp/keiba/directory/horse/2020101694/,シゲルショウグン 競走成績（スポーツナビ）,horse,シゲルショウグン,0,2026-12-30,全28戦の馬番・人気・単勝オッズ・馬体重増減・秒差・通過順・上がり3Fの主出典。
+6129,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102020101694/16,シゲルショウグン 競走馬情報（JRA公式）,horse,シゲルショウグン,1,2026-12-30,馬場状態・勝ち馬の確認。
+6130,https://news.yahoo.co.jp/articles/a4bcf326c2b2d673a903b346fff985030b50f718,プロキオンS 武豊騎手コメント（馬トク報知、Yahoo!ニュース）,horse,シゲルショウグン,0,2026-12-30,騎手コメント出典。
+6131,https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-311372,カノープスS結果 シゲルショウグン（netkeiba、dメニュー転載）,horse,シゲルショウグン,0,2026-12-30,控える競馬での勝利の報道出典。
+6132,https://news.netkeiba.com/?pid=news_view&no=350449&rf=horse_related,オータムリーフS 田口貫太騎手コメント（netkeiba）,horse,シゲルショウグン,0,2026-12-30,騎手コメント出典。
+6133,https://keiba.nikkan-gendai.com/articles/320437,ギャラクシーS前 大橋勇樹調教師コメント（日刊ゲンダイ競馬）,horse,シゲルショウグン,0,2026-12-30,調教師コメント出典。
+6134,https://db.netkeiba.com/horse/result/2020110026/,ダブルジョーク 競走成績（netkeiba）,horse,ダブルジョーク,0,2026-12-30,全29戦の天気・レース番号・枠・馬番・単勝オッズ・通過順・上がり3F・馬体重増減の主出典。
+6135,https://www.godolphin.com/horses/double-joke-usa,Double Joke（Godolphin公式）,horse,ダブルジョーク,1,2026-12-30,ダート適性・芝大敗の公式評価出典。
+6136,https://www.oricon.co.jp/article/2900549/,天神橋特別 ダブルジョーク勝利（ORICON）,horse,ダブルジョーク,0,2026-12-30,後方待機の差し切りの報道出典。
+6137,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30056406807,レフレール 出走履歴（地方競馬公式）,horse,レフレール,1,2026-12-30,地方14戦の枠・馬番・人気・着順・タイム・秒差・上がり3F・馬体重・騎手・斤量の主出典。通過順・単勝オッズ・馬体重増減は未確認。
+6138,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023104981/3F,レフレール 競走馬情報（JRA公式）,horse,レフレール,1,2026-12-30,JRA転入と2026-12-20中京出走の確認。
+6139,https://news.yahoo.co.jp/articles/9ece1c55a02dff0d20f541e66dcb9407e2c690cd,ブルーバードC 陣営の思惑（サンケイスポーツ、Yahoo!ニュース）,horse,レフレール,0,2026-12-30,水野貴史調教師コメント出典。
+6140,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30052405207,ロードレイジング 出走履歴（地方競馬公式）,horse,ロードレイジング,1,2026-12-30,全15戦の枠・馬番・人気・着順・タイム・秒差・上がり3F・馬体重・騎手・斤量の主出典。通過順・単勝オッズは一部のみ確認。
+6141,https://news.yahoo.co.jp/articles/537a9dd3bbd5c06a014e9194bc2accaa99033804,スプリングS前 加藤誠一調教師コメント（スポニチアネックス、Yahoo!ニュース）,horse,ロードレイジング,0,2026-12-30,調教師コメント出典。
+6142,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30072401217,エルダーフラワー 出走履歴（地方競馬公式）,horse,エルダーフラワー,1,2026-12-30,全7戦の枠・馬番・人気・着順・タイム・秒差・上がり3F・馬体重・騎手・斤量の主出典。
+6143,http://news.yahoo.co.jp/articles/b759fb73057d044c3714605a2338f44c6fc7ec7e,エルダーフラワー勝利 ノボバカラ産駒第1号（netkeiba、Yahoo!ニュース）,horse,エルダーフラワー,0,2026-12-30,デビュー勝利の報道出典。
+6144,https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-343022,フローラルC結果（netkeiba、dメニュー転載）,horse,エルダーフラワー,0,2026-12-30,フローラルカップ5着の報道出典。
+6145,https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019103529/88,アルファマム 競走馬情報（JRA公式）,horse,アルファマム,1,2026-12-30,全31戦の日付・競馬場・レース名・距離・馬場状態・着順・人気・タイム・馬体重・騎手・斤量の主出典。
+6146,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019102628/57,セイウンプラチナ 競走馬情報（JRA公式）,horse,セイウンプラチナ,1,2026-12-30,全26戦の主出典。抹消年月日2026年10月15日も同ページで確認。
+6147,https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude002019101847/90,ミクソロジー 競走馬情報（JRA公式）,horse,ミクソロジー,1,2026-12-30,平地19戦＋障害1戦の主出典。2026年12月中山の取消表示も同系統ページで確認したが詳細未確認。
+6148,https://umanity.jp/en/racedata/db/horse_top.php?code=2019101847,ミクソロジー 競走成績（Umanity）,horse,ミクソロジー,0,2026-12-30,枠番・馬番・単勝オッズ・馬体重増減・着差秒・上がり・通過順の補完出典（2026年2月時点の18戦分）。
+6149,http://ja.wikipedia.org/wiki/ミクソロジー,ミクソロジー（Wikipedia日本語版）,horse,ミクソロジー,0,2026-12-30,ダイヤモンドS勝利・長期休養・復帰の経緯の参照出典。
+6150,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30087401386,ジョリーロジャー 出走履歴（地方競馬情報サイト公式）,horse,ジョリーロジャー,1,2026-12-30,全36戦の日付・競馬場・R・着順・距離・レース名の主出典。
+6151,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30004409096,チャチャハツゴウ 出走履歴（地方競馬情報サイト公式）,horse,チャチャハツゴウ,1,2026-12-30,全21戦の主出典。馬情報ページで生涯成績・距離別・馬場別成績も確認。
+6152,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30083407496,ツツウラウラ 出走履歴（地方競馬情報サイト公式）,horse,ツツウラウラ,1,2026-12-30,30戦（2026年12月28日大井まで）の主出典。
+6153,https://www.nikkansports.com/keiba/news/202311190001015.html,アルファマム霜月S記事（日刊スポーツ2023年11月19日）,horse,アルファマム,0,2026-12-30,後方待機から頭差勝ちのレース内容コメント出典。
+6154,https://www.nikkansports.com/m/keiba/news/amp/202412020000142.html,アルファマムギャラクシーS記事（日刊スポーツ2024年12月2日）,horse,アルファマム,0,2026-12-30,最後方から大外一気、騎手・調教師が末脚に驚いたとのコメント出典。
+6155,https://www.nikkansports.com/keiba/news/202402020000880.html,佐々木晶三師コメント（日刊スポーツ2024年2月2日）,horse,アルファマム,0,2026-12-30,2024年根岸S8着の敗因コメント出典。
+6156,https://www.nikkansports.com/keiba/news/202502020000760.html,アルファマム根岸S3着記事（日刊スポーツ2025年2月2日）,horse,アルファマム,0,2026-12-30,上がり最速で3着の出典。
+6157,https://www.nikkansports.com/m/keiba/news/amp/202407040000807.html,美浦便り 原優介とセイウンプラチナ（日刊スポーツ2024年7月4日）,horse,セイウンプラチナ,0,2026-12-30,逃げ宣言・転厩経緯・騎手コメント出典。
+6158,https://www.nikkansports.com/m/keiba/news/amp/202501040000115.html,セイウンプラチナ中山金杯前コメント（日刊スポーツ2025年1月4日）,horse,セイウンプラチナ,0,2026-12-30,千葉直人師コメント出典。
+6159,https://www.nikkansports.com/m/keiba/news/amp/202302180001492.html,ミクソロジーダイヤモンドS記事（日刊スポーツ2023年2月19日）,horse,ミクソロジー,0,2026-12-30,西村淳也騎手・辻野泰之師コメント出典。
+6160,https://www.chunichi.co.jp/article/713822,ミクソロジー宝塚記念回避記事（中日スポーツ2023年）,horse,ミクソロジー,0,2026-12-30,脚部不安・休養方針の辻野師コメント出典。
+6161,https://www.nikkansports.com/keiba/column/nandemo/news/202607120000392.html,チャチャハツゴウ ノースクイーンC前コラム（日刊スポーツ2026年7月13日）,horse,チャチャハツゴウ,0,2026-12-30,林隆之師の距離適性コメント出典。
