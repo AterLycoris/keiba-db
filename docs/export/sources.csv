@@ -4173,3 +4173,60 @@ source_id,url,title,target_type,target_ref,is_primary,captured_at,note
 4172,https://jra.jp/news/202611/111911.html,ステレンボッシュの競走馬登録抹消 JRA 2026-11-19,コメント,ステレンボッシュ,0,2026-12-30,horse_profilesのremarksに引用した騎手・調教師コメントの出典。
 4173,https://own.netkeiba.com/news/news_detail.html?id=351632,リサナウト 阪神JF追い切り netkeiba 2026-12-10,コメント,リサナウト,0,2026-12-30,horse_profilesのremarksに引用した騎手・調教師コメントの出典。
 4174,https://news.yahoo.co.jp/articles/6d0bd0dd17013a1a0986d9ad3a5be881ef9710a6,ムルソー アンタレスS 馬トク報知 2026-04-18,コメント,ムルソー,0,2026-12-30,horse_profilesのremarksに引用した騎手・調教師コメントの出典。
+4175,https://jra.jp/news/gaikokuba/2026/pdf/jc06_s.pdf,ミニーホーク 競走成績,競走成績,ミニーホーク 全17件,0,2026-12-30,着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。
+4176,https://www.jra.go.jp/news/gaikokuba/2026/pdf/jc05_s.pdf,テアオ 競走成績,競走成績,テアオ 全15件,0,2026-12-30,着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。
+4177,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023103492/C5,トリニティ 競走成績,競走成績,トリニティ 全6件,0,2026-12-30,着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。
+4178,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023107241/75,バルセシート 競走成績,競走成績,バルセシート 全9件,0,2026-12-30,着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。
+4179,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%86%E3%83%BC%E3%83%97,カナテープ 競走成績,競走成績,カナテープ 全21件,0,2026-12-30,着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。
+4180,https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020105798/44,マイネルカンパーナ 競走成績,競走成績,マイネルカンパーナ 全35件,0,2026-12-30,着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。
+4181,https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8B%E3%83%BC%E3%83%9B%E3%83%BC%E3%82%AF_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),ミニーホーク 競走成績,競走成績,ミニーホーク 全17戦,0,2026-12-30,Racing Post・JRA-VAN Worldに基づく全戦表と経歴。香港カップはJRA公式結果で補完した。
+4182,https://jra.jp/keiba/overseas/race/2026hkir/cup/kaiko.html,2026年香港カップ レース結果 JRA,結果,ミニーホーク 香港カップ,0,2026-12-30,13着・55.5kg・R.ムーア・475kg・3番人気。
+4183,https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A2%E3%82%AA,テアオ 競走成績,競走成績,テアオ 全13戦＋出走取消2件,0,2026-12-30,JRA・優駿達の蹄跡・Racing Postに基づく全戦表。出走取消2件を含む。
+4184,https://hochi.news/articles/20261129-OHT1T51298.html,ジャパンカップ各陣営コメント スポーツ報知,コメント,テアオ・ミニーホーク,0,2026-12-30,トーレス騎手・サドラー調教師のレース後コメント。
+4185,https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-111945,トリニティ新馬勝ち 東スポ競馬,コメント,トリニティ,0,2026-12-30,ルメール騎手・安田翔伍調教師のコメントとレース内容。
+4186,https://www.nikkansports.com/keiba/news/202605150000579.html,トリニティ オークスへ 日刊スポーツ,コメント,トリニティ,0,2026-12-30,安田翔伍調教師の精神面に関するコメント。
+4187,https://news.yahoo.co.jp/articles/17dda7ab73f81f708d3bee6260306a540db84b70,バルセシート NHKマイルカップ10着 馬トク報知,コメント,バルセシート,0,2026-12-30,北村友一騎手のレース後コメント。
+4188,https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260808-OHT1T51328,バルセシート 3歳上1勝クラス完勝 スポーツ報知,コメント,バルセシート,0,2026-12-30,西村淳也騎手・松下武士調教師のコメントとレース内容。
+4189,https://www.nikkansports.com/m/keiba/news/amp/202507270002591.html,カナテープ 関屋記念勝利 日刊スポーツ,コメント,カナテープ,0,2026-12-30,R.キング騎手のコメントとレース内容。
+4190,https://www.jra.go.jp/news/202605/052305.html,カナテープの競走馬登録抹消 JRA,馬,カナテープ,0,2026-12-30,2026-05-23登録抹消、坂東牧場で繁殖牝馬予定。
+4191,https://www.chunichi.co.jp/article/1175171,マイネルカンパーナ ステイヤーズS2着 中日スポーツ,コメント,マイネルカンパーナ,0,2026-12-30,津村明秀騎手・青木孝文調教師のコメント。
+4192,https://news.yahoo.co.jp/articles/dc2f682c87f179af1fca01f46ddf562825135c7d,マイネルカンパーナ ダイヤモンドSへ 馬トク報知,コメント,マイネルカンパーナ,0,2026-12-30,青木孝文調教師の距離適性に関するコメント。
+4193,https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%82%BB%E3%82%B4%E3%83%BC%E3%82%B0,タイセイボーグ - Wikipedia（競走成績表・経緯）,horse,タイセイボーグ,0,2026-12-30,成績表はnetkeiba由来。チューリップ賞の距離表記（芝1800m）は誤記のためDB・他出典の芝1600mを採用。秒差はノート本文に記録しmargin_textはnull。
+4194,https://www.oricon.co.jp/article/3186533/,タイセイボーグ チューリップ賞 ORICON,horse,タイセイボーグ,0,2026-12-30,西村淳也騎手コメント・骨折の経緯。
+4195,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002024106633/AC,ブレイクソロ 競走馬情報 JRA,horse,ブレイクソロ,1,2026-12-30,新馬・ベゴニア賞の単勝オッズは未確認のためnull、odds行なし。
+4196,https://www.sanspo.com/race/article/general/20261216-PVFZG6KQZ5PNPD4HV4HP5JTKBA/,ブレイクソロ 朝日杯FS サンケイスポーツ,horse,ブレイクソロ,0,2026-12-30,鞍上変更と横山武史騎手コメント。
+4197,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%83%8D%E3%83%AB%E3%82%A8%E3%83%B3%E3%83%9A%E3%83%A9%E3%83%BC,マイネルエンペラー - Wikipedia（競走成績表・経緯）,horse,マイネルエンペラー,0,2026-12-30,日経賞の馬場表記（良）はDB・JRA側の稍重を優先。レース番号はDB既存行のnullを転記。秒差はノート本文に記録。
+4198,https://www.nikkansports.com/keiba/news/202503290002257.html,マイネルエンペラー 日経賞 日刊スポーツ,horse,マイネルエンペラー,0,2026-12-30,丹内祐次騎手・清水久詞師コメント。
+4199,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102024103593/80,トロカアニマダ 競走馬情報 JRA,horse,トロカアニマダ,1,2026-12-30,新馬戦の枠・馬番・単勝オッズ・上がり・着差・レース番号、黄菊賞の枠は未確認のためnull。
+4200,https://www.daily.co.jp/umaya/race/result.shtml?race_id=202609050309,トロカアニマダ エリカ賞結果 デイリースポーツ,horse,トロカアニマダ,0,2026-12-30,エリカ賞の単勝オッズ5.3倍・枠・着差の出典。
+4201,https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%82%A2%E3%82%B9%E3%82%AF,ケリフレッドアスク - Wikipedia（競走成績表・経緯）,horse,ケリフレッドアスク,0,2026-12-30,2025-02-02競走除外（放馬・両前肢挫創）は着順なし経緯として収録し通算18戦に含めない。秒差はノート本文に記録。
+4202,https://www.oricon.co.jp/article/3028211/,ケリフレッドアスク 紫苑S ORICON,horse,ケリフレッドアスク,0,2026-12-30,西塚洸二騎手コメント。
+4203,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002023105347/05,ショウナンカリス 競走馬情報 JRA,horse,ショウナンカリス,1,2026-12-30,単勝オッズはフィリーズレビュー・桜花賞のみ確認、他はnullでodds行なし。枠・グレード等の未確認項目はnull。
+4204,https://news.yahoo.co.jp/articles/2b8a2168187de9df50e1e30d906cd4460d37a526,ショウナンカリス フィリーズレビュー敗因 東スポ,horse,ショウナンカリス,0,2026-12-30,池添謙一騎手コメントと単勝5.3倍の出典。
+4205,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002024102281/21,サトノハクマイ 競走馬情報・競走成績,競走成績,サトノハクマイ 全3戦,1,2026-12-30,着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズ・着差は分かる範囲で補い、未確認はnullとした。
+4206,https://www.sanspo.com/race/article/general/20261223-MNAO5LMUC5IEVBJKM5PRHLCJ7A/,サトノハクマイはファルコンSを視野,馬,サトノハクマイ,0,2026-12-30,次走目標の確認に使用。
+4207,https://www.nikkansports.com/keiba/news/202612180001090.html,サトノハクマイ陣営は4番枠に期待,馬,サトノハクマイ,0,2026-12-30,陣営コメントの確認に使用。
+4208,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024104321/2C,ダノンカンタービレ 競走馬情報・競走成績,競走成績,ダノンカンタービレ 全2戦,1,2026-12-30,着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズ・着差は分かる範囲で補い、未確認はnullとした。
+4209,https://www.sanspo.com/race/article/general/20261224-JTYOHFZCZJKNRHUEWFSBE63UUM/,ダノンカンタービレは切れ味◎,馬,ダノンカンタービレ,0,2026-12-30,調教評価・気質の確認に使用。
+4210,https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%81%E3%82%BF,フェリチタ,競走成績,フェリチタ 全4戦,0,2026-12-30,競走成績表（枠・馬番・オッズ・上がり・着差・馬体重）と経歴。阪神JFの人気・オッズはJRA公式および当日報道で補正した。
+4211,https://news.netkeiba.com/?pid=news_view&no=351648,フェリチタ 鬼門突破へ,馬,フェリチタ,0,2026-12-30,陣営コメント・レース内容の確認に使用。
+4212,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023107075/F6,ガーネットフレア 競走馬情報・競走成績,競走成績,ガーネットフレア 全10戦,1,2026-12-30,着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズ・着差は分かる範囲で補い、未確認はnullとした。
+4213,https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%83%E3%82%B0%E3%82%B7%E3%83%BC%E3%82%B6%E3%83%BC,ビッグシーザー,競走成績,ビッグシーザー 全25戦＋出走取消1件,0,2026-12-30,競走成績表（枠・馬番・オッズ・上がり・着差・馬体重）と経歴。馬場状態はJRA公式で補正し、スワンステークス7着はJRA公式で補った。
+4214,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002020100896/FD,ビッグシーザー 競走馬情報・競走成績,競走成績,ビッグシーザー 全25戦＋出走取消1件,1,2026-12-30,着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）の公式確認に使用。
+4215,https://www.nikkansports.com/keiba/news/202411250000288.html,ビッグシーザー8度目挑戦ついに初重賞V,馬,ビッグシーザー,0,2026-12-30,京阪杯勝利後の騎手・調教師コメントの確認に使用。
+4216,https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%86%E3%83%B3%E3%83%AD%E3%82%A6%E3%83%AC%E3%82%AA,マテンロウレオ,競走成績,マテンロウレオ 全28戦,0,2026-12-30,競走成績表（枠・馬番・オッズ・上がり・着差・馬体重）と経歴。
+4217,https://jra.jp/news/202612/121704.html,マテンロウレオの競走馬登録抹消,馬,マテンロウレオ,1,2026-12-30,登録抹消・通算成績・獲得賞金・引退後の予定の公式確認に使用。
+4218,https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%B3%E3%83%89%E3%82%AC%E3%83%BC%E3%83%AB_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),ボンドガール 戦績・プロフィール,horse,ボンドガール,0,2026-12-30,戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。
+4219,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021105104/D9,サンライズソレイユ 戦績・プロフィール,horse,サンライズソレイユ,1,2026-12-30,戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。
+4220,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022103875/C1,アイサンサン 戦績・プロフィール,horse,アイサンサン,1,2026-12-30,戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。
+4221,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023107187/1D,ギリーズボール 戦績・プロフィール,horse,ギリーズボール,1,2026-12-30,戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。
+4222,https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AF%E3%82%BD%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%95%E3%82%A7,ルクソールカフェ 戦績・プロフィール,horse,ルクソールカフェ,0,2026-12-30,戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。
+4223,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023106995/E0,ロングトールサリー 戦績・プロフィール,horse,ロングトールサリー,1,2026-12-30,戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。
+4224,https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260808-OHT1T51293,ボンドガール引退報道,horse,ボンドガール,0,2026-12-30,手塚貴久調教師コメント。
+4225,https://www.nikkansports.com/keiba/news/202501070000119.html,万葉S サンライズソレイユ2着,race,2025-01-06 中京 万葉S,0,2026-12-30,坂井瑠星コメント。
+4226,https://www.nikkansports.com/keiba/news/202603230000173.html,愛知杯 アイサンサン優勝,race,2026-03-22 中京 愛知杯,0,2026-12-30,橋田宜長・幸英明の記録。
+4227,https://www.chunichi.co.jp/article/1226448,愛知杯 アイサンサン,race,2026-03-22 中京 愛知杯,0,2026-12-30,差し返しの内容。
+4228,https://www.nikkansports.com/keiba/news/202603070001363.html,フィリーズレビュー ギリーズボール優勝,race,2026-03-07 阪神 フィリーズレビュー,0,2026-12-30,西塚洸二コメント。
+4229,https://www.nikkansports.com/m/keiba/news/amp/202611040001243.html,みちのくS ギリーズボール陣営談話,race,2026-11-08 福島 みちのくS,0,2026-12-30,手塚貴久コメント。
+4230,https://www.nikkansports.com/m/keiba/news/amp/202511150001472.html,武蔵野ステークス ルクソールカフェ優勝,race,2025-11-15 東京 武蔵野ステークス,0,2026-12-30,東京ダートマイル適性。
+4231,https://www.kentuckyderby.com/horses/news/international-scouting-report-japan-road-winner-luxor-cafe/,Kentucky Derby scouting Luxor Cafe,horse,ルクソールカフェ,0,2026-12-30,海外挑戦時の評価。

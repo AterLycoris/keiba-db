@@ -41738,5 +41738,575 @@
   "is_primary": 0,
   "captured_at": "2026-12-30",
   "note": "horse_profilesのremarksに引用した騎手・調教師コメントの出典。"
+ },
+ {
+  "source_id": 4175,
+  "url": "https://jra.jp/news/gaikokuba/2026/pdf/jc06_s.pdf",
+  "title": "ミニーホーク 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "ミニーホーク 全17件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。"
+ },
+ {
+  "source_id": 4176,
+  "url": "https://www.jra.go.jp/news/gaikokuba/2026/pdf/jc05_s.pdf",
+  "title": "テアオ 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "テアオ 全15件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。"
+ },
+ {
+  "source_id": 4177,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023103492/C5",
+  "title": "トリニティ 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "トリニティ 全6件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。"
+ },
+ {
+  "source_id": 4178,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002023107241/75",
+  "title": "バルセシート 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "バルセシート 全9件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。"
+ },
+ {
+  "source_id": 4179,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%86%E3%83%BC%E3%83%97",
+  "title": "カナテープ 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "カナテープ 全21件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。"
+ },
+ {
+  "source_id": 4180,
+  "url": "https://sp.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020105798/44",
+  "title": "マイネルカンパーナ 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "マイネルカンパーナ 全35件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・頭数・騎手・斤量・馬体重・人気・時計等。未確認項目はnullとした。既収録レースは既存DB値を転記した。"
+ },
+ {
+  "source_id": 4181,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8B%E3%83%BC%E3%83%9B%E3%83%BC%E3%82%AF_(%E7%AB%B6%E8%B5%B0%E9%A6%AC)",
+  "title": "ミニーホーク 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "ミニーホーク 全17戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Racing Post・JRA-VAN Worldに基づく全戦表と経歴。香港カップはJRA公式結果で補完した。"
+ },
+ {
+  "source_id": 4182,
+  "url": "https://jra.jp/keiba/overseas/race/2026hkir/cup/kaiko.html",
+  "title": "2026年香港カップ レース結果 JRA",
+  "target_type": "結果",
+  "target_ref": "ミニーホーク 香港カップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "13着・55.5kg・R.ムーア・475kg・3番人気。"
+ },
+ {
+  "source_id": 4183,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%82%A2%E3%82%AA",
+  "title": "テアオ 競走成績",
+  "target_type": "競走成績",
+  "target_ref": "テアオ 全13戦＋出走取消2件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "JRA・優駿達の蹄跡・Racing Postに基づく全戦表。出走取消2件を含む。"
+ },
+ {
+  "source_id": 4184,
+  "url": "https://hochi.news/articles/20261129-OHT1T51298.html",
+  "title": "ジャパンカップ各陣営コメント スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "テアオ・ミニーホーク",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "トーレス騎手・サドラー調教師のレース後コメント。"
+ },
+ {
+  "source_id": 4185,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-111945",
+  "title": "トリニティ新馬勝ち 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "トリニティ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ルメール騎手・安田翔伍調教師のコメントとレース内容。"
+ },
+ {
+  "source_id": 4186,
+  "url": "https://www.nikkansports.com/keiba/news/202605150000579.html",
+  "title": "トリニティ オークスへ 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "トリニティ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "安田翔伍調教師の精神面に関するコメント。"
+ },
+ {
+  "source_id": 4187,
+  "url": "https://news.yahoo.co.jp/articles/17dda7ab73f81f708d3bee6260306a540db84b70",
+  "title": "バルセシート NHKマイルカップ10着 馬トク報知",
+  "target_type": "コメント",
+  "target_ref": "バルセシート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "北村友一騎手のレース後コメント。"
+ },
+ {
+  "source_id": 4188,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260808-OHT1T51328",
+  "title": "バルセシート 3歳上1勝クラス完勝 スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "バルセシート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "西村淳也騎手・松下武士調教師のコメントとレース内容。"
+ },
+ {
+  "source_id": 4189,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202507270002591.html",
+  "title": "カナテープ 関屋記念勝利 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "カナテープ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "R.キング騎手のコメントとレース内容。"
+ },
+ {
+  "source_id": 4190,
+  "url": "https://www.jra.go.jp/news/202605/052305.html",
+  "title": "カナテープの競走馬登録抹消 JRA",
+  "target_type": "馬",
+  "target_ref": "カナテープ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-05-23登録抹消、坂東牧場で繁殖牝馬予定。"
+ },
+ {
+  "source_id": 4191,
+  "url": "https://www.chunichi.co.jp/article/1175171",
+  "title": "マイネルカンパーナ ステイヤーズS2着 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "マイネルカンパーナ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "津村明秀騎手・青木孝文調教師のコメント。"
+ },
+ {
+  "source_id": 4192,
+  "url": "https://news.yahoo.co.jp/articles/dc2f682c87f179af1fca01f46ddf562825135c7d",
+  "title": "マイネルカンパーナ ダイヤモンドSへ 馬トク報知",
+  "target_type": "コメント",
+  "target_ref": "マイネルカンパーナ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "青木孝文調教師の距離適性に関するコメント。"
+ },
+ {
+  "source_id": 4193,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%82%BB%E3%82%B4%E3%83%BC%E3%82%B0",
+  "title": "タイセイボーグ - Wikipedia（競走成績表・経緯）",
+  "target_type": "horse",
+  "target_ref": "タイセイボーグ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "成績表はnetkeiba由来。チューリップ賞の距離表記（芝1800m）は誤記のためDB・他出典の芝1600mを採用。秒差はノート本文に記録しmargin_textはnull。"
+ },
+ {
+  "source_id": 4194,
+  "url": "https://www.oricon.co.jp/article/3186533/",
+  "title": "タイセイボーグ チューリップ賞 ORICON",
+  "target_type": "horse",
+  "target_ref": "タイセイボーグ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "西村淳也騎手コメント・骨折の経緯。"
+ },
+ {
+  "source_id": 4195,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002024106633/AC",
+  "title": "ブレイクソロ 競走馬情報 JRA",
+  "target_type": "horse",
+  "target_ref": "ブレイクソロ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "新馬・ベゴニア賞の単勝オッズは未確認のためnull、odds行なし。"
+ },
+ {
+  "source_id": 4196,
+  "url": "https://www.sanspo.com/race/article/general/20261216-PVFZG6KQZ5PNPD4HV4HP5JTKBA/",
+  "title": "ブレイクソロ 朝日杯FS サンケイスポーツ",
+  "target_type": "horse",
+  "target_ref": "ブレイクソロ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "鞍上変更と横山武史騎手コメント。"
+ },
+ {
+  "source_id": 4197,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%82%A4%E3%83%8D%E3%83%AB%E3%82%A8%E3%83%B3%E3%83%9A%E3%83%A9%E3%83%BC",
+  "title": "マイネルエンペラー - Wikipedia（競走成績表・経緯）",
+  "target_type": "horse",
+  "target_ref": "マイネルエンペラー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日経賞の馬場表記（良）はDB・JRA側の稍重を優先。レース番号はDB既存行のnullを転記。秒差はノート本文に記録。"
+ },
+ {
+  "source_id": 4198,
+  "url": "https://www.nikkansports.com/keiba/news/202503290002257.html",
+  "title": "マイネルエンペラー 日経賞 日刊スポーツ",
+  "target_type": "horse",
+  "target_ref": "マイネルエンペラー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "丹内祐次騎手・清水久詞師コメント。"
+ },
+ {
+  "source_id": 4199,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102024103593/80",
+  "title": "トロカアニマダ 競走馬情報 JRA",
+  "target_type": "horse",
+  "target_ref": "トロカアニマダ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "新馬戦の枠・馬番・単勝オッズ・上がり・着差・レース番号、黄菊賞の枠は未確認のためnull。"
+ },
+ {
+  "source_id": 4200,
+  "url": "https://www.daily.co.jp/umaya/race/result.shtml?race_id=202609050309",
+  "title": "トロカアニマダ エリカ賞結果 デイリースポーツ",
+  "target_type": "horse",
+  "target_ref": "トロカアニマダ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "エリカ賞の単勝オッズ5.3倍・枠・着差の出典。"
+ },
+ {
+  "source_id": 4201,
+  "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%AA%E3%83%95%E3%83%AC%E3%83%83%E3%83%89%E3%82%A2%E3%82%B9%E3%82%AF",
+  "title": "ケリフレッドアスク - Wikipedia（競走成績表・経緯）",
+  "target_type": "horse",
+  "target_ref": "ケリフレッドアスク",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-02-02競走除外（放馬・両前肢挫創）は着順なし経緯として収録し通算18戦に含めない。秒差はノート本文に記録。"
+ },
+ {
+  "source_id": 4202,
+  "url": "https://www.oricon.co.jp/article/3028211/",
+  "title": "ケリフレッドアスク 紫苑S ORICON",
+  "target_type": "horse",
+  "target_ref": "ケリフレッドアスク",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "西塚洸二騎手コメント。"
+ },
+ {
+  "source_id": 4203,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002023105347/05",
+  "title": "ショウナンカリス 競走馬情報 JRA",
+  "target_type": "horse",
+  "target_ref": "ショウナンカリス",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "単勝オッズはフィリーズレビュー・桜花賞のみ確認、他はnullでodds行なし。枠・グレード等の未確認項目はnull。"
+ },
+ {
+  "source_id": 4204,
+  "url": "https://news.yahoo.co.jp/articles/2b8a2168187de9df50e1e30d906cd4460d37a526",
+  "title": "ショウナンカリス フィリーズレビュー敗因 東スポ",
+  "target_type": "horse",
+  "target_ref": "ショウナンカリス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "池添謙一騎手コメントと単勝5.3倍の出典。"
+ },
+ {
+  "source_id": 4205,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002024102281/21",
+  "title": "サトノハクマイ 競走馬情報・競走成績",
+  "target_type": "競走成績",
+  "target_ref": "サトノハクマイ 全3戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズ・着差は分かる範囲で補い、未確認はnullとした。"
+ },
+ {
+  "source_id": 4206,
+  "url": "https://www.sanspo.com/race/article/general/20261223-MNAO5LMUC5IEVBJKM5PRHLCJ7A/",
+  "title": "サトノハクマイはファルコンSを視野",
+  "target_type": "馬",
+  "target_ref": "サトノハクマイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "次走目標の確認に使用。"
+ },
+ {
+  "source_id": 4207,
+  "url": "https://www.nikkansports.com/keiba/news/202612180001090.html",
+  "title": "サトノハクマイ陣営は4番枠に期待",
+  "target_type": "馬",
+  "target_ref": "サトノハクマイ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "陣営コメントの確認に使用。"
+ },
+ {
+  "source_id": 4208,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024104321/2C",
+  "title": "ダノンカンタービレ 競走馬情報・競走成績",
+  "target_type": "競走成績",
+  "target_ref": "ダノンカンタービレ 全2戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズ・着差は分かる範囲で補い、未確認はnullとした。"
+ },
+ {
+  "source_id": 4209,
+  "url": "https://www.sanspo.com/race/article/general/20261224-JTYOHFZCZJKNRHUEWFSBE63UUM/",
+  "title": "ダノンカンタービレは切れ味◎",
+  "target_type": "馬",
+  "target_ref": "ダノンカンタービレ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "調教評価・気質の確認に使用。"
+ },
+ {
+  "source_id": 4210,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%AA%E3%83%81%E3%82%BF",
+  "title": "フェリチタ",
+  "target_type": "競走成績",
+  "target_ref": "フェリチタ 全4戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績表（枠・馬番・オッズ・上がり・着差・馬体重）と経歴。阪神JFの人気・オッズはJRA公式および当日報道で補正した。"
+ },
+ {
+  "source_id": 4211,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=351648",
+  "title": "フェリチタ 鬼門突破へ",
+  "target_type": "馬",
+  "target_ref": "フェリチタ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "陣営コメント・レース内容の確認に使用。"
+ },
+ {
+  "source_id": 4212,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023107075/F6",
+  "title": "ガーネットフレア 競走馬情報・競走成績",
+  "target_type": "競走成績",
+  "target_ref": "ガーネットフレア 全10戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズ・着差は分かる範囲で補い、未確認はnullとした。"
+ },
+ {
+  "source_id": 4213,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%83%E3%82%B0%E3%82%B7%E3%83%BC%E3%82%B6%E3%83%BC",
+  "title": "ビッグシーザー",
+  "target_type": "競走成績",
+  "target_ref": "ビッグシーザー 全25戦＋出走取消1件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績表（枠・馬番・オッズ・上がり・着差・馬体重）と経歴。馬場状態はJRA公式で補正し、スワンステークス7着はJRA公式で補った。"
+ },
+ {
+  "source_id": 4214,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002020100896/FD",
+  "title": "ビッグシーザー 競走馬情報・競走成績",
+  "target_type": "競走成績",
+  "target_ref": "ビッグシーザー 全25戦＋出走取消1件",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "着順・人気・騎手・斤量・距離・馬場状態・時計・馬体重・1着馬（2着馬）の公式確認に使用。"
+ },
+ {
+  "source_id": 4215,
+  "url": "https://www.nikkansports.com/keiba/news/202411250000288.html",
+  "title": "ビッグシーザー8度目挑戦ついに初重賞V",
+  "target_type": "馬",
+  "target_ref": "ビッグシーザー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "京阪杯勝利後の騎手・調教師コメントの確認に使用。"
+ },
+ {
+  "source_id": 4216,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%86%E3%83%B3%E3%83%AD%E3%82%A6%E3%83%AC%E3%82%AA",
+  "title": "マテンロウレオ",
+  "target_type": "競走成績",
+  "target_ref": "マテンロウレオ 全28戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "競走成績表（枠・馬番・オッズ・上がり・着差・馬体重）と経歴。"
+ },
+ {
+  "source_id": 4217,
+  "url": "https://jra.jp/news/202612/121704.html",
+  "title": "マテンロウレオの競走馬登録抹消",
+  "target_type": "馬",
+  "target_ref": "マテンロウレオ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "登録抹消・通算成績・獲得賞金・引退後の予定の公式確認に使用。"
+ },
+ {
+  "source_id": 4218,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%B3%E3%83%89%E3%82%AC%E3%83%BC%E3%83%AB_(%E7%AB%B6%E8%B5%B0%E9%A6%AC)",
+  "title": "ボンドガール 戦績・プロフィール",
+  "target_type": "horse",
+  "target_ref": "ボンドガール",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。"
+ },
+ {
+  "source_id": 4219,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021105104/D9",
+  "title": "サンライズソレイユ 戦績・プロフィール",
+  "target_type": "horse",
+  "target_ref": "サンライズソレイユ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。"
+ },
+ {
+  "source_id": 4220,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022103875/C1",
+  "title": "アイサンサン 戦績・プロフィール",
+  "target_type": "horse",
+  "target_ref": "アイサンサン",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。"
+ },
+ {
+  "source_id": 4221,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023107187/1D",
+  "title": "ギリーズボール 戦績・プロフィール",
+  "target_type": "horse",
+  "target_ref": "ギリーズボール",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。"
+ },
+ {
+  "source_id": 4222,
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AF%E3%82%BD%E3%83%BC%E3%83%AB%E3%82%AB%E3%83%95%E3%82%A7",
+  "title": "ルクソールカフェ 戦績・プロフィール",
+  "target_type": "horse",
+  "target_ref": "ルクソールカフェ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。"
+ },
+ {
+  "source_id": 4223,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023106995/E0",
+  "title": "ロングトールサリー 戦績・プロフィール",
+  "target_type": "horse",
+  "target_ref": "ロングトールサリー",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "戦績表の主出典。着差が秒表記のみのレースはmargin_textをnullとし、DB既存レースのみ着差表記を転記した。通過順位・天候・レース番号は確認できたもののみ記し、未確認はnull。"
+ },
+ {
+  "source_id": 4224,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260808-OHT1T51293",
+  "title": "ボンドガール引退報道",
+  "target_type": "horse",
+  "target_ref": "ボンドガール",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "手塚貴久調教師コメント。"
+ },
+ {
+  "source_id": 4225,
+  "url": "https://www.nikkansports.com/keiba/news/202501070000119.html",
+  "title": "万葉S サンライズソレイユ2着",
+  "target_type": "race",
+  "target_ref": "2025-01-06 中京 万葉S",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "坂井瑠星コメント。"
+ },
+ {
+  "source_id": 4226,
+  "url": "https://www.nikkansports.com/keiba/news/202603230000173.html",
+  "title": "愛知杯 アイサンサン優勝",
+  "target_type": "race",
+  "target_ref": "2026-03-22 中京 愛知杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "橋田宜長・幸英明の記録。"
+ },
+ {
+  "source_id": 4227,
+  "url": "https://www.chunichi.co.jp/article/1226448",
+  "title": "愛知杯 アイサンサン",
+  "target_type": "race",
+  "target_ref": "2026-03-22 中京 愛知杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "差し返しの内容。"
+ },
+ {
+  "source_id": 4228,
+  "url": "https://www.nikkansports.com/keiba/news/202603070001363.html",
+  "title": "フィリーズレビュー ギリーズボール優勝",
+  "target_type": "race",
+  "target_ref": "2026-03-07 阪神 フィリーズレビュー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "西塚洸二コメント。"
+ },
+ {
+  "source_id": 4229,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202611040001243.html",
+  "title": "みちのくS ギリーズボール陣営談話",
+  "target_type": "race",
+  "target_ref": "2026-11-08 福島 みちのくS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "手塚貴久コメント。"
+ },
+ {
+  "source_id": 4230,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202511150001472.html",
+  "title": "武蔵野ステークス ルクソールカフェ優勝",
+  "target_type": "race",
+  "target_ref": "2025-11-15 東京 武蔵野ステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "東京ダートマイル適性。"
+ },
+ {
+  "source_id": 4231,
+  "url": "https://www.kentuckyderby.com/horses/news/international-scouting-report-japan-road-winner-luxor-cafe/",
+  "title": "Kentucky Derby scouting Luxor Cafe",
+  "target_type": "horse",
+  "target_ref": "ルクソールカフェ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "海外挑戦時の評価。"
  }
 ]
