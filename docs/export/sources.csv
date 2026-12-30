@@ -5814,3 +5814,80 @@ source_id,url,title,target_type,target_ref,is_primary,captured_at,note
 5813,https://hochi.news/articles/20261226-OHT1T51285.html?page=1,鮫島克駿騎手 フウセンについて | スポーツ報知,競走成績,フウセン コメント,0,2026-12-30,2026-12-26。鮫島克駿騎手のコメント出典。
 5814,https://news.yahoo.co.jp/articles/db0e108fb75cb1dc67f411b5a2a519ba5f810030,ワールドエンジェル新馬勝ち 橋田宜長調教師コメント | サンケイスポーツ,競走成績,ワールドエンジェル コメント,0,2026-12-30,2026-06-28。橋田宜長調教師のコメント出典。
 5815,https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-127663,ワールドエンジェル新馬勝ち 川田将雅騎手コメント | 東スポ競馬,競走成績,ワールドエンジェル コメント・逃げ切り,0,2026-12-30,2026-06-28。川田将雅騎手のコメントと前半3F34.1秒で逃げ切ったことの出典。
+5816,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021106954/15,アスクナイスショー 馬情報（既存DB出典）,horse,アスクナイスショー,1,2026-12-30,horses基本情報の既存DB出典を転記。DB値は上書きせず保持した。
+5817,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023101132/F4,セイントエルモズ 馬情報（既存DB出典）,horse,セイントエルモズ,1,2026-12-30,horses基本情報の既存DB出典を転記。DB値は上書きせず保持した。
+5818,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022110115/0B,シンビリーブ 馬情報（既存DB出典）,horse,シンビリーブ,1,2026-12-30,horses基本情報の既存DB出典を転記。DB値は上書きせず保持した。
+5819,https://db.netkeiba.com/horse/2024102663/,ジョイドール 馬情報（既存DB出典）,horse,ジョイドール,1,2026-12-30,horses基本情報の既存DB出典を転記。DB値は上書きせず保持した。
+5820,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30018400886,サントノーレ 馬情報（既存DB出典）,horse,サントノーレ,1,2026-12-30,horses基本情報の既存DB出典を転記。DB値は上書きせず保持した。
+5821,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_RaceHorseInfo_ipat?k_lineageLoginCode=30067406807,スペシャルチャンス 馬情報（既存DB出典）,horse,スペシャルチャンス,1,2026-12-30,horses基本情報の既存DB出典を転記。DB値は上書きせず保持した。
+5822,https://db.netkeiba.com/horse/result/2021106954/,アスクナイスショー 全成績,horse,アスクナイスショー,0,2026-12-30,全16レースの出走・結果・単勝オッズ・通過順位等の出典。成績表ページ。
+5823,https://db.netkeiba.com/horse/result/2023101132/,セイントエルモズ 全成績,horse,セイントエルモズ,0,2026-12-30,全7レースの出走・結果・単勝オッズ・通過順位等の出典。成績表ページ。
+5824,https://db.netkeiba.com/horse/result/2022110115/,シンビリーブ 全成績,horse,シンビリーブ,0,2026-12-30,全21レースの出走・結果・単勝オッズ・通過順位等の出典。BCジュベナイルは詳細項目が欠けており未確認項目はnullとした。
+5825,https://db.netkeiba.com/horse/result/2024102663/,ジョイドール 全成績,horse,ジョイドール,0,2026-12-30,全4レースの出走・結果・単勝オッズ・通過順位等の出典。成績表ページ。
+5826,https://db.netkeiba.com/horse/result/2021106935/,サントノーレ 全成績,horse,サントノーレ,0,2026-12-30,全21レースの出走・結果・単勝オッズ・通過順位等の出典。成績表ページ。
+5827,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30067406807,スペシャルチャンス 公式出走履歴,horse,スペシャルチャンス,1,2026-12-30,地方競馬情報サイト公式出走履歴。確認時点の表示は2026-10-13川崎分までで、それ以降は個別出典で補った。
+5828,https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B9%E3%83%AF%E3%83%8A%E3%82%A4%E3%82%B9%E3%83%97%E3%83%BC,アスクナイスショー - Wikipedia,horse,アスクナイスショー,0,2026-12-30,七夕賞後の右前浅屈腱炎・休養見込みと獲得賞金表示の出典。二次出典のため未確認事項として扱い、賞金の食い違いを明記した。
+5829,https://www.nikkansports.com/keiba/news/202510110000487.html,日刊スポーツ セイントエルモズ新馬勝ち（2025-10-11）,horse,セイントエルモズ,0,2026-12-30,菅原明良騎手・小島茂之調教師コメントの出典。
+5830,https://www.chunichi.co.jp/article/1146973?rct=race&ref=spo_top_pc_listnews,中日スポーツ セイントエルモズ新馬勝ち（2025-10-11）,horse,セイントエルモズ,0,2026-12-30,菅原明良騎手コメントの出典。
+5831,https://www.nikkansports.com/keiba/news/202509090001842.html,日刊スポーツ シンビリーブ スパーキングナイトチャレンジ（2025-09-09）,horse,シンビリーブ,0,2026-12-30,藤田晋オーナー・笹川翼騎手コメントの出典。
+5832,https://www.nikkansports.com/m/keiba/news/amp/202411020000296.html,日刊スポーツ BCジュベナイル シンビリーブ10着（2024-11-02）,race,2024-11-02 デルマー BCジュベナイル,0,2026-12-30,武豊騎手・森秀行調教師コメントと展開（後方から捲る形）の出典。検索結果スニペットで確認。
+5833,https://www.oricon.co.jp/article/2751289/,ORICON NEWS BCジュベナイル結果（2024-11-02）,race,2024-11-02 デルマー BCジュベナイル,0,2026-12-30,第9R・ダート1700m・良・勝ち馬シチズンブル・勝ちタイム1:43.07・全着順の出典。検索結果スニペットで確認。
+5834,https://www.nikkansports.com/keiba/news/202609230001193.html,日刊スポーツ ジョイドール 兵庫ジュベナイルカップ（2026-09-23）,horse,ジョイドール,0,2026-12-30,小牧太騎手コメントの出典。
+5835,https://topics.smt.docomo.ne.jp/article/dailysports/sports/20261029114,デイリースポーツ ジョイドール ネクストスター園田（2026-10-29）,horse,ジョイドール,0,2026-12-30,田中範雄調教師コメントの出典。
+5836,https://news.netkeiba.com/?pid=column_view&cid=59992&rf=horse_related,netkeibaコラム 小牧太 ジョイドール（2026-12-02）,horse,ジョイドール,0,2026-12-30,兵庫ジュニアグランプリのゲート内の様子に関する出典。
+5837,https://www.keiba.go.jp/furlong/2026/20261029_02/,地方競馬公式Furlong ネクストスター園田（2026-10-29）,race,2026-10-29 園田 ネクストスター園田,0,2026-12-30,田中範雄調教師・小牧太騎手コメントと展開の出典。
+5838,https://umatoku.hochi.co.jp/articles/20261202-OHT1T51412.html,スポーツ報知UMATOKU サントノーレ勝島王冠（2026-12-02）,horse,サントノーレ,0,2026-12-30,矢野貴之騎手・荒山勝徳調教師コメントの出典。検索結果スニペットで確認。
+5839,https://www.oricon.co.jp/article/3455765/,ORICON NEWS サントノーレ勝島王冠（2026-12-03）,horse,サントノーレ,0,2026-12-30,矢野貴之騎手・荒山勝徳調教師コメント詳細の出典。検索結果スニペットで確認。
+5840,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f11%2f03&k_raceNo=9&k_babaCode=22,地方競馬公式 JBCクラシック結果（2026-11-03金沢）,race,2026-11-03 金沢 JBCクラシック,1,2026-12-30,勝ち馬アウトレンジとサントノーレ5着の公式結果。検索結果スニペットで確認。
+5841,https://www.nikkansports.com/keiba/news/202504160000823.html,日刊スポーツ スペシャルチャンス新馬勝ち（2025-04-16）,horse,スペシャルチャンス,0,2026-12-30,2歳タイレコードと落合玄太騎手コメントの出典。
+5842,https://www.keiba.go.jp/furlong/2025/20251002_03/,地方競馬公式Furlong ネクストスター門別（2025-10-02）,race,2025-10-02 門別 ネクストスター門別（サンダースノー賞）,0,2026-12-30,田中淳司調教師・落合玄太騎手コメントと展開の出典。
+5843,https://www.keiba.go.jp/dirtgraderace/2025/1127_hyogojuniorgrandprix/horses.html,ダートグレード競走公式 兵庫ジュニアグランプリ出走馬紹介（2025）,horse,スペシャルチャンス,0,2026-12-30,気性・器用さに関する紹介の出典。
+5844,https://www.nikkansports.com/keiba/news/202606040001788.html,日刊スポーツ グランシャリオ門別スプリント（2026-06-04）,race,2026-06-04 門別 グランシャリオ門別スプリント（インディチャンプ賞）,0,2026-12-30,逃げたスペシャルチャンスをストリームが交わした展開の出典。
+5845,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/OddsTanFuku?k_raceDate=2026%2F08%2F13&k_babaCode=36&k_raceNo=11,地方競馬公式 北海道スプリントカップ単勝オッズ（2026-08-13門別）,race,2026-08-13 門別 北海道スプリントカップ,1,2026-12-30,スペシャルチャンス単勝113.7倍の出典。検索結果スニペットで確認。
+5846,https://regimag.jp/nar/list/?id=244200,レジまぐ 園田11R結果（2026-12-29）,race,2026-12-29 園田 オッズパークウインターカップ,0,2026-12-30,公式結果ページがHTTP 429のため用いた代替出典。スペシャルチャンス10着・単勝15.8倍・馬体重438kg・着差表記「1 1/4」・勝ち馬ゼットカレンの出典。走破時計・上がり3F・通過順位は未確認。
+5847,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30013408466,ラブラブパイロ 出走履歴 | 地方競馬情報サイト,horse,ラブラブパイロ 全43行(42戦+取消1),1,2026-12-30,公式出走履歴。日付・競馬場・R・競走名・格組・距離・天候・馬場・枠・馬番・人気・着順・タイム・秒差・上3F・馬体重・騎手・斤量・1着馬または2着馬。単勝オッズ・通過順位は確認できた一部のみ収録し他はnull/odds行なし。着差は秒表記のためmargin_textはnullとし秒差をnotes本文に記した。馬体重増減は前走馬体重との差で算出した。2026-11-13地方競馬登録抹消の表示あり。
+5848,https://www.nikkansports.com/keiba/news/202608300001797.html,ラブラブパイロ ビューチフルドリーマーカップ後コメント | 日刊スポーツ,horse,ラブラブパイロ,0,2026-12-30,2026-08-30。西啓太騎手コメントの出典。horse_profiles remarksに引用。
+5849,https://topics.smt.docomo.ne.jp/article/keibana/sports/keibana-2026-08-31-139412,ラブラブパイロ ビューチフルドリーマーカップ後コメント | 競馬のおはなし,horse,ラブラブパイロ,0,2026-12-30,2026-08-31。西啓太騎手・荒井朋弘調教師コメントの出典。
+5850,https://db.netkeiba.com/horse/result/2023103986/,メイショウソラリスの競走成績 | netkeiba,horse,メイショウソラリス 全8戦,0,2026-12-30,日付・開催・天気・R・レース名・枠番・馬番・オッズ・人気・着順・騎手・斤量・距離・馬場・タイム・着差(秒)・通過・上り・馬体重・勝ち馬(2着馬)。着差が秒表記のためmargin_textはnullとし秒差をnotes本文に記した。既存DBレースはDBのrace_name・grade等を転記した。
+5851,https://db.netkeiba.com/horse/result/2021103717/,レヴォントゥレットの競走成績 | netkeiba,horse,レヴォントゥレット 全22戦,0,2026-12-30,日付・開催・天気・R・レース名・枠番・馬番・オッズ・人気・着順・騎手・斤量・距離・馬場・タイム・着差(秒)・通過・上り・馬体重・勝ち馬(2着馬)。着差が秒表記のためmargin_textはnullとし秒差をnotes本文に記した。既存DBレースはDBのrace_name・grade等を転記した。
+5852,https://bigiphealthcheck.oricon.co.jp/article/3050606/,レヴォントゥレット 日本テレビ盃後コメント | ORICON NEWS,horse,レヴォントゥレット,0,2026-12-30,2025-10-01。矢作芳人調教師コメントの出典。horse_profiles remarksに引用。
+5853,https://www.nikkansports.com/keiba/news/202511060001329.html,レヴォントゥレット みやこS展望 | 日刊スポーツ,horse,レヴォントゥレット,0,2026-12-30,2025-11-06。金羅助手の評価コメントの出典。
+5854,https://db.netkeiba.com/horse/result/2021105910/,ローザサンリヴァルの競走成績 | netkeiba,horse,ローザサンリヴァル 全14戦,0,2026-12-30,日付・開催・天気・R・レース名・枠番・馬番・オッズ・人気・着順・騎手・斤量・距離・馬場・タイム・着差(秒)・通過・上り・馬体重・勝ち馬(2着馬)。着差が秒表記のためmargin_textはnullとし秒差をnotes本文に記した。既存DBレースはDBのrace_name・grade等を転記した。
+5855,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30085408307,グッドディーズ 出走履歴 | 地方競馬情報サイト,horse,グッドディーズ 全15戦,1,2026-12-30,公式出走履歴。日付・競馬場・R・競走名・格組・距離・天候・馬場・枠・馬番・人気・着順・タイム・秒差・上3F・馬体重・騎手・斤量・1着馬または2着馬。単勝オッズ・通過順位は確認できた一部のみ収録し他はnull/odds行なし。着差は秒表記のためmargin_textはnullとし秒差をnotes本文に記した。馬体重増減は前走馬体重との差で算出した。
+5856,https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-119360,グッドディーズ 桜花賞後コメント | 東スポ競馬,horse,グッドディーズ,0,2026-12-30,2026-03-18。本田正重騎手コメントの出典。horse_profiles remarksに引用。
+5857,https://db.netkeiba.com/horse/result/2023107091/,ヒシアムルーズの競走成績 | netkeiba,horse,ヒシアムルーズ 全6戦,0,2026-12-30,日付・開催・天気・R・レース名・枠番・馬番・オッズ・人気・着順・騎手・斤量・距離・馬場・タイム・着差(秒)・通過・上り・馬体重・勝ち馬(2着馬)。着差が秒表記のためmargin_textはnullとし秒差をnotes本文に記した。既存DBレースはDBのrace_name・grade等を転記した。
+5858,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023103986/01,メイショウソラリス 馬情報(DB既存source_url),horse,メイショウソラリス,1,2026-12-30,horses基本情報の既存DB出典を転記。既存DB値をそのまま転記し上書き回避。
+5859,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102023107091/4A,ヒシアムルーズ 馬情報(DB既存source_url),horse,ヒシアムルーズ,1,2026-12-30,horses基本情報の既存DB出典を転記。既存DB値をそのまま転記し上書き回避。
+5860,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021105910/1A,ローザサンリヴァル 馬情報(DB既存source_url),horse,ローザサンリヴァル,1,2026-12-30,horses基本情報の既存DB出典を転記。既存DB値をそのまま転記し上書き回避。
+5861,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102021103717/8A,レヴォントゥレット 馬情報(DB既存source_url),horse,レヴォントゥレット,1,2026-12-30,horses基本情報の既存DB出典を転記。既存DB値をそのまま転記し上書き回避。
+5862,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_RaceHorseInfo_ipat?k_lineageLoginCode=30085408307,グッドディーズ 馬情報(DB既存source_url),horse,グッドディーズ,1,2026-12-30,horses基本情報の既存DB出典を転記。既存DB値をそのまま転記し上書き回避。
+5863,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_RaceHorseInfo?k_lineageLoginCode=30013408466,ラブラブパイロ 馬情報(DB既存source_url),horse,ラブラブパイロ,1,2026-12-30,horses基本情報の既存DB出典を転記。既存DB値をそのまま転記し上書き回避。
+5864,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30092409696,シルバーミラージュ 出走履歴 | 地方競馬情報サイト,競走成績,シルバーミラージュ 全29戦,1,2026-12-30,公式出走履歴。単勝オッズ・通過順位は個別競走成績で確認できた2026-05-06・2026-08-27（既存DB）のみ収録し、未確認分はodds行を作らずpassing_textはnull。着差は秒表記のためmargin_textはnull。馬体重増減は前走馬体重との差で算出。切り詰められたレース名は展開し、展開が不確かなものは公式表記のまま。
+5865,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/06&k_raceNo=7&k_babaCode=36,2026-05-06門別7R 競走成績 | 地方競馬情報サイト,競走成績,シルバーミラージュ 2026-05-06,1,2026-12-30,通過1-1-1-1・単勝7.7倍の出典。
+5866,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30048409607,ゴールデンコマンチ 出走履歴 | 地方競馬情報サイト,競走成績,ゴールデンコマンチ 全11戦,1,2026-12-30,公式出走履歴（2026-09-23まで）＋2026-10-20浦和9R公式競走成績で補完。単勝オッズ・通過順位は確認できた分のみ。着差は秒表記のためmargin_textはnull。馬体重増減は前走差で算出（2026-10-20は公式増減-9）。
+5867,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/20&k_raceNo=9&k_babaCode=18,2026-10-20浦和9R てんびん座特別 競走成績 | 地方競馬情報サイト,競走成績,ゴールデンコマンチ 2026-10-20,1,2026-12-30,11着・通過1-2-6-7・単勝13.8倍・馬体重478kg(-9)の出典。着差欄は1.1/2馬身で、勝ち時計1:29.1との差2.1秒をnotes本文に記しmargin_textはnull。
+5868,https://db.netkeiba.com/horse/result/2019100792/,マイネルクリソーラの競走成績 | netkeiba,競走成績,マイネルクリソーラ 全33行（32戦＋除外1）,0,2026-12-30,日付・枠番・馬番・オッズ・人気・着順・騎手・斤量・距離・馬場・タイム・着差（秒）・通過・上り・馬体重。着差が秒表記のためmargin_textはnullとし秒差をnotes本文に記した。既存DBレースはDB表記・着差を転記。除外行はオッズ・人気空白のためodds行なし・popularity null。
+5869,https://www.chunichi.co.jp/article/1065438,メトロポリタンS マイネルクリソーラ 横山武史騎手・手塚貴久調教師コメント | 中日スポーツ,コメント,マイネルクリソーラ 2025-05-11,0,2026-12-30,horse_profiles remarksに引用。
+5870,https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-114014,日経新春杯追い切り マイネルクリソーラ 手塚貴久調教師コメント | 東スポ競馬,コメント,マイネルクリソーラ 2026-01-15,0,2026-12-30,horse_profiles remarksに引用。
+5871,https://db.netkeiba.com/horse/result/2016102175/,ダンディズムの競走成績 | netkeiba,競走成績,ダンディズム 全49戦,0,2026-12-30,日付・枠番・馬番・オッズ・人気・着順・騎手・斤量・距離・馬場・タイム・着差（秒）・通過・上り・馬体重。着差が秒表記のためmargin_textはnullとし秒差をnotes本文に記した。既存DBレースはDB表記・着差を転記。
+5872,https://www.nikkansports.com/keiba/news/202402140000670.html,小倉大賞典追い切り ダンディズム 野中賢二調教師コメント | 日刊スポーツ,コメント,ダンディズム 2024-02-14,0,2026-12-30,horse_profiles remarksに引用。
+5873,https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-325098,阪神大賞典 ダンディズム | netkeiba,コメント,ダンディズム 2026-03-18,0,2026-12-30,horse_profiles remarksに引用。
+5874,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=40061400966,ケルンコンサート 出走履歴 | 地方競馬情報サイト,競走成績,ケルンコンサート 全52戦,1,2026-12-30,公式出走履歴。単勝オッズ・通過順位は既存DBの名古屋グランプリ分のみ収録し、未確認分はodds行を作らずpassing_textはnull。障害戦はsurface=障害・上がり非計測のためlast3f null。着差は秒表記のためmargin_textはnull。馬体重増減は前走差で算出。
+5875,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/720240309,ケルンコンサートの競走馬情報 | 楽天競馬,競走成績,ケルンコンサート,0,2026-12-30,正式レース名・人気・着順の照合に使用。
+5876,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30094408807,ジョコーソ 出走履歴 | 地方競馬情報サイト,競走成績,ジョコーソ 全20戦,1,2026-12-30,公式出走履歴（2026-10-30まで）＋2026-11-13園田8R公式競走成績で補完。単勝オッズ・通過順位は確認できた分のみ。着差は秒表記のためmargin_textはnull。馬体重増減は前走差で算出（2026-11-13は公式増減+3）。
+5877,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/13&k_raceNo=8&k_babaCode=27,2026-11-13園田8R リミテッドC2 競走成績 | 地方競馬情報サイト,競走成績,ジョコーソ 2026-11-13,1,2026-12-30,6着・通過7-7-6-6・単勝94.8倍・馬体重442kg(+3)・天候晴・馬場良の出典。着差欄は3馬身で、勝ち時計1:31.2との差1.3秒をnotes本文に記しmargin_textはnull。
+5878,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/1120250296,ジョコーソの競走馬情報 | 楽天競馬,競走成績,ジョコーソ,0,2026-12-30,正式レース名・人気・着順の照合に使用。2026-07-23更新表示。
+5879,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30007402966&k_activeCode=2,プリンスミノル 全成績(地方競馬公式出走履歴),horse,プリンスミノル,1,2026-12-30,2021-09-11〜2026-10-26の31戦の出典。キャッシュは2026-10-31時点。
+5880,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/09&k_raceNo=11&k_babaCode=10,2026-11-09盛岡11R レース成績表,horse,プリンスミノル,1,2026-12-30,晩秋特別の通過・オッズ等の補完出典。
+5881,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/09&k_raceNo=12&k_babaCode=11,2026-12-09水沢12R レース成績表,horse,プリンスミノル,1,2026-12-30,師走特別の通過・オッズ等の補完出典。
+5882,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F12%2F20&k_raceNo=12&k_babaCode=11,2026-12-20水沢12R レース成績表,horse,プリンスミノル,1,2026-12-30,白鳥特別の通過・オッズ等の補完出典。
+5883,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30016404007,コンシェルディー 出走履歴(地方競馬公式),horse,コンシェルディー,1,2026-12-30,全13戦の骨格出典。詳細は各レース成績表で補完。
+5884,https://www.keiba.go.jp/KeibaWeb_IPAT/DataRoom/HorseMarkInfo_ipat?k_lineageLoginCode=30012403666,コスモファルネーゼ 全成績(地方競馬公式出走履歴),horse,コスモファルネーゼ,1,2026-12-30,着順あり64戦＋取止め1件の出典。
+5885,https://sp.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30056400007,ロジータサンライズ 全成績(地方競馬公式出走履歴),horse,ロジータサンライズ,1,2026-12-30,公式表確認分24戦の出典。DB starts25と1戦差あり。
+5886,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023104224/53,リッツパーティー 競走馬情報(JRA公式),horse,リッツパーティー,1,2026-12-30,全6戦の骨格・デビュー日の出典。
+5887,https://www.chunichi.co.jp/article/1273625,中日スポーツ ラジオNIKKEI賞コメント,horse,リッツパーティー,0,2026-12-30,横山武史騎手コメントの出典。
+5888,https://topics.smt.docomo.ne.jp/amp/article/hochi/sports/hochi-20260131-OHT1T51111,スポーツ報知 新馬勝利後コメント,horse,リッツパーティー,0,2026-12-30,柴田善臣騎手コメントの出典。
+5889,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30058406917,ミッションフェロー 出走履歴(地方競馬公式),horse,ミッションフェロー,1,2026-12-30,全11戦の骨格出典。詳細表は429のため代替出典で補完。
+5890,https://sp.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f08%2f23&k_babaCode=10&k_raceNo=8,2026-08-23盛岡8R レース成績表,horse,ミッションフェロー,1,2026-12-30,ジュニアグランプリの詳細出典。
+5891,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/14&k_raceNo=6&k_babaCode=36,2026-10-14門別6R レース成績表,horse,ミッションフェロー,1,2026-12-30,オパール特別の詳細出典。
+5892,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_raceDate=2026/09/30&k_raceNo=12&k_babaCode=36,2026-09-30門別12R 出馬表,horse,ミッションフェロー,1,2026-12-30,サンライズカップのオッズ・過去走欄の出典。
