@@ -1,17 +1,17 @@
 {
- "exported_at": "2026-12-31T00:03:36+09:00",
+ "exported_at": "2026-12-31T00:09:59+09:00",
  "counts": {
   "horses": 1193,
-  "horses_history": 2708,
-  "races": 11490,
-  "race_entries": 21126,
-  "race_results": 21038,
-  "odds_snapshots": 13253,
+  "horses_history": 2732,
+  "races": 11812,
+  "race_entries": 21590,
+  "race_results": 21502,
+  "odds_snapshots": 13264,
   "payouts": 1757,
-  "sources": 7497,
-  "horse_profiles": 1165,
-  "horse_race_notes": 20998,
-  "pedigree": 360,
+  "sources": 7581,
+  "horse_profiles": 1189,
+  "horse_race_notes": 21488,
+  "pedigree": 366,
   "race_profiles": 32
  },
  "note": "一次情報＋分析側（horse_profiles/horse_race_notes、Pages公開許可済み）。"
