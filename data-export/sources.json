@@ -39378,5 +39378,865 @@
   "is_primary": 0,
   "captured_at": "2026-12-30",
   "note": "2025-09-07中山5R新馬勝ち。"
+ },
+ {
+  "source_id": 3939,
+  "url": "https://db.netkeiba.com/horse/result/2022103995/",
+  "title": "ジョバンニ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ジョバンニ 全16件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のためresults.margin_textは既存DB収録分を除きnullとした。出走取消・競走中止を含む。"
+ },
+ {
+  "source_id": 3940,
+  "url": "https://db.netkeiba.com/horse/result/2020102904/",
+  "title": "オメガギネス 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "オメガギネス 全20件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のためresults.margin_textは既存DB収録分を除きnullとした。出走取消・競走中止を含む。"
+ },
+ {
+  "source_id": 3941,
+  "url": "https://db.netkeiba.com/horse/result/2023106219/",
+  "title": "サムシングスイート 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "サムシングスイート 全10件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のためresults.margin_textは既存DB収録分を除きnullとした。出走取消・競走中止を含む。"
+ },
+ {
+  "source_id": 3942,
+  "url": "https://db.netkeiba.com/horse/result/2023104475/",
+  "title": "スウィートハピネス 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "スウィートハピネス 全10件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のためresults.margin_textは既存DB収録分を除きnullとした。出走取消・競走中止を含む。"
+ },
+ {
+  "source_id": 3943,
+  "url": "https://db.netkeiba.com/horse/result/2021103975/",
+  "title": "セキトバイースト 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "セキトバイースト 全22件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のためresults.margin_textは既存DB収録分を除きnullとした。出走取消・競走中止を含む。"
+ },
+ {
+  "source_id": 3944,
+  "url": "https://db.netkeiba.com/horse/result/2020105018/",
+  "title": "スズハローム 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "スズハローム 全24件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のためresults.margin_textは既存DB収録分を除きnullとした。出走取消・競走中止を含む。"
+ },
+ {
+  "source_id": 3945,
+  "url": "https://www.nikkansports.com/keiba/news/202609120000653.html",
+  "title": "ジョバンニ待望の重賞初V、松山騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ジョバンニ チャレンジC",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-09-12配信。松山弘平騎手のコメント出典。"
+ },
+ {
+  "source_id": 3946,
+  "url": "https://www.chunichi.co.jp/article/1143312?rct=race&ref=spo_top_pc_listnews",
+  "title": "グリーンチャンネルC オメガギネス勝利 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "オメガギネス グリーンチャンネルC",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-10-04。岩田康誠騎手・安田翔伍調教師のコメント出典。"
+ },
+ {
+  "source_id": 3947,
+  "url": "https://www.chunichi.co.jp/article/1307494",
+  "title": "紫苑S サムシングスイート2着 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "サムシングスイート 紫苑S",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-09-06。団野大成騎手・伊藤大士調教師のコメント出典。"
+ },
+ {
+  "source_id": 3948,
+  "url": "https://www.nikkansports.com/keiba/news/202510190000170.html",
+  "title": "スウィートハピネス新馬戦 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "スウィートハピネス 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-10-18。高杉吏麒騎手のコメント出典。"
+ },
+ {
+  "source_id": 3949,
+  "url": "https://www.nikkansports.com/keiba/news/202606210000973.html",
+  "title": "府中牝馬S セキトバイースト連覇 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "セキトバイースト 府中牝馬S",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-06-21配信。浜中俊騎手のコメント出典。"
+ },
+ {
+  "source_id": 3950,
+  "url": "https://jra.jp/news/202612/121805.html",
+  "title": "セキトバイーストの競走馬登録抹消 JRA",
+  "target_type": "公式発表",
+  "target_ref": "セキトバイースト 引退",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-18発表。登録抹消・繁殖入り・通算成績の出典。"
+ },
+ {
+  "source_id": 3951,
+  "url": "https://news.yahoo.co.jp/articles/1a9106d92a84115aa26f4a14c3404dd6ad9cd36f",
+  "title": "ダービー卿CT スズハローム 藤懸貴志騎手コメント サンケイスポーツ",
+  "target_type": "コメント",
+  "target_ref": "スズハローム ダービー卿CT",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-04-04。藤懸貴志騎手・牧田和弥調教師のコメント出典。"
+ },
+ {
+  "source_id": 3952,
+  "url": "https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022103995/2B",
+  "title": "競走馬情報 ジョバンニ JRA",
+  "target_type": "競走成績",
+  "target_ref": "ジョバンニ 香港カップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "香港カップ7着・時計2:01.2・馬体重478kg・勝ち馬マッシヴソヴリンの照合に使用。通過順・上がりは未確認。"
+ },
+ {
+  "source_id": 3953,
+  "url": "https://db.netkeiba.com/horse/result/2024100445/",
+  "title": "ロンドンガーズ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ロンドンガーズ 全5戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-06-13から2026-12-20まで全5戦の着順・枠・馬番・オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のレースはresults.margin_textをnullとし、秒差はhorse_race_notesに記載した。"
+ },
+ {
+  "source_id": 3954,
+  "url": "https://db.netkeiba.com/horse/result/2023101200/",
+  "title": "シートゥサミット 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "シートゥサミット 全10戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-10-26から2026-10-25まで全10戦の着順・枠・馬番・オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のレースはresults.margin_textをnullとし、秒差はhorse_race_notesに記載した。"
+ },
+ {
+  "source_id": 3955,
+  "url": "https://db.netkeiba.com/horse/result/2024107039/",
+  "title": "ラプチュラス 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ラプチュラス 全3戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-09-20から2026-12-13まで全3戦の着順・枠・馬番・オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のレースはresults.margin_textをnullとし、秒差はhorse_race_notesに記載した。"
+ },
+ {
+  "source_id": 3956,
+  "url": "https://db.netkeiba.com/horse/result/2023103818/",
+  "title": "ラベルセーヌ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ラベルセーヌ 全5戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-03-08から2026-10-18まで全5戦の着順・枠・馬番・オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のレースはresults.margin_textをnullとし、秒差はhorse_race_notesに記載した。"
+ },
+ {
+  "source_id": 3957,
+  "url": "https://db.netkeiba.com/horse/result/2020102078/",
+  "title": "レーベンスティール 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "レーベンスティール 全19戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2022-11-13から2026-10-12まで全19戦の着順・枠・馬番・オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のレースはresults.margin_textをnullとし、秒差はhorse_race_notesに記載した。香港ヴァーズは自身のタイム・通過順・上がりが掲載されておらずnullとし、着差はJRA海外レース結果の12 3/4馬身をmargin_textに記載した。"
+ },
+ {
+  "source_id": 3958,
+  "url": "https://db.netkeiba.com/horse/result/2021100244/",
+  "title": "ニシノティアモ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ニシノティアモ 全17戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2023-10-15から2026-11-15まで全17戦の着順・枠・馬番・オッズ・人気・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬。着差が秒表記のレースはresults.margin_textをnullとし、秒差はhorse_race_notesに記載した。"
+ },
+ {
+  "source_id": 3959,
+  "url": "https://umatoku.hochi.co.jp/articles/20261220-OHT1T51145.html",
+  "title": "【朝日杯FS】前川調教師コメント ロンドンガーズ5着 スポーツ報知UMATOKU",
+  "target_type": "コメント",
+  "target_ref": "ロンドンガーズ 朝日杯フューチュリティステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-20前川恭子調教師コメント。1600mは少し長い可能性、番手で競馬ができた収穫。"
+ },
+ {
+  "source_id": 3960,
+  "url": "https://umatoku.hochi.co.jp/articles/20261225-OHT1T51082.html",
+  "title": "ロンドンガーズはマーガレットS視野 スポーツ報知UMATOKU",
+  "target_type": "次走情報",
+  "target_ref": "ロンドンガーズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2027-02-27阪神芝1200mマーガレットS視野。"
+ },
+ {
+  "source_id": 3961,
+  "url": "https://www.nikkansports.com/keiba/news/202609210000979.html",
+  "title": "シートゥサミット神戸新聞杯3着 酒井騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "シートゥサミット 神戸新聞杯",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-09-21酒井学騎手・吉岡辰弥調教師コメント。"
+ },
+ {
+  "source_id": 3962,
+  "url": "https://www.nikkansports.com/keiba/news/202610250000948.html",
+  "title": "シートゥサミット菊花賞5着 酒井騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "シートゥサミット 菊花賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-10-25酒井学騎手コメント。"
+ },
+ {
+  "source_id": 3963,
+  "url": "https://www.nikkansports.com/keiba/news/202611130000261.html",
+  "title": "シートゥサミット有馬記念登録 日刊スポーツ",
+  "target_type": "次走情報",
+  "target_ref": "シートゥサミット",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-11-13有馬記念登録の報道。netkeiba成績では出走確認できず。"
+ },
+ {
+  "source_id": 3964,
+  "url": "https://news.yahoo.co.jp/articles/36cd1929f173a06236504b6a5d9d2f29b793b9b2",
+  "title": "ラプチュラス西園翔太調教師コメント 東スポ競馬 Yahoo!ニュース",
+  "target_type": "コメント",
+  "target_ref": "ラプチュラス 阪神ジュベナイルフィリーズ前",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "立ち回りの上手さ、勝負根性、馬場対応へのコメント。"
+ },
+ {
+  "source_id": 3965,
+  "url": "https://news.yahoo.co.jp/articles/505eac4b6d74ffc6a1bf5abb501680e111708cb7",
+  "title": "阪神JFレース後関係者談話 サンケイスポーツ Yahoo!ニュース",
+  "target_type": "コメント",
+  "target_ref": "ラプチュラス 阪神ジュベナイルフィリーズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-13国分恭介騎手コメント。"
+ },
+ {
+  "source_id": 3966,
+  "url": "https://www.nikkansports.com/keiba/news/202608080000559.html",
+  "title": "ラベルセーヌ三面川特別快勝 荻野極騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ラベルセーヌ 三面川特別",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-08-08荻野極騎手コメント。"
+ },
+ {
+  "source_id": 3967,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202610140001537.html",
+  "title": "ラベルセーヌ秋華賞最終追い切り 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ラベルセーヌ 秋華賞前",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-10-14荻野極騎手・鹿戸雄一調教師コメント。"
+ },
+ {
+  "source_id": 3968,
+  "url": "https://www.nikkansports.com/keiba/news/202312100000719.html",
+  "title": "レーベンスティール香港ヴァーズ最下位 モレイラ騎手コメント 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "レーベンスティール 香港ヴァーズ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2023-12-10モレイラ騎手・田中博康調教師コメント。"
+ },
+ {
+  "source_id": 3969,
+  "url": "https://jra.jp/JRADB/accessSS.html?CNAME=pk01sde011022023020104/8F",
+  "title": "香港ヴァーズ2023 海外レース結果 JRA",
+  "target_type": "競走成績",
+  "target_ref": "レーベンスティール 香港ヴァーズ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2023-12-10シャティン、8着、着差12 3/4、馬体重483kg、1番人気。"
+ },
+ {
+  "source_id": 3970,
+  "url": "https://www.nikkansports.com/keiba/news/202603020000012.html",
+  "title": "レーベンスティール中山記念重賞5勝目 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "レーベンスティール 中山記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-03-01戸崎圭太騎手・田中博康調教師コメント、4年連続GⅡ制覇。"
+ },
+ {
+  "source_id": 3971,
+  "url": "https://www.sanspo.com/race/article/general/20261229-PBGOFPLT6JML5I7LMHITAOSWRI/",
+  "title": "レーベンスティールは中山記念を視野 サンケイスポーツ",
+  "target_type": "次走情報",
+  "target_ref": "レーベンスティール",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-29報道。2027-02-28中山記念視野。"
+ },
+ {
+  "source_id": 3972,
+  "url": "https://www.oricon.co.jp/article/3097566/",
+  "title": "ニシノティアモ福島記念重賞初制覇 津村騎手コメント ORICON NEWS",
+  "target_type": "コメント",
+  "target_ref": "ニシノティアモ 福島記念",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-11-22津村明秀騎手コメント。"
+ },
+ {
+  "source_id": 3973,
+  "url": "https://own.jra.jp/news/202611/113005.html",
+  "title": "ニシノティアモの競走馬登録抹消 JRA",
+  "target_type": "引退情報",
+  "target_ref": "ニシノティアモ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-11-29付登録抹消、西山牧場で繁殖牝馬予定。通算17戦5勝。"
+ },
+ {
+  "source_id": 3974,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=350539",
+  "title": "ニシノティアモ引退 netkeiba",
+  "target_type": "引退情報",
+  "target_ref": "ニシノティアモ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-11-30報道。エリザベス女王杯18着がラストラン。"
+ },
+ {
+  "source_id": 3975,
+  "url": "https://db.netkeiba.com/horse/result/2020103101/",
+  "title": "シェイクユアハート 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "シェイクユアハート 全33戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2022-10-29から2026-11-29までの日付・開催・天気・R・レース名・頭数・枠・馬番・単勝オッズ・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・ペース表記・上がり3F・馬体重（増減）・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textは既存DBに馬身表記がある場合のみ入れ、それ以外はnullとした。"
+ },
+ {
+  "source_id": 3976,
+  "url": "https://db.netkeiba.com/horse/result/2024105790/",
+  "title": "ボーデコール 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ボーデコール 全3戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-08-01から2026-12-20までの日付・開催・天気・R・レース名・頭数・枠・馬番・単勝オッズ・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・ペース表記・上がり3F・馬体重（増減）・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textは既存DBに馬身表記がある場合のみ入れ、それ以外はnullとした。"
+ },
+ {
+  "source_id": 3977,
+  "url": "https://db.netkeiba.com/horse/result/2022104617/",
+  "title": "ヴーレヴー 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ヴーレヴー 全17件（取消含む）",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2024-06-15から2026-11-15までの日付・開催・天気・R・レース名・頭数・枠・馬番・単勝オッズ・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・ペース表記・上がり3F・馬体重（増減）・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textは既存DBに馬身表記がある場合のみ入れ、それ以外はnullとした。"
+ },
+ {
+  "source_id": 3978,
+  "url": "https://db.netkeiba.com/horse/result/2023106227/",
+  "title": "ナムラコスモス 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ナムラコスモス 全10戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-09-13から2026-12-19までの日付・開催・天気・R・レース名・頭数・枠・馬番・単勝オッズ・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・ペース表記・上がり3F・馬体重（増減）・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textは既存DBに馬身表記がある場合のみ入れ、それ以外はnullとした。"
+ },
+ {
+  "source_id": 3979,
+  "url": "https://db.netkeiba.com/horse/result/2023103828/",
+  "title": "ショウナンハヤナミ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ショウナンハヤナミ 全5戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-12-27から2026-12-26までの日付・開催・天気・R・レース名・頭数・枠・馬番・単勝オッズ・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・ペース表記・上がり3F・馬体重（増減）・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textは既存DBに馬身表記がある場合のみ入れ、それ以外はnullとした。"
+ },
+ {
+  "source_id": 3980,
+  "url": "https://db.netkeiba.com/horse/result/2018106084/",
+  "title": "ペプチドナイル 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ペプチドナイル 全29戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2021-01-05から2026-02-22までの日付・開催・天気・R・レース名・頭数・枠・馬番・単勝オッズ・人気・着順・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・ペース表記・上がり3F・馬体重（増減）・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textは既存DBに馬身表記がある場合のみ入れ、それ以外はnullとした。"
+ },
+ {
+  "source_id": 3981,
+  "url": "https://www.nikkansports.com/keiba/news/202608160000926.html",
+  "title": "札幌記念シェイクユアハート重賞3勝目 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "シェイクユアハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3982,
+  "url": "https://www.chunichi.co.jp/article/1223155?rct=horse",
+  "title": "金鯱賞シェイクユアハート 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "シェイクユアハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3983,
+  "url": "https://www.nikkansports.com/keiba/news/202610270001732.html",
+  "title": "天皇賞・秋シェイクユアハート 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "シェイクユアハート",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3984,
+  "url": "https://www.sanspo.com/race/article/general/20261220-UI3RXFK6GZLE5PKMG25KB43OOM/",
+  "title": "朝日杯FSボーデコール サンケイスポーツ",
+  "target_type": "コメント",
+  "target_ref": "ボーデコール",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3985,
+  "url": "https://www.sanspo.com/race/article/general/20261220-G2B4EOSEIZPNHGWJQ4LXOSG34Q/",
+  "title": "朝日杯FS関係者談話 サンケイスポーツ",
+  "target_type": "コメント",
+  "target_ref": "ボーデコール",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3986,
+  "url": "https://www.daily.co.jp/umaya/navi/2026/12/14/0021136212.shtml",
+  "title": "朝日杯FS出走馬ナビ デイリースポーツ",
+  "target_type": "コメント",
+  "target_ref": "ボーデコール",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3987,
+  "url": "https://topics.smt.docomo.ne.jp/article/dailysports/sports/20261114026",
+  "title": "エリザベス女王杯ヴーレヴー デイリースポーツ",
+  "target_type": "コメント",
+  "target_ref": "ヴーレヴー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3988,
+  "url": "https://www.nikkansports.com/keiba/news/202607120000920.html",
+  "title": "巴賞ヴーレヴー快勝 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ヴーレヴー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3989,
+  "url": "https://www.nikkansports.com/keiba/news/202502110000102.html",
+  "title": "エルフィンSヴーレヴー快勝 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ヴーレヴー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3990,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-116404",
+  "title": "こぶし賞ナムラコスモス 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "ナムラコスモス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3991,
+  "url": "https://www.chunichi.co.jp/article/1216365",
+  "title": "チューリップ賞ナムラコスモス2着 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ナムラコスモス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3992,
+  "url": "https://news.yahoo.co.jp/articles/526ac9da6afc5c6afe62c173df6cd35721c71daf",
+  "title": "桜花賞ナムラコスモス田口貫太 サンケイスポーツ",
+  "target_type": "コメント",
+  "target_ref": "ナムラコスモス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3993,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260812-OHT1T51375",
+  "title": "中京記念ナムラコスモス スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "ナムラコスモス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3994,
+  "url": "https://www.chunichi.co.jp/article/1185659",
+  "title": "阪神5R新馬ショウナンハヤナミ 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ショウナンハヤナミ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3995,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-114719",
+  "title": "若駒Sショウナンハヤナミ 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "ショウナンハヤナミ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3996,
+  "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261023-0008",
+  "title": "菊花賞ショウナンハヤナミ スポニチアネックス",
+  "target_type": "コメント",
+  "target_ref": "ショウナンハヤナミ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3997,
+  "url": "https://hochi.news/articles/20261225-OHT1T51277.html",
+  "title": "ショウナンハヤナミ来年の飛躍へ スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "ショウナンハヤナミ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3998,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202602270000316.html",
+  "title": "ペプチドナイル引退・種牡馬入り 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ペプチドナイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 3999,
+  "url": "https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-117710",
+  "title": "ペプチドナイル引退・種牡馬入り 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "ペプチドナイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 4000,
+  "url": "https://www.oricon.co.jp/article/2892715/",
+  "title": "ゴドルフィンマイルペプチドナイル ORICON NEWS",
+  "target_type": "コメント",
+  "target_ref": "ペプチドナイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 4001,
+  "url": "https://www.nikkansports.com/keiba/news/202502230000988.html",
+  "title": "フェブラリーSペプチドナイル4着 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ペプチドナイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "horse_profilesのコメント・気質・経緯の出典。媒体名と日付はremarks内に明記した。"
+ },
+ {
+  "source_id": 4002,
+  "url": "https://db.netkeiba.com/horse/result/2024106378/",
+  "title": "イモージェン 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "イモージェン 全4戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-06-20から2026-12-13まで全4戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textはnullとした（既収録レースはDB既存値を転記）。海外・地方出走は確認できなかった。"
+ },
+ {
+  "source_id": 4003,
+  "url": "https://db.netkeiba.com/horse/result/2023103480/",
+  "title": "アルトラムス 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "アルトラムス 全6戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-11-22から2026-09-21まで全6戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textはnullとした（既収録レースはDB既存値を転記）。海外・地方出走は確認できなかった。"
+ },
+ {
+  "source_id": 4004,
+  "url": "https://db.netkeiba.com/horse/result/2024103472/",
+  "title": "オンザボー 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "オンザボー 全4戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-08-02から2026-12-26まで全4戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textはnullとした（既収録レースはDB既存値を転記）。海外・地方出走は確認できなかった。"
+ },
+ {
+  "source_id": 4005,
+  "url": "https://db.netkeiba.com/horse/result/2023101449/",
+  "title": "サウンドムーブ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "サウンドムーブ 全8戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-11-08から2026-09-26まで全8戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textはnullとした（既収録レースはDB既存値を転記）。海外・地方出走は確認できなかった。"
+ },
+ {
+  "source_id": 4006,
+  "url": "https://db.netkeiba.com/horse/result/2019105859/",
+  "title": "エーティーマクフィ 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "エーティーマクフィ 全37戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2021-06-20から2026-12-26まで全37戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textはnullとした（既収録レースはDB既存値を転記）。海外・地方出走は確認できなかった。"
+ },
+ {
+  "source_id": 4007,
+  "url": "https://db.netkeiba.com/horse/result/2022104767/",
+  "title": "ジョスラン 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ジョスラン 全9戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2024-12-21から2026-11-15まで全9戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差は秒表記のためresults.margin_textはnullとした（既収録レースはDB既存値を転記）。海外・地方出走は確認できなかった。"
+ },
+ {
+  "source_id": 4008,
+  "url": "https://www.chunichi.co.jp/article/1352082",
+  "title": "阪神JF・枠順確定 イモージェン 池添師コメント 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "イモージェン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-11記事。集中力とブリンカー、逃げる馬の後ろにつける作戦。"
+ },
+ {
+  "source_id": 4009,
+  "url": "https://hochi.news/articles/20261209-OHT1T51218.html",
+  "title": "阪神JF イモージェン追い切り スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "イモージェン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-09記事。ファンタジーSの振り返りと1600mへの見通し。"
+ },
+ {
+  "source_id": 4010,
+  "url": "https://www.nikkansports.com/keiba/news/202609210000906.html",
+  "title": "神戸新聞杯 アルトラムス2着 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "アルトラムス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-09-21記事。岩田望来騎手・野中賢二調教師コメント。"
+ },
+ {
+  "source_id": 4011,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20261022-OHT1T51044",
+  "title": "アルトラムス全治6か月以上 スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "アルトラムス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-10-22記事。左後肢種子骨骨折線と休養。"
+ },
+ {
+  "source_id": 4012,
+  "url": "https://www.nikkansports.com/keiba/news/202603280001465.html",
+  "title": "毎日杯 アルトラムス重賞初制覇 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "アルトラムス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-03-28記事。"
+ },
+ {
+  "source_id": 4013,
+  "url": "https://umatoku.hochi.co.jp/articles/20261225-OHT1T51205.html",
+  "title": "ホープフルS オンザボー田中博調教師 スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "オンザボー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-25記事。バランスと距離延長、タフな競馬歓迎。"
+ },
+ {
+  "source_id": 4014,
+  "url": "https://topics.smt.docomo.ne.jp/article/sponichi/sports/sponichi-spngoo-20261227-0053",
+  "title": "ホープフルS戦い終えて スポニチアネックス",
+  "target_type": "コメント",
+  "target_ref": "オンザボー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-27記事。A.プーシャン騎手コメント。"
+ },
+ {
+  "source_id": 4015,
+  "url": "https://www.nikkansports.com/m/keiba/news/amp/202601120001654.html",
+  "title": "シンザン記念 サウンドムーブ2着 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "サウンドムーブ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-01-12記事。団野大成騎手・斉藤崇史調教師コメント。"
+ },
+ {
+  "source_id": 4016,
+  "url": "https://www.nikkansports.com/keiba/news/202603150002505.html",
+  "title": "スプリングS サウンドムーブ4着 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "サウンドムーブ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-03-15記事。"
+ },
+ {
+  "source_id": 4017,
+  "url": "https://www.nikkansports.com/keiba/news/202609260001075.html",
+  "title": "秋風S サウンドムーブ勝利 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "サウンドムーブ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-09-26記事。津村明秀騎手コメントとレース内容。"
+ },
+ {
+  "source_id": 4018,
+  "url": "https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-109625",
+  "title": "京阪杯 エーティーマクフィV 東スポ競馬",
+  "target_type": "コメント",
+  "target_ref": "エーティーマクフィ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-11-30記事。富田暁騎手・武英智調教師コメント。"
+ },
+ {
+  "source_id": 4019,
+  "url": "https://www.chunichi.co.jp/article/1171953",
+  "title": "京阪杯 エーティーマクフィ重賞初V 中日スポーツ",
+  "target_type": "コメント",
+  "target_ref": "エーティーマクフィ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2025-11-30記事。"
+ },
+ {
+  "source_id": 4020,
+  "url": "https://www.keibanomiryoku.com/article/hanshin-cup-2026-results.html",
+  "title": "阪神カップ2026結果・コメント",
+  "target_type": "コメント",
+  "target_ref": "エーティーマクフィ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-12-26レース。城戸義政騎手コメント。"
+ },
+ {
+  "source_id": 4021,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002019105859/42",
+  "title": "エーティーマクフィ 競走馬情報 JRA",
+  "target_type": "競走成績",
+  "target_ref": "エーティーマクフィ 全37戦（阪神カップ含む通算照合）",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "JRA公式。出走レース一覧と条件別成績で通算・海外地方出走なしを照合。"
+ },
+ {
+  "source_id": 4022,
+  "url": "https://topics.smt.docomo.ne.jp/article/hochi/sports/hochi-20260119-OHT1T51082",
+  "title": "小倉牝馬S ジョスラン スポーツ報知",
+  "target_type": "コメント",
+  "target_ref": "ジョスラン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-01-19記事。脚元と秋華賞の振り返り。"
+ },
+ {
+  "source_id": 4023,
+  "url": "https://topics.smt.docomo.ne.jp/article/netkeiba/sports/netkeiba-320362",
+  "title": "小倉牝馬S結果 ジョスラン重賞初V netkeiba",
+  "target_type": "コメント",
+  "target_ref": "ジョスラン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-01-24記事。"
+ },
+ {
+  "source_id": 4024,
+  "url": "https://nikkansports.com/keiba/news/202611130000707.html",
+  "title": "エリザベス女王杯 ジョスラン枠順確定 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "ジョスラン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-11-13記事。雨予報と血統。"
  }
 ]
