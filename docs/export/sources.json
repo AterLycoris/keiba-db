@@ -67828,5 +67828,1725 @@
   "is_primary": 0,
   "captured_at": "2026-12-30",
   "note": "馬番9・SP12/1・道中評。オールウェザーのためsurface null。"
+ },
+ {
+  "source_id": 6784,
+  "url": "https://www.attheraces.com/form/horse/Bolster/GB/3467044?raceid=1541797",
+  "title": "Bolster 馬ページ At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ボルスター 全19戦6勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全19戦の着順・頭数・枠・斤量（ストーン・ポンド）・単勝分数オッズ（SP）・騎手・距離（ハロン）・馬場略記・勝ち馬（2着馬）・着差（勝ち馬との累計差、1着時は2着馬との差）。斤量はkg換算し0.5kg単位に丸め、距離はハロン概算換算（ヨーク10½F=2050m・チェスター10½F=2076m・グッドウッド10F=1990mはDB既存表記）、馬場はGF/Gd=良・GS=稍重・Sft=重・Hy=不良に変換した。馬番未確認のためodds行は作らずSPをspecial_noteに記録した。"
+ },
+ {
+  "source_id": 6785,
+  "url": "https://www.attheraces.com/form/horse/Daring-Prince/3586462?raceid=1396041",
+  "title": "Daring Prince 馬ページ At The Races",
+  "target_type": "競走成績",
+  "target_ref": "デアリングプリンス 全19戦4勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全19戦の着順・頭数・枠・斤量・単勝分数オッズ（SP）・騎手・距離・馬場・勝ち馬（2着馬）・着差（累計差）。斤量・距離・馬場の変換はボルスターと同様（10½F=2150mはDB既存フェリエール賞表記）。フランスのkg斤量・coteがZone-Turfで確認できたレースはそちらを優先し食い違いをspecial_noteに明記した。"
+ },
+ {
+  "source_id": 6786,
+  "url": "https://www.attheraces.com/form/horse/See-The-Fire/GB/3567025?raceid=1396041",
+  "title": "See The Fire 馬ページ At The Races",
+  "target_type": "競走成績",
+  "target_ref": "シーザファイア 全23戦5勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全23戦の着順・頭数・枠・斤量・単勝分数オッズ（SP）・騎手・距離・馬場・勝ち馬（2着馬）・着差（累計差）。ブリーダーズカップフィリー＆メアターフの日付表記は2025-11-02だが現地開催日2025-11-01で収録した。着差表記のない同レースとE.P.テイラーSはmargin_text=nullとした。"
+ },
+ {
+  "source_id": 6787,
+  "url": "https://www.zone-turf.fr/cheval/birr-castle-1786002/",
+  "title": "Birr Castle 馬ページ Zone-Turf",
+  "target_type": "競走成績",
+  "target_ref": "バーキャッスル 全25戦5勝、デアリングプリンス一部",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "成績一覧25戦の着順・頭数・枠（corde）・斤量kg・騎手・単勝cote・着差（直前馬との差ecart）・勝ち時計・馬場仏語表記・展開コメント。馬場はBON=良・SOUPLE/LENT=稍重・TR SOUPLE/COLLANT=重・LOURD/TR LOURD=不良に変換し、オールウェザー（STANDARD/PSF）はsurface=null・going=標準としてspecial_noteに明記した。人気はcote順位の算出根拠が全頭分揃わないためDB既存2戦以外nullとした。"
+ },
+ {
+  "source_id": 6788,
+  "url": "https://www.bloodhorse.com:443/horse-racing/thoroughbred/horsecard/alleno-ire/10982479",
+  "title": "Alleno 馬カード BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "アレーノ 通算14戦4勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別成績（3歳6戦1勝2着2回、4歳4戦1勝2着1回、5歳4戦2勝3着2回）とblacktype一覧の勝ち時計。特定できた13戦を収録し、未勝利戦1勝は日付・競馬場を特定できず未収録。"
+ },
+ {
+  "source_id": 6789,
+  "url": "https://www.bloodhorse.com/horse-racing/mobile/horse/see-the-fire-gb/2021",
+  "title": "See The Fire 馬カード BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "シーザファイア blacktype時計",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "blacktype一覧の勝ち時計補完に使用。自身が勝ったレースのみtime_textに収録し、敗れたレースの勝ち時計はspecial_noteに記録した。"
+ },
+ {
+  "source_id": 6790,
+  "url": "https://tenfurlongsmagazine.com/index.php/news/dumonet-wins-the-barzan-cup-by-a-neck-from-thor-s-hammer",
+  "title": "Dumonet wins the Barzan Cup Ten Furlongs Magazine",
+  "target_type": "競走成績",
+  "target_ref": "デュモネ フランス7戦3勝・カタール移籍",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "フランス7戦3勝とカタール移籍後の馬主・調教師・セン馬化の根拠。バルザンカップ勝利を通算5勝目と報じ、フランス3勝＋1勝＝4勝と食い違う点はprofileとspecial_noteに明記した。"
+ },
+ {
+  "source_id": 6791,
+  "url": "https://jra.jp/news/202509/091504.html",
+  "title": "プランスドランジュ賞 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "2025-09-14 パリロンシャン プランスドランジュ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース・出走・結果行の出典。既存表記（レース番号2・GⅢ・芝2000m・重）をそのまま転記した。"
+ },
+ {
+  "source_id": 6792,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-14-09-2025/reunion-parislongchamp-45661/course-du-prince-d-orange-339683.html",
+  "title": "プランスドランジュ賞 PMU配当 pronostic-turfiste",
+  "target_type": "オッズ",
+  "target_ref": "2025-09-14 プランスドランジュ賞 単勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ボルスター20.0・デュモネ15.0・デアリングプリンス33.0。DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6793,
+  "url": "https://www.france-galop.com/en/content/eu80000-prince-dorange-gr3-horizon-dore-now-one-europes-top-3yo-geldings",
+  "title": "プランスドランジュ賞2023 France Galop",
+  "target_type": "レース結果",
+  "target_ref": "2023-09-03 パリロンシャン プランスドランジュ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース行の出典。既存表記（レース番号3・GⅢ・芝2000m・稍重）をそのまま転記した。Zone-Turfの馬場BON・斤量57kg等との食い違いはspecial_noteに明記した。"
+ },
+ {
+  "source_id": 6794,
+  "url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2023/2023-09-03/Kosu/GunlukYarisSonuclari/2023-09-03--542467-GunlukYarisSonuclari-EN.pdf",
+  "title": "2023-09-03 公式結果PDF TJK",
+  "target_type": "オッズ",
+  "target_ref": "2023-09-03 プランスドランジュ賞 バーキャッスル単勝2.85",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6795,
+  "url": "https://jra.jp/keiba/overseas/race/2025ins/kaiko.html",
+  "title": "インターナショナルS2025 回顧 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "2025-08-20 ヨーク インターナショナルS",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース・出走・結果行の出典。既存表記（レース番号4・GⅠ・芝2050m・晴・良）をそのまま転記した。"
+ },
+ {
+  "source_id": 6796,
+  "url": "https://racingbetter.co.uk/race/york/2025/international.html",
+  "title": "インターナショナルS2025 Racing Better",
+  "target_type": "オッズ",
+  "target_ref": "2025-08-20 インターナショナルS 単勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "バーキャッスル151.0・シーザファイア8.0。DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6797,
+  "url": "https://www.deutscher-galopp.de/gr/news/?pageIdecf83086=29",
+  "title": "バーデン大賞2025 Deutscher Galopp",
+  "target_type": "レース結果",
+  "target_ref": "2025-09-07 バーデンバーデン バーデン大賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース行の出典。既存表記（レース番号8・GⅠ・芝2400m・良）をそのまま転記した。"
+ },
+ {
+  "source_id": 6798,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-07-09-2025/reunion-baden-baden-allemagne-45599/course-wettstar-de-339230.html",
+  "title": "バーデン大賞 PMU配当 pronostic-turfiste",
+  "target_type": "オッズ",
+  "target_ref": "2025-09-07 バーデン大賞 アレーノ単勝11.0",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6799,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-06-09-2024/reunion-saint-cloud-42876/course-turenne-318354.html",
+  "title": "テュレンヌ賞 PMU配当 pronostic-turfiste",
+  "target_type": "オッズ",
+  "target_ref": "2024-09-06 サンクルー テュレンヌ賞 アレーノ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "アレーノ馬番2・PMU最終cote2.3（出走時1.9）。着順・相手関係の根拠にも使用。"
+ },
+ {
+  "source_id": 6800,
+  "url": "https://www.thejockeyclub.co.uk/epsom/media/news/2024/05/bolster-brings-up-26-1-ladies-day-double-for-karl-burke-in-betfred-nifty-fifty-handicap/",
+  "title": "Bolster ニフティ50ハンデキャップ勝利 The Jockey Club 2024-05-31",
+  "target_type": "コメント",
+  "target_ref": "ボルスター 2024-05-31 エプソム",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "逃げ切り（made virtually all）の展開とジャマン騎手の談話（家ではあまり見せない馬、ポンテフラクトの楽勝に驚いた）の出典。"
+ },
+ {
+  "source_id": 6801,
+  "url": "https://www.geegeez.co.uk/tag/andre-fabre/",
+  "title": "Andre Fabre delighted by Birr Castle's pacemaking turn Geegeez 2025-08-21",
+  "target_type": "コメント",
+  "target_ref": "バーキャッスル 2025-08-20 インターナショナルS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "A.ファーブル調教師の談話（悪くない馬、昨年はウイルス影響、グループ戦入着級）の出典。"
+ },
+ {
+  "source_id": 6802,
+  "url": "https://www.breederscup.com/news/2025/los-angeles-anmaat-set-for-prince-of-wales-rematch",
+  "title": "See The Fire 追加登録 Breeders' Cup公式 2025-06-16",
+  "target_type": "コメント",
+  "target_ref": "シーザファイア プリンスオブウェールズS追加登録",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "A.ボールディング調教師の談話（期待している牝馬、速い馬場なら追加登録のリスクを取る価値がある）の出典。"
+ },
+ {
+  "source_id": 6803,
+  "url": "https://www.thoroughbreddailynews.com/second-middleton-for-see-the-fire/",
+  "title": "Second Middleton For See The Fire TDN 2026-05-14",
+  "target_type": "コメント",
+  "target_ref": "シーザファイア 2026-05-14 ミドルトンフィリーズS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "展開（逃げ馬の直後を追走）とO.マーフィー騎手の談話（ヨークで傑出している、ヨーク向きの血統）の出典。"
+ },
+ {
+  "source_id": 6804,
+  "url": "https://www.thoroughbredracing.com/articles/6921/data-sauren-dachfonds-preis/",
+  "title": "Data from the Sauren Dachfonds Preis Thoroughbred Racing Commentary 2026年5月",
+  "target_type": "分析",
+  "target_ref": "アレーノ 2026-05-08 ザウレン・ダッハフォンツ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "残り400mで進路が開いてからの切れ味・ラスト3ハロン最速・ケルン巧者という分析の出典。"
+ },
+ {
+  "source_id": 6805,
+  "url": "https://www.thoroughbreddailynews.com/adlerflugs-narrativo-too-good-in-colognes-union-rennen/",
+  "title": "ウニオンレネン2024 TDN",
+  "target_type": "レース結果",
+  "target_ref": "2024-06-16 ケルン ウニオンレネン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "アレーノ2着・着差1¾馬身・時計・馬場・斤量・オッズの出典。"
+ },
+ {
+  "source_id": 6806,
+  "url": "https://www.thoroughbreddailynews.com/gleneagless-palladium-gets-up-late-in-the-deutsches-derby/",
+  "title": "独ダービー2024 TDN",
+  "target_type": "レース結果",
+  "target_ref": "2024-07-07 ハンブルク 独ダービー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着差・時計・馬場の出典。アレーノ4着はAlso Ran先頭からの推定で推測明記した。"
+ },
+ {
+  "source_id": 6807,
+  "url": "https://mdmar.net/en/qatar-gold-sword-meeting-at-al-rayyan/",
+  "title": "Qatar Gold Trophy 予告 Mdmar",
+  "target_type": "出走登録",
+  "target_ref": "2026-04-23 アルライヤン カタールゴールドトロフィー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネの出走登録確認。着順・出走有無は未確認でfinish=nullとした。"
+ },
+ {
+  "source_id": 6808,
+  "url": "https://mdmar.net/en/reverberate-reigns-in-thoroughbred-guineas-as-dumonet-snatches-barzan-cup-in-thrilling-finish/",
+  "title": "バルザンカップ2026 Mdmar",
+  "target_type": "レース結果",
+  "target_ref": "2026-10-29 アルライヤン バルザンカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネ1着・クビ差・展開・枠9の出典。"
+ },
+ {
+  "source_id": 6809,
+  "url": "https://mdmar.net/en/dumonet-lands-the-late-sheikh-ali-bin-faleh-al-thani-cup/",
+  "title": "アル・サーニカップ2026 Mdmar",
+  "target_type": "レース結果",
+  "target_ref": "2026-11-19 アルウクダ アル・サーニカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネ1着・2馬身差・後方からの展開の出典。"
+ },
+ {
+  "source_id": 6810,
+  "url": "https://www.fananews.com/language/en/fatack-al-shahania-storms-home-to-land-late-sheikh-jassim-bin-mohammed-bin-thani-trophy/",
+  "title": "アルサフリヤカップ2026 Fana News 2026-12-12",
+  "target_type": "レース結果",
+  "target_ref": "2026-12-12 アルライヤン アルサフリヤカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネ2着・1¾馬身差・日付確定の出典。"
+ },
+ {
+  "source_id": 6811,
+  "url": "https://www.horseracingnation.com/horse/See_The_Fire",
+  "title": "See The Fire HorseRacingNation",
+  "target_type": "競走成績",
+  "target_ref": "シーザファイア デビュー時計・BC結果",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デビュー戦時計1:28.75とブリーダーズカップフィリー＆メアターフ9着・勝ち時計2:12.54の出典。"
+ },
+ {
+  "source_id": 6812,
+  "url": "https://www.zone-turf.fr/cheval/first-look-1969136/",
+  "title": "First Look - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "ファーストルック 18戦（アスコット戦を除く）",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。馬番は枠順（Corde）と区別できないためhorse_numberには使わず、馬番未確認レースはodds行を作らず単勝オッズをnotes本文に記した。"
+ },
+ {
+  "source_id": 6813,
+  "url": "https://www.sportinglife.com/racing/results/2024-06-20/royal-ascot/800784/hampton-court-stakes-group-3",
+  "title": "Hampton Court Stakes (Group 3) Sporting Life",
+  "target_type": "競走成績",
+  "target_ref": "ファーストルック 2024-06-20アスコット",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Zone-Turfに欠落していたハンプトンコートS4着の詳細（馬番5・斤量・単勝17/2・着差・レース評）。"
+ },
+ {
+  "source_id": 6814,
+  "url": "https://www.zone-turf.fr/cheval/woodchuck-1876316/",
+  "title": "Woodchuck - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "ウッドチャック 21戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "フランス戦と一部のイタリア戦。着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。通算32戦のうちZone-Turf収録は21戦で、不足分はBloodHorse等で補った。"
+ },
+ {
+  "source_id": 6815,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/woodchuck-fr/11185728",
+  "title": "Woodchuck (FR) - Horse Card - BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "ウッドチャック 通算32戦10勝・ブラックタイプ一覧",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別戦績とブラックタイプ一覧でZone-Turf欠落のイタリア戦（ヴィットーリオ・ディ・カプア賞、アンブロジアーノ賞、ミラノ大賞、デル・ピアッツァーレ賞、ローマ賞等）を補完した。2025年の1戦は特定できていない。"
+ },
+ {
+  "source_id": 6816,
+  "url": "https://www.punters.com.au/horses/calif-ger_999483/",
+  "title": "Calif (GER) - Punters",
+  "target_type": "競走成績",
+  "target_ref": "カリフ 全38戦の骨格",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・騎手・単勝オッズ・着差。着差は勝ち馬からの累計表記とみられるため、notes本文とmargin_textに「累計」と明記してZone-Turfの直前馬との差と区別した。バーレーン戦の日付が1日ずれる場合があり、他出典で確定できた日付を優先した。"
+ },
+ {
+  "source_id": 6817,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10839007",
+  "title": "Calif - Horse Card - BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "カリフ 通算38戦6勝・2026年戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別内訳とブラックタイプ一覧で2026年のバーレーン戦等を補完した。"
+ },
+ {
+  "source_id": 6818,
+  "url": "https://www.zone-turf.fr/cheval/calif-1622514/",
+  "title": "Calif - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "カリフ フランス戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ラクープ・ドラール賞等のレース評と着差（直前馬との差）。"
+ },
+ {
+  "source_id": 6819,
+  "url": "https://www.zone-turf.fr/cheval/saint-etienne-1873982/",
+  "title": "Saint Etienne - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "Saint Etienne 24戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。英国移籍後の2戦の詳細（オッズ・着差等）は一部未確認。"
+ },
+ {
+  "source_id": 6820,
+  "url": "https://www.zone-turf.fr/cheval/wakaburn-1661384/",
+  "title": "Wakaburn - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "Wakaburn 23戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。"
+ },
+ {
+  "source_id": 6821,
+  "url": "https://www.zone-turf.fr/cheval/casapueblo-1946462/",
+  "title": "Casapueblo - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "Casapueblo 全19戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。"
+ },
+ {
+  "source_id": 6822,
+  "url": "https://tenfurlongsmagazine.com/index.php/news/calif-claims-al-khalifa-cup-in-bahrain",
+  "title": "Calif Claims Al Khalifa Cup In Bahrain - Ten Furlongs Magazine",
+  "target_type": "コメント",
+  "target_ref": "カリフ 2026年ナーサルビンハマドアルハリファカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "レース評とラジャジ騎手の談話。日付は本文の2026-02-19を採用した。"
+ },
+ {
+  "source_id": 6823,
+  "url": "https://www.thoroughbreddailynews.com/charlottes-web-shines-in-italy-for-the-crisfords-with-premio-lydia-tesio-strike/",
+  "title": "Charlotte's Web Shines In Italy - TDN",
+  "target_type": "コメント",
+  "target_ref": "ウッドチャック 2025年ローマ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ローマ賞勝利の着差（アタマ）と3着馬。"
+ },
+ {
+  "source_id": 6824,
+  "url": "https://www.horise.com/horse/augustus/",
+  "title": "Augustus 競走成績 Horise",
+  "target_type": "競走成績",
+  "target_ref": "Augustus 特定13戦分",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "重複行（Munich/Munchen等）は同一レースとして統合。Jump Out・Trialは公式戦ではないため除外。既存DB19戦5勝のうち6戦（2勝分）は未特定。枠順はbracketに入れ、馬番判明分（ラクープ・キルモアカップ）のみodds行を作成。"
+ },
+ {
+  "source_id": 6825,
+  "url": "https://pre.smartrc.jp/v4/app/horse/2026010408010110/2022101329?mode=jra&horse_view=history&__smartrc_cookie_check=1",
+  "title": "フクノブルーレイク 競走成績 スマート出馬表",
+  "target_type": "競走成績",
+  "target_ref": "フクノブルーレイク 2024-09〜2025-12の11戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "レース名は略記（常総S・秋色S・WA2・ラジN・スプS・フリー等）。正式名は推定分をspecial_noteに明記。着差が秒表記のみのためmargin_textはnullとし秒差をnotes本文に記した。単勝オッズ未取得のためodds行なし。"
+ },
+ {
+  "source_id": 6826,
+  "url": "https://www.nikkansports.com/keiba/news/202503160001041.html",
+  "title": "フクノブルーレイク スプリングS報道 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "フクノブルーレイク スプリングS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "松岡正海騎手・竹内正洋師のコメント（2025-03-16）。"
+ },
+ {
+  "source_id": 6827,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601011020260104/E6",
+  "title": "寿S結果 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "フクノブルーレイク 寿S",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-01-04京都10R。枠・馬番・通過順・上がり・馬体重・人気。"
+ },
+ {
+  "source_id": 6828,
+  "url": "https://www.edge.chalhoubgroup.com/keiba/niigatadaishoutenfukunoburuureikugonsarubesukishu-48603/",
+  "title": "新潟大賞典報道",
+  "target_type": "レース報道",
+  "target_ref": "フクノブルーレイク 新潟大賞典",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "媒体の信頼性は要検討。JRA公式での裏取りが望ましい。"
+ },
+ {
+  "source_id": 6829,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604031120261024/5E",
+  "title": "魚沼ステークス結果 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "フクノブルーレイク 魚沼ステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-10-24新潟。松岡騎手の過怠金含む。"
+ },
+ {
+  "source_id": 6830,
+  "url": "https://www.breednet.com.au/horse/el-vencedor",
+  "title": "El Vencedor 競走成績 Breednet",
+  "target_type": "競走成績",
+  "target_ref": "エルヴェンセドール 全56戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日付・場・着順・馬場・騎手・斤量・オッズ（分数）・勝ち馬/2着馬・着差。レース名・距離・格は記事で補完した分以外未確認でnull。馬番未確認のためodds行なし。詳細欠落4戦あり。"
+ },
+ {
+  "source_id": 6831,
+  "url": "https://racing.hkjc.com/racing/content/english/pp_formsheet/fse_K021.pdf",
+  "title": "Cap Ferrat フォームシート HKJC公式",
+  "target_type": "競走成績",
+  "target_ref": "キャップフェラ 豪州13戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "日付・場・距離・馬場・レース名・格・着順・枠・斤量（ポンド）・オッズ・着差・騎手・時計・勝ち馬/2着馬。斤量はkg換算。枠順はbracket、馬番未確認のためodds行なし。"
+ },
+ {
+  "source_id": 6832,
+  "url": "https://www.scmp.com/sport/racing/stats/horses/K021/cap-ferrat",
+  "title": "Cap Ferrat 競走成績 SCMP",
+  "target_type": "競走成績",
+  "target_ref": "キャップフェラ 香港13戦＋出走取消1件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "レース番号・コース・馬場・距離・格・着順・斤量（ポンド）・騎手・枠・時計・通過順・着差・馬体重（ポンド）・オッズ。斤量・馬体重はkg換算。レース名は記事で補完した分以外未確認。"
+ },
+ {
+  "source_id": 6833,
+  "url": "https://www.horseracingnation.com/horse/Facteur_Cheval",
+  "title": "Facteur Cheval 競走成績 Horse Racing Nation",
+  "target_type": "競走成績",
+  "target_ref": "ファクトゥールシュヴァル 特定28戦分",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "重賞中心。2022年リヨンパリイ初戦・2戦目の勝利は日付未確認のため収録できていない。騎手・斤量・枠・馬番・オッズは判明分のみ。"
+ },
+ {
+  "source_id": 6834,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10650766",
+  "title": "Facteur Cheval 馬カード BloodHorse",
+  "target_type": "通算成績",
+  "target_ref": "ファクトゥールシュヴァル 年齢別成績",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "3歳7戦5勝、4歳6戦、5歳4戦1勝、6歳5戦、7歳8戦1勝、計30戦7勝。"
+ },
+ {
+  "source_id": 6835,
+  "url": "https://www.attheraces.com/form/horse/Ghostwriter/3566432?raceid=1040799",
+  "title": "Ghostwriter 競走成績 At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ゴーストライター 全15戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "括弧内は枠順で馬番ではない。斤量はストーン・ポンド表記をkg換算、距離はハロン表記をm換算（既存DBレースはDB値転記）。馬番未確認のためodds行なし。"
+ },
+ {
+  "source_id": 6836,
+  "url": "https://www.justhorseracing.com.au/news/australian-racing/australian-bloodstock-buy-german-stayer-to-chase-another-melbourne-cup/860333",
+  "title": "Augustus 豪州購入報道 Just Horse Racing",
+  "target_type": "コメント",
+  "target_ref": "Augustus 豪州移籍",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Lovett氏のコメント（2025-08-06）。"
+ },
+ {
+  "source_id": 6837,
+  "url": "https://racingnews.hkjc.com/english/2025/04/26/kiwi-el-vencedor-back-on-track-for-g1-fwd-qeii-cup-challenge/",
+  "title": "El Vencedor 香港遠征報道 HKJC",
+  "target_type": "コメント",
+  "target_ref": "エルヴェンセドール クイーンエリザベス2世カップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "マーシュ師・パートン騎手のコメント、左後蹄膿瘍治療後の出走（2025-04-26）。"
+ },
+ {
+  "source_id": 6838,
+  "url": "https://racingnews.hkjc.com/english/2025/03/23/cap-ferrat-stuns-with-bmw-hong-kong-derby-triumph/",
+  "title": "Cap Ferrat 香港ダービー報道 HKJC",
+  "target_type": "コメント",
+  "target_ref": "キャップフェラ 香港ダービー",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "ウィリアムズ騎手・ルイ師のコメント（2025-03-23）。"
+ },
+ {
+  "source_id": 6839,
+  "url": "https://www.brisnet.com/racing/news/facteur-cheval-bravely-withstands-namur-in-dubai-turf/",
+  "title": "Facteur Cheval ドバイターフ報道 BRISnet",
+  "target_type": "コメント",
+  "target_ref": "ファクトゥールシュヴァル ドバイターフ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ギュイヨン騎手・レニエ師のコメント（2024-03-30）。"
+ },
+ {
+  "source_id": 6840,
+  "url": "https://www.brisnet.com/racing/news/breeders-cup/deterministic-turns-tables-on-notable-speech-in-breeders-cup-mile/",
+  "title": "ブリーダーズカップマイル報道 BRISnet",
+  "target_type": "レース報道",
+  "target_ref": "ファクトゥールシュヴァル ブリーダーズカップマイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-10-31キーンランド、勝ち時計1:34.52、4着。"
+ },
+ {
+  "source_id": 6841,
+  "url": "https://www.attheraces.com/form/horse/Holloway-Boy/3423005?raceid=1247003",
+  "title": "Holloway Boy フォーム At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ホロウェイボーイ 全30戦中29戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・頭数・枠（draw）・距離（F）・馬場状態略号・格・着差・SP・斤量（st-lb）・騎手。距離は1F=201.168mで換算し、斤量はkg換算した。馬番・タイム・通過順・上がりは原則未確認のためnullとした。going略号はGF/Gd=良、GS=稍重、Sft=重、Hy=不良、St/Slw=オールウェザー標準〜やや重として日本語化した。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6842,
+  "url": "https://www.horseracingnation.com/horse/Holloway_Boy",
+  "title": "Holloway Boy Horse Racing Nation",
+  "target_type": "競走成績",
+  "target_ref": "ホロウェイボーイ カタール戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-02-14ドーハのアイリッシュサラブレッドマーケティングカップ2着。勝ちタイム表示がBloodHorseと食い違うためtime_textはnullとし、両表示をnotes本文に記した。"
+ },
+ {
+  "source_id": 6843,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10825698",
+  "title": "Holloway Boy 馬カード BloodHorse",
+  "target_type": "通算成績",
+  "target_ref": "ホロウェイボーイ 全30戦4勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別集計（2歳5戦1勝、3歳2戦0勝、4歳9戦1勝、5歳6戦1勝、6歳8戦1勝、計30戦4勝・2着9・3着8）とカタール戦の存在を確認した。"
+ },
+ {
+  "source_id": 6844,
+  "url": "https://www.burytimes.co.uk/sport/national/26410852.holloway-boy-breaks-course-record-capturing-pomfret-stakes-honours/",
+  "title": "Holloway Boy breaks course record capturing Pomfret Stakes honours Bury Times 2026-07-26",
+  "target_type": "レース報道",
+  "target_ref": "ホロウェイボーイ ポンフレットS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "逃げ馬の直後・内ラチ沿いを追走して直線で交わしコースレコードで勝利した内容と、C.リー騎手のコメント。"
+ },
+ {
+  "source_id": 6845,
+  "url": "https://www.attheraces.com/form/horse/Maljoom/IRE/3401292?raceid=1431870",
+  "title": "Maljoom フォーム At The Races",
+  "target_type": "競走成績",
+  "target_ref": "マルジューム 全14戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・頭数・枠（draw）・距離（F）・馬場状態略号・格・着差・SP・斤量（st-lb）・騎手。距離・斤量は換算した。馬番・タイム・通過順・上がりは原則未確認のためnullとした。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6846,
+  "url": "https://emiratesracing.com/horses/h-73787",
+  "title": "Maljoom 馬ページ Emirates Racing Authority",
+  "target_type": "競走成績",
+  "target_ref": "マルジューム 2026年2戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-02-07アブダビゴールドカップ11着（着差6.75馬身・タイム1:33.98）と2026-02-28シングスピールS8着（着差7.5馬身・タイム1:53.17）の詳細。馬番相当の表示は枠番との対応が確定できないためentriesのhorse_numberはnullとし、odds行も作成していない。"
+ },
+ {
+  "source_id": 6847,
+  "url": "https://www.sportinglife.com/racing/results/2024-06-18/royal-ascot/795821/queen-anne-stakes-group-1-british-champions-series-str",
+  "title": "Queen Anne Stakes 結果 Sporting Life 2024-06-18",
+  "target_type": "レース結果",
+  "target_ref": "マルジューム クイーンアンS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "出遅れ・後方待機・残り2Fで進路なし・残り1Fで外へ切り替えて3着に浮上した内容。馬番11表示は枠番との対応が確定できないためentriesには記録していない。"
+ },
+ {
+  "source_id": 6848,
+  "url": "https://racingbetter.co.uk/race/goodwood/2024/sussex_stakes.html",
+  "title": "Sussex Stakes 2024 racingbetter",
+  "target_type": "コメント",
+  "target_ref": "マルジューム サセックスS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Maureen Haggas調教師補佐のコメント（2024-07-31）。"
+ },
+ {
+  "source_id": 6849,
+  "url": "https://www.attheraces.com/form/horse/Deira-Mile/IRE/3563432?raceid=1420810",
+  "title": "Deira Mile フォーム At The Races",
+  "target_type": "競走成績",
+  "target_ref": "デイラマイル 全17戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・頭数・枠（draw）・距離（F）・馬場状態略号・格・着差・SP・斤量（st-lb）・騎手。距離・斤量は換算した。馬番・タイム・通過順・上がりは原則未確認のためnullとした。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6850,
+  "url": "https://www.weatherbys.co.uk/news/deira-mile-taking-in-windsor-on-the-way-to-the-st-leger-goal",
+  "title": "Deira Mile taking in Windsor on the way to the St Leger goal Weatherbys 2024-08",
+  "target_type": "コメント",
+  "target_ref": "デイラマイル オーガストS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Owen Burrows調教師のコメント。"
+ },
+ {
+  "source_id": 6851,
+  "url": "https://www.brisnet.com/racing/news/shin-emperor-ascoli-piceno-byzantine-dream-sweep-saudi-cup-day-turf-stakes-for-japan/",
+  "title": "Saudi Cup Day turf stakes Brisnet 2025-02-22",
+  "target_type": "レース報道",
+  "target_ref": "デイラマイル レッドシートーフハンデ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "折り合いを欠いて距離を持たず大差6着だった内容。"
+ },
+ {
+  "source_id": 6852,
+  "url": "https://www.tattersalls.com/cat/autumnhit/2025/302.pdf",
+  "title": "Tattersalls Autumn Horses in Training Sale カタログ Lot 302",
+  "target_type": "通算成績",
+  "target_ref": "デイラマイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2024年に1勝、オーガストS2着、ダービー・セントレジャー・フューチュリティトロフィー各4着の記載。"
+ },
+ {
+  "source_id": 6853,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021106603/BF",
+  "title": "ヤマニンステラータ 競走馬情報 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ヤマニンステラータ JRA11戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "JRA11戦の着順・人気・タイム・馬体重・騎手・斤量・勝ち馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズは未確認のためnullとし、odds行も作成していない（神戸新聞杯は既存DB出走・結果を転記）。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6854,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30078408486",
+  "title": "ヤマニンステラータ 出走履歴 地方競馬情報サイト",
+  "target_type": "競走成績",
+  "target_ref": "ヤマニンステラータ 門別8戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "門別8戦の日付・レース番号・レース名・着順・距離。騎手・斤量・タイム・人気・馬体重・勝ち馬・頭数は未確認のためnullとした。門別競馬場はダートコースのためsurfaceはダートとして記録した。"
+ },
+ {
+  "source_id": 6855,
+  "url": "https://db.netkeiba.com/horse/result/2021105856/",
+  "title": "ミスタージーティー 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ミスタージーティー 全21戦3勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全21戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textは公式着差表記が確認できたレースのみ記録し、秒差をhorse_race_notes本文に記した。騎手名は略記を正式名に展開した（M.デム→M.デムーロ）。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6856,
+  "url": "https://db.netkeiba.com/horse/2021105856/?rf=related_info",
+  "title": "ミスタージーティー 競走馬データ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ミスタージーティー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "生年月日2021年3月25日・鹿毛・産地安平町・獲得賞金（中央）7,773万円・通算21戦3勝の表示。horsesは既存DB値転記のため、これらはnoteにのみ記した。"
+ },
+ {
+  "source_id": 6857,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=352653",
+  "title": "尾頭橋Sレース後コメント netkeiba 2026-12-19",
+  "target_type": "コメント",
+  "target_ref": "ミスタージーティー 尾頭橋ステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "富田暁騎手のコメントと、9番人気・勝ちタイム1分51秒0（稍重）・5馬身差2着アラレタバシルの結果。"
+ },
+ {
+  "source_id": 6858,
+  "url": "https://www.nikkansports.com/keiba/news/202311050000492.html",
+  "title": "ドゥラメンテ産駒ミスタージーティーが突き抜け初陣V 日刊スポーツ 2023-11-05",
+  "target_type": "レース報道",
+  "target_ref": "ミスタージーティー デビュー戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "京都5R2歳新馬・芝2000m・8頭立て・勝ち時計2分2秒0・中団後方から最速の上がり33秒7で差し切った内容と坂井瑠星騎手のコメント。"
+ },
+ {
+  "source_id": 6859,
+  "url": "https://www.nikkansports.com/keiba/column/jikai/news/202312280001124.html",
+  "title": "ホープフルS次走メモ 日刊スポーツ 2023-12-28",
+  "target_type": "レース報道",
+  "target_ref": "ミスタージーティー ホープフルS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "大外18番枠・後方待機・直線で前が壁になり脚を余した内容。"
+ },
+ {
+  "source_id": 6860,
+  "url": "https://jra.jp/datafile/seiseki/replay/2025/045.html",
+  "title": "2025年 読売マイラーズカップ JRA公式結果",
+  "target_type": "レース結果",
+  "target_ref": "ミスタージーティー 読売マイラーズC",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "10頭立て・枠6馬番6・ブリンカー着用・10着・着差ハナ・通過順位2-4・上がり35.5秒・馬体重472kg（+2）・4番人気。"
+ },
+ {
+  "source_id": 6861,
+  "url": "https://www.france-galop.com/en/content/october-2022-maiden-winners",
+  "title": "October 2022 maiden winners France Galop",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ デビュー戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2022-10-31サンクルーPrix Antivari（芝1500m）1着、2着So Spiritに3馬身差、3着Woodstock City、1番人気、Mickaël Barzalona騎手。"
+ },
+ {
+  "source_id": 6862,
+  "url": "https://www.tjk.org/EN/YarisSever/Info/Sehir/GunlukYarisSonuclari?SehirId=26&QueryParameter_Tarih=08%2F08%2F2023&SehirAdi=Deauville%20Fransa&Era=past",
+  "title": "ドーヴィル結果 2023-08-08 TJK",
+  "target_type": "レース結果",
+  "target_ref": "マルキザ 3歳条件戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "10頭立て・馬番5・57kg・単勝4.35倍・1着、2着Sacred Spirit。レース名・距離・タイム・着差・馬場状態・表面は未確認のためnullとした。"
+ },
+ {
+  "source_id": 6863,
+  "url": "https://www.attheraces.com/racecards/Parislongchamp/07-September-2023",
+  "title": "Parislongchamp 出走表 2023-09-07 At The Races",
+  "target_type": "レース結果",
+  "target_ref": "マルキザ 3歳条件戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "芝2000m・稍重・6頭立て・馬番1・枠5・斤量9-1の出走表表示。レース名・騎手・タイム・着差・2着馬は未確認。"
+ },
+ {
+  "source_id": 6864,
+  "url": "https://www.godolphin.com/news/marquisat-runner-up-in-g2-prix-du-conseil-de-paris",
+  "title": "Marquisat runner-up in G2 Prix du Conseil de Paris Godolphin 2023-10-15",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ コンセイユドパリ賞2023",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "最後方から進出して残り半Fで一時先頭もIresineに交わされて2着、3着Junko、タイム2:17.99。"
+ },
+ {
+  "source_id": 6865,
+  "url": "https://www.godolphin.com/news/marquisat-goes-very-close-in-g2-grand-prix-de-chantilly",
+  "title": "Marquisat goes very close in G2 Grand Prix de Chantilly Godolphin 2024-06-02",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ シャンティイ大賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "4番手追走から直線でJunkoに並びかけたが鼻差届かず2着、3着Dubai Honour。"
+ },
+ {
+  "source_id": 6866,
+  "url": "https://www.godolphin.com/news/marquisat-third-in-g2-prix-du-conseil-de-paris",
+  "title": "Marquisat third in G2 Prix du Conseil de Paris Godolphin 2024-10-20",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ コンセイユドパリ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Goliath・Hamishに次ぐ3着。"
+ },
+ {
+  "source_id": 6867,
+  "url": "https://www.godolphin.com/news/marquisat-bravely-takes-g3-prix-dubai-racing-club",
+  "title": "Marquisat bravely takes G3 Prix Dubai Racing Club Godolphin 2025-08-09",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ ドバイレースクラブ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "序盤先行し直線で進路を待たされながら内から抜けて差し切り、2着Simca Milleに短首差で初重賞制覇。"
+ },
+ {
+  "source_id": 6868,
+  "url": "https://www.horseracingnation.com/horse/Marquisat",
+  "title": "Marquisat Horse Racing Nation",
+  "target_type": "競走成績",
+  "target_ref": "マルキザ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "エクスビュリー賞3着（2:25.22）・バイエルン大賞5着（2:37.46）・香港ヴァーズ6着（2:27.53）・ドーヴィル大賞4着（2:40.35）・ロード・シーモア賞4着（2:32.64）等のタイムと着順。頭数・騎手・着差等の未確認項目はnullとした。"
+ },
+ {
+  "source_id": 6869,
+  "url": "https://www.zeturf.fr/en/course-du-jour/2026-03-19/R1C3-saint-cloud-prix-de-la-porte-de-madrid",
+  "title": "Prix de la Porte de Madrid 結果 Zeturf 2026-03-19",
+  "target_type": "レース結果",
+  "target_ref": "マルキザ ポルト・ド・マドリード賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "馬番6・A.プーシャン騎手・単勝2.1倍・2着Chestnut Rocketに3/4馬身差・タイム2:37.16・馬場Très Souple。goingは既存DB表記の不良を転記した。"
+ },
+ {
+  "source_id": 6870,
+  "url": "https://www.attheraces.com/form/horse/Bolster/GB/3467044?raceid=1541797",
+  "title": "Bolster 馬ページ At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ボルスター 全19戦6勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全19戦の着順・頭数・枠・斤量（ストーン・ポンド）・単勝分数オッズ（SP）・騎手・距離（ハロン）・馬場略記・勝ち馬（2着馬）・着差（勝ち馬との累計差、1着時は2着馬との差）。斤量はkg換算し0.5kg単位に丸め、距離はハロン概算換算（ヨーク10½F=2050m・チェスター10½F=2076m・グッドウッド10F=1990mはDB既存表記）、馬場はGF/Gd=良・GS=稍重・Sft=重・Hy=不良に変換した。馬番未確認のためodds行は作らずSPをspecial_noteに記録した。"
+ },
+ {
+  "source_id": 6871,
+  "url": "https://www.attheraces.com/form/horse/Daring-Prince/3586462?raceid=1396041",
+  "title": "Daring Prince 馬ページ At The Races",
+  "target_type": "競走成績",
+  "target_ref": "デアリングプリンス 全19戦4勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全19戦の着順・頭数・枠・斤量・単勝分数オッズ（SP）・騎手・距離・馬場・勝ち馬（2着馬）・着差（累計差）。斤量・距離・馬場の変換はボルスターと同様（10½F=2150mはDB既存フェリエール賞表記）。フランスのkg斤量・coteがZone-Turfで確認できたレースはそちらを優先し食い違いをspecial_noteに明記した。"
+ },
+ {
+  "source_id": 6872,
+  "url": "https://www.attheraces.com/form/horse/See-The-Fire/GB/3567025?raceid=1396041",
+  "title": "See The Fire 馬ページ At The Races",
+  "target_type": "競走成績",
+  "target_ref": "シーザファイア 全23戦5勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全23戦の着順・頭数・枠・斤量・単勝分数オッズ（SP）・騎手・距離・馬場・勝ち馬（2着馬）・着差（累計差）。ブリーダーズカップフィリー＆メアターフの日付表記は2025-11-02だが現地開催日2025-11-01で収録した。着差表記のない同レースとE.P.テイラーSはmargin_text=nullとした。"
+ },
+ {
+  "source_id": 6873,
+  "url": "https://www.zone-turf.fr/cheval/birr-castle-1786002/",
+  "title": "Birr Castle 馬ページ Zone-Turf",
+  "target_type": "競走成績",
+  "target_ref": "バーキャッスル 全25戦5勝、デアリングプリンス一部",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "成績一覧25戦の着順・頭数・枠（corde）・斤量kg・騎手・単勝cote・着差（直前馬との差ecart）・勝ち時計・馬場仏語表記・展開コメント。馬場はBON=良・SOUPLE/LENT=稍重・TR SOUPLE/COLLANT=重・LOURD/TR LOURD=不良に変換し、オールウェザー（STANDARD/PSF）はsurface=null・going=標準としてspecial_noteに明記した。人気はcote順位の算出根拠が全頭分揃わないためDB既存2戦以外nullとした。"
+ },
+ {
+  "source_id": 6874,
+  "url": "https://www.bloodhorse.com:443/horse-racing/thoroughbred/horsecard/alleno-ire/10982479",
+  "title": "Alleno 馬カード BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "アレーノ 通算14戦4勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別成績（3歳6戦1勝2着2回、4歳4戦1勝2着1回、5歳4戦2勝3着2回）とblacktype一覧の勝ち時計。特定できた13戦を収録し、未勝利戦1勝は日付・競馬場を特定できず未収録。"
+ },
+ {
+  "source_id": 6875,
+  "url": "https://www.bloodhorse.com/horse-racing/mobile/horse/see-the-fire-gb/2021",
+  "title": "See The Fire 馬カード BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "シーザファイア blacktype時計",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "blacktype一覧の勝ち時計補完に使用。自身が勝ったレースのみtime_textに収録し、敗れたレースの勝ち時計はspecial_noteに記録した。"
+ },
+ {
+  "source_id": 6876,
+  "url": "https://tenfurlongsmagazine.com/index.php/news/dumonet-wins-the-barzan-cup-by-a-neck-from-thor-s-hammer",
+  "title": "Dumonet wins the Barzan Cup Ten Furlongs Magazine",
+  "target_type": "競走成績",
+  "target_ref": "デュモネ フランス7戦3勝・カタール移籍",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "フランス7戦3勝とカタール移籍後の馬主・調教師・セン馬化の根拠。バルザンカップ勝利を通算5勝目と報じ、フランス3勝＋1勝＝4勝と食い違う点はprofileとspecial_noteに明記した。"
+ },
+ {
+  "source_id": 6877,
+  "url": "https://jra.jp/news/202509/091504.html",
+  "title": "プランスドランジュ賞 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "2025-09-14 パリロンシャン プランスドランジュ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース・出走・結果行の出典。既存表記（レース番号2・GⅢ・芝2000m・重）をそのまま転記した。"
+ },
+ {
+  "source_id": 6878,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-14-09-2025/reunion-parislongchamp-45661/course-du-prince-d-orange-339683.html",
+  "title": "プランスドランジュ賞 PMU配当 pronostic-turfiste",
+  "target_type": "オッズ",
+  "target_ref": "2025-09-14 プランスドランジュ賞 単勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ボルスター20.0・デュモネ15.0・デアリングプリンス33.0。DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6879,
+  "url": "https://www.france-galop.com/en/content/eu80000-prince-dorange-gr3-horizon-dore-now-one-europes-top-3yo-geldings",
+  "title": "プランスドランジュ賞2023 France Galop",
+  "target_type": "レース結果",
+  "target_ref": "2023-09-03 パリロンシャン プランスドランジュ賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース行の出典。既存表記（レース番号3・GⅢ・芝2000m・稍重）をそのまま転記した。Zone-Turfの馬場BON・斤量57kg等との食い違いはspecial_noteに明記した。"
+ },
+ {
+  "source_id": 6880,
+  "url": "https://medya-cdn.tjk.org/raporftp/TJKPDF/2023/2023-09-03/Kosu/GunlukYarisSonuclari/2023-09-03--542467-GunlukYarisSonuclari-EN.pdf",
+  "title": "2023-09-03 公式結果PDF TJK",
+  "target_type": "オッズ",
+  "target_ref": "2023-09-03 プランスドランジュ賞 バーキャッスル単勝2.85",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6881,
+  "url": "https://jra.jp/keiba/overseas/race/2025ins/kaiko.html",
+  "title": "インターナショナルS2025 回顧 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "2025-08-20 ヨーク インターナショナルS",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース・出走・結果行の出典。既存表記（レース番号4・GⅠ・芝2050m・晴・良）をそのまま転記した。"
+ },
+ {
+  "source_id": 6882,
+  "url": "https://racingbetter.co.uk/race/york/2025/international.html",
+  "title": "インターナショナルS2025 Racing Better",
+  "target_type": "オッズ",
+  "target_ref": "2025-08-20 インターナショナルS 単勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "バーキャッスル151.0・シーザファイア8.0。DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6883,
+  "url": "https://www.deutscher-galopp.de/gr/news/?pageIdecf83086=29",
+  "title": "バーデン大賞2025 Deutscher Galopp",
+  "target_type": "レース結果",
+  "target_ref": "2025-09-07 バーデンバーデン バーデン大賞",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "DB既存レース行の出典。既存表記（レース番号8・GⅠ・芝2400m・良）をそのまま転記した。"
+ },
+ {
+  "source_id": 6884,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-07-09-2025/reunion-baden-baden-allemagne-45599/course-wettstar-de-339230.html",
+  "title": "バーデン大賞 PMU配当 pronostic-turfiste",
+  "target_type": "オッズ",
+  "target_ref": "2025-09-07 バーデン大賞 アレーノ単勝11.0",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "DB既存odds行の転記。"
+ },
+ {
+  "source_id": 6885,
+  "url": "https://www.pronostic-turfiste.fr/rapports-pmu-arrivees-06-09-2024/reunion-saint-cloud-42876/course-turenne-318354.html",
+  "title": "テュレンヌ賞 PMU配当 pronostic-turfiste",
+  "target_type": "オッズ",
+  "target_ref": "2024-09-06 サンクルー テュレンヌ賞 アレーノ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "アレーノ馬番2・PMU最終cote2.3（出走時1.9）。着順・相手関係の根拠にも使用。"
+ },
+ {
+  "source_id": 6886,
+  "url": "https://www.thejockeyclub.co.uk/epsom/media/news/2024/05/bolster-brings-up-26-1-ladies-day-double-for-karl-burke-in-betfred-nifty-fifty-handicap/",
+  "title": "Bolster ニフティ50ハンデキャップ勝利 The Jockey Club 2024-05-31",
+  "target_type": "コメント",
+  "target_ref": "ボルスター 2024-05-31 エプソム",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "逃げ切り（made virtually all）の展開とジャマン騎手の談話（家ではあまり見せない馬、ポンテフラクトの楽勝に驚いた）の出典。"
+ },
+ {
+  "source_id": 6887,
+  "url": "https://www.geegeez.co.uk/tag/andre-fabre/",
+  "title": "Andre Fabre delighted by Birr Castle's pacemaking turn Geegeez 2025-08-21",
+  "target_type": "コメント",
+  "target_ref": "バーキャッスル 2025-08-20 インターナショナルS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "A.ファーブル調教師の談話（悪くない馬、昨年はウイルス影響、グループ戦入着級）の出典。"
+ },
+ {
+  "source_id": 6888,
+  "url": "https://www.breederscup.com/news/2025/los-angeles-anmaat-set-for-prince-of-wales-rematch",
+  "title": "See The Fire 追加登録 Breeders' Cup公式 2025-06-16",
+  "target_type": "コメント",
+  "target_ref": "シーザファイア プリンスオブウェールズS追加登録",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "A.ボールディング調教師の談話（期待している牝馬、速い馬場なら追加登録のリスクを取る価値がある）の出典。"
+ },
+ {
+  "source_id": 6889,
+  "url": "https://www.thoroughbreddailynews.com/second-middleton-for-see-the-fire/",
+  "title": "Second Middleton For See The Fire TDN 2026-05-14",
+  "target_type": "コメント",
+  "target_ref": "シーザファイア 2026-05-14 ミドルトンフィリーズS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "展開（逃げ馬の直後を追走）とO.マーフィー騎手の談話（ヨークで傑出している、ヨーク向きの血統）の出典。"
+ },
+ {
+  "source_id": 6890,
+  "url": "https://www.thoroughbredracing.com/articles/6921/data-sauren-dachfonds-preis/",
+  "title": "Data from the Sauren Dachfonds Preis Thoroughbred Racing Commentary 2026年5月",
+  "target_type": "分析",
+  "target_ref": "アレーノ 2026-05-08 ザウレン・ダッハフォンツ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "残り400mで進路が開いてからの切れ味・ラスト3ハロン最速・ケルン巧者という分析の出典。"
+ },
+ {
+  "source_id": 6891,
+  "url": "https://www.thoroughbreddailynews.com/adlerflugs-narrativo-too-good-in-colognes-union-rennen/",
+  "title": "ウニオンレネン2024 TDN",
+  "target_type": "レース結果",
+  "target_ref": "2024-06-16 ケルン ウニオンレネン",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "アレーノ2着・着差1¾馬身・時計・馬場・斤量・オッズの出典。"
+ },
+ {
+  "source_id": 6892,
+  "url": "https://www.thoroughbreddailynews.com/gleneagless-palladium-gets-up-late-in-the-deutsches-derby/",
+  "title": "独ダービー2024 TDN",
+  "target_type": "レース結果",
+  "target_ref": "2024-07-07 ハンブルク 独ダービー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着差・時計・馬場の出典。アレーノ4着はAlso Ran先頭からの推定で推測明記した。"
+ },
+ {
+  "source_id": 6893,
+  "url": "https://mdmar.net/en/qatar-gold-sword-meeting-at-al-rayyan/",
+  "title": "Qatar Gold Trophy 予告 Mdmar",
+  "target_type": "出走登録",
+  "target_ref": "2026-04-23 アルライヤン カタールゴールドトロフィー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネの出走登録確認。着順・出走有無は未確認でfinish=nullとした。"
+ },
+ {
+  "source_id": 6894,
+  "url": "https://mdmar.net/en/reverberate-reigns-in-thoroughbred-guineas-as-dumonet-snatches-barzan-cup-in-thrilling-finish/",
+  "title": "バルザンカップ2026 Mdmar",
+  "target_type": "レース結果",
+  "target_ref": "2026-10-29 アルライヤン バルザンカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネ1着・クビ差・展開・枠9の出典。"
+ },
+ {
+  "source_id": 6895,
+  "url": "https://mdmar.net/en/dumonet-lands-the-late-sheikh-ali-bin-faleh-al-thani-cup/",
+  "title": "アル・サーニカップ2026 Mdmar",
+  "target_type": "レース結果",
+  "target_ref": "2026-11-19 アルウクダ アル・サーニカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネ1着・2馬身差・後方からの展開の出典。"
+ },
+ {
+  "source_id": 6896,
+  "url": "https://www.fananews.com/language/en/fatack-al-shahania-storms-home-to-land-late-sheikh-jassim-bin-mohammed-bin-thani-trophy/",
+  "title": "アルサフリヤカップ2026 Fana News 2026-12-12",
+  "target_type": "レース結果",
+  "target_ref": "2026-12-12 アルライヤン アルサフリヤカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デュモネ2着・1¾馬身差・日付確定の出典。"
+ },
+ {
+  "source_id": 6897,
+  "url": "https://www.horseracingnation.com/horse/See_The_Fire",
+  "title": "See The Fire HorseRacingNation",
+  "target_type": "競走成績",
+  "target_ref": "シーザファイア デビュー時計・BC結果",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "デビュー戦時計1:28.75とブリーダーズカップフィリー＆メアターフ9着・勝ち時計2:12.54の出典。"
+ },
+ {
+  "source_id": 6898,
+  "url": "https://www.zone-turf.fr/cheval/first-look-1969136/",
+  "title": "First Look - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "ファーストルック 18戦（アスコット戦を除く）",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。馬番は枠順（Corde）と区別できないためhorse_numberには使わず、馬番未確認レースはodds行を作らず単勝オッズをnotes本文に記した。"
+ },
+ {
+  "source_id": 6899,
+  "url": "https://www.sportinglife.com/racing/results/2024-06-20/royal-ascot/800784/hampton-court-stakes-group-3",
+  "title": "Hampton Court Stakes (Group 3) Sporting Life",
+  "target_type": "競走成績",
+  "target_ref": "ファーストルック 2024-06-20アスコット",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Zone-Turfに欠落していたハンプトンコートS4着の詳細（馬番5・斤量・単勝17/2・着差・レース評）。"
+ },
+ {
+  "source_id": 6900,
+  "url": "https://www.zone-turf.fr/cheval/woodchuck-1876316/",
+  "title": "Woodchuck - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "ウッドチャック 21戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "フランス戦と一部のイタリア戦。着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。通算32戦のうちZone-Turf収録は21戦で、不足分はBloodHorse等で補った。"
+ },
+ {
+  "source_id": 6901,
+  "url": "https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/woodchuck-fr/11185728",
+  "title": "Woodchuck (FR) - Horse Card - BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "ウッドチャック 通算32戦10勝・ブラックタイプ一覧",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別戦績とブラックタイプ一覧でZone-Turf欠落のイタリア戦（ヴィットーリオ・ディ・カプア賞、アンブロジアーノ賞、ミラノ大賞、デル・ピアッツァーレ賞、ローマ賞等）を補完した。2025年の1戦は特定できていない。"
+ },
+ {
+  "source_id": 6902,
+  "url": "https://www.punters.com.au/horses/calif-ger_999483/",
+  "title": "Calif (GER) - Punters",
+  "target_type": "競走成績",
+  "target_ref": "カリフ 全38戦の骨格",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・騎手・単勝オッズ・着差。着差は勝ち馬からの累計表記とみられるため、notes本文とmargin_textに「累計」と明記してZone-Turfの直前馬との差と区別した。バーレーン戦の日付が1日ずれる場合があり、他出典で確定できた日付を優先した。"
+ },
+ {
+  "source_id": 6903,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10839007",
+  "title": "Calif - Horse Card - BloodHorse",
+  "target_type": "競走成績",
+  "target_ref": "カリフ 通算38戦6勝・2026年戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別内訳とブラックタイプ一覧で2026年のバーレーン戦等を補完した。"
+ },
+ {
+  "source_id": 6904,
+  "url": "https://www.zone-turf.fr/cheval/calif-1622514/",
+  "title": "Calif - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "カリフ フランス戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ラクープ・ドラール賞等のレース評と着差（直前馬との差）。"
+ },
+ {
+  "source_id": 6905,
+  "url": "https://www.zone-turf.fr/cheval/saint-etienne-1873982/",
+  "title": "Saint Etienne - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "Saint Etienne 24戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。英国移籍後の2戦の詳細（オッズ・着差等）は一部未確認。"
+ },
+ {
+  "source_id": 6906,
+  "url": "https://www.zone-turf.fr/cheval/wakaburn-1661384/",
+  "title": "Wakaburn - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "Wakaburn 23戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。"
+ },
+ {
+  "source_id": 6907,
+  "url": "https://www.zone-turf.fr/cheval/casapueblo-1946462/",
+  "title": "Casapueblo - cheval | Zone-Turf.fr",
+  "target_type": "競走成績",
+  "target_ref": "Casapueblo 全19戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・距離・馬場状態・斤量・騎手・単勝オッズ・着差（直前馬との差）・レース評。"
+ },
+ {
+  "source_id": 6908,
+  "url": "https://tenfurlongsmagazine.com/index.php/news/calif-claims-al-khalifa-cup-in-bahrain",
+  "title": "Calif Claims Al Khalifa Cup In Bahrain - Ten Furlongs Magazine",
+  "target_type": "コメント",
+  "target_ref": "カリフ 2026年ナーサルビンハマドアルハリファカップ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "レース評とラジャジ騎手の談話。日付は本文の2026-02-19を採用した。"
+ },
+ {
+  "source_id": 6909,
+  "url": "https://www.thoroughbreddailynews.com/charlottes-web-shines-in-italy-for-the-crisfords-with-premio-lydia-tesio-strike/",
+  "title": "Charlotte's Web Shines In Italy - TDN",
+  "target_type": "コメント",
+  "target_ref": "ウッドチャック 2025年ローマ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ローマ賞勝利の着差（アタマ）と3着馬。"
+ },
+ {
+  "source_id": 6910,
+  "url": "https://www.horise.com/horse/augustus/",
+  "title": "Augustus 競走成績 Horise",
+  "target_type": "競走成績",
+  "target_ref": "Augustus 特定13戦分",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "重複行（Munich/Munchen等）は同一レースとして統合。Jump Out・Trialは公式戦ではないため除外。既存DB19戦5勝のうち6戦（2勝分）は未特定。枠順はbracketに入れ、馬番判明分（ラクープ・キルモアカップ）のみodds行を作成。"
+ },
+ {
+  "source_id": 6911,
+  "url": "https://pre.smartrc.jp/v4/app/horse/2026010408010110/2022101329?mode=jra&horse_view=history&__smartrc_cookie_check=1",
+  "title": "フクノブルーレイク 競走成績 スマート出馬表",
+  "target_type": "競走成績",
+  "target_ref": "フクノブルーレイク 2024-09〜2025-12の11戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "レース名は略記（常総S・秋色S・WA2・ラジN・スプS・フリー等）。正式名は推定分をspecial_noteに明記。着差が秒表記のみのためmargin_textはnullとし秒差をnotes本文に記した。単勝オッズ未取得のためodds行なし。"
+ },
+ {
+  "source_id": 6912,
+  "url": "https://www.nikkansports.com/keiba/news/202503160001041.html",
+  "title": "フクノブルーレイク スプリングS報道 日刊スポーツ",
+  "target_type": "コメント",
+  "target_ref": "フクノブルーレイク スプリングS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "松岡正海騎手・竹内正洋師のコメント（2025-03-16）。"
+ },
+ {
+  "source_id": 6913,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601011020260104/E6",
+  "title": "寿S結果 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "フクノブルーレイク 寿S",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-01-04京都10R。枠・馬番・通過順・上がり・馬体重・人気。"
+ },
+ {
+  "source_id": 6914,
+  "url": "https://www.edge.chalhoubgroup.com/keiba/niigatadaishoutenfukunoburuureikugonsarubesukishu-48603/",
+  "title": "新潟大賞典報道",
+  "target_type": "レース報道",
+  "target_ref": "フクノブルーレイク 新潟大賞典",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "媒体の信頼性は要検討。JRA公式での裏取りが望ましい。"
+ },
+ {
+  "source_id": 6915,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604031120261024/5E",
+  "title": "魚沼ステークス結果 JRA公式",
+  "target_type": "レース結果",
+  "target_ref": "フクノブルーレイク 魚沼ステークス",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-10-24新潟。松岡騎手の過怠金含む。"
+ },
+ {
+  "source_id": 6916,
+  "url": "https://www.breednet.com.au/horse/el-vencedor",
+  "title": "El Vencedor 競走成績 Breednet",
+  "target_type": "競走成績",
+  "target_ref": "エルヴェンセドール 全56戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "日付・場・着順・馬場・騎手・斤量・オッズ（分数）・勝ち馬/2着馬・着差。レース名・距離・格は記事で補完した分以外未確認でnull。馬番未確認のためodds行なし。詳細欠落4戦あり。"
+ },
+ {
+  "source_id": 6917,
+  "url": "https://racing.hkjc.com/racing/content/english/pp_formsheet/fse_K021.pdf",
+  "title": "Cap Ferrat フォームシート HKJC公式",
+  "target_type": "競走成績",
+  "target_ref": "キャップフェラ 豪州13戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "日付・場・距離・馬場・レース名・格・着順・枠・斤量（ポンド）・オッズ・着差・騎手・時計・勝ち馬/2着馬。斤量はkg換算。枠順はbracket、馬番未確認のためodds行なし。"
+ },
+ {
+  "source_id": 6918,
+  "url": "https://www.scmp.com/sport/racing/stats/horses/K021/cap-ferrat",
+  "title": "Cap Ferrat 競走成績 SCMP",
+  "target_type": "競走成績",
+  "target_ref": "キャップフェラ 香港13戦＋出走取消1件",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "レース番号・コース・馬場・距離・格・着順・斤量（ポンド）・騎手・枠・時計・通過順・着差・馬体重（ポンド）・オッズ。斤量・馬体重はkg換算。レース名は記事で補完した分以外未確認。"
+ },
+ {
+  "source_id": 6919,
+  "url": "https://www.horseracingnation.com/horse/Facteur_Cheval",
+  "title": "Facteur Cheval 競走成績 Horse Racing Nation",
+  "target_type": "競走成績",
+  "target_ref": "ファクトゥールシュヴァル 特定28戦分",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "重賞中心。2022年リヨンパリイ初戦・2戦目の勝利は日付未確認のため収録できていない。騎手・斤量・枠・馬番・オッズは判明分のみ。"
+ },
+ {
+  "source_id": 6920,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10650766",
+  "title": "Facteur Cheval 馬カード BloodHorse",
+  "target_type": "通算成績",
+  "target_ref": "ファクトゥールシュヴァル 年齢別成績",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "3歳7戦5勝、4歳6戦、5歳4戦1勝、6歳5戦、7歳8戦1勝、計30戦7勝。"
+ },
+ {
+  "source_id": 6921,
+  "url": "https://www.attheraces.com/form/horse/Ghostwriter/3566432?raceid=1040799",
+  "title": "Ghostwriter 競走成績 At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ゴーストライター 全15戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "括弧内は枠順で馬番ではない。斤量はストーン・ポンド表記をkg換算、距離はハロン表記をm換算（既存DBレースはDB値転記）。馬番未確認のためodds行なし。"
+ },
+ {
+  "source_id": 6922,
+  "url": "https://www.justhorseracing.com.au/news/australian-racing/australian-bloodstock-buy-german-stayer-to-chase-another-melbourne-cup/860333",
+  "title": "Augustus 豪州購入報道 Just Horse Racing",
+  "target_type": "コメント",
+  "target_ref": "Augustus 豪州移籍",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Lovett氏のコメント（2025-08-06）。"
+ },
+ {
+  "source_id": 6923,
+  "url": "https://racingnews.hkjc.com/english/2025/04/26/kiwi-el-vencedor-back-on-track-for-g1-fwd-qeii-cup-challenge/",
+  "title": "El Vencedor 香港遠征報道 HKJC",
+  "target_type": "コメント",
+  "target_ref": "エルヴェンセドール クイーンエリザベス2世カップ",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "マーシュ師・パートン騎手のコメント、左後蹄膿瘍治療後の出走（2025-04-26）。"
+ },
+ {
+  "source_id": 6924,
+  "url": "https://racingnews.hkjc.com/english/2025/03/23/cap-ferrat-stuns-with-bmw-hong-kong-derby-triumph/",
+  "title": "Cap Ferrat 香港ダービー報道 HKJC",
+  "target_type": "コメント",
+  "target_ref": "キャップフェラ 香港ダービー",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "ウィリアムズ騎手・ルイ師のコメント（2025-03-23）。"
+ },
+ {
+  "source_id": 6925,
+  "url": "https://www.brisnet.com/racing/news/facteur-cheval-bravely-withstands-namur-in-dubai-turf/",
+  "title": "Facteur Cheval ドバイターフ報道 BRISnet",
+  "target_type": "コメント",
+  "target_ref": "ファクトゥールシュヴァル ドバイターフ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "ギュイヨン騎手・レニエ師のコメント（2024-03-30）。"
+ },
+ {
+  "source_id": 6926,
+  "url": "https://www.brisnet.com/racing/news/breeders-cup/deterministic-turns-tables-on-notable-speech-in-breeders-cup-mile/",
+  "title": "ブリーダーズカップマイル報道 BRISnet",
+  "target_type": "レース報道",
+  "target_ref": "ファクトゥールシュヴァル ブリーダーズカップマイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-10-31キーンランド、勝ち時計1:34.52、4着。"
+ },
+ {
+  "source_id": 6927,
+  "url": "https://www.attheraces.com/form/horse/Holloway-Boy/3423005?raceid=1247003",
+  "title": "Holloway Boy フォーム At The Races",
+  "target_type": "競走成績",
+  "target_ref": "ホロウェイボーイ 全30戦中29戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・頭数・枠（draw）・距離（F）・馬場状態略号・格・着差・SP・斤量（st-lb）・騎手。距離は1F=201.168mで換算し、斤量はkg換算した。馬番・タイム・通過順・上がりは原則未確認のためnullとした。going略号はGF/Gd=良、GS=稍重、Sft=重、Hy=不良、St/Slw=オールウェザー標準〜やや重として日本語化した。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6928,
+  "url": "https://www.horseracingnation.com/horse/Holloway_Boy",
+  "title": "Holloway Boy Horse Racing Nation",
+  "target_type": "競走成績",
+  "target_ref": "ホロウェイボーイ カタール戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2026-02-14ドーハのアイリッシュサラブレッドマーケティングカップ2着。勝ちタイム表示がBloodHorseと食い違うためtime_textはnullとし、両表示をnotes本文に記した。"
+ },
+ {
+  "source_id": 6929,
+  "url": "https://www.bloodhorse.com/horse-racing/horses/card/10825698",
+  "title": "Holloway Boy 馬カード BloodHorse",
+  "target_type": "通算成績",
+  "target_ref": "ホロウェイボーイ 全30戦4勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "年齢別集計（2歳5戦1勝、3歳2戦0勝、4歳9戦1勝、5歳6戦1勝、6歳8戦1勝、計30戦4勝・2着9・3着8）とカタール戦の存在を確認した。"
+ },
+ {
+  "source_id": 6930,
+  "url": "https://www.burytimes.co.uk/sport/national/26410852.holloway-boy-breaks-course-record-capturing-pomfret-stakes-honours/",
+  "title": "Holloway Boy breaks course record capturing Pomfret Stakes honours Bury Times 2026-07-26",
+  "target_type": "レース報道",
+  "target_ref": "ホロウェイボーイ ポンフレットS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "逃げ馬の直後・内ラチ沿いを追走して直線で交わしコースレコードで勝利した内容と、C.リー騎手のコメント。"
+ },
+ {
+  "source_id": 6931,
+  "url": "https://www.attheraces.com/form/horse/Maljoom/IRE/3401292?raceid=1431870",
+  "title": "Maljoom フォーム At The Races",
+  "target_type": "競走成績",
+  "target_ref": "マルジューム 全14戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・頭数・枠（draw）・距離（F）・馬場状態略号・格・着差・SP・斤量（st-lb）・騎手。距離・斤量は換算した。馬番・タイム・通過順・上がりは原則未確認のためnullとした。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6932,
+  "url": "https://emiratesracing.com/horses/h-73787",
+  "title": "Maljoom 馬ページ Emirates Racing Authority",
+  "target_type": "競走成績",
+  "target_ref": "マルジューム 2026年2戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2026-02-07アブダビゴールドカップ11着（着差6.75馬身・タイム1:33.98）と2026-02-28シングスピールS8着（着差7.5馬身・タイム1:53.17）の詳細。馬番相当の表示は枠番との対応が確定できないためentriesのhorse_numberはnullとし、odds行も作成していない。"
+ },
+ {
+  "source_id": 6933,
+  "url": "https://www.sportinglife.com/racing/results/2024-06-18/royal-ascot/795821/queen-anne-stakes-group-1-british-champions-series-str",
+  "title": "Queen Anne Stakes 結果 Sporting Life 2024-06-18",
+  "target_type": "レース結果",
+  "target_ref": "マルジューム クイーンアンS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "出遅れ・後方待機・残り2Fで進路なし・残り1Fで外へ切り替えて3着に浮上した内容。馬番11表示は枠番との対応が確定できないためentriesには記録していない。"
+ },
+ {
+  "source_id": 6934,
+  "url": "https://racingbetter.co.uk/race/goodwood/2024/sussex_stakes.html",
+  "title": "Sussex Stakes 2024 racingbetter",
+  "target_type": "コメント",
+  "target_ref": "マルジューム サセックスS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Maureen Haggas調教師補佐のコメント（2024-07-31）。"
+ },
+ {
+  "source_id": 6935,
+  "url": "https://www.attheraces.com/form/horse/Deira-Mile/IRE/3563432?raceid=1420810",
+  "title": "Deira Mile フォーム At The Races",
+  "target_type": "競走成績",
+  "target_ref": "デイラマイル 全17戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "着順・頭数・枠（draw）・距離（F）・馬場状態略号・格・着差・SP・斤量（st-lb）・騎手。距離・斤量は換算した。馬番・タイム・通過順・上がりは原則未確認のためnullとした。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6936,
+  "url": "https://www.weatherbys.co.uk/news/deira-mile-taking-in-windsor-on-the-way-to-the-st-leger-goal",
+  "title": "Deira Mile taking in Windsor on the way to the St Leger goal Weatherbys 2024-08",
+  "target_type": "コメント",
+  "target_ref": "デイラマイル オーガストS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Owen Burrows調教師のコメント。"
+ },
+ {
+  "source_id": 6937,
+  "url": "https://www.brisnet.com/racing/news/shin-emperor-ascoli-piceno-byzantine-dream-sweep-saudi-cup-day-turf-stakes-for-japan/",
+  "title": "Saudi Cup Day turf stakes Brisnet 2025-02-22",
+  "target_type": "レース報道",
+  "target_ref": "デイラマイル レッドシートーフハンデ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "折り合いを欠いて距離を持たず大差6着だった内容。"
+ },
+ {
+  "source_id": 6938,
+  "url": "https://www.tattersalls.com/cat/autumnhit/2025/302.pdf",
+  "title": "Tattersalls Autumn Horses in Training Sale カタログ Lot 302",
+  "target_type": "通算成績",
+  "target_ref": "デイラマイル",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "2024年に1勝、オーガストS2着、ダービー・セントレジャー・フューチュリティトロフィー各4着の記載。"
+ },
+ {
+  "source_id": 6939,
+  "url": "https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102021106603/BF",
+  "title": "ヤマニンステラータ 競走馬情報 JRA",
+  "target_type": "競走成績",
+  "target_ref": "ヤマニンステラータ JRA11戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "JRA11戦の着順・人気・タイム・馬体重・騎手・斤量・勝ち馬（2着馬）。枠・馬番・通過順・上がり・単勝オッズは未確認のためnullとし、odds行も作成していない（神戸新聞杯は既存DB出走・結果を転記）。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6940,
+  "url": "https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30078408486",
+  "title": "ヤマニンステラータ 出走履歴 地方競馬情報サイト",
+  "target_type": "競走成績",
+  "target_ref": "ヤマニンステラータ 門別8戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "門別8戦の日付・レース番号・レース名・着順・距離。騎手・斤量・タイム・人気・馬体重・勝ち馬・頭数は未確認のためnullとした。門別競馬場はダートコースのためsurfaceはダートとして記録した。"
+ },
+ {
+  "source_id": 6941,
+  "url": "https://db.netkeiba.com/horse/result/2021105856/",
+  "title": "ミスタージーティー 競走成績 netkeiba",
+  "target_type": "競走成績",
+  "target_ref": "ミスタージーティー 全21戦3勝",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "全21戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順・前後半ペース・上がり・馬体重・勝ち馬（2着馬）。着差が秒表記のみのためresults.margin_textは公式着差表記が確認できたレースのみ記録し、秒差をhorse_race_notes本文に記した。騎手名は略記を正式名に展開した（M.デム→M.デムーロ）。既存DBレースはDBのrace_name・race_number・grade・surface・distance_m・weather・goingを転記し、同日同名の別レースは距離付き名前に分離して全テーブルで統一した。未確認項目は推測で補完せずnullとした。"
+ },
+ {
+  "source_id": 6942,
+  "url": "https://db.netkeiba.com/horse/2021105856/?rf=related_info",
+  "title": "ミスタージーティー 競走馬データ netkeiba",
+  "target_type": "馬情報",
+  "target_ref": "ミスタージーティー",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "生年月日2021年3月25日・鹿毛・産地安平町・獲得賞金（中央）7,773万円・通算21戦3勝の表示。horsesは既存DB値転記のため、これらはnoteにのみ記した。"
+ },
+ {
+  "source_id": 6943,
+  "url": "https://news.netkeiba.com/?pid=news_view&no=352653",
+  "title": "尾頭橋Sレース後コメント netkeiba 2026-12-19",
+  "target_type": "コメント",
+  "target_ref": "ミスタージーティー 尾頭橋ステークス",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "富田暁騎手のコメントと、9番人気・勝ちタイム1分51秒0（稍重）・5馬身差2着アラレタバシルの結果。"
+ },
+ {
+  "source_id": 6944,
+  "url": "https://www.nikkansports.com/keiba/news/202311050000492.html",
+  "title": "ドゥラメンテ産駒ミスタージーティーが突き抜け初陣V 日刊スポーツ 2023-11-05",
+  "target_type": "レース報道",
+  "target_ref": "ミスタージーティー デビュー戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "京都5R2歳新馬・芝2000m・8頭立て・勝ち時計2分2秒0・中団後方から最速の上がり33秒7で差し切った内容と坂井瑠星騎手のコメント。"
+ },
+ {
+  "source_id": 6945,
+  "url": "https://www.nikkansports.com/keiba/column/jikai/news/202312280001124.html",
+  "title": "ホープフルS次走メモ 日刊スポーツ 2023-12-28",
+  "target_type": "レース報道",
+  "target_ref": "ミスタージーティー ホープフルS",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "大外18番枠・後方待機・直線で前が壁になり脚を余した内容。"
+ },
+ {
+  "source_id": 6946,
+  "url": "https://jra.jp/datafile/seiseki/replay/2025/045.html",
+  "title": "2025年 読売マイラーズカップ JRA公式結果",
+  "target_type": "レース結果",
+  "target_ref": "ミスタージーティー 読売マイラーズC",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "10頭立て・枠6馬番6・ブリンカー着用・10着・着差ハナ・通過順位2-4・上がり35.5秒・馬体重472kg（+2）・4番人気。"
+ },
+ {
+  "source_id": 6947,
+  "url": "https://www.france-galop.com/en/content/october-2022-maiden-winners",
+  "title": "October 2022 maiden winners France Galop",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ デビュー戦",
+  "is_primary": 1,
+  "captured_at": "2026-12-30",
+  "note": "2022-10-31サンクルーPrix Antivari（芝1500m）1着、2着So Spiritに3馬身差、3着Woodstock City、1番人気、Mickaël Barzalona騎手。"
+ },
+ {
+  "source_id": 6948,
+  "url": "https://www.tjk.org/EN/YarisSever/Info/Sehir/GunlukYarisSonuclari?SehirId=26&QueryParameter_Tarih=08%2F08%2F2023&SehirAdi=Deauville%20Fransa&Era=past",
+  "title": "ドーヴィル結果 2023-08-08 TJK",
+  "target_type": "レース結果",
+  "target_ref": "マルキザ 3歳条件戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "10頭立て・馬番5・57kg・単勝4.35倍・1着、2着Sacred Spirit。レース名・距離・タイム・着差・馬場状態・表面は未確認のためnullとした。"
+ },
+ {
+  "source_id": 6949,
+  "url": "https://www.attheraces.com/racecards/Parislongchamp/07-September-2023",
+  "title": "Parislongchamp 出走表 2023-09-07 At The Races",
+  "target_type": "レース結果",
+  "target_ref": "マルキザ 3歳条件戦",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "芝2000m・稍重・6頭立て・馬番1・枠5・斤量9-1の出走表表示。レース名・騎手・タイム・着差・2着馬は未確認。"
+ },
+ {
+  "source_id": 6950,
+  "url": "https://www.godolphin.com/news/marquisat-runner-up-in-g2-prix-du-conseil-de-paris",
+  "title": "Marquisat runner-up in G2 Prix du Conseil de Paris Godolphin 2023-10-15",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ コンセイユドパリ賞2023",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "最後方から進出して残り半Fで一時先頭もIresineに交わされて2着、3着Junko、タイム2:17.99。"
+ },
+ {
+  "source_id": 6951,
+  "url": "https://www.godolphin.com/news/marquisat-goes-very-close-in-g2-grand-prix-de-chantilly",
+  "title": "Marquisat goes very close in G2 Grand Prix de Chantilly Godolphin 2024-06-02",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ シャンティイ大賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "4番手追走から直線でJunkoに並びかけたが鼻差届かず2着、3着Dubai Honour。"
+ },
+ {
+  "source_id": 6952,
+  "url": "https://www.godolphin.com/news/marquisat-third-in-g2-prix-du-conseil-de-paris",
+  "title": "Marquisat third in G2 Prix du Conseil de Paris Godolphin 2024-10-20",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ コンセイユドパリ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "Goliath・Hamishに次ぐ3着。"
+ },
+ {
+  "source_id": 6953,
+  "url": "https://www.godolphin.com/news/marquisat-bravely-takes-g3-prix-dubai-racing-club",
+  "title": "Marquisat bravely takes G3 Prix Dubai Racing Club Godolphin 2025-08-09",
+  "target_type": "レース報道",
+  "target_ref": "マルキザ ドバイレースクラブ賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "序盤先行し直線で進路を待たされながら内から抜けて差し切り、2着Simca Milleに短首差で初重賞制覇。"
+ },
+ {
+  "source_id": 6954,
+  "url": "https://www.horseracingnation.com/horse/Marquisat",
+  "title": "Marquisat Horse Racing Nation",
+  "target_type": "競走成績",
+  "target_ref": "マルキザ",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "エクスビュリー賞3着（2:25.22）・バイエルン大賞5着（2:37.46）・香港ヴァーズ6着（2:27.53）・ドーヴィル大賞4着（2:40.35）・ロード・シーモア賞4着（2:32.64）等のタイムと着順。頭数・騎手・着差等の未確認項目はnullとした。"
+ },
+ {
+  "source_id": 6955,
+  "url": "https://www.zeturf.fr/en/course-du-jour/2026-03-19/R1C3-saint-cloud-prix-de-la-porte-de-madrid",
+  "title": "Prix de la Porte de Madrid 結果 Zeturf 2026-03-19",
+  "target_type": "レース結果",
+  "target_ref": "マルキザ ポルト・ド・マドリード賞",
+  "is_primary": 0,
+  "captured_at": "2026-12-30",
+  "note": "馬番6・A.プーシャン騎手・単勝2.1倍・2着Chestnut Rocketに3/4馬身差・タイム2:37.16・馬場Très Souple。goingは既存DB表記の不良を転記した。"
  }
 ]
