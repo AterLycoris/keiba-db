@@ -5988,3 +5988,95 @@ source_id,url,title,target_type,target_ref,is_primary,captured_at,note
 5987,https://jra.jp/datafile/seiseki/replay/2026/009.html,ハナウマビーチ 既存DBレース出典（2026-01-25 京都 プロキオンステークス）,race,ハナウマビーチ,1,2026-12-30,既存DBレースの転記元出典。
 5988,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30013408466,フェルディナンド 既存DBレース出典（2026-10-06 大井 レディスプレリュード）,race,フェルディナンド,1,2026-12-30,既存DBレースの転記元出典。
 5989,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/06&k_raceNo=11&k_babaCode=20,フェルディナンド 既存DBレース出典（2026-10-06 大井 レディスプレリュード）,race,フェルディナンド,1,2026-12-30,既存DBレースの転記元出典。
+5990,https://keibadrive.com/horse/133358990/,ランボーン 競走一覧（keibadrive）,horse,ランボーン,0,2026-12-30,全16戦の日時・競走名・クラス・距離・人気・着順・騎手の主出典。
+5991,https://en.wikipedia.org/wiki/Lambourn_(horse),Lambourn (horse)（Wikipedia英語版）,horse,ランボーン,0,2026-12-30,2025年までの経緯・着差・騎手調教師コメントの出典。戦績表は12戦時点で古いため着順の正本には使っていない。
+5992,https://gg.co.uk/horse/lambourn/,Lambourn（GG.co.uk）,horse,ランボーン,0,2026-12-30,SP・馬場・頭数の補完（仏・バーレーン・サンクルー除く13戦分）。
+5993,https://galopsport.dk/en/dual-derby-winner-lambourn-bought-for-denmark-by-flemming-velin/,Dual Derby winner Lambourn bought for Denmark（GalopSport）,horse,ランボーン,0,2026-12-30,2026年11月の売却とスカンジナビア現役続行予定の報道。
+5994,https://www.pickpony.com/horse-racing-news/lambourn-sold-denmark-scandinavian-campaign/,Lambourn sold to Denmark（Pick Pony）,horse,ランボーン,0,2026-12-30,売却報道の裏付け。
+5995,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/DebaTable?k_raceDate=2026/10/29&k_raceNo=11&k_babaCode=36,2026-10-29門別11Rエーデルワイス賞出馬表（地方競馬公式）,horse,クィーンズファミリ,1,2026-12-30,前3走の詳細と当該レースの枠・馬番・騎手・斤量・馬体重の主出典。
+5996,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30095408056,サヴァ 出走履歴（地方競馬公式）,horse,サヴァ,1,2026-12-30,全42戦の枠・馬番・人気・着順・タイム・秒差・上がり3F・馬体重・騎手・斤量の主出典。
+5997,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/820240312,サヴァ 競走成績（楽天競馬）,horse,サヴァ,0,2026-12-30,レース名の正式表記の補完。
+5998,https://www.nikkansports.com/keiba/news/202406240000181.html,大沼S 岩田康誠騎手コメント（日刊スポーツ 2024-06-24）,horse,サヴァ,0,2026-12-30,騎手コメント出典。
+5999,https://www.nikkansports.com/keiba/news/202303270000118.html,六甲S 上村洋行調教師JRA通算100勝（日刊スポーツ 2023-03-27）,horse,サヴァ,0,2026-12-30,調教師関連記事。馬自体の評価コメントではない旨をremarksに明記。
+6000,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30085402866,タイキマクスウェル 出走履歴（地方競馬公式）,horse,タイキマクスウェル,1,2026-12-30,2026-11-29までの出走履歴の主出典。取消1件を含む。
+6001,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/1520240077,タイキマクスウェル 競走成績（楽天競馬）,horse,タイキマクスウェル,0,2026-12-30,2026-12-13・12-26分の補完。
+6002,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/26&k_raceNo=11&k_babaCode=32,2026-12-26佐賀11Rガーデンシクラメン賞成績表（地方競馬公式）,horse,タイキマクスウェル,1,2026-12-30,枠・通過順・単勝オッズ・勝ち馬の確認。
+6003,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/13&k_raceNo=9&k_babaCode=32,2026-12-13佐賀9R正月事始め賞成績表（地方競馬公式）,horse,タイキマクスウェル,1,2026-12-30,勝ち馬の確認。
+6004,https://topics.smt.docomo.ne.jp/article/tospokeiba/sports/tospokeiba-103861,鳥栖大賞プレビュー 池田忠好調教師コメント（東スポ競馬 2025-10-03）,horse,タイキマクスウェル,0,2026-12-30,調教師コメント出典。先行力への言及あり。
+6005,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30083400566,ドリームビリーバー 出走履歴（地方競馬公式）,horse,ドリームビリーバー,1,2026-12-30,全52戦の主出典。
+6006,https://www.nikkansports.com/keiba/news/202603100001080.html,フジノウェーブ記念 藤田凌騎手コメント（日刊スポーツ 2026-03-10）,horse,ドリームビリーバー,0,2026-12-30,騎手コメント出典。
+6007,https://www.nikkansports.com/keiba/column/nandemo/news/202502180000243.html,ドリームビリーバー大井転入時の紹介（日刊スポーツ 2025-02-18）,horse,ドリームビリーバー,0,2026-12-30,転入時点の戦績紹介。
+6008,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30058408307,ホワイトジェイド 出走履歴（地方競馬公式）,horse,ホワイトジェイド,1,2026-12-30,2026-12-03までの20戦の主出典。
+6009,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=5&k_babaCode=27,2026-12-24園田5R芦毛だよ！ホワイトクリスマス記念成績表（地方競馬公式）,horse,ホワイトジェイド,1,2026-12-30,21戦目の距離・天候・馬場・頭数・勝ち馬・通過順・単勝オッズの確認。
+6010,https://news.yahoo.co.jp/articles/9ece1c55a02dff0d20f541e66dcb9407e2c690cd,ブルーバードカップ陣営の思惑 水野貴史調教師コメント（サンケイスポーツ／Yahoo!ニュース）,horse,ホワイトジェイド,0,2026-12-30,調教師コメント出典。記事日付は未確定のため2026年1月のレース前談話として扱う。
+6011,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30054405607,ミスティライズ 出走履歴（地方競馬情報サイト）,horse,ミスティライズ,1,2026-12-30,全17戦の年月日・競馬場・レース番号・着順・距離・レース名。
+6012,https://www.keiba.go.jp/furlong/2025/20250918_01/,第27回園田プリンセスカップ（web Furlong）,horse,ミスティライズ,1,2026-12-30,吉村智洋騎手コメントとレース内容。
+6013,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102018101348/69,シルブロン 競走馬情報（JRA）,horse,シルブロン,1,2026-12-30,全30戦の年月日・競馬場・レース名・距離・馬場・人気・着順・騎手・斤量・馬体重・時計。
+6014,https://sports.yahoo.co.jp/keiba/directory/horse/2018101348/,シルブロン データベース（スポーツナビ）,horse,シルブロン,0,2026-12-30,全30戦の馬番・単勝オッズ・馬体重増減・秒差・通過順・上がり3F。性別せん・調教師松尾卓哉表示はDBと食い違うためhorses.noteに明記。
+6015,https://www.nikkansports.com/keiba/news/202412010000083.html,12番人気シルブロン大健闘2着（日刊スポーツ）,horse,シルブロン,0,2026-12-30,2024年ステイヤーズSのマーカンド騎手コメント。
+6016,https://hochi.news/articles/20261205-OHT1T51199.html,ステイヤーズS各陣営コメント（スポーツ報知）,horse,シルブロン,0,2026-12-30,2026年ステイヤーズSの武藤雅騎手コメント。
+6017,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud002022106306/B5,ゼンダンハヤブサ 競走馬情報（JRA）,horse,ゼンダンハヤブサ,1,2026-12-30,全21戦の基本成績。カシオペアS着順はJRA公式の8着を採用。
+6018,https://ja.wikipedia.org/wiki/%E3%82%BC%E3%83%B3%E3%83%80%E3%83%B3%E3%83%8F%E3%83%A4%E3%83%96%E3%82%B5,ゼンダンハヤブサ（Wikipedia）,horse,ゼンダンハヤブサ,0,2026-12-30,競走成績表の枠・馬番・単勝オッズ・上がり3F・秒差。JBISサーチおよびnetkeibaに基づく表。
+6019,https://www.chunichi.co.jp/article/1283582,小倉記念 ゼンダンハヤブサ重賞初V（中日スポーツ）,horse,ゼンダンハヤブサ,0,2026-12-30,酒井学騎手・橋田宜長調教師コメント。
+6020,https://www.nikkansports.com/keiba/news/202607190000880.html,ゼンダンハヤブサ格上挑戦で重賞初V（日刊スポーツ）,horse,ゼンダンハヤブサ,0,2026-12-30,酒井学騎手コメント。
+6021,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/2620250231,ナインフォルド 競走馬情報（楽天競馬）,horse,ナインフォルド,0,2026-12-30,全8戦の年月日・競馬場・レース番号・距離・馬場・天候・馬番・人気・着順・時計・秒差・上がり・馬体重・騎手・斤量。
+6022,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102020100960/33,マーブルロック 競走馬情報（JRA）,horse,マーブルロック,1,2026-12-30,全29戦の年月日・競馬場・レース名・距離・馬場・人気・着順・騎手・斤量・馬体重・時計。
+6023,https://www.nikkansports.com/keiba/news/202503230000080.html,マーブルロック逃走V（日刊スポーツ）,horse,マーブルロック,0,2026-12-30,レグルスSの武豊騎手コメント。
+6024,https://www.nikkansports.com/keiba/news/202504180000108.html,マーブルロック重賞初挑戦へ（日刊スポーツ）,horse,マーブルロック,0,2026-12-30,木下助手コメント。
+6025,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002022105702/33,リアライズカミオン 競走馬情報（JRA）,horse,リアライズカミオン,1,2026-12-30,全9戦の年月日・競馬場・レース名・距離・馬場・人気・着順・騎手・斤量・馬体重・時計。
+6026,https://topics.smt.docomo.ne.jp/article/keibana/sports/keibana-2026-05-02-133242,是政S リアライズカミオン（競馬のおはなし）,horse,リアライズカミオン,0,2026-12-30,是政Sのレース内容とセレクトセール取引価格。騎手コメントはなし。
+6027,https://news.netkeiba.com/?pid=news_view&no=352671,ベテルギウスS結果（netkeibaニュース）,horse,リアライズカミオン,0,2026-12-30,ベテルギウスS2着の内容。
+6028,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/02&k_raceNo=6&k_babaCode=21,2026-03-02 川崎 花天月地賞 競走成績表（地方競馬情報サイト）,race,2026-03-02 川崎 花天月地賞,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6029,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/05&k_raceNo=6&k_babaCode=32,2026-04-05 佐賀 ル・プランタン賞 競走成績表（地方競馬情報サイト）,race,2026-04-05 佐賀 ル・プランタン賞,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6030,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/06&k_raceNo=11&k_babaCode=21,2026-07-06 川崎 アルタイル賞 競走成績表（地方競馬情報サイト）,race,2026-07-06 川崎 アルタイル賞,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6031,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/20&k_babaCode=21&k_raceNo=11,2026-08-20 川崎 処暑特別 競走成績表（地方競馬情報サイト）,race,2026-08-20 川崎 処暑特別,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6032,https://sp.keiba.go.jp/KeibaWebSP_IPAT/TodayRaceInfo/RaceMarkTable_ipat?k_raceDate=2026%2F10%2F14&k_raceNo=10&k_babaCode=21,2026-10-14 川崎 ロス・トランキーロス・デ・ハポン賞 競走成績表（地方競馬情報サイト）,race,2026-10-14 川崎 ロス・トランキーロス・デ・ハポン賞,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6033,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/11&k_raceNo=10&k_babaCode=21,2026-11-11 川崎 時雨空特別 競走成績表（地方競馬情報サイト）,race,2026-11-11 川崎 時雨空特別,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6034,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/15&k_raceNo=8&k_babaCode=20,2026-01-15 大井 サルビア特別 競走成績表（地方競馬情報サイト）,race,2026-01-15 大井 サルビア特別,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6035,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/12&k_raceNo=10&k_babaCode=20,2026-06-12 大井 若竹賞 競走成績表（地方競馬情報サイト）,race,2026-06-12 大井 若竹賞,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6036,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/16&k_raceNo=6&k_babaCode=20,2026-08-16 大井 フローズン・ダイキリ賞 競走成績表（地方競馬情報サイト）,race,2026-08-16 大井 フローズン・ダイキリ賞,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6037,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/09&k_raceNo=7&k_babaCode=20,2026-10-09 大井 C1二三四 競走成績表（地方競馬情報サイト）,race,2026-10-09 大井 C1二三四,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6038,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/18&k_babaCode=20&k_raceNo=9,2026-11-18 大井 ほうおう座特別 競走成績表（地方競馬情報サイト）,race,2026-11-18 大井 ほうおう座特別,1,2026-12-30,枠・馬番・騎手・斤量・馬体重・時計・着差・上がり・通過順・人気・単勝オッズ。
+6039,https://db.netkeiba.com/horse/result/2024102740/,ジオパークカツキ 競走成績（netkeiba）,horse,ジオパークカツキ,0,2026-12-30,全4戦の着順・枠・馬番・人気・オッズ・騎手・斤量・距離・馬場・時計・着差（秒）・通過順・ペース・上がり・馬体重・勝ち馬。着差は秒表記のためmargin_textはnull。
+6040,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102024102740/BF,ジオパークカツキ 競走馬情報（JRA公式）,horse,ジオパークカツキ,1,2026-12-30,全4戦の照合。
+6041,https://www.nikkansports.com/keiba/news/202609190000761.html,ジオパークカツキが抜けだし連勝／カンナＳ（日刊スポーツ）,horse,ジオパークカツキ,0,2026-12-30,横山武史騎手コメント。
+6042,https://db.netkeiba.com/horse/result/2022106494/,オタマジャクシ 競走成績（netkeiba）,horse,オタマジャクシ,0,2026-12-30,全17戦。着差は秒表記のためmargin_textはnull。
+6043,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102022106494/EC,オタマジャクシ 競走馬情報（JRA公式）,horse,オタマジャクシ,1,2026-12-30,中央8戦の照合。
+6044,https://www.oricon.co.jp/article/3133651/,【高知・初夢特別】オタマジャクシが4連勝（ORICON NEWS）,horse,オタマジャクシ,0,2026-12-30,永森大智騎手コメント。
+6045,https://www.nikkansports.com/keiba/news/202601180001123.html,オタマジャクシが重賞初Ｖ／高知・大高坂賞（日刊スポーツ）,horse,オタマジャクシ,0,2026-12-30,大高坂賞の展開・馬名の意味。
+6046,https://db.netkeiba.com/horse/result/2019103588/,ライラック 競走成績（netkeiba）,horse,ライラック,0,2026-12-30,全25戦。着差は秒表記のためmargin_textはnull。
+6047,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude102019103588/75,ライラック 競走馬情報（JRA公式）,horse,ライラック,1,2026-12-30,抹消年月日2026-01-22等の照合。
+6048,https://www.oricon.co.jp/article/3091706/,【エリザベス女王杯】レース後ジョッキーコメント（ORICON NEWS）,horse,ライラック,0,2026-12-30,藤岡佑介騎手コメント（2025年エリザベス女王杯3着）。
+6049,https://news.yahoo.co.jp/articles/694da56226fbac88175100fe894a169179a907b6,ライラックが引退、繁殖入り（東スポ競馬）,horse,ライラック,0,2026-12-30,相沢郁調教師コメント・引退。
+6050,https://keibadrive.com/horse/197286247/,サントリニスター 競走成績（keibadrive）,horse,サントリニスター,0,2026-12-30,全17戦の開催日・競馬場・競走名・クラス・コース・人気・着順・騎手・1(2)着馬。
+6051,https://www.attheraces.com/form/horse/Santorini-Star/3671350?raceid=1437350,Santorini Star Horse Profile（At The Races）,horse,サントリニスター,0,2026-12-30,斤量（stone-lb）・着差（馬身）・単勝SP・馬場表記の補完。馬番未確認のためodds行なし。
+6052,https://www.france-galop.com/en/content/qatar-prix-de-royallieu-consent-santorini-star-rabbits-foot-royallieu-rewards-brave,Qatar Prix de Royallieu（France Galop公式）,horse,サントリニスター,1,2026-12-30,2025年ロワイヤリュー賞の公式結果・関係者コメント。
+6053,https://db.netkeiba.com/horse/result/2023107250/,ラディアントスター 競走成績（netkeiba）,horse,ラディアントスター,0,2026-12-30,全8戦。着差は秒表記のためmargin_textはnull。
+6054,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102023107250/84,ラディアントスター 競走馬情報（JRA公式）,horse,ラディアントスター,1,2026-12-30,全8戦の照合。
+6055,https://www.chunichi.co.jp/article/1247602,【京都新聞杯追い切り】ラディアントスター（中日スポーツ）,horse,ラディアントスター,0,2026-12-30,林徹調教師コメント。
+6056,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30082401596,ドナギニー 出走履歴（地方競馬情報サイト公式）,horse,ドナギニー,1,2026-12-30,全21戦の開催日・競馬場・R・着順・距離・競走名。
+6057,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/30&k_raceNo=11&k_babaCode=24,レース成績表 2026-10-30名古屋11R（地方競馬公式）,race,ドナギニー,1,2026-12-30,公式成績表の代表。2026-08-21名古屋11R取得時に429が出たため再試行せず代替出典で補った。
+6058,https://www.keiba.go.jp/furlong/2025/20251119_03/,第36回ロジータ記念（地方競馬公式web Furlong）,horse,ドナギニー,1,2026-12-30,笹川翼騎手・中道啓二調教師コメント、体質・気性。
+6059,https://db.netkeiba.com/horse/result/2023102919/,サイモンゼスト 競走成績（netkeiba）,horse,サイモンゼスト,0,2026-12-30,全13戦の着順・枠・馬番・単勝オッズ・人気・騎手・斤量・距離・馬場・天候・時計・着差（秒）・通過順位・前後半ペース・上がり・馬体重・勝ち馬（2着馬）の主出典。着差は秒表記のためresults.margin_textはnullとし、秒差はhorse_race_notes本文に記載した。
+6060,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202603010820260822/EB,JRAレース結果 2026-08-22中京8R瀬戸特別,horse,サイモンゼスト,1,2026-12-30,瀬戸特別勝利と勝馬紹介（2023年3月6日生）の出典。
+6061,https://db.netkeiba.com/horse/result/2017103000/,バビット 競走成績（netkeiba）,horse,バビット,0,2026-12-30,全25戦の主出典。項目はサイモンゼストと同様。
+6062,https://jra.jp/news/202602/021803.html,JRA バビットの競走馬登録抹消,horse,バビット,1,2026-12-30,2026-02-18登録抹消、札幌競馬場で乗馬予定、通算25戦4勝・賞金の出典。
+6063,https://topics.smt.docomo.ne.jp/article/chuspo/sports/chuspo-1207927,中日スポーツ 京都記念前バビット記事,horse,バビット,0,2026-12-30,浜田多実雄調教師コメント、ソエ・屈腱炎長期離脱の出典。
+6064,https://news.yahoo.co.jp/articles/033c1474a4d5b7cb2aaff521b061ecd24fe4911e,日刊スポーツ バビット引退記事（Yahoo!ニュース配信）,horse,バビット,0,2026-12-30,引退時の浜田調教師コメントの出典。
+6065,https://db.netkeiba.com/horse/result/2019105546/,マテンロウスカイ 競走成績（netkeiba）,horse,マテンロウスカイ,0,2026-12-30,全29戦の主出典。ドバイターフはタイム・通過・馬体重等が空欄のためnullとした。
+6066,https://jra.jp/news/202609/092504.html,JRA マテンロウスカイの競走馬登録抹消,horse,マテンロウスカイ,1,2026-12-30,2026-09-25登録抹消、中山競馬場で乗馬予定、JRA28戦5勝＋海外1戦0勝の出典。
+6067,https://www.nikkansports.com/keiba/news/202402250001730.html,日刊スポーツ 中山記念マテンロウスカイ記事,horse,マテンロウスカイ,0,2026-12-30,横山典弘騎手・松永幹夫調教師コメント、去勢の経緯の出典。
+6068,https://db.netkeiba.com/horse/result/2022104207/,キングスコール 競走成績（netkeiba）,horse,キングスコール,0,2026-12-30,全19戦の主出典。
+6069,https://jra.jp/JRADB/accessU.html?CNAME=pw01dud102022104207/00,JRA 競走馬情報 キングスコール,horse,キングスコール,1,2026-12-30,総賞金・出走レース一覧・19戦4勝の照合出典。
+6070,https://www.nikkansports.com/m/keiba/news/amp/202503160001073.html,日刊スポーツ スプリングSキングスコール記事,horse,キングスコール,0,2026-12-30,藤岡佑介騎手コメントの出典。
+6071,https://www.nikkansports.com/keiba/news/202508090000608.html,日刊スポーツ 札幌1勝クラスキングスコール記事,horse,キングスコール,0,2026-12-30,藤岡佑介騎手・矢作芳人調教師コメント、チークピーシズ初着用の出典。
+6072,https://en.netkeiba.com/news/news_detail.html?id=2056,netkeiba英語版 キングスコール記事,horse,キングスコール,0,2026-12-30,新馬戦のパドック放馬、左前脚骨折による長期休養の出典。
+6073,https://db.netkeiba.com/horse/result/2020103616/,フェブランシェ 競走成績（netkeiba）,horse,フェブランシェ,0,2026-12-30,着順あり18戦＋出走取消1件の主出典。
+6074,http://ja.wikipedia.org/wiki/フェブランシェ,Wikipedia フェブランシェ,horse,フェブランシェ,0,2026-12-30,経歴・ブリーダーズカップ出走取消の経緯・血統の出典。競走成績表はJBISサーチおよびnetkeibaに基づくと明記されている。
+6075,https://www.nikkansports.com/keiba/news/202412300001256.html,日刊スポーツ 東京シンデレラマイル記事,horse,フェブランシェ,0,2026-12-30,吉原寛人騎手・藤田輝信調教師コメントの出典。
+6076,https://www.nikkansports.com/m/keiba/news/amp/202504230001420.html,日刊スポーツ しらさぎ賞記事,horse,フェブランシェ,0,2026-12-30,吉原寛人騎手・藤田輝信調教師コメントの出典。
+6077,https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-116804,東スポ競馬 フェブランシェ引退記事,horse,フェブランシェ,0,2026-12-30,根岸S敗因に関する藤田調教師コメント、引退・繁殖入りの出典。
+6078,https://db.netkeiba.com/horse/result/2020101025/,アスクドゥポルテ 競走成績（netkeiba）,horse,アスクドゥポルテ,0,2026-12-30,全30戦の主出典。
+6079,https://app.jra.jp/JRADB/accessU.html?CNAME=sj01ude002020101025/81,JRA 競走馬情報 アスクドゥポルテ,horse,アスクドゥポルテ,1,2026-12-30,総賞金・出走レース一覧・30戦4勝の照合出典。
+6080,https://topics.smt.docomo.ne.jp/amp/article/tospokeiba/sports/tospokeiba-85575,東スポ競馬 関門橋Sアスクドゥポルテ記事,horse,アスクドゥポルテ,0,2026-12-30,河内洋調教師・西塚洸二騎手コメントの出典。
+6081,https://www.chunichi.co.jp/article/1037778,中日スポーツ 金鯱賞アスクドゥポルテ記事,horse,アスクドゥポルテ,0,2026-12-30,梅田智之調教師の道悪歓迎コメントの出典。
