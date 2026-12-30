@@ -7580,3 +7580,48 @@ source_id,url,title,target_type,target_ref,is_primary,captured_at,note
 7579,https://www.bloodhorse.com/horse-racing/thoroughbred/horsecard/redistricting-gb/10835913,BloodHorse Redistricting horse card,競走成績,リディストリクティング,0,2026-12-31,通算12戦4勝・賞金。
 7580,https://www.horseracingnation.com/horse/Luxembourg_1,Horse Racing Nation Luxembourg,競走成績,ルクセンブルク,1,2026-12-31,20戦の着順・勝ち馬・時計。Status: Retired表記あり。
 7581,https://www.attheraces.com/form/horse/Luxembourg/IRE/3316790,At The Races Luxembourg form,競走成績,ルクセンブルク,0,2026-12-31,既存DBのsource_url。
+7582,https://www.dostihyjc.cz/index.php?page=17&ID=162707,REX OF THUNDER(GB) 馬ページ（チェコ・ジョッキークラブ）,競走成績,レックスオブサンダー,1,2026-12-31,生年月日・毛色・性別・生産者・通算25戦9勝・全出走リストの確認に使用。
+7583,https://www.zone-turf.fr/cheval/rex-of-thunder-1613338/,Rex Of Thunder 競走成績（Zone-Turf）,競走成績,レックスオブサンダー,0,2026-12-31,フランス2戦のオッズ・馬場状態等の補完に使用。収録は12戦のみで全戦ではない。
+7584,https://www.france-galop.com/en/content/eu80000-hedouville-gr3-no-rush-goliath,"€80,000 Hédouville (Gr3): No rush for Goliath（France Galop）",レース記事,レックスオブサンダー,1,2026-12-31,2024-05-05エドヴィル賞の出走取消の確認に使用。
+7585,https://www.dostihy.cz/news/blue-ribbon-from-prague-to-poland-after-four-decades,Blue ribbon from Prague to Poland after four decades（Dostihy.cz）,レース記事,レックスオブサンダー,0,2026-12-31,2024年金杯3連覇・通算9勝目の確認に使用。
+7586,https://www.tattersalls.com/cat/july/2025/52.pdf,Tattersalls July Sale 2025 Lot 52（母Rio's Cliffsの産駒成績）,血統,レックスオブサンダー,0,2026-12-31,母Rio's Cliffs・母父Canford Cliffs・9勝およびメラーノ賞2着・アンブロジァーノ賞3着の確認に使用。
+7587,https://dostihy.fitmin.cz/vsechny-clanky-na-webu.html,Fitmin & TURF Magazín 記事一覧（Rex of Thunder種付け料記事を含む）,記事,レックスオブサンダー,0,2026-12-31,2026-12-03付記事で種牡馬入り・種付け料・Iカテゴリー8勝の確認に使用。
+7588,http://web.zavodisko.sk/userfiles/vestnik/vestnik-5-6-2025.pdf,Vestník 5-6/2025（スロバキア競馬公式）,公式文書,レックスオブサンダー,1,2026-12-31,2025-04-20ヴェルカー・アプリーロヴァー・ツェナでの騎手処分の確認に使用。
+7589,https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%99%E3%83%AB%E3%82%B9%E3%83%AD%E3%83%9E%E3%83%B3%E3%82%B9,レベルスロマンス 競走成績・戦績表,競走成績,レベルスロマンス,0,2026-12-31,全戦の日付・競馬場・レース名・格・距離・着順・騎手・着差の確認に使用。
+7590,https://en.wikipedia.org/wiki/Rebel%27s_Romance,Rebel's Romance race record,競走成績,レベルスロマンス,0,2026-12-31,全戦のオッズ・頭数・勝ち時計・着差・人気の確認に使用。一部表記誤り（2022年BCターフ日付、ワイルドフラワーS時計等）は他出典で訂正した。
+7591,https://www.horise.com/horse/rebel-s-romance/,Rebel's Romance form and results,競走成績,レベルスロマンス,0,2026-12-31,負担重量・勝ち時計・着差の照合に使用。日付に時差によるずれがあるため日付は採用していない。
+7592,https://www.godolphin.com/news/rebels-romance-retires-from-racing,Rebel's Romance retires from racing (Godolphin),引退発表・コメント,レベルスロマンス,1,2026-12-31,2026-07-17の引退発表、通算32戦22勝・GⅠ9勝・賞金£12.2m超、アップルビー調教師とビュイック騎手のコメント確認に使用。
+7593,https://www.horseracingnation.com/horse/Rebels_Romance,Rebel's Romance horse profile,競走成績,レベルスロマンス,0,2026-12-31,重賞勝利一覧の照合に使用。
+7594,https://www.geegeez.co.uk/tag/baden-baden/,Rebel's Romance sidesteps Baden-Baden outing,出走取消,レベルスロマンス,0,2026-12-31,2025年バーデン大賞の取消理由（馬場）の確認に使用。
+7595,https://www.thoroughbreddailynews.com/intellos-junko-dominates-munich-feature/,Junko dominates Munich feature (TDN),出走取消,レベルスロマンス,0,2026-12-31,2023年バイエルン大賞の取消確認に使用。
+7596,https://www.brisnet.com/racing/news/channel-maker-wires-bowling-green-mullen-to-hospital-after-rebels-romance-spill/,Channel Maker wires Bowling Green (BRISnet),競走中止,レベルスロマンス,0,2026-12-31,2023年ボウリンググリーンステークスの落馬・競走中止の経緯確認に使用。
+7597,https://emiratesracing.com/racecard/2026-02-28/7/results,Dubai City of Gold 2026 result (Emirates Racing),公式結果,レベルスロマンス,1,2026-12-31,2026年ドバイシティーオブゴールドの馬番・負担重量・時計・オッズ確認に使用。
+7598,https://www.thoroughbreddailynews.com/rebels-romance-leads-home-godolphin-exacta-at-newmarket/,Princess of Wales's Stakes 2026 (TDN),レース結果,レベルスロマンス,0,2026-12-31,2026年プリンセスオブウェールズステークスの時計・負担重量・展開確認に使用。
+7599,https://www.sportinglife.com/racing/news/ralph-beckett-bags-salisbury-treble-ahead-of-big-weekend-in-france/203994,バイアリータッド英国EBFノーヴィスS（第2組）（2022-09-29）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7600,https://cms.equibase.com/node/208630,英国種牡馬スタッズEBFフューチャーステイヤーズ・ノーヴィスS（2022-10-19）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7601,https://inthemoneypodcast.com/keeneland-full-card-analysis-4-24-24-by-eric-solomon/,メイデンスペシャルウェイト（芝1600m）（2024-04-24）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7602,http://inthemoneypodcast.com/three-to-follow-saturday-july-13-2024/,メイデンスペシャルウェイト（芝1600m）（2024-06-16）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7603,https://medya-cdn.tjk.org/raporftp/TJKPDF/2024/2024-07-13/Kosu/GunlukYarisSonuclari/2024-07-13--2191980-GunlukYarisSonuclari-EN.pdf,アローワンス（芝1700m）（2024-07-13）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7604,https://paulickreport.com/news/thoroughbred-racing/running-bee-totes-irad-ortiz-jr-to-fifth-victory-sunday-at-saratoga-in-bernard-baruch,バーナードバルークステークス（2024-09-01）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7605,https://medya-cdn.tjk.org/raporftp/TJKPDF/2024/2024-10-05/Kosu/GunlukYarisSonuclari/2024-10-05--2294800-GunlukYarisSonuclari-EN.pdf,アローワンス（芝1800m）（2024-10-05）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7606,https://www.bloodhorse.com/horse-racing/articles/281029/integration-prevails-in-red-smith-at-aqueduct,レッドスミスステークス（2024-11-09）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7607,https://www.bloodhorse.com/horse-racing/articles/283319/idratherbeblessed-delivers-massive-upset-in-muniz,Muniz Memorial Classic（2025-03-22）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7608,https://www1.drf.com/displayChart.do?filepath=/download/simulcastweekly/charts/2504/KEE2025041909.pdf,エルクホーンS（2025-04-19）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7609,https://www.churchilldowns.com/horses/news/churchill-downs-stakes-recap-utah-beach-wins-grade-iii-250000-louisville-stakes/,ルイビルS（2025-05-17）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7610,https://pastthewire.com/rebel-red-collars-favorite-in-chorleywood/,チョーリーウッドステークス（2025-06-14）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7611,http://www.equibase.com/premium/eqbPDFChartPlus.cfm?RACE=11&BorP=P&TID=MTH&CTRY=USA&DT=07/19/2025&DAY=D&STYLE=EQB,ユナイテッドネーションズステークス（2025-07-19）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7612,https://www.thoroughbreddailynews.com/el-cordobes-leads-home-frankel-1-2-in-the-win-and-youre-in-sword-dancer/,ソードダンサーステークス（2025-08-09）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7613,https://www1.drf.com/displayChart.do?filepath=/download/simulcastweekly/charts/2509/BAQ2025092705.pdf,ジョーハーシュターフクラシック（2025-09-27）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7614,https://jra.jp/news/202511/pdf/110209.pdf,ブリーダーズカップターフ（2025-11-01）関連記事・結果,競走成績,レベルレッド,0,2026-12-31,日付・競馬場・レース名・着順等の確認に使用。未確認項目はnullとした。
+7615,https://www.breederscup.com/horses/rebel-red-gb?ht=entries&race=juvenile,Rebel Red (GB) Breeders' Cup公式プロフィール,競走成績,レベルレッド,1,2026-12-31,通算成績・経歴の骨格確認に使用。
+7616,https://www.bloodhorse.com/horse-racing/thoroughbred/rebel-red-gb/2020?source=BHonline,Rebel Red (GB) BloodHorseプロフィール,血統,レベルレッド,0,2026-12-31,血統・馬主・生産者の確認に使用。
+7617,https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B9%E3%82%A2%E3%83%B3%E3%82%BC%E3%83%AB%E3%82%B9_(%E7%AB%B6%E8%B5%B0%E9%A6%AC),ロスアンゼルス (競走馬) 競走成績表,競走成績,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7618,https://www.horseracingnation.com/horse/Los_Angeles_1,Los Angeles 競走成績・関連記事,競走成績,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7619,https://www.attheraces.com/form/horse/Los-Angeles/3561035?raceid=770894,Los Angeles Horse Profile & Form,競走成績,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7620,https://www.thoroughbreddailynews.com/camelots-los-angeles-prevails-in-thrilling-criterium-de-saint-cloud/,Camelot's Los Angeles Prevails In Thrilling Criterium de Saint-Cloud,レース記事,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7621,https://www.thoroughbreddailynews.com/camelots-los-angeles-gives-obrien-a-16th-irish-derby/,Camelot's Los Angeles Gives O'Brien a 16th Irish Derby,レース記事,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7622,https://www.thoroughbreddailynews.com/camelots-los-angeles-defies-group-1-penalty-with-battling-success-in-the-great-voltigeur/,Los Angeles Defies Group 1 Penalty in the Great Voltigeur,レース記事,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7623,https://www.thoroughbreddailynews.com/camelots-los-angeles-hangs-tough-in-the-tattersalls-gold-cup/,'No Horse Likes A Fight More': O'Brien Hails Los Angeles After Tattersalls Gold Cup,レース記事,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7624,https://www.thoroughbreddailynews.com/los-angeles-to-stand-at-castlehyde-stud/,Los Angeles to Stand at Castlehyde Stud,引退・種牡馬,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7625,https://japanracing.jp/_news2025/250909-02.html,Byzantine Dream brilliant in G2 Prix Foy,レース記事,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
+7626,https://www.brisnet.com/racing/news/racing-news/sosie-dethrones-giavellotto-in-hong-kong-vase/,Sosie dethrones Giavellotto in Hong Kong Vase,レース記事,ロスアンゼルス,0,2026-12-31,日付・競馬場・レース名・着順・展開等の確認に使用。未確認項目はnullとした。
