@@ -62,6 +62,7 @@ CSV: <a href="export/horses.csv">horses</a> / <a href="export/races.csv">races</
 <tbody id="rows"></tbody>
 </table>
 <div class="meta" id="meta">読み込み中…</div>
+<div class="controls" id="horsePager"></div>
 </section>
 <section id="tabHorse" hidden><div id="horseDetail"></div></section>
 <section id="tabPedigree" hidden><div id="pedigreeMain"></div></section>
@@ -77,6 +78,7 @@ CSV: <a href="export/horses.csv">horses</a> / <a href="export/races.csv">races</
 <tbody id="raceListRows"></tbody>
 </table>
 <div class="meta" id="raceListMeta">読み込み中…</div>
+<div class="controls" id="racePager"></div>
 </div>
 <div id="raceDetailWrap" hidden>
 <div style="margin-bottom:10px"><a class="horse" onclick="showRaceList()">← レース一覧に戻る</a></div>
@@ -101,15 +103,31 @@ function saveGroup(kind,key,val){const g=loadGroups(); if(val)g[kind][key]=val; 
 function groupSelect(kind,key,cur){return `<select onchange="saveGroup('${kind}','${key}',this.value);${kind==='horses'?'render()':'renderRaceList();'}"><option value="">未設定</option>${[1,2,3,4,5].map(n=>`<option value="${n}"${String(cur)===String(n)?' selected':''}>${n}</option>`).join('')}</select>`}
 function ageOf(note,birth){const m=(note||'').match(/(\d+)歳/); if(m)return m[1]+'歳'; if(birth)return (new Date().getFullYear()-Number(birth.slice(0,4)))+'歳'; return ''}
 function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+const PAGE_SIZE=100;
+let horsePage=0, racePage=0, pedPage=0;
+function pagerHtml(kind,page,total){
+ const pages=Math.max(1,Math.ceil(total/PAGE_SIZE));
+ const btn=(label,target,dis)=>`<button ${dis?'disabled':''} onclick="setPage('${kind}',${target})" style="padding:8px 14px;border-radius:8px;border:1px solid #33404d;background:#22303e;color:#fff;cursor:pointer;${dis?'opacity:.4;cursor:default':''}">${label}</button>`;
+ return btn('◀ 前へ',page-1,page<=0)+`<span style="align-self:center;color:#9fb0c0">${page+1} / ${pages} ページ</span>`+btn('次へ ▶',page+1,page>=pages-1);
+}
+function setPage(kind,page){
+ if(kind==='horse'){horsePage=Math.max(0,page);render();}
+ else if(kind==='race'){racePage=Math.max(0,page);renderRaceList();}
+ else if(kind==='ped'){pedPage=Math.max(0,page);renderPedigree(false);}
+ window.scrollTo(0,0);
+}
 function render(){
  if(!db)return;
  const q=document.getElementById('q').value, sex=document.getElementById('sex').value, sts=[...document.querySelectorAll('.statusCheck:checked')].map(c=>c.value), gr=document.getElementById('group').value;
  const res=db.exec("SELECT name,sex,note,sire,damsire,trainer,status,verified_at,source_url,group_no,birth_date FROM horses ORDER BY name");
  const rows=res.length?res[0].values:[];
  const lg=loadGroups().horses; const list=rows.filter(r=>(!q||[r[0],r[3],r[5]].some(v=>v&&v.includes(q)))&&(!sex||r[1]===sex)&&(!sts.length||sts.includes(r[6]))&&(!gr||(gr==='none'?!lg[r[0]]:String(lg[r[0]]||'')===gr)));
- document.getElementById('rows').innerHTML=list.map(r=>`<tr><td><a class="horse" onclick="showHorse('${r[0]}')">${esc(r[0])}</a></td><td>${esc(r[1])}</td><td>${esc(ageOf(r[2],r[10]))}</td><td>${esc(r[6])}</td><td>${groupSelect('horses',r[0],lg[r[0]]||'')}</td></tr>`).join("");
+ horsePage=Math.min(horsePage,Math.max(0,Math.ceil(list.length/PAGE_SIZE)-1));
+ const shown=list.slice(horsePage*PAGE_SIZE,(horsePage+1)*PAGE_SIZE);
+ document.getElementById('rows').innerHTML=shown.map(r=>`<tr><td><a class="horse" onclick="showHorse('${r[0]}')">${esc(r[0])}</a></td><td>${esc(r[1])}</td><td>${esc(ageOf(r[2],r[10]))}</td><td>${esc(r[6])}</td><td>${groupSelect('horses',r[0],lg[r[0]]||'')}</td></tr>`).join("");
  const races=db.exec("SELECT COUNT(*) FROM races")[0].values[0][0];
- document.getElementById('meta').textContent=`${list.length}頭を表示中（全${rows.length}頭／${races}レース）`;
+ document.getElementById('meta').textContent=`${list.length}頭中 ${shown.length}頭を表示中（全${rows.length}頭／${races}レース）`;
+ document.getElementById('horsePager').innerHTML=pagerHtml('horse',horsePage,list.length);
 }
 let curRaceId=null;
 const RACE_GRADES=["GⅠ","GⅡ","GⅢ","JpnⅠ","JpnⅡ","JpnⅢ","J・GⅠ","J・GⅡ","J・GⅢ","L","OP","重賞","3勝クラス","2勝クラス","1勝クラス","未勝利","新馬"];
@@ -134,9 +152,11 @@ function renderRaceList(){
  const list=all.filter(r=>(!q||(r[3]&&r[3].includes(q)))
   &&(!grade||(grade==="__other"?!RACE_GRADES.includes(r[7]):r[7]===grade))
   &&(!course||(r[2]&&r[2].includes(course))));
- const shown=list.slice(0,200);
+ racePage=Math.min(racePage,Math.max(0,Math.ceil(list.length/PAGE_SIZE)-1));
+ const shown=list.slice(racePage*PAGE_SIZE,(racePage+1)*PAGE_SIZE);
  document.getElementById('raceListRows').innerHTML=shown.map(r=>`<tr><td>${esc(r[1])}</td><td><a class="horse" onclick="showRace(${r[0]})">${esc(r[3])}</a></td><td>${esc(r[2])}</td><td>${esc(r[7]||r[4]||"")}</td><td>${esc(r[5]||"")}${r[6]?esc(r[6])+"m":""}</td></tr>`).join("");
- document.getElementById('raceListMeta').textContent=list.length>shown.length?`${list.length}件中、新しい順に${shown.length}件を表示中（全${all.length}レース）。検索・絞り込みで狭められます`:`${list.length}件を表示中（全${all.length}レース）`;
+ document.getElementById('raceListMeta').textContent=`${list.length}件中、新しい順に${shown.length}件を表示中（全${all.length}レース）`;
+ document.getElementById('racePager').innerHTML=pagerHtml('race',racePage,list.length);
 }
 function showRaceList(){
  document.getElementById('raceDetailWrap').hidden=true;
@@ -189,7 +209,7 @@ async function load(){
  render();
  fetch('export/meta.json').then(r=>r.json()).then(m=>{document.getElementById('exportUpdated').textContent='最終更新: '+m.exported_at+'（'+Object.entries(m.counts).map(([k,v])=>k+' '+v+'件').join(' / ')+'）';}).catch(()=>{document.getElementById('exportUpdated').textContent='更新日時を取得できませんでした';});
 }
-['raceQ','raceGrade','raceCourse'].forEach(id=>document.getElementById(id).addEventListener('input',renderRaceList));
+['raceQ','raceGrade','raceCourse'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{racePage=0;renderRaceList();}));
 
 let curHorse=null, curDetailTab='profile';
 const DETAIL_TABS=[['profile','個別ページ'],['past','過去レース'],['strengths','得意不得意'],['analysis','分析'],['remarks','備考']];
@@ -271,8 +291,8 @@ function pedigreeHtml(){
 系譜：キーワードの馬の父母・祖父母と、子供・孫までをたどって表示</div></div></details>
  <div class="controls"><input id="pedQ" type="search" placeholder="馬名" value="${esc(curHorse||'')}" size="24">
  <select id="pedRel"><option value="name">名前</option><option value="sire">父</option><option value="dam">母</option><option value="grandfather">祖父</option><option value="grandmother">祖母</option><option value="children">子供</option><option value="lineage">系譜</option></select>
- <button onclick="renderPedigree()" style="padding:10px 16px;border-radius:8px;border:1px solid #33404d;background:#22303e;color:#fff;cursor:pointer">検索</button></div>
- <div id="pedResult"></div>`;
+ <button onclick="renderPedigree(true)" style="padding:10px 16px;border-radius:8px;border:1px solid #33404d;background:#22303e;color:#fff;cursor:pointer">検索</button></div>
+ <div id="pedResult"></div><div class="controls" id="pedPager"></div>`;
 }
 function pedTable(rows){
  if(!rows.length)return '<div class="meta">該当なし</div>';
@@ -280,7 +300,7 @@ function pedTable(rows){
  return `<table><thead><tr><th>name</th><th>父</th><th>母</th></tr></thead><tbody>`+
  rows.map(r=>`<tr><td>${cell(r[0],r[3],r[4])}</td><td>${cell(r[1],r[5],r[6])}</td><td>${cell(r[2],r[7],r[8])}</td></tr>`).join('')+'</tbody></table>';
 }
-function renderPedigree(){
+function renderPedigree(reset){ if(reset)pedPage=0;
  const q=document.getElementById('pedQ').value.trim();
  const rel=document.getElementById('pedRel').value;
  const like='%'+q.replace(/'/g,"''")+'%';
@@ -315,7 +335,10 @@ function renderPedigree(){
   }
   rows=out;
  }
- document.getElementById('pedResult').innerHTML=`<div class="meta">${rows.length}件</div>`+pedTable(rows);
+ pedPage=Math.min(pedPage,Math.max(0,Math.ceil(rows.length/PAGE_SIZE)-1));
+ const shown=rows.slice(pedPage*PAGE_SIZE,(pedPage+1)*PAGE_SIZE);
+ document.getElementById('pedResult').innerHTML=`<div class="meta">${rows.length}件中 ${shown.length}件を表示中</div>`+pedTable(shown);
+ const pp=document.getElementById('pedPager'); if(pp)pp.innerHTML=pagerHtml('ped',pedPage,rows.length);
 }
 function renderHorseDetail(){
  const name=curHorse;
@@ -422,8 +445,8 @@ function showTab(which){
 document.getElementById('btnHorses').addEventListener('click',()=>showTab('horses'));
 document.getElementById('btnRaces').addEventListener('click',()=>showTab('races'));
 document.getElementById('btnPedigree').addEventListener('click',()=>showTab('pedigree'));
-['q','sex','group'].forEach(id=>document.getElementById(id).addEventListener('input',render));
-document.querySelectorAll('.statusCheck').forEach(c=>c.addEventListener('change',render));
+['q','sex','group'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{horsePage=0;render();}));
+document.querySelectorAll('.statusCheck').forEach(c=>c.addEventListener('change',()=>{horsePage=0;render();}));
 load().catch(e=>{document.getElementById('meta').textContent='読み込み失敗: '+e.message});
 </script>
 </body>
