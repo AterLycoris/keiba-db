@@ -104,7 +104,7 @@ CSV: <a href="export/horses.csv">horses</a> / <a href="export/races.csv">races</
 <script>
 let db=null;
 const LS_KEY='keiba-groups-v1';
-(function(){const f=d=>{const x=new Date();x.setDate(x.getDate()+d);return x.toISOString().slice(0,10)};
+(function(){const f=d=>{const x=new Date();x.setDate(x.getDate()+d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
 document.getElementById('raceDateFrom').value=f(-7);
 document.getElementById('raceDateTo').value=f(7);})();
 function loadGroups(){try{const g=JSON.parse(localStorage.getItem(LS_KEY));return{horses:(g&&g.horses)||{},races:(g&&g.races)||{}}}catch(e){return{horses:{},races:{}}}}
