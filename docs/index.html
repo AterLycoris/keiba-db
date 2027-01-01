@@ -71,6 +71,7 @@ CSV: <a href="export/horses.csv">horses</a> / <a href="export/races.csv">races</
 <h2 style="margin:0 0 6px;font-size:22px">レース一覧</h2>
 <div class="sub" style="margin-bottom:10px">レース名で検索して、クリックすると着順・払戻・レース分析を表示します</div>
 <div class="controls"><input id="raceQ" type="search" placeholder="レース名で検索" size="24">
+<select id="raceDivision"><option value="">区分すべて</option><option value="jra">JRA</option><option value="local">地方</option><option value="overseas">海外</option></select>
 <select id="raceGrade"><option value="">種類すべて</option></select>
 <input id="raceCourse" type="search" placeholder="会場で絞り込み" size="16" list="raceCourseList"><datalist id="raceCourseList"></datalist></div>
 <table>
@@ -130,6 +131,9 @@ function render(){
  document.getElementById('horsePager').innerHTML=pagerHtml('horse',horsePage,list.length);
 }
 let curRaceId=null;
+const JRA_COURSES=["札幌","函館","福島","新潟","東京","中山","中京","京都","阪神","小倉"];
+const LOCAL_COURSES=["門別","帯広","盛岡","水沢","浦和","船橋","大井","川崎","金沢","笠松","名古屋","園田","姫路","高知","佐賀"];
+function raceDivision(course){return JRA_COURSES.includes(course)?"jra":LOCAL_COURSES.includes(course)?"local":"overseas";}
 const RACE_GRADES=["GⅠ","GⅡ","GⅢ","JpnⅠ","JpnⅡ","JpnⅢ","J・GⅠ","J・GⅡ","J・GⅢ","L","OP","重賞","3勝クラス","2勝クラス","1勝クラス","未勝利","新馬"];
 function fillRaceFilters(){
  const g=document.getElementById('raceGrade');
@@ -147,11 +151,13 @@ function renderRaceList(){
  fillRaceFilters();
  const q=document.getElementById('raceQ').value.trim();
  const grade=document.getElementById('raceGrade').value;
+ const division=document.getElementById('raceDivision').value;
  const course=document.getElementById('raceCourse').value.trim();
  const all=db.exec("SELECT race_id,race_date,racecourse,race_name,grade,surface,distance_m,grade_class FROM races ORDER BY race_date DESC, race_id DESC")[0].values;
  const list=all.filter(r=>(!q||(r[3]&&r[3].includes(q)))
   &&(!grade||(grade==="__other"?!RACE_GRADES.includes(r[7]):r[7]===grade))
-  &&(!course||(r[2]&&r[2].includes(course))));
+  &&(!course||(r[2]&&r[2].includes(course)))
+  &&(!division||raceDivision(r[2])===division));
  racePage=Math.min(racePage,Math.max(0,Math.ceil(list.length/PAGE_SIZE)-1));
  const shown=list.slice(racePage*PAGE_SIZE,(racePage+1)*PAGE_SIZE);
  document.getElementById('raceListRows').innerHTML=shown.map(r=>`<tr><td>${esc(r[1])}</td><td><a class="horse" onclick="showRace(${r[0]})">${esc(r[3])}</a></td><td>${esc(r[2])}</td><td>${esc(r[7]||r[4]||"")}</td><td>${esc(r[5]||"")}${r[6]?esc(r[6])+"m":""}</td></tr>`).join("");
@@ -209,7 +215,7 @@ async function load(){
  render();
  fetch('export/meta.json').then(r=>r.json()).then(m=>{document.getElementById('exportUpdated').textContent='最終更新: '+m.exported_at+'（'+Object.entries(m.counts).map(([k,v])=>k+' '+v+'件').join(' / ')+'）';}).catch(()=>{document.getElementById('exportUpdated').textContent='更新日時を取得できませんでした';});
 }
-['raceQ','raceGrade','raceCourse'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{racePage=0;renderRaceList();}));
+['raceQ','raceGrade','raceCourse','raceDivision'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{racePage=0;renderRaceList();}));
 
 let curHorse=null, curDetailTab='profile';
 const DETAIL_TABS=[['profile','個別ページ'],['past','過去レース'],['strengths','得意不得意'],['analysis','分析'],['remarks','備考']];
