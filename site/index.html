@@ -69,7 +69,9 @@ CSV: <a href="export/horses.csv">horses</a> / <a href="export/races.csv">races</
 <div id="raceListWrap">
 <h2 style="margin:0 0 6px;font-size:22px">レース一覧</h2>
 <div class="sub" style="margin-bottom:10px">レース名で検索して、クリックすると着順・払戻・レース分析を表示します</div>
-<div class="controls"><input id="raceQ" type="search" placeholder="レース名で検索" size="28"></div>
+<div class="controls"><input id="raceQ" type="search" placeholder="レース名で検索" size="24">
+<select id="raceGrade"><option value="">種類すべて</option></select>
+<input id="raceCourse" type="search" placeholder="会場で絞り込み" size="16" list="raceCourseList"><datalist id="raceCourseList"></datalist></div>
 <table>
 <thead><tr><th>日付</th><th>レース名</th><th>競馬場</th><th>格</th><th>条件</th></tr></thead>
 <tbody id="raceListRows"></tbody>
@@ -110,14 +112,31 @@ function render(){
  document.getElementById('meta').textContent=`${list.length}頭を表示中（全${rows.length}頭／${races}レース）`;
 }
 let curRaceId=null;
+const RACE_GRADES=["GⅠ","GⅡ","GⅢ","JpnⅠ","JpnⅡ","JpnⅢ","J・GⅠ","J・GⅡ","J・GⅢ","L","OP","重賞","3勝クラス","2勝クラス","1勝クラス","未勝利","新馬"];
+function fillRaceFilters(){
+ const g=document.getElementById('raceGrade');
+ if(g.options.length<=1){
+  g.innerHTML='<option value="">種類すべて</option>'+RACE_GRADES.map(x=>`<option value="${x}">${x}</option>`).join("")+'<option value="__other">その他</option>';
+ }
+ const dl=document.getElementById('raceCourseList');
+ if(!dl.children.length){
+  const courses=db.exec("SELECT racecourse,COUNT(*) c FROM races GROUP BY racecourse ORDER BY c DESC")[0].values;
+  dl.innerHTML=courses.map(r=>`<option value="${esc(r[0])}"></option>`).join("");
+ }
+}
 function renderRaceList(){
  if(!db)return;
+ fillRaceFilters();
  const q=document.getElementById('raceQ').value.trim();
- const all=db.exec("SELECT race_id,race_date,racecourse,race_name,grade,surface,distance_m FROM races ORDER BY race_date DESC, race_id DESC")[0].values;
- const list=q?all.filter(r=>r[3]&&r[3].includes(q)):all;
+ const grade=document.getElementById('raceGrade').value;
+ const course=document.getElementById('raceCourse').value.trim();
+ const all=db.exec("SELECT race_id,race_date,racecourse,race_name,grade,surface,distance_m,grade_class FROM races ORDER BY race_date DESC, race_id DESC")[0].values;
+ const list=all.filter(r=>(!q||(r[3]&&r[3].includes(q)))
+  &&(!grade||(grade==="__other"?!RACE_GRADES.includes(r[7]):r[7]===grade))
+  &&(!course||(r[2]&&r[2].includes(course))));
  const shown=list.slice(0,200);
- document.getElementById('raceListRows').innerHTML=shown.map(r=>`<tr><td>${esc(r[1])}</td><td><a class="horse" onclick="showRace(${r[0]})">${esc(r[3])}</a></td><td>${esc(r[2])}</td><td>${esc(r[4]||"")}</td><td>${esc(r[5]||"")}${r[6]?esc(r[6])+"m":""}</td></tr>`).join("");
- document.getElementById('raceListMeta').textContent=list.length>shown.length?`${list.length}件中、新しい順に${shown.length}件を表示中（全${all.length}レース）。検索で絞り込めます`:`${list.length}件を表示中（全${all.length}レース）`;
+ document.getElementById('raceListRows').innerHTML=shown.map(r=>`<tr><td>${esc(r[1])}</td><td><a class="horse" onclick="showRace(${r[0]})">${esc(r[3])}</a></td><td>${esc(r[2])}</td><td>${esc(r[7]||r[4]||"")}</td><td>${esc(r[5]||"")}${r[6]?esc(r[6])+"m":""}</td></tr>`).join("");
+ document.getElementById('raceListMeta').textContent=list.length>shown.length?`${list.length}件中、新しい順に${shown.length}件を表示中（全${all.length}レース）。検索・絞り込みで狭められます`:`${list.length}件を表示中（全${all.length}レース）`;
 }
 function showRaceList(){
  document.getElementById('raceDetailWrap').hidden=true;
@@ -170,7 +189,7 @@ async function load(){
  render();
  fetch('export/meta.json').then(r=>r.json()).then(m=>{document.getElementById('exportUpdated').textContent='最終更新: '+m.exported_at+'（'+Object.entries(m.counts).map(([k,v])=>k+' '+v+'件').join(' / ')+'）';}).catch(()=>{document.getElementById('exportUpdated').textContent='更新日時を取得できませんでした';});
 }
-document.getElementById('raceQ').addEventListener('input',renderRaceList);
+['raceQ','raceGrade','raceCourse'].forEach(id=>document.getElementById(id).addEventListener('input',renderRaceList));
 
 let curHorse=null, curDetailTab='profile';
 const DETAIL_TABS=[['profile','個別ページ'],['past','過去レース'],['strengths','得意不得意'],['analysis','分析'],['remarks','備考']];
