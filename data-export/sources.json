@@ -111988,5 +111988,55 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11200,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202602021220260823/42",
+  "title": "2026-08-23 札幌12R オールスターJ第4戦 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-23 札幌 オールスターJ第4戦",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11201,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202602021120260823/8D",
+  "title": "2026-08-23 札幌11R キーンランドC 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-23 札幌 キーンランドC",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11202,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202603020920260823/D0",
+  "title": "2026-08-23 中京9R 障害3歳以上未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-23 中京 障害3歳以上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11203,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202603020720260823/88",
+  "title": "2026-08-23 新潟7R 新潟2歳ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-23 新潟 新潟2歳ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11204,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202603020720260823/66",
+  "title": "2026-08-23 中京7R 名古屋城ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-23 中京 名古屋城ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
