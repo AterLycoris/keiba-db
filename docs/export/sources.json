@@ -76298,5 +76298,85 @@
   "is_primary": 0,
   "captured_at": "2027-01-01",
   "note": "特別登録馬のハンデ斤量一覧（中山21頭・京都20頭）。騎手は想定段階のため本JSONではDB既存値を保持し、枠番・馬番はnull。"
+ },
+ {
+  "source_id": 7631,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/17&k_raceNo=11&k_babaCode=21",
+  "title": "2026-12-17 川崎11R リゲル特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-17 川崎 リゲル特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7632,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/17&k_raceNo=11&k_babaCode=27",
+  "title": "2026-12-17 園田11R 日高軽種馬農業協同組合特別B2一3歳以上 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-17 園田 日高軽種馬農業協同組合特別B2一3歳以上",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7633,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/17&k_raceNo=9&k_babaCode=27",
+  "title": "2026-12-17 園田9R C1 3歳以上特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-17 園田 C1 3歳以上特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7634,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/16&k_raceNo=11&k_babaCode=27",
+  "title": "2026-12-16 園田11R 近江しゃも特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-16 園田 近江しゃも特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7635,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/16&k_raceNo=5&k_babaCode=11",
+  "title": "2026-12-16 水沢5R Ｃ２三組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-16 水沢 Ｃ２三組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7636,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/16&k_raceNo=7&k_babaCode=23",
+  "title": "2026-12-16 笠松7R 冬の昼下がり特別Ａ５ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-16 笠松 冬の昼下がり特別Ａ５",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7637,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/15&k_raceNo=11&k_babaCode=21",
+  "title": "2026-12-15 川崎11R スパーキングマイラーズチャレンジ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-15 川崎 スパーキングマイラーズチャレンジ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7638,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/15&k_raceNo=10&k_babaCode=22",
+  "title": "2026-12-15 金沢10R 金沢競馬C1プレミアム 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-15 金沢 金沢競馬C1プレミアム",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
