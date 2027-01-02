@@ -117018,5 +117018,25 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11703,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601070120260214/A9",
+  "title": "2026-02-14 小倉1R 3歳未勝利（ダート1700m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-14 小倉 3歳未勝利（ダート1700m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11704,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601050920260214/B4",
+  "title": "2026-02-14 東京9R 箱根特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-14 東京 箱根特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
