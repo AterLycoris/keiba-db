@@ -98418,5 +98418,205 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（水沢k_babaCode=11）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9843,
+  "url": "https://umadan.jp/jra/2026-04-12/hanshin/9r",
+  "title": "2026-04-12 阪神9R 忘れな草賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-12 阪神 忘れな草賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9844,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020609",
+  "title": "2026-04-12 阪神9R 忘れな草賞 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-12 阪神 忘れな草賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9845,
+  "url": "https://umadan.jp/jra/2026-04-12/hanshin/10r",
+  "title": "2026-04-12 阪神10R 京橋S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-12 阪神 京橋S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9846,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020610",
+  "title": "2026-04-12 阪神10R 京橋S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-12 阪神 京橋S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9847,
+  "url": "https://umadan.jp/jra/2026-04-12/hanshin/12r",
+  "title": "2026-04-12 阪神12R 梅田S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-12 阪神 梅田S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9848,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020612",
+  "title": "2026-04-12 阪神12R 梅田S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-12 阪神 梅田S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9849,
+  "url": "https://umadan.jp/jra/2026-04-11/nakayama/4r",
+  "title": "2026-04-11 中山4R 障害4歳オープン 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 中山 障害4歳オープン",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9850,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606030504",
+  "title": "2026-04-11 中山4R 障害4歳オープン 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-11 中山 障害4歳オープン",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9851,
+  "url": "https://umadan.jp/jra/2026-04-11/nakayama/9r",
+  "title": "2026-04-11 中山9R 山藤賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 中山 山藤賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9852,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606030509",
+  "title": "2026-04-11 中山9R 山藤賞 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-11 中山 山藤賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9853,
+  "url": "https://umadan.jp/jra/2026-04-11/nakayama/11r",
+  "title": "2026-04-11 中山11R ニュージーランドトロフィー 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 中山 ニュージーランドトロフィー",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9854,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606030511",
+  "title": "2026-04-11 中山11R ニュージーランドトロフィー 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-11 中山 ニュージーランドトロフィー",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9855,
+  "url": "https://umadan.jp/jra/2026-04-11/fukushima/2r",
+  "title": "2026-04-11 福島2R 3歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 福島 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9856,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2603010102",
+  "title": "2026-04-11 福島2R 3歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-11 福島 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9857,
+  "url": "https://umadan.jp/jra/2026-04-11/fukushima/11r",
+  "title": "2026-04-11 福島11R 吾妻小富士S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 福島 吾妻小富士S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9858,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2603010111",
+  "title": "2026-04-11 福島11R 吾妻小富士S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-11 福島 吾妻小富士S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9859,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/12&k_raceNo=8&k_babaCode=22",
+  "title": "2026-04-12 金沢8R JBCイヤー記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-12 金沢 JBCイヤー記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（金沢k_babaCode=22）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9860,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/12&k_raceNo=6&k_babaCode=31",
+  "title": "2026-04-12 高知6R 二十四万石賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-12 高知 二十四万石賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9861,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/12&k_raceNo=10&k_babaCode=31",
+  "title": "2026-04-12 高知10R A-2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-12 高知 A-2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9862,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/11&k_raceNo=4&k_babaCode=32",
+  "title": "2026-04-11 佐賀4R 九千部山賞A1・A2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 佐賀 九千部山賞A1・A2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
