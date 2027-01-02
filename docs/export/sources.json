@@ -112648,5 +112648,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11266,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602030720260801/7A",
+  "title": "2026-08-01 中京7R 豊橋S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-01 中京 豊橋S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11267,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601030520260801/23",
+  "title": "2026-08-01 札幌5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-01 札幌 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11268,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601030420260801/6E",
+  "title": "2026-08-01 札幌4R 3歳以上1勝クラス（芝1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-01 札幌 3歳以上1勝クラス（芝1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11269,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602030320260801/C8",
+  "title": "2026-08-01 新潟3R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-01 新潟 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11270,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602030220260801/F1",
+  "title": "2026-08-01 中京2R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-01 中京 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11271,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601031020260801/EC",
+  "title": "2026-08-01 札幌10R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-01 札幌 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11272,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602030720260801/9C",
+  "title": "2026-08-01 新潟7R 柳都ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-01 新潟 柳都ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
