@@ -111098,5 +111098,15 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11111,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/01&k_raceNo=11&k_babaCode=19",
+  "title": "2026-10-01 船橋11R マリーンカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-01 船橋 マリーンカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。entries/results null補充の出典。"
  }
 ]
