@@ -109008,5 +109008,65 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10902,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/30&k_raceNo=11&k_babaCode=27",
+  "title": "2026-12-30 園田11R 有馬温泉記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-30 園田 有馬温泉記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10903,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/30&k_raceNo=10&k_babaCode=20",
+  "title": "2026-12-30 大井10R 東京シンデレラマイル 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-30 大井 東京シンデレラマイル",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10904,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/29&k_raceNo=11&k_babaCode=27",
+  "title": "2026-12-29 園田11R オッズパークウインターカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-29 園田 オッズパークウインターカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10905,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/29&k_raceNo=10&k_babaCode=27",
+  "title": "2026-12-29 園田10R 丘みどり来場記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-29 園田 丘みどり来場記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10906,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/29&k_raceNo=9&k_babaCode=20",
+  "title": "2026-12-29 大井9R 東京大賞典 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-29 大井 東京大賞典",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10907,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/29&k_raceNo=7&k_babaCode=20",
+  "title": "2026-12-29 大井7R 仙台坂賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-29 大井 仙台坂賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。entries/results null補充の出典。"
  }
 ]
