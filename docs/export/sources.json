@@ -109068,5 +109068,25 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10908,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605081120261227/6E",
+  "title": "2026-12-27 中山11R 有馬記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 中山 有馬記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10909,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605071120261226/3E",
+  "title": "2026-12-26 中山11R ホープフルステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 中山 ホープフルステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
