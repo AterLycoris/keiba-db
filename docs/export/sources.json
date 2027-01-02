@@ -117668,5 +117668,15 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11768,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601071020260118/52",
+  "title": "2026-01-18 中山10R ジャニュアリーステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-18 中山 ジャニュアリーステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
