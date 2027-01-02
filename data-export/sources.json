@@ -109528,5 +109528,85 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10954,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202605091120261130/4B",
+  "title": "2026-11-30 東京11R 初冬S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-30 東京 初冬S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10955,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202605090920261130/A1",
+  "title": "2026-11-30 東京9R ベゴニア賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-30 東京 ベゴニア賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10956,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202605090420261130/18",
+  "title": "2026-11-30 東京4R 障害3歳以上未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-30 東京 障害3歳以上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10957,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202605081220261129/D8",
+  "title": "2026-11-29 東京12R ジャパンカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-29 東京 ジャパンカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10958,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605081220261129/B6",
+  "title": "2026-11-29 京都12R 京阪杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-29 京都 京阪杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10959,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202605081120261129/23",
+  "title": "2026-11-29 東京11R ウェルカムS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-29 東京 ウェルカムS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10960,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605080920261129/57",
+  "title": "2026-11-29 京都9R 白菊賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-29 京都 白菊賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10961,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202605080920261129/79",
+  "title": "2026-11-29 東京9R カトレアS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-29 東京 カトレアS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
