@@ -115458,5 +115458,85 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11547,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602041120260405/9D",
+  "title": "2026-04-05 阪神11R 大阪杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 阪神 大阪杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11548,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603041120260405/F0",
+  "title": "2026-04-05 中山11R 美浦S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 中山 美浦S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11549,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603041020260405/3B",
+  "title": "2026-04-05 中山10R アリエスステークス（3勝クラス） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 中山 アリエスステークス（3勝クラス）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11550,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603040920260405/46",
+  "title": "2026-04-05 中山9R 安房特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 中山 安房特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11551,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602040820260405/3E",
+  "title": "2026-04-05 阪神8R 4歳以上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 阪神 4歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11552,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602040720260405/89",
+  "title": "2026-04-05 阪神7R 4歳上2勝クラス（ダート1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 阪神 4歳上2勝クラス（ダート1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11553,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603040620260405/27",
+  "title": "2026-04-05 中山6R 3歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 中山 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11554,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602040520260405/1F",
+  "title": "2026-04-05 阪神5R 3歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-05 阪神 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
