@@ -117208,5 +117208,45 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11722,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602021220260201/38",
+  "title": "2026-02-01 京都12R 4歳以上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-01 京都 4歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11723,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602021120260201/83",
+  "title": "2026-02-01 京都11R シルクロードS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-01 京都 シルクロードS",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11724,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601041120260201/11",
+  "title": "2026-02-01 小倉11R 門司S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-01 小倉 門司S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11725,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602021020260201/CE",
+  "title": "2026-02-01 京都10R 八坂ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-01 京都 八坂ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
