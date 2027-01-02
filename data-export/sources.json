@@ -79198,5 +79198,125 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7921,
+  "url": "https://umadan.jp/jra/2026-11-21/fukushima/1r",
+  "title": "2026-11-21 福島1R 2歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-21 福島 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7922,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2603030501",
+  "title": "2026-11-21 福島1R 2歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-21 福島 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7923,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/21&k_raceNo=4&k_babaCode=32",
+  "title": "2026-11-21 佐賀4R ノベンバー特選Ｃ１ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-21 佐賀 ノベンバー特選Ｃ１",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7924,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/21&k_raceNo=5&k_babaCode=31",
+  "title": "2026-11-21 高知5R 仁淀川特別３歳以上Ｂ級以下 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-21 高知 仁淀川特別３歳以上Ｂ級以下",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7925,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/21&k_raceNo=9&k_babaCode=31",
+  "title": "2026-11-21 高知9R B-4 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-21 高知 B-4",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7926,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/21&k_raceNo=10&k_babaCode=31",
+  "title": "2026-11-21 高知10R B-3 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-21 高知 B-3",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7927,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/20&k_raceNo=3&k_babaCode=27",
+  "title": "2026-11-20 園田3R C3 3歳以上 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-20 園田 C3 3歳以上",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7928,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/20&k_raceNo=9&k_babaCode=20",
+  "title": "2026-11-20 大井9R C1四五六 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-20 大井 C1四五六",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7929,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/20&k_raceNo=4&k_babaCode=23",
+  "title": "2026-11-20 笠松4R 辻本プレゼンツ全力疾走杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-20 笠松 辻本プレゼンツ全力疾走杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7930,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/19&k_raceNo=10&k_babaCode=20",
+  "title": "2026-11-19 大井10R 神明坂賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-19 大井 神明坂賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7931,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/19&k_raceNo=11&k_babaCode=20",
+  "title": "2026-11-19 大井11R ローズベール賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-19 大井 ローズベール賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7932,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/19&k_raceNo=11&k_babaCode=23",
+  "title": "2026-11-19 笠松11R 笠松グランプリ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-19 笠松 笠松グランプリ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
