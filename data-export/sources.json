@@ -92298,5 +92298,185 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9231,
+  "url": "https://umadan.jp/jra/2026-06-27/hakodate/12r",
+  "title": "2026-06-27 函館12R 3歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 3歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9232,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602010512",
+  "title": "2026-06-27 函館12R 3歳以上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 3歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9233,
+  "url": "https://umadan.jp/jra/2026-06-27/kokura/9r",
+  "title": "2026-06-27 小倉9R 八代特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 小倉 八代特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9234,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2610020109",
+  "title": "2026-06-27 小倉9R 八代特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 小倉 八代特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9235,
+  "url": "https://umadan.jp/jra/2026-06-27/kokura/5r",
+  "title": "2026-06-27 小倉5R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 小倉 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9236,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2610020105",
+  "title": "2026-06-27 小倉5R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 小倉 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9237,
+  "url": "https://umadan.jp/jra/2026-06-27/kokura/11r",
+  "title": "2026-06-27 小倉11R 薩摩S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 小倉 薩摩S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9238,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2610020111",
+  "title": "2026-06-27 小倉11R 薩摩S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 小倉 薩摩S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9239,
+  "url": "https://umadan.jp/jra/2026-06-27/fukushima/6r",
+  "title": "2026-06-27 福島6R 2歳新馬（ダート1150m） 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 福島 2歳新馬（ダート1150m）",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9240,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2603020106",
+  "title": "2026-06-27 福島6R 2歳新馬（ダート1150m） 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 福島 2歳新馬（ダート1150m）",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9241,
+  "url": "https://umadan.jp/jra/2026-06-27/fukushima/11r",
+  "title": "2026-06-27 福島11R バーデンバーデンC 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 福島 バーデンバーデンC",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9242,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2603020111",
+  "title": "2026-06-27 福島11R バーデンバーデンC 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 福島 バーデンバーデンC",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9243,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/25&k_raceNo=9&k_babaCode=27",
+  "title": "2026-06-25 園田9R 3歳A特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-25 園田 3歳A特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9244,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/25&k_raceNo=11&k_babaCode=27",
+  "title": "2026-06-25 園田11R DASH福山駅前13周B1B2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-25 園田 DASH福山駅前13周B1B2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9245,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/25&k_raceNo=8&k_babaCode=18",
+  "title": "2026-06-25 浦和8R 杉戸宿特別3歳二 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-25 浦和 杉戸宿特別3歳二",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9246,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/25&k_raceNo=5&k_babaCode=23",
+  "title": "2026-06-25 笠松5R 花撫子特別Ａ２－１牝馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-25 笠松 花撫子特別Ａ２－１牝馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（笠松k_babaCode=23）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9247,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/25&k_raceNo=7&k_babaCode=36",
+  "title": "2026-06-25 門別7R JRA認定ウィナーズチャレンジ2歳 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-25 門別 JRA認定ウィナーズチャレンジ2歳",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9248,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/25&k_raceNo=8&k_babaCode=36",
+  "title": "2026-06-25 門別8R アスチルベ特別B4-2～C3- 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-25 門別 アスチルベ特別B4-2～C3-",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
