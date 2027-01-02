@@ -111268,5 +111268,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11128,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/23&k_raceNo=10&k_babaCode=18",
+  "title": "2026-09-23 浦和10R オーバルスプリント 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-23 浦和 オーバルスプリント",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11129,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604071120260922/5E",
+  "title": "2026-09-22 中山11R JRAアニバーサリー 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-22 中山 JRAアニバーサリー",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11130,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604070520260922/E0",
+  "title": "2026-09-22 中山5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-22 中山 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
