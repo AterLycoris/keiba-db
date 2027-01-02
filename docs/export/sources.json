@@ -114118,5 +114118,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11413,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603010920260606/7E",
+  "title": "2026-06-06 阪神9R 城崎特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-06 阪神 城崎特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11414,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603010820260606/C9",
+  "title": "2026-06-06 阪神8R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-06 阪神 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11415,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603010120260606/AE",
+  "title": "2026-06-06 東京1R 障害3歳上未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-06 東京 障害3歳上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
