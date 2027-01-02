@@ -110508,5 +110508,15 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11052,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604071120261018/CB",
+  "title": "2026-10-18 京都11R 秋華賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-18 京都 秋華賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
