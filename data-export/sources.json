@@ -90718,5 +90718,175 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9073,
+  "url": "https://umadan.jp/jra/2026-07-12/hakodate/8r",
+  "title": "2026-07-12 函館8R 3歳上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-12 函館 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9074,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602011008",
+  "title": "2026-07-12 函館8R 3歳上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-12 函館 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9075,
+  "url": "https://umadan.jp/jra/2026-07-12/hakodate/11r",
+  "title": "2026-07-12 函館11R 巴賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-12 函館 巴賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9076,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602011011",
+  "title": "2026-07-12 函館11R 巴賞 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-12 函館 巴賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9077,
+  "url": "https://umadan.jp/jra/2026-07-12/kokura/9r",
+  "title": "2026-07-12 小倉9R 八女特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-12 小倉 八女特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9078,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2610020609",
+  "title": "2026-07-12 小倉9R 八女特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-12 小倉 八女特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9079,
+  "url": "https://umadan.jp/jra/2026-07-12/kokura/11r",
+  "title": "2026-07-12 小倉11R 阿蘇ステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-12 小倉 阿蘇ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9080,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2610020611",
+  "title": "2026-07-12 小倉11R 阿蘇ステークス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-12 小倉 阿蘇ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9081,
+  "url": "https://umadan.jp/jra/2026-07-12/kokura/7r",
+  "title": "2026-07-12 小倉7R 3歳上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-12 小倉 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9082,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2610020607",
+  "title": "2026-07-12 小倉7R 3歳上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-12 小倉 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9083,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/15&k_raceNo=1&k_babaCode=36",
+  "title": "2026-07-15 門別1R 2歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-15 門別 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9084,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/15&k_raceNo=2&k_babaCode=36",
+  "title": "2026-07-15 門別2R 2歳牝馬未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-15 門別 2歳牝馬未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9085,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/15&k_raceNo=6&k_babaCode=36",
+  "title": "2026-07-15 門別6R フレッシュチャレンジ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-15 門別 フレッシュチャレンジ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9086,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/14&k_raceNo=10&k_babaCode=18",
+  "title": "2026-07-14 浦和10R サマーライジングオープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-14 浦和 サマーライジングオープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9087,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/14&k_raceNo=1&k_babaCode=10",
+  "title": "2026-07-14 盛岡1R Ｃ２三組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-14 盛岡 Ｃ２三組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（盛岡k_babaCode=10）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9088,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/14&k_raceNo=9&k_babaCode=22",
+  "title": "2026-07-14 金沢9R B2三 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-14 金沢 B2三",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（金沢k_babaCode=22）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9089,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/13&k_raceNo=5&k_babaCode=18",
+  "title": "2026-07-13 浦和5R 3歳二 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-13 浦和 3歳二",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
