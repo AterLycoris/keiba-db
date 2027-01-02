@@ -115098,5 +115098,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11511,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603011120260425/DF",
+  "title": "2026-04-25 京都11R 天王山S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-25 京都 天王山S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11512,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602011020260425/1B",
+  "title": "2026-04-25 東京10R 鎌倉ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-25 東京 鎌倉ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11513,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603011020260425/2A",
+  "title": "2026-04-25 京都10R 観月橋ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-25 京都 観月橋ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11514,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202601050820260425/78",
+  "title": "2026-04-25 福島8R 4歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-25 福島 4歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11515,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603010520260425/61",
+  "title": "2026-04-25 京都5R 3歳未勝利（芝2200m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-25 京都 3歳未勝利（芝2200m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11516,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603010320260425/F7",
+  "title": "2026-04-25 京都3R 3歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-25 京都 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11517,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/23&k_raceNo=11&k_babaCode=18",
+  "title": "2026-04-23 浦和11R 武蔵国オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-23 浦和 武蔵国オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。entries/results null補充の出典。"
  }
 ]
