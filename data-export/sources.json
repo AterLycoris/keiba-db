@@ -112718,5 +112718,15 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11273,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/28&k_raceNo=10&k_babaCode=22",
+  "title": "2026-07-28 金沢10R ありがとう！葛山晃平騎手A1二 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-28 金沢 ありがとう！葛山晃平騎手A1二",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（金沢k_babaCode=22）。entries/results null補充の出典。"
  }
 ]
