@@ -106228,5 +106228,245 @@
   "is_primary": 0,
   "captured_at": "2027-01-02",
   "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10624,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2608010406",
+  "title": "2026-01-11 京都6R 4歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10625,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608010406",
+  "title": "2026-01-11 京都6R 4歳以上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10626,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2608010409",
+  "title": "2026-01-11 京都9R 五条坂特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 五条坂特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10627,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608010409",
+  "title": "2026-01-11 京都9R 五条坂特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 五条坂特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10628,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2608010410",
+  "title": "2026-01-11 京都10R 新春S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 新春S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10629,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608010410",
+  "title": "2026-01-11 京都10R 新春S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 新春S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10630,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2608010411",
+  "title": "2026-01-11 京都11R 淀短距離S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 淀短距離S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10631,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608010411",
+  "title": "2026-01-11 京都11R 淀短距離S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 淀短距離S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10632,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2608010412",
+  "title": "2026-01-11 京都12R 3歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10633,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608010412",
+  "title": "2026-01-11 京都12R 3歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 京都 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10634,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606010302",
+  "title": "2026-01-10 中山2R 3歳未勝利（ダート1800m） 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 3歳未勝利（ダート1800m）",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10635,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606010302",
+  "title": "2026-01-10 中山2R 3歳未勝利（ダート1800m） 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 3歳未勝利（ダート1800m）",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10636,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606010306",
+  "title": "2026-01-10 中山6R 4歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10637,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606010306",
+  "title": "2026-01-10 中山6R 4歳以上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10638,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606010307",
+  "title": "2026-01-10 中山7R 3歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10639,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606010307",
+  "title": "2026-01-10 中山7R 3歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10640,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606010309",
+  "title": "2026-01-10 中山9R 黒竹賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 黒竹賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10641,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606010309",
+  "title": "2026-01-10 中山9R 黒竹賞 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 黒竹賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10642,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/11&k_raceNo=3&k_babaCode=32",
+  "title": "2026-01-11 佐賀3R ゴールドスプリント 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 佐賀 ゴールドスプリント",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10643,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601113230170403",
+  "title": "2026-01-11 佐賀3R ゴールドスプリント 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 佐賀 ゴールドスプリント",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10644,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/11&k_raceNo=4&k_babaCode=32",
+  "title": "2026-01-11 佐賀4R オッズパークプレゼンツ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 佐賀 オッズパークプレゼンツ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10645,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601113230170404",
+  "title": "2026-01-11 佐賀4R オッズパークプレゼンツ 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 佐賀 オッズパークプレゼンツ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10646,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/11&k_raceNo=9&k_babaCode=32",
+  "title": "2026-01-11 佐賀9R ウインタースター特別３歳 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-11 佐賀 ウインタースター特別３歳",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10647,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601113230170409",
+  "title": "2026-01-11 佐賀9R ウインタースター特別３歳 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-11 佐賀 ウインタースター特別３歳",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
  }
 ]
