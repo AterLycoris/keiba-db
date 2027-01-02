@@ -110128,5 +110128,45 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11014,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605021220261108/B5",
+  "title": "2026-11-08 東京12R 3歳上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-08 東京 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11015,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605020920261108/56",
+  "title": "2026-11-08 東京9R 百日草特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-08 東京 百日草特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11016,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605020920261108/34",
+  "title": "2026-11-08 京都9R もちの木賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-08 京都 もちの木賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11017,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1003202603020920261108/60",
+  "title": "2026-11-08 福島9R 二本松特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-08 福島 二本松特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
