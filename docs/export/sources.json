@@ -114838,5 +114838,25 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11485,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603041220260503/3A",
+  "title": "2026-05-03 京都12R 東大路ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-03 京都 東大路ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11486,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603041120260503/85",
+  "title": "2026-05-03 京都11R 天皇賞（春） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-03 京都 天皇賞（春）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
