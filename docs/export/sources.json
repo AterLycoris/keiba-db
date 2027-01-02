@@ -118048,5 +118048,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11806,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601030420260110/B4",
+  "title": "2026-01-10 京都4R 3歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-10 京都 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11807,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601030220260110/B6",
+  "title": "2026-01-10 中山2R 3歳未勝利（ダート1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-10 中山 3歳未勝利（ダート1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11808,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601030220260110/4A",
+  "title": "2026-01-10 京都2R 3歳未勝利（ダート1900m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-10 京都 3歳未勝利（ダート1900m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
