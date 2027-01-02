@@ -114618,5 +114618,55 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11463,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603070920260516/C5",
+  "title": "2026-05-16 京都9R あずさ賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-16 京都 あずさ賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11464,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602070920260516/B6",
+  "title": "2026-05-16 東京9R 調布特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-16 東京 調布特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11465,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602070620260516/97",
+  "title": "2026-05-16 東京6R 3歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-16 東京 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11466,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603071020260516/BA",
+  "title": "2026-05-16 京都10R 上賀茂ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-16 京都 上賀茂ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11467,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603071120260516/6F",
+  "title": "2026-05-16 京都11R 鞍馬S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-16 京都 鞍馬S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
