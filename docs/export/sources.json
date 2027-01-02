@@ -85058,5 +85058,195 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8507,
+  "url": "https://umadan.jp/jra/2026-09-19/nakayama/7r",
+  "title": "2026-09-19 中山7R 3歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 3歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8508,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606040507",
+  "title": "2026-09-19 中山7R 3歳以上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 3歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8509,
+  "url": "https://umadan.jp/jra/2026-09-19/nakayama/9r",
+  "title": "2026-09-19 中山9R カンナS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 カンナS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8510,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606040509",
+  "title": "2026-09-19 中山9R カンナS 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 カンナS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8511,
+  "url": "https://umadan.jp/jra/2026-09-19/nakayama/10r",
+  "title": "2026-09-19 中山10R 九十九里特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 九十九里特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8512,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606040510",
+  "title": "2026-09-19 中山10R 九十九里特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 九十九里特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8513,
+  "url": "https://umadan.jp/jra/2026-09-19/nakayama/11r",
+  "title": "2026-09-19 中山11R ながつきS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 ながつきS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8514,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606040511",
+  "title": "2026-09-19 中山11R ながつきS 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-09-19 中山 ながつきS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8515,
+  "url": "https://umadan.jp/jra/2026-09-19/hanshin/4r",
+  "title": "2026-09-19 阪神4R 阪神ジャンプS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 阪神 阪神ジャンプS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8516,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609040504",
+  "title": "2026-09-19 阪神4R 阪神ジャンプS 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-09-19 阪神 阪神ジャンプS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8517,
+  "url": "https://umadan.jp/jra/2026-09-19/hanshin/5r",
+  "title": "2026-09-19 阪神5R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 阪神 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8518,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609040505",
+  "title": "2026-09-19 阪神5R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-09-19 阪神 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8519,
+  "url": "https://umadan.jp/jra/2026-09-19/hanshin/8r",
+  "title": "2026-09-19 阪神8R 野路菊ステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 阪神 野路菊ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8520,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609040508",
+  "title": "2026-09-19 阪神8R 野路菊ステークス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-09-19 阪神 野路菊ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8521,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/18&k_raceNo=11&k_babaCode=24",
+  "title": "2026-09-18 名古屋11R 名月大空特別A1a 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-18 名古屋 名月大空特別A1a",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8522,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/18&k_raceNo=11&k_babaCode=27",
+  "title": "2026-09-18 園田11R クリスタル賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-18 園田 クリスタル賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8523,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/18&k_raceNo=11&k_babaCode=20",
+  "title": "2026-09-18 大井11R 日刊スポーツ賞B3四選抜特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-18 大井 日刊スポーツ賞B3四選抜特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8524,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/17&k_raceNo=11&k_babaCode=24",
+  "title": "2026-09-17 名古屋11R 秋の鞍 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-17 名古屋 秋の鞍",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8525,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/17&k_raceNo=11&k_babaCode=27",
+  "title": "2026-09-17 園田11R 園田プリンセスカップ2歳牝馬登録 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-17 園田 園田プリンセスカップ2歳牝馬登録",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
