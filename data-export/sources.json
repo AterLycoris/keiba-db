@@ -106708,5 +106708,245 @@
   "is_primary": 0,
   "captured_at": "2027-01-02",
   "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10672,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606010206",
+  "title": "2026-01-05 中山6R 3歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10673,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606010206",
+  "title": "2026-01-05 中山6R 3歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10674,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606010207",
+  "title": "2026-01-05 中山7R 3歳1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10675,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606010207",
+  "title": "2026-01-05 中山7R 3歳1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10676,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606010209",
+  "title": "2026-01-05 中山9R 初茜賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 初茜賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10677,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606010209",
+  "title": "2026-01-05 中山9R 初茜賞 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 初茜賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10678,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/08&k_raceNo=8&k_babaCode=23",
+  "title": "2026-01-08 笠松8R スイセン特別Ａ３ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-08 笠松 スイセン特別Ａ３",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（笠松k_babaCode=23）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10679,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601082300000008",
+  "title": "2026-01-08 笠松8R スイセン特別Ａ３ 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-08 笠松 スイセン特別Ａ３",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10680,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/08&k_raceNo=10&k_babaCode=23",
+  "title": "2026-01-08 笠松10R プリマヴェーラカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-08 笠松 プリマヴェーラカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（笠松k_babaCode=23）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10681,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601082300000010",
+  "title": "2026-01-08 笠松10R プリマヴェーラカップ 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-08 笠松 プリマヴェーラカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10682,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/07&k_raceNo=9&k_babaCode=27",
+  "title": "2026-01-07 園田9R 3歳特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-07 園田 3歳特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10683,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601072700000009",
+  "title": "2026-01-07 園田9R 3歳特別 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-07 園田 3歳特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10684,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/07&k_raceNo=7&k_babaCode=18",
+  "title": "2026-01-07 浦和7R 若水特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 若水特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10685,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601071800000007",
+  "title": "2026-01-07 浦和7R 若水特別 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 若水特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10686,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/07&k_raceNo=9&k_babaCode=18",
+  "title": "2026-01-07 浦和9R 迎春スプリント特別B3C1選抜 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 迎春スプリント特別B3C1選抜",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10687,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601071800000009",
+  "title": "2026-01-07 浦和9R 迎春スプリント特別B3C1選抜 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 迎春スプリント特別B3C1選抜",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10688,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/07&k_raceNo=10&k_babaCode=18",
+  "title": "2026-01-07 浦和10R 初夢特別Ｂ２二Ｂ３一 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 初夢特別Ｂ２二Ｂ３一",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10689,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601071800000010",
+  "title": "2026-01-07 浦和10R 初夢特別Ｂ２二Ｂ３一 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 初夢特別Ｂ２二Ｂ３一",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10690,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/07&k_raceNo=11&k_babaCode=18",
+  "title": "2026-01-07 浦和11R ニューイヤーカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 ニューイヤーカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10691,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601071800000011",
+  "title": "2026-01-07 浦和11R ニューイヤーカップ 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-07 浦和 ニューイヤーカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10692,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/06&k_raceNo=1&k_babaCode=18",
+  "title": "2026-01-06 浦和1R 初当たり賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-06 浦和 初当たり賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10693,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601061800000001",
+  "title": "2026-01-06 浦和1R 初当たり賞 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-06 浦和 初当たり賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10694,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/06&k_raceNo=2&k_babaCode=18",
+  "title": "2026-01-06 浦和2R 特選3歳二 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-06 浦和 特選3歳二",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10695,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601061800000002",
+  "title": "2026-01-06 浦和2R 特選3歳二 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-06 浦和 特選3歳二",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
  }
 ]
