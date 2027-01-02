@@ -77868,5 +77868,105 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7788,
+  "url": "https://umadan.jp/jra/2026-12-05/chukyo/4r",
+  "title": "2026-12-05 中京4R 2歳未勝利（芝1600m） 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-05 中京 2歳未勝利（芝1600m）",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7789,
+  "url": "https://umadan.jp/jra/2026-12-05/chukyo/5r",
+  "title": "2026-12-05 中京5R 2歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-05 中京 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7790,
+  "url": "https://umadan.jp/jra/2026-12-05/hanshin/7r",
+  "title": "2026-12-05 阪神7R 3歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-05 阪神 3歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7791,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/05&k_raceNo=1&k_babaCode=31",
+  "title": "2026-12-05 高知1R ＡＢ混合 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-05 高知 ＡＢ混合",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7792,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/05&k_raceNo=5&k_babaCode=31",
+  "title": "2026-12-05 高知5R 長浜特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-05 高知 長浜特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7793,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/05&k_raceNo=11&k_babaCode=31",
+  "title": "2026-12-05 高知11R 新川川特別B-1選抜馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-05 高知 新川川特別B-1選抜馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7794,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/04&k_raceNo=11&k_babaCode=27",
+  "title": "2026-12-04 園田11R 香美町ふるさと納税特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-04 園田 香美町ふるさと納税特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7795,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/04&k_raceNo=12&k_babaCode=27",
+  "title": "2026-12-04 園田12R B2 3歳以上特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-04 園田 B2 3歳以上特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7796,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/04&k_raceNo=9&k_babaCode=20",
+  "title": "2026-12-04 大井9R しあわせ多彩区賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-04 大井 しあわせ多彩区賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7797,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/04&k_raceNo=12&k_babaCode=20",
+  "title": "2026-12-04 大井12R しながわウェルビーイング賞B3三選抜特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-04 大井 しながわウェルビーイング賞B3三選抜特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
