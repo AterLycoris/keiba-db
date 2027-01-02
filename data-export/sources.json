@@ -115028,5 +115028,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11504,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602021120260426/00",
+  "title": "2026-04-26 東京11R サンケイスポーツ賞フローラステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-26 東京 サンケイスポーツ賞フローラステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11505,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202601061120260426/07",
+  "title": "2026-04-26 福島11R モルガナイトS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-26 福島 モルガナイトS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11506,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602021020260426/4B",
+  "title": "2026-04-26 東京10R オアシスS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-26 東京 オアシスS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11507,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603021020260426/5A",
+  "title": "2026-04-26 京都10R センテニアル・パークステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-26 京都 センテニアル・パークステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11508,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202601060920260426/5D",
+  "title": "2026-04-26 福島9R 飯盛山特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-26 福島 飯盛山特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11509,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603020420260426/DC",
+  "title": "2026-04-26 京都4R 障害4歳上未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-26 京都 障害4歳上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11510,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603021220260426/C4",
+  "title": "2026-04-26 京都12R 4歳上2勝クラス（ダート1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-26 京都 4歳上2勝クラス（ダート1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
