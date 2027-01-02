@@ -80118,5 +80118,125 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8013,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/11&k_raceNo=11&k_babaCode=27",
+  "title": "2026-11-11 園田11R なにわの養鶏養蜂特別Ｂ１Ｂ２ ３歳以上 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-11 園田 なにわの養鶏養蜂特別Ｂ１Ｂ２ ３歳以上",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8014,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/11&k_raceNo=10&k_babaCode=21",
+  "title": "2026-11-11 川崎10R 時雨空特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-11 川崎 時雨空特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8015,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/11&k_raceNo=11&k_babaCode=21",
+  "title": "2026-11-11 川崎11R ロジータ記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-11 川崎 ロジータ記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8016,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/11&k_raceNo=10&k_babaCode=36",
+  "title": "2026-11-11 門別10R グランシャリオドリーム83B4 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-11 門別 グランシャリオドリーム83B4",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8017,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/10&k_raceNo=11&k_babaCode=21",
+  "title": "2026-11-10 川崎11R 富士見オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-10 川崎 富士見オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8018,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/10&k_raceNo=9&k_babaCode=10",
+  "title": "2026-11-10 盛岡9R C1三組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-10 盛岡 C1三組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8019,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/10&k_raceNo=12&k_babaCode=10",
+  "title": "2026-11-10 盛岡12R スプリント特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-10 盛岡 スプリント特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8020,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/10&k_raceNo=12&k_babaCode=36",
+  "title": "2026-11-10 門別12R シュネルマイスター・プレミB3 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-10 門別 シュネルマイスター・プレミB3",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8021,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/09&k_raceNo=11&k_babaCode=21",
+  "title": "2026-11-09 川崎11R かながわ消費者トラブル未然防止特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-09 川崎 かながわ消費者トラブル未然防止特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8022,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/09&k_raceNo=12&k_babaCode=21",
+  "title": "2026-11-09 川崎12R スコッチ賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-09 川崎 スコッチ賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8023,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/09&k_raceNo=11&k_babaCode=10",
+  "title": "2026-11-09 盛岡11R 晩秋特別Ａ二組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-09 盛岡 晩秋特別Ａ二組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8024,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/09&k_raceNo=12&k_babaCode=10",
+  "title": "2026-11-09 盛岡12R 霜月特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-09 盛岡 霜月特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
