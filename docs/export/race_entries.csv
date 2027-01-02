@@ -1700,7 +1700,7 @@ entry_id,race_id,horse_id,bracket,horse_number,jockey,weight_kg,body_weight_kg,b
 2279,212,892,7,10,岩田康誠,57.0,501,-10,3,2026-12-28,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2f11%2f03&k_raceNo=9&k_babaCode=22,2026-12-28T19:45:51+09:00,2026-12-29T08:37:16+09:00,4
 2280,212,807,8,11,C.デムーロ,55.0,467,0,2,2026-12-30,https://db.netkeiba.com/horse/result/2023101758/,2026-12-28T19:45:51+09:00,2026-12-30T20:35:11+09:00,1
 2281,212,893,8,12,西村淳也,57.0,536,0,5,2026-12-30,https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%BC%E3%83%8E%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC,2026-12-28T19:45:51+09:00,2026-12-30T20:12:16+09:00,32
-2282,213,800,,1,,,431,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30065408696,2026-12-28T19:45:51+09:00,2026-12-30T20:35:11+09:00,
+2282,213,800,1,1,,57.0,431,,9,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/03&k_raceNo=8&k_babaCode=22,2026-12-28T19:45:51+09:00,2027-01-02T20:48:17+09:00,
 2283,213,894,2,2,小牧 太,57.0,473,5,10,2026-12-30,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026%2F11%2F03&k_raceNo=8&k_babaCode=22,2026-12-28T19:45:51+09:00,2026-12-30T22:25:40+09:00,267
 2284,213,895,3,3,野畑凌,57.0,474,2,12,2026-12-30,https://db.netkeiba.com/horse/result/2021102078/,2026-12-28T19:45:51+09:00,2026-12-30T21:23:22+09:00,268
 2285,213,896,4,4,戸崎 圭太,57.0,488,2,4,2026-12-30,https://db.netkeiba.com/horse/result/2021110126/,2026-12-28T19:45:51+09:00,2026-12-30T20:28:26+09:00,69
@@ -14463,7 +14463,7 @@ entry_id,race_id,horse_id,bracket,horse_number,jockey,weight_kg,body_weight_kg,b
 16495,8260,937,,3,西啓太,55.0,466,,2,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30083407496,2026-12-30T22:03:51+09:00,2026-12-30T22:03:51+09:00,266
 16496,8261,937,,7,達城龍次,53.0,468,,4,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30083407496,2026-12-30T22:03:51+09:00,2026-12-30T22:03:51+09:00,271
 16497,8262,937,,11,本田重二,57.0,463,,4,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30083407496,2026-12-30T22:03:51+09:00,2026-12-30T22:03:51+09:00,739
-16499,8263,937,,,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30083407496,2026-12-30T22:03:51+09:00,2026-12-30T22:03:51+09:00,
+16499,8263,937,7,9,,57.0,469,,1,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/03&k_raceNo=9&k_babaCode=19,2026-12-30T22:03:51+09:00,2027-01-02T20:48:17+09:00,
 16500,8264,937,2,2,達城龍次,56.0,467,-2,2,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/12&k_raceNo=8&k_babaCode=21,2026-12-30T22:03:51+09:00,2027-01-02T20:41:20+09:00,271
 16501,8265,937,7,9,達城龍次,57.0,471,4,5,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30083407496,2026-12-30T22:03:51+09:00,2026-12-30T22:03:51+09:00,271
 16502,8266,937,4,7,達城龍次,56.0,475,4,9,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30083407496,2026-12-30T22:03:51+09:00,2026-12-30T22:03:51+09:00,271
