@@ -110698,5 +110698,15 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11071,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/15&k_raceNo=11&k_babaCode=24",
+  "title": "2026-10-15 名古屋11R ゴールド争覇オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-15 名古屋 ゴールド争覇オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。entries/results null補充の出典。"
  }
 ]
