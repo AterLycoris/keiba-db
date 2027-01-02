@@ -112478,5 +112478,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11249,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601050520260808/34",
+  "title": "2026-08-08 札幌5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 札幌 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11250,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602050520260808/21",
+  "title": "2026-08-08 中京5R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 中京 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11251,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601051220260808/67",
+  "title": "2026-08-08 札幌12R 摩周湖特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 札幌 摩周湖特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
