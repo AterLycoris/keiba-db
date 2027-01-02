@@ -77968,5 +77968,105 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7798,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/04&k_raceNo=11&k_babaCode=23",
+  "title": "2026-12-04 笠松11R レジェンドハンター記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-04 笠松 レジェンドハンター記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7799,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/03&k_raceNo=2&k_babaCode=27",
+  "title": "2026-12-03 園田2R C3一3歳以上 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-03 園田 C3一3歳以上",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7800,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/03&k_raceNo=10&k_babaCode=27",
+  "title": "2026-12-03 園田10R ポインセチア賞C2 3歳以上 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-03 園田 ポインセチア賞C2 3歳以上",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7801,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/03&k_raceNo=11&k_babaCode=20",
+  "title": "2026-12-03 大井11R ジェムストーン賞2歳オープン重賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-03 大井 ジェムストーン賞2歳オープン重賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7802,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/02&k_raceNo=11&k_babaCode=20",
+  "title": "2026-12-02 大井11R 勝島王冠 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-02 大井 勝島王冠",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7803,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/02&k_raceNo=12&k_babaCode=23",
+  "title": "2026-12-02 笠松12R 平湯温泉特別Ａ４ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-02 笠松 平湯温泉特別Ａ４",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7804,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/01&k_raceNo=7&k_babaCode=20",
+  "title": "2026-12-01 大井7R ビオラ賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-01 大井 ビオラ賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7805,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/01&k_raceNo=11&k_babaCode=20",
+  "title": "2026-12-01 大井11R ノースウインド賞A2以下選抜特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-01 大井 ノースウインド賞A2以下選抜特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7806,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/01&k_raceNo=3&k_babaCode=11",
+  "title": "2026-12-01 水沢3R Ｃ２二組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-01 水沢 Ｃ２二組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7807,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/01&k_raceNo=9&k_babaCode=11",
+  "title": "2026-12-01 水沢9R B2三組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-01 水沢 B2三組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
