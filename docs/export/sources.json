@@ -110168,5 +110168,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11018,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605020220261108/63",
+  "title": "2026-11-08 東京2R 2歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-08 東京 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11019,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605011120261107/D0",
+  "title": "2026-11-07 東京11R 京王杯2歳ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-07 東京 京王杯2歳ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11020,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605011120261107/AE",
+  "title": "2026-11-07 京都11R 室町S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-07 京都 室町S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11021,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605011020261107/1B",
+  "title": "2026-11-07 東京10R ノベンバーS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-07 東京 ノベンバーS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11022,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605010920261107/26",
+  "title": "2026-11-07 東京9R 神奈川新聞杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-07 東京 神奈川新聞杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11023,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605010820261107/71",
+  "title": "2026-11-07 東京8R 3歳上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-07 東京 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11024,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605010420261107/7B",
+  "title": "2026-11-07 京都4R 2歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-07 京都 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]

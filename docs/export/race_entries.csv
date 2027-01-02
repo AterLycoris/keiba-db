@@ -10431,7 +10431,7 @@ entry_id,race_id,horse_id,bracket,horse_number,jockey,weight_kg,body_weight_kg,b
 12203,5685,1134,,10,宮川実,57.0,484,,4,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/1520240200,2026-12-30T21:15:33+09:00,2026-12-30T21:15:33+09:00,339
 12204,5686,810,,6,小笠原羚,54.0,507,,2,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/720230297,2026-12-30T21:15:33+09:00,2026-12-30T21:15:33+09:00,244
 12205,5043,853,6,7,田野豊三,55.0,412,-8,5,2026-12-30,https://db.netkeiba.com/horse/result/2024103997/,2026-12-30T21:15:33+09:00,2026-12-30T21:15:33+09:00,261
-12206,922,1143,,7,張田昂,55.0,501,,6,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP/DataRoom/S_HorseMarkInfo?k_lineageLoginCode=30042403196,2026-12-30T21:15:33+09:00,2026-12-30T21:15:33+09:00,286
+12206,922,1143,5,7,張田昂,55.0,501,,6,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/06&k_raceNo=11&k_babaCode=19,2026-12-30T21:15:33+09:00,2027-01-02T20:45:20+09:00,286
 12207,5687,1134,7,7,宮川実,57.0,477,,2,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/1520240200,2026-12-30T21:15:33+09:00,2026-12-30T21:15:33+09:00,339
 12208,4679,810,3,3,小笠原羚,57.0,509,,9,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/12&k_raceNo=11&k_babaCode=24,2026-12-30T21:15:33+09:00,2027-01-02T20:41:20+09:00,244
 12209,1108,1034,1,1,北村友一,57.0,478,6,7,2027-01-02,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605051120261121/C0,2026-12-30T21:15:33+09:00,2027-01-02T20:30:26+09:00,34
@@ -10884,7 +10884,7 @@ entry_id,race_id,horse_id,bracket,horse_number,jockey,weight_kg,body_weight_kg,b
 12688,5999,1046,,6,松本一心,56.0,455,1,3,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/720240600,2026-12-30T21:23:22+09:00,2026-12-30T21:23:22+09:00,567
 12689,6000,1091,,6,丸野勝虎,56.0,528,-3,4,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/120220075,2026-12-30T21:23:22+09:00,2026-12-30T21:23:22+09:00,335
 12690,6001,1046,,9,松本一心,56.0,445,-10,10,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/720240600,2026-12-30T21:23:22+09:00,2026-12-30T21:23:22+09:00,567
-12691,6002,1046,,5,松本一心,55.0,441,-4,8,2026-12-30,https://keiba.rakuten.co.jp/horse_detail/detail/HORSEID/720240600,2026-12-30T21:23:22+09:00,2026-12-30T21:23:22+09:00,567
+12691,6002,1046,5,5,松本一心,55.0,441,-4,8,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/06&k_raceNo=5&k_babaCode=23,2026-12-30T21:23:22+09:00,2027-01-02T20:45:20+09:00,567
 12692,6003,1046,7,10,松本一心,55.0,449,8,12,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/18&k_raceNo=12&k_babaCode=23,2026-12-30T21:23:22+09:00,2027-01-02T20:35:04+09:00,567
 12693,6004,994,1,1,長谷蓮,56.0,459,28,3,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/21&k_raceNo=4&k_babaCode=32,2026-12-30T21:23:22+09:00,2027-01-02T20:32:00+09:00,568
 12694,6005,1091,5,6,村上弘章,57.0,533,5,5,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/27&k_raceNo=11&k_babaCode=24,2026-12-30T21:23:22+09:00,2027-01-02T20:23:41+09:00,564
@@ -14744,7 +14744,7 @@ entry_id,race_id,horse_id,bracket,horse_number,jockey,weight_kg,body_weight_kg,b
 16794,8408,381,,8,横山和生,57.0,486,4,3,2026-12-30,https://own.jra.jp/JRADB/accessU.html?CNAME=pw01dud102023103500/0B,2026-12-30T22:11:55+09:00,2026-12-30T22:11:55+09:00,22
 16795,6655,381,6,6,横山和生,55.0,486,0,5,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601010920260613/39,2026-12-30T22:11:55+09:00,2026-12-30T22:11:55+09:00,22
 16796,8409,381,8,11,横山和生,55.0,482,-4,1,2026-12-30,https://own.jra.jp/JRADB/accessU.html?CNAME=pw01dud102023103500/0B,2026-12-30T22:11:55+09:00,2026-12-30T22:11:55+09:00,22
-16798,2956,381,,10,田辺裕信,56.0,488,6,4,2026-12-30,https://own.jra.jp/JRADB/accessU.html?CNAME=pw01dud102023103500/0B,2026-12-30T22:11:55+09:00,2026-12-30T22:11:55+09:00,33
+16798,2956,381,8,10,田辺裕信,56.0,488,6,4,2027-01-02,https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605010820261107/71,2026-12-30T22:11:55+09:00,2027-01-02T20:45:20+09:00,33
 16799,8410,381,6,11,田辺裕信,57.0,492,4,1,2026-12-30,https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605040920261213/AA,2026-12-30T22:11:55+09:00,2026-12-30T22:11:55+09:00,33
 16800,8411,1040,3,3,山崎誠士,55.0,489,,4,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30056404286,2026-12-30T22:11:55+09:00,2026-12-30T22:11:55+09:00,509
 16801,8412,1040,5,5,山崎誠士,55.0,495,6,5,2026-12-30,https://www.keiba.go.jp/KeibaWeb/DataRoom/HorseMarkInfo?k_lineageLoginCode=30056404286,2026-12-30T22:11:55+09:00,2026-12-30T22:11:55+09:00,509
@@ -18561,7 +18561,7 @@ entry_id,race_id,horse_id,bracket,horse_number,jockey,weight_kg,body_weight_kg,b
 20863,6832,673,,,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30078408486,2026-12-30T23:15:39+09:00,2026-12-30T23:16:12+09:00,
 20864,5036,673,,,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30078408486,2026-12-30T23:15:39+09:00,2026-12-30T23:16:12+09:00,
 20865,10375,673,,,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30078408486,2026-12-30T23:15:39+09:00,2026-12-30T23:16:12+09:00,
-20866,5038,673,,,,,,,,2026-12-30,https://sp.keiba.go.jp/KeibaWebSP_IPAT/DataRoom/S_HorseMarkInfo_ipat?k_lineageLoginCode=30078408486,2026-12-30T23:15:39+09:00,2026-12-30T23:16:12+09:00,
+20866,5038,673,3,3,,57.0,482,,6,2027-01-02,https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/05&k_raceNo=12&k_babaCode=36,2026-12-30T23:15:39+09:00,2027-01-02T20:45:20+09:00,
 20867,9213,675,4,4,坂井瑠星,56.0,472,0,2,2026-12-30,https://db.netkeiba.com/horse/result/2021105856/,2026-12-30T23:15:39+09:00,2026-12-30T23:16:12+09:00,17
 20869,2705,675,4,4,坂井瑠星,57.0,476,2,2,2026-12-30,https://db.netkeiba.com/horse/result/2021105856/,2026-12-30T23:15:39+09:00,2026-12-30T23:16:12+09:00,17
 20870,65,675,3,3,藤岡佑介,57.0,472,-4,1,2026-12-30,https://db.netkeiba.com/horse/result/2021105856/,2026-12-30T23:15:39+09:00,2026-12-30T23:16:12+09:00,114
