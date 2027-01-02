@@ -110068,5 +110068,65 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11008,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1003202603031020261114/2E",
+  "title": "2026-11-14 福島10R 西郷特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 福島 西郷特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11009,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605030920261114/0D",
+  "title": "2026-11-14 京都9R 天橋立ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 京都 天橋立ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11010,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605030920261114/2F",
+  "title": "2026-11-14 東京9R 三浦特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 東京 三浦特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11011,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605030820261114/7A",
+  "title": "2026-11-14 東京8R 秋陽ジャンプS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 東京 秋陽ジャンプS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11012,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1003202603030720261114/CF",
+  "title": "2026-11-14 福島7R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 福島 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11013,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605030520261114/39",
+  "title": "2026-11-14 京都5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
