@@ -1,0 +1,845 @@
+{
+ "races": [
+  {
+   "race_date": "2026-01-04",
+   "racecourse": "京都",
+   "race_name": "3歳未勝利",
+   "race_number": 2,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601010220260104/FE"
+  },
+  {
+   "race_date": "2026-01-04",
+   "racecourse": "京都",
+   "race_name": "天ケ瀬特別",
+   "race_number": 9,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601010920260104/F1"
+  },
+  {
+   "race_date": "2026-01-10",
+   "racecourse": "京都",
+   "race_name": "3歳未勝利（ダート1900m）",
+   "race_number": 2,
+   "surface": "ダート",
+   "distance_m": 1900,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601030220260110/4A"
+  },
+  {
+   "race_date": "2026-01-11",
+   "racecourse": "京都",
+   "race_name": "障害4歳上未勝利",
+   "race_number": 4,
+   "surface": "障害",
+   "distance_m": 2910,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601040420260111/E4"
+  },
+  {
+   "race_date": "2026-01-12",
+   "racecourse": "中山",
+   "race_name": "初春ステークス",
+   "race_number": 10,
+   "surface": "ダート",
+   "distance_m": 1200,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601051020260112/FE"
+  },
+  {
+   "race_date": "2026-01-12",
+   "racecourse": "中山",
+   "race_name": "障害4歳上未勝利",
+   "race_number": 4,
+   "surface": "障害",
+   "distance_m": 2880,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601050420260112/80"
+  },
+  {
+   "race_date": "2026-01-12",
+   "racecourse": "京都",
+   "race_name": "3歳新馬",
+   "race_number": 4,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601050420260112/14"
+  },
+  {
+   "race_date": "2026-01-12",
+   "racecourse": "京都",
+   "race_name": "3歳未勝利",
+   "race_number": 2,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601050220260112/AA"
+  },
+  {
+   "race_date": "2026-01-17",
+   "racecourse": "京都",
+   "race_name": "4歳上2勝クラス",
+   "race_number": 12,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601061220260117/20"
+  },
+  {
+   "race_date": "2026-01-18",
+   "racecourse": "中山",
+   "race_name": "4歳上2勝クラス（ダート1800m）",
+   "race_number": 8,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601070820260118/A8"
+  },
+  {
+   "race_date": "2026-01-25",
+   "racecourse": "京都",
+   "race_name": "4歳上2勝クラス",
+   "race_number": 8,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601090820260125/45"
+  },
+  {
+   "race_date": "2026-01-31",
+   "racecourse": "京都",
+   "race_name": "3歳未勝利",
+   "race_number": 4,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602010420260131/70"
+  },
+  {
+   "race_date": "2026-01-31",
+   "racecourse": "京都",
+   "race_name": "4歳上1勝クラス",
+   "race_number": 12,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602011220260131/58"
+  },
+  {
+   "race_date": "2026-01-31",
+   "racecourse": "東京",
+   "race_name": "白嶺ステークス",
+   "race_number": 9,
+   "surface": "ダート",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601010920260131/EA"
+  },
+  {
+   "race_date": "2026-02-01",
+   "racecourse": "小倉",
+   "race_name": "3歳未勝利",
+   "race_number": 1,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601040120260201/BF"
+  },
+  {
+   "race_date": "2026-02-01",
+   "racecourse": "東京",
+   "race_name": "3歳未勝利",
+   "race_number": 12,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601021220260201/29"
+  },
+  {
+   "race_date": "2026-02-07",
+   "racecourse": "小倉",
+   "race_name": "3歳未勝利",
+   "race_number": 1,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601050120260207/A0"
+  },
+  {
+   "race_date": "2026-02-07",
+   "racecourse": "小倉",
+   "race_name": "RKB賞",
+   "race_number": 10,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601051020260207/3D"
+  },
+  {
+   "race_date": "2026-02-08",
+   "racecourse": "小倉",
+   "race_name": "4歳上1勝クラス",
+   "race_number": 8,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601060820260208/C3"
+  },
+  {
+   "race_date": "2026-02-14",
+   "racecourse": "小倉",
+   "race_name": "3歳未勝利（ダート1700m）",
+   "race_number": 1,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601070120260214/A9"
+  },
+  {
+   "race_date": "2026-02-14",
+   "racecourse": "東京",
+   "race_name": "箱根特別",
+   "race_number": 9,
+   "surface": "芝",
+   "distance_m": 2400,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601050920260214/B4"
+  },
+  {
+   "race_date": "2026-02-15",
+   "racecourse": "京都",
+   "race_name": "3歳1勝クラス",
+   "race_number": 4,
+   "surface": "ダート",
+   "distance_m": 1900,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602060420260215/6A"
+  },
+  {
+   "race_date": "2026-02-21",
+   "racecourse": "阪神",
+   "race_name": "3歳未勝利",
+   "race_number": 2,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601010220260221/40"
+  },
+  {
+   "race_date": "2026-02-21",
+   "racecourse": "阪神",
+   "race_name": "鳴門ステークス",
+   "race_number": 10,
+   "surface": "ダート",
+   "distance_m": 1400,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601011020260221/28"
+  },
+  {
+   "race_date": "2026-02-22",
+   "racecourse": "小倉",
+   "race_name": "3歳未勝利",
+   "race_number": 1,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601100120260222/74"
+  },
+  {
+   "race_date": "2026-02-22",
+   "racecourse": "東京",
+   "race_name": "4歳上2勝クラス",
+   "race_number": 7,
+   "surface": "ダート",
+   "distance_m": 2100,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601080720260222/83"
+  },
+  {
+   "race_date": "2026-02-28",
+   "racecourse": "中山",
+   "race_name": "3歳未勝利",
+   "race_number": 2,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602010220260228/BE"
+  },
+  {
+   "race_date": "2026-03-01",
+   "racecourse": "小倉",
+   "race_name": "障害4歳上未勝利",
+   "race_number": 4,
+   "surface": "障害",
+   "distance_m": 2860,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202601120420260301/83"
+  },
+  {
+   "race_date": "2026-03-01",
+   "racecourse": "阪神",
+   "race_name": "3歳未勝利",
+   "race_number": 3,
+   "surface": "ダート",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601040320260301/15"
+  },
+  {
+   "race_date": "2026-03-15",
+   "racecourse": "中京",
+   "race_name": "3歳未勝利（ダート1800m）",
+   "race_number": 2,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601020220260315/34"
+  },
+  {
+   "race_date": "2026-03-15",
+   "racecourse": "中山",
+   "race_name": "阿見特別",
+   "race_number": 9,
+   "surface": "ダート",
+   "distance_m": 2400,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602060920260315/DA"
+  },
+  {
+   "race_date": "2026-03-15",
+   "racecourse": "阪神",
+   "race_name": "3歳1勝クラス",
+   "race_number": 6,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601080620260315/4E"
+  },
+  {
+   "race_date": "2026-03-15",
+   "racecourse": "阪神",
+   "race_name": "ゆきやなぎ賞",
+   "race_number": 9,
+   "surface": "芝",
+   "distance_m": 2400,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601080920260315/6D"
+  },
+  {
+   "race_date": "2026-03-21",
+   "racecourse": "中京",
+   "race_name": "ファルコンS",
+   "race_number": 11,
+   "surface": "芝",
+   "distance_m": 1400,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601031120260321/AA"
+  },
+  {
+   "race_date": "2026-03-21",
+   "racecourse": "阪神",
+   "race_name": "3歳未勝利",
+   "race_number": 5,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601090520260321/72"
+  },
+  {
+   "race_date": "2026-03-28",
+   "racecourse": "阪神",
+   "race_name": "君子蘭賞",
+   "race_number": 9,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602010920260328/0A"
+  },
+  {
+   "race_date": "2026-04-04",
+   "racecourse": "阪神",
+   "race_name": "アザレア賞",
+   "race_number": 9,
+   "surface": "芝",
+   "distance_m": 2400,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602030920260404/C3"
+  },
+  {
+   "race_date": "2026-04-11",
+   "racecourse": "阪神",
+   "race_name": "3歳1勝クラス",
+   "race_number": 5,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602050520260411/F8"
+  },
+  {
+   "race_date": "2026-04-19",
+   "racecourse": "阪神",
+   "race_name": "立雲峡S",
+   "race_number": 11,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602081120260419/B7"
+  },
+  {
+   "race_date": "2026-04-25",
+   "racecourse": "京都",
+   "race_name": "3歳未勝利",
+   "race_number": 3,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603010320260425/F7"
+  },
+  {
+   "race_date": "2026-04-26",
+   "racecourse": "京都",
+   "race_name": "4歳上2勝クラス（ダート1800m）",
+   "race_number": 12,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603021220260426/C4"
+  },
+  {
+   "race_date": "2026-05-02",
+   "racecourse": "東京",
+   "race_name": "３歳１勝クラス",
+   "race_number": 5,
+   "surface": "芝",
+   "distance_m": 1400,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602030520260502/C8"
+  },
+  {
+   "race_date": "2026-05-06",
+   "racecourse": "門別",
+   "race_name": "フレッシュチャレンジ",
+   "race_number": 6,
+   "surface": "ダート",
+   "distance_m": 1100,
+   "verified_at": "2027-01-03",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/06&k_raceNo=6&k_babaCode=36"
+  },
+  {
+   "race_date": "2026-05-09",
+   "racecourse": "京都",
+   "race_name": "鴨川特別",
+   "race_number": 10,
+   "surface": "芝",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603051020260509/B1"
+  },
+  {
+   "race_date": "2026-05-09",
+   "racecourse": "新潟",
+   "race_name": "障害4歳上未勝利",
+   "race_number": 1,
+   "surface": "障害",
+   "distance_m": 2890,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202601030120260509/A4"
+  },
+  {
+   "race_date": "2026-05-16",
+   "racecourse": "京都",
+   "race_name": "上賀茂ステークス",
+   "race_number": 10,
+   "surface": "ダート",
+   "distance_m": 1900,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603071020260516/BA"
+  },
+  {
+   "race_date": "2026-05-16",
+   "racecourse": "京都",
+   "race_name": "鞍馬S",
+   "race_number": 11,
+   "surface": "芝",
+   "distance_m": 1200,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603071120260516/6F"
+  },
+  {
+   "race_date": "2026-05-17",
+   "racecourse": "京都",
+   "race_name": "3歳1勝クラス",
+   "race_number": 6,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603080620260517/D6"
+  },
+  {
+   "race_date": "2026-05-17",
+   "racecourse": "京都",
+   "race_name": "4歳上1勝クラス",
+   "race_number": 7,
+   "surface": "芝",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603080720260517/8B"
+  },
+  {
+   "race_date": "2026-05-17",
+   "racecourse": "京都",
+   "race_name": "錦S",
+   "race_number": 10,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603081020260517/EA"
+  },
+  {
+   "race_date": "2026-05-21",
+   "racecourse": "門別",
+   "race_name": "コデマリ特別",
+   "race_number": 11,
+   "surface": "ダート",
+   "distance_m": 1200,
+   "verified_at": "2027-01-03",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/21&k_raceNo=11&k_babaCode=36"
+  },
+  {
+   "race_date": "2026-05-24",
+   "racecourse": "京都",
+   "race_name": "3歳1勝クラス",
+   "race_number": 6,
+   "surface": "ダート",
+   "distance_m": 1900,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603100620260524/71"
+  },
+  {
+   "race_date": "2026-05-24",
+   "racecourse": "京都",
+   "race_name": "3歳未勝利",
+   "race_number": 3,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603100320260524/52"
+  },
+  {
+   "race_date": "2026-06-07",
+   "racecourse": "阪神",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 7,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603020720260607/44"
+  },
+  {
+   "race_date": "2026-06-13",
+   "racecourse": "函館",
+   "race_name": "松前特別",
+   "race_number": 10,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601011020260613/2E"
+  },
+  {
+   "race_date": "2026-06-14",
+   "racecourse": "函館",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 12,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601021220260614/C8"
+  },
+  {
+   "race_date": "2026-06-14",
+   "racecourse": "東京",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 7,
+   "surface": "芝",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603040720260614/25"
+  },
+  {
+   "race_date": "2026-06-14",
+   "racecourse": "東京",
+   "race_name": "3歳上2勝クラス（ダート1600m）",
+   "race_number": 12,
+   "surface": "ダート",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603041220260614/EE"
+  },
+  {
+   "race_date": "2026-06-14",
+   "racecourse": "阪神",
+   "race_name": "2歳新馬",
+   "race_number": 5,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603040520260614/E3"
+  },
+  {
+   "race_date": "2026-06-14",
+   "racecourse": "阪神",
+   "race_name": "花のみちS",
+   "race_number": 10,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603041020260614/AC"
+  },
+  {
+   "race_date": "2026-06-18",
+   "racecourse": "門別",
+   "race_name": "サラブレッドのまち日高町特別",
+   "race_number": 11,
+   "surface": "ダート",
+   "distance_m": 1200,
+   "verified_at": "2027-01-03",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/18&k_raceNo=11&k_babaCode=36"
+  },
+  {
+   "race_date": "2026-06-20",
+   "racecourse": "東京",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 12,
+   "surface": "ダート",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603051220260620/C7"
+  },
+  {
+   "race_date": "2026-06-21",
+   "racecourse": "函館",
+   "race_name": "2歳新馬",
+   "race_number": 5,
+   "surface": "芝",
+   "distance_m": 1200,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601040520260621/9E"
+  },
+  {
+   "race_date": "2026-06-21",
+   "racecourse": "函館",
+   "race_name": "3歳未勝利",
+   "race_number": 4,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601040420260621/E9"
+  },
+  {
+   "race_date": "2026-06-27",
+   "racecourse": "小倉",
+   "race_name": "八代特別",
+   "race_number": 9,
+   "surface": "芝",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602010920260627/4D"
+  },
+  {
+   "race_date": "2026-06-28",
+   "racecourse": "函館",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 7,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601060720260628/19"
+  },
+  {
+   "race_date": "2026-07-04",
+   "racecourse": "函館",
+   "race_name": "3歳以上1勝クラス",
+   "race_number": 8,
+   "surface": "芝",
+   "distance_m": 2600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601070820260704/14"
+  },
+  {
+   "race_date": "2026-07-04",
+   "racecourse": "函館",
+   "race_name": "竜飛崎特別",
+   "race_number": 10,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601071020260704/BE"
+  },
+  {
+   "race_date": "2026-07-05",
+   "racecourse": "函館",
+   "race_name": "3歳未勝利",
+   "race_number": 6,
+   "surface": "芝",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601080620260705/DA"
+  },
+  {
+   "race_date": "2026-07-05",
+   "racecourse": "小倉",
+   "race_name": "北九州記念",
+   "race_number": 11,
+   "surface": "芝",
+   "distance_m": 1200,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602041120260705/9D"
+  },
+  {
+   "race_date": "2026-07-05",
+   "racecourse": "小倉",
+   "race_name": "障害3歳上未勝利",
+   "race_number": 1,
+   "surface": "障害",
+   "distance_m": 2860,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602040120260705/4B"
+  },
+  {
+   "race_date": "2026-07-11",
+   "racecourse": "函館",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 8,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601090820260711/1D"
+  },
+  {
+   "race_date": "2026-07-11",
+   "racecourse": "福島",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 7,
+   "surface": "芝",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202602050720260711/17"
+  },
+  {
+   "race_date": "2026-07-12",
+   "racecourse": "小倉",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 7,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602060720260712/92"
+  },
+  {
+   "race_date": "2026-07-18",
+   "racecourse": "函館",
+   "race_name": "2歳未勝利",
+   "race_number": 1,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601110120260718/CD"
+  },
+  {
+   "race_date": "2026-07-18",
+   "racecourse": "函館",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 7,
+   "surface": "ダート",
+   "distance_m": 1700,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601110720260718/0B"
+  },
+  {
+   "race_date": "2026-07-19",
+   "racecourse": "小倉",
+   "race_name": "筑紫特別",
+   "race_number": 12,
+   "surface": "芝",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602081220260719/6C"
+  },
+  {
+   "race_date": "2026-07-25",
+   "racecourse": "新潟",
+   "race_name": "清津峡特別",
+   "race_number": 8,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602010820260725/98"
+  },
+  {
+   "race_date": "2026-07-25",
+   "racecourse": "新潟",
+   "race_name": "豊栄特別",
+   "race_number": 6,
+   "surface": "芝",
+   "distance_m": 1600,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602010620260725/2E"
+  },
+  {
+   "race_date": "2026-07-26",
+   "racecourse": "中京",
+   "race_name": "木曽川特別",
+   "race_number": 6,
+   "surface": "芝",
+   "distance_m": 2000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602020620260726/3C"
+  },
+  {
+   "race_date": "2026-07-28",
+   "racecourse": "門別",
+   "race_name": "クリスタル特別",
+   "race_number": 7,
+   "surface": "ダート",
+   "distance_m": 1000,
+   "verified_at": "2027-01-03",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/28&k_raceNo=7&k_babaCode=36"
+  },
+  {
+   "race_date": "2026-08-01",
+   "racecourse": "新潟",
+   "race_name": "柳都ステークス",
+   "race_number": 7,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602030720260801/9C"
+  },
+  {
+   "race_date": "2026-08-01",
+   "racecourse": "札幌",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 10,
+   "surface": "芝",
+   "distance_m": 1500,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601031020260801/EC"
+  },
+  {
+   "race_date": "2026-08-02",
+   "racecourse": "新潟",
+   "race_name": "3歳上1勝クラス",
+   "race_number": 9,
+   "surface": "ダート",
+   "distance_m": 1800,
+   "verified_at": "2027-01-03",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602040920260802/36"
+  }
+ ],
+ "sources": []
+}
