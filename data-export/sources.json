@@ -115628,5 +115628,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11564,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603021020260329/82",
+  "title": "2026-03-29 中山10R 船橋S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-29 中山 船橋S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11565,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601061020260329/36",
+  "title": "2026-03-29 中京10R 伊勢S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-29 中京 伊勢S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11566,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601060820260329/8C",
+  "title": "2026-03-29 中京8R 大寒桜賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-29 中京 大寒桜賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11567,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603020520260329/B9",
+  "title": "2026-03-29 中山5R 3歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-29 中山 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11568,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602011220260328/69",
+  "title": "2026-03-28 阪神12R 4歳上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 4歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11569,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602011120260328/B4",
+  "title": "2026-03-28 阪神11R 毎日杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 毎日杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11570,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601051020260328/06",
+  "title": "2026-03-28 中京10R TAインディア賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 中京 TAインディア賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
