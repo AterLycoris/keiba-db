@@ -1,0 +1,261 @@
+{
+ "entries": [
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "水沢",
+   "race_name": "3歳A",
+   "horse_name": "レノヴァティオ",
+   "bracket": 6,
+   "horse_number": 6,
+   "jockey": "大坪慎",
+   "weight_kg": 56.0,
+   "body_weight_kg": 520,
+   "body_weight_diff": 11,
+   "popularity": 5,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/21&k_raceNo=9&k_babaCode=11"
+  },
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "阪神",
+   "race_name": "新涼特別",
+   "horse_name": "コロナドブリッジ",
+   "bracket": 3,
+   "horse_number": 6,
+   "jockey": "西村淳也",
+   "weight_kg": 56.0,
+   "body_weight_kg": 518,
+   "body_weight_diff": -6,
+   "popularity": 4,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604070920260921/D5"
+  },
+  {
+   "race_date": "2026-09-20",
+   "racecourse": "阪神",
+   "race_name": "鳥取特別",
+   "horse_name": "ソルチェリア",
+   "bracket": 3,
+   "horse_number": 5,
+   "jockey": "幸英明",
+   "weight_kg": 55.0,
+   "body_weight_kg": 502,
+   "body_weight_diff": -2,
+   "popularity": 1,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604061020260920/9A"
+  },
+  {
+   "race_date": "2026-09-20",
+   "racecourse": "中山",
+   "race_name": "3歳上1勝クラス",
+   "horse_name": "モウエエデショー",
+   "bracket": 2,
+   "horse_number": 4,
+   "jockey": "原 優介",
+   "weight_kg": 55.0,
+   "body_weight_kg": 482,
+   "body_weight_diff": 8,
+   "popularity": 2,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604060720260920/5D"
+  }
+ ],
+ "results": [
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "阪神",
+   "race_name": "メモリアルキタサンブラック",
+   "horse_name": "ミスタージーティー",
+   "finish": 7,
+   "time_text": "2:12.8",
+   "margin_text": "クビ",
+   "last3f": 34.9,
+   "passing_text": "8-6-5-5",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604071020260921/CA"
+  },
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "阪神",
+   "race_name": "メモリアルキタサンブラック",
+   "horse_name": "ナリタエスペランサ",
+   "finish": 12,
+   "time_text": "2:12.9",
+   "margin_text": "ハナ",
+   "last3f": 35.3,
+   "passing_text": "3-3-3-3",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604071020260921/CA"
+  },
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "水沢",
+   "race_name": "3歳A",
+   "horse_name": "レノヴァティオ",
+   "finish": 3,
+   "time_text": "1:43.1",
+   "margin_text": "2 1/2",
+   "last3f": 40.3,
+   "passing_text": "3-3-1-2",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/21&k_raceNo=9&k_babaCode=11"
+  },
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "阪神",
+   "race_name": "新涼特別",
+   "horse_name": "コロナドブリッジ",
+   "finish": 5,
+   "time_text": "1:24.7",
+   "margin_text": "アタマ",
+   "last3f": 36.3,
+   "passing_text": "6-4",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604070920260921/D5"
+  },
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "金沢",
+   "race_name": "金沢鼓門賞",
+   "horse_name": "サクラトゥジュール",
+   "finish": 4,
+   "time_text": "1:32.4",
+   "margin_text": "3",
+   "last3f": 41.9,
+   "passing_text": "1-1-2-3",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/21&k_raceNo=9&k_babaCode=22"
+  },
+  {
+   "race_date": "2026-09-21",
+   "racecourse": "阪神",
+   "race_name": "2歳新馬",
+   "horse_name": "ワンスフォーユー",
+   "finish": 1,
+   "time_text": "1:25.2",
+   "margin_text": null,
+   "last3f": 37.0,
+   "passing_text": "6-3",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604070420260921/4C"
+  },
+  {
+   "race_date": "2026-09-20",
+   "racecourse": "阪神",
+   "race_name": "道頓堀S",
+   "horse_name": "ユウファラオ",
+   "finish": 16,
+   "time_text": "1:09.5",
+   "margin_text": "3",
+   "last3f": 34.6,
+   "passing_text": "11-12",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604061120260920/4F"
+  },
+  {
+   "race_date": "2026-09-20",
+   "racecourse": "阪神",
+   "race_name": "夕月特別",
+   "horse_name": "ガーネットフレア",
+   "finish": 1,
+   "time_text": "1:59.0",
+   "margin_text": null,
+   "last3f": 34.6,
+   "passing_text": "2-2-2-2",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604060920260920/A5"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604071120260921/7F",
+   "title": "2026-09-21 阪神11R 神戸新聞杯 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-21 阪神 神戸新聞杯",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604071020260921/CA",
+   "title": "2026-09-21 阪神10R メモリアルキタサンブラック 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-21 阪神 メモリアルキタサンブラック",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604070920260921/D5",
+   "title": "2026-09-21 阪神9R 新涼特別 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-21 阪神 新涼特別",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604070420260921/4C",
+   "title": "2026-09-21 阪神4R 2歳新馬 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-21 阪神 2歳新馬",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604061120260920/4F",
+   "title": "2026-09-20 阪神11R 道頓堀S 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-20 阪神 道頓堀S",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604061020260920/9A",
+   "title": "2026-09-20 阪神10R 鳥取特別 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-20 阪神 鳥取特別",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604061020260920/BC",
+   "title": "2026-09-20 中山10R 松戸特別 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-20 中山 松戸特別",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604060920260920/A5",
+   "title": "2026-09-20 阪神9R 夕月特別 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-20 阪神 夕月特別",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604060720260920/5D",
+   "title": "2026-09-20 中山7R 3歳上1勝クラス 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-20 中山 3歳上1勝クラス",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  }
+ ]
+}
