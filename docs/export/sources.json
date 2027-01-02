@@ -104308,5 +104308,245 @@
   "is_primary": 0,
   "captured_at": "2027-01-02",
   "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10432,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2605010111",
+  "title": "2026-01-31 東京11R 白富士S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-31 東京 白富士S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10433,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605010111",
+  "title": "2026-01-31 東京11R 白富士S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-31 東京 白富士S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10434,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2605010109",
+  "title": "2026-01-31 東京9R 白嶺ステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-31 東京 白嶺ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10435,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605010109",
+  "title": "2026-01-31 東京9R 白嶺ステークス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-31 東京 白嶺ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10436,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/30&k_raceNo=2&k_babaCode=20",
+  "title": "2026-01-30 大井2R 3歳一二三 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-30 大井 3歳一二三",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10437,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601302015160502",
+  "title": "2026-01-30 大井2R 3歳一二三 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-30 大井 3歳一二三",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10438,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/30&k_raceNo=3&k_babaCode=20",
+  "title": "2026-01-30 大井3R 3歳一二三（ダート1400m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-30 大井 3歳一二三（ダート1400m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10439,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601302015160503",
+  "title": "2026-01-30 大井3R 3歳一二三（ダート1400m） 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-30 大井 3歳一二三（ダート1400m）",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10440,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/30&k_raceNo=4&k_babaCode=20",
+  "title": "2026-01-30 大井4R 鳶巣川賞3歳一 二 三 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-30 大井 鳶巣川賞3歳一 二 三",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10441,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601302015160504",
+  "title": "2026-01-30 大井4R 鳶巣川賞3歳一 二 三 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-30 大井 鳶巣川賞3歳一 二 三",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10442,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/29&k_raceNo=11&k_babaCode=24",
+  "title": "2026-01-29 名古屋11R 梅見月杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-29 名古屋 梅見月杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10443,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601292433220411",
+  "title": "2026-01-29 名古屋11R 梅見月杯 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-29 名古屋 梅見月杯",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10444,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/29&k_raceNo=12&k_babaCode=24",
+  "title": "2026-01-29 名古屋12R 梅花節昇竜戦Ａ特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-29 名古屋 梅花節昇竜戦Ａ特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10445,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601292433220412",
+  "title": "2026-01-29 名古屋12R 梅花節昇竜戦Ａ特別 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-29 名古屋 梅花節昇竜戦Ａ特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10446,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/29&k_raceNo=10&k_babaCode=28",
+  "title": "2026-01-29 姫路10R シクラメン賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-29 姫路 シクラメン賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（姫路k_babaCode=28）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10447,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601292826010610",
+  "title": "2026-01-29 姫路10R シクラメン賞 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-29 姫路 シクラメン賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10448,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/28&k_raceNo=11&k_babaCode=24",
+  "title": "2026-01-28 名古屋11R 梅桜賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-28 名古屋 梅桜賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10449,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601282433220311",
+  "title": "2026-01-28 名古屋11R 梅桜賞 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-28 名古屋 梅桜賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10450,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/28&k_raceNo=11&k_babaCode=20",
+  "title": "2026-01-28 大井11R 金盃 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-28 大井 金盃",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10451,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601282015160311",
+  "title": "2026-01-28 大井11R 金盃 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-28 大井 金盃",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10452,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/28&k_raceNo=12&k_babaCode=20",
+  "title": "2026-01-28 大井12R スノーフレーク賞Ｂ１二Ｂ２一選抜特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-28 大井 スノーフレーク賞Ｂ１二Ｂ２一選抜特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10453,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601282015160312",
+  "title": "2026-01-28 大井12R スノーフレーク賞Ｂ１二Ｂ２一選抜特別 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-28 大井 スノーフレーク賞Ｂ１二Ｂ２一選抜特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10454,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/27&k_raceNo=9&k_babaCode=28",
+  "title": "2026-01-27 姫路9R 3歳AB特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-27 姫路 3歳AB特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（姫路k_babaCode=28）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10455,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601272826010409",
+  "title": "2026-01-27 姫路9R 3歳AB特別 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-27 姫路 3歳AB特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
  }
 ]
