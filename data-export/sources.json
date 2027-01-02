@@ -115768,5 +115768,45 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11578,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602081220260322/42",
+  "title": "2026-03-22 中山12R 4歳上2勝クラス（ダート1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-22 中山 4歳上2勝クラス（ダート1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11579,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601101120260322/B2",
+  "title": "2026-03-22 阪神11R 阪神大賞典 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-22 阪神 阪神大賞典",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11580,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602081120260322/8D",
+  "title": "2026-03-22 中山11R 千葉S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-22 中山 千葉S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11581,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601041120260322/DA",
+  "title": "2026-03-22 中京11R 愛知杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-22 中京 愛知杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
