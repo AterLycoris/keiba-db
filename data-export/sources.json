@@ -81288,5 +81288,105 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8130,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/29&k_raceNo=7&k_babaCode=36",
+  "title": "2026-10-29 門別7R 3歳以上 C3-2 C4-1 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-29 門別 3歳以上 C3-2 C4-1",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8131,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/28&k_raceNo=4&k_babaCode=27",
+  "title": "2026-10-28 園田4R ペガスス賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-28 園田 ペガスス賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8132,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/28&k_raceNo=11&k_babaCode=20",
+  "title": "2026-10-28 大井11R マイルグランプリ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-28 大井 マイルグランプリ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8133,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/28&k_raceNo=10&k_babaCode=36",
+  "title": "2026-10-28 門別10R グランシャリオドリーム78 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-28 門別 グランシャリオドリーム78",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8134,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/27&k_raceNo=11&k_babaCode=20",
+  "title": "2026-10-27 大井11R オパール賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-27 大井 オパール賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8135,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/27&k_raceNo=11&k_babaCode=10",
+  "title": "2026-10-27 盛岡11R 岩洞湖賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-27 盛岡 岩洞湖賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（盛岡k_babaCode=10）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8136,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/27&k_raceNo=12&k_babaCode=36",
+  "title": "2026-10-27 門別12R キンレンカ特別B3～C1-1 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-27 門別 キンレンカ特別B3～C1-1",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8137,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/26&k_raceNo=12&k_babaCode=20",
+  "title": "2026-10-26 大井12R つる座特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-26 大井 つる座特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8138,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/26&k_raceNo=11&k_babaCode=10",
+  "title": "2026-10-26 盛岡11R 紅葉特別A二組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-26 盛岡 紅葉特別A二組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（盛岡k_babaCode=10）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8139,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/10/26&k_raceNo=12&k_babaCode=10",
+  "title": "2026-10-26 盛岡12R 金華特別Ａ一組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-26 盛岡 金華特別Ａ一組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（盛岡k_babaCode=10）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
