@@ -113588,5 +113588,45 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11360,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601041220260621/D1",
+  "title": "2026-06-21 函館12R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-21 函館 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11361,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603061220260621/1F",
+  "title": "2026-06-21 阪神12R 3歳上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-21 阪神 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11362,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603061120260621/42",
+  "title": "2026-06-21 東京11R 府中牝馬S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-21 東京 府中牝馬S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11363,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603061020260621/B5",
+  "title": "2026-06-21 阪神10R 姫路ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-21 阪神 姫路ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
