@@ -99498,5 +99498,165 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9951,
+  "url": "https://umadan.jp/jra/2026-03-28/hanshin/8r",
+  "title": "2026-03-28 阪神8R 三木ホースランドパークジャンプS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 三木ホースランドパークジャンプS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9952,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020108",
+  "title": "2026-03-28 阪神8R 三木ホースランドパークジャンプS 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 三木ホースランドパークジャンプS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9953,
+  "url": "https://umadan.jp/jra/2026-03-28/hanshin/11r",
+  "title": "2026-03-28 阪神11R 毎日杯 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 毎日杯",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9954,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020111",
+  "title": "2026-03-28 阪神11R 毎日杯 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 毎日杯",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9955,
+  "url": "https://umadan.jp/jra/2026-03-28/hanshin/12r",
+  "title": "2026-03-28 阪神12R 4歳上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 4歳上2勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9956,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020112",
+  "title": "2026-03-28 阪神12R 4歳上2勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 4歳上2勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9957,
+  "url": "https://umadan.jp/jra/2026-03-22/chukyo/4r",
+  "title": "2026-03-22 中京4R 3歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-22 中京 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9958,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607010404",
+  "title": "2026-03-22 中京4R 3歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-22 中京 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9959,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/27&k_raceNo=8&k_babaCode=24",
+  "title": "2026-03-27 名古屋8R 桶狭間特別Ａ１ｂ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-27 名古屋 桶狭間特別Ａ１ｂ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9960,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/27&k_raceNo=10&k_babaCode=24",
+  "title": "2026-03-27 名古屋10R 吉法師（きちほうし）特別Ａ１ａ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-27 名古屋 吉法師（きちほうし）特別Ａ１ａ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9961,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/26&k_raceNo=9&k_babaCode=20",
+  "title": "2026-03-26 大井9R アザレア特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-26 大井 アザレア特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9962,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/26&k_raceNo=11&k_babaCode=20",
+  "title": "2026-03-26 大井11R 隅田川オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-26 大井 隅田川オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9963,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/24&k_raceNo=11&k_babaCode=27",
+  "title": "2026-03-24 園田11R ひめたんお誕生日記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-24 園田 ひめたんお誕生日記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9964,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/24&k_raceNo=10&k_babaCode=20",
+  "title": "2026-03-24 大井10R おおぐま座特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-24 大井 おおぐま座特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9965,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/23&k_raceNo=7&k_babaCode=20",
+  "title": "2026-03-23 大井7R オフト京王閣賞B1二選抜特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-23 大井 オフト京王閣賞B1二選抜特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9966,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/23&k_raceNo=8&k_babaCode=31",
+  "title": "2026-03-23 高知8R 安居川特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-23 高知 安居川特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
