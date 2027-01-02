@@ -116388,5 +116388,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11640,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602021120260301/6A",
+  "title": "2026-03-01 中山11R 中山記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 中山 中山記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11641,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601041120260301/FD",
+  "title": "2026-03-01 阪神11R チューリップ賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 阪神 チューリップ賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11642,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601041020260301/48",
+  "title": "2026-03-01 阪神10R 伊丹S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 阪神 伊丹S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
