@@ -114478,5 +114478,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11449,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602081120260517/90",
+  "title": "2026-05-17 東京11R ヴィクトリアマイル 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-17 東京 ヴィクトリアマイル",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11450,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202601061120260517/2F",
+  "title": "2026-05-17 新潟11R 弥彦S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-17 新潟 弥彦S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11451,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603081120260517/9F",
+  "title": "2026-05-17 京都11R 栗東ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-17 京都 栗東ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
