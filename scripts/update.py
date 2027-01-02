@@ -31,7 +31,8 @@ import db as keibadb  # noqa: E402
 
 TABLES = ["horses", "races", "race_entries", "race_results",
           "odds_snapshots", "payouts", "sources",
-          "horse_profiles", "horse_race_notes", "pedigree", "race_profiles"]
+          "horse_profiles", "horse_race_notes", "pedigree", "race_profiles",
+          "codes", "jockeys", "trainers", "race_horse_forecast"]
 
 
 def counts() -> dict:
@@ -135,7 +136,8 @@ def main() -> int:
 
     space = {}
     for t in ["horses", "races", "race_entries", "race_results", "odds_snapshots", "payouts",
-              "sources", "horse_profiles", "horse_race_notes", "pedigree", "race_profiles"]:
+              "sources", "horse_profiles", "horse_race_notes", "pedigree", "race_profiles",
+          "codes", "jockeys", "trainers", "race_horse_forecast"]:
         space[t] = json.loads(
             (ROOT / "data-export" / f"{t}.json").read_text(encoding="utf-8"))
     space["meta"] = json.loads(

@@ -246,3 +246,48 @@ CREATE TABLE IF NOT EXISTS race_profiles (
   updated_at TEXT,
   PRIMARY KEY (race_date, racecourse, race_name)
 );
+
+-- ===== JRDB構造の取り込み（2027-01-02、scripts/migrate_jrdb.py） =====
+-- 既存表への追加列:
+--   horses.blood_reg_no（血統登録番号）, horses.trainer_id
+--   races.course_code（場コード）, races.kai（回）, races.nichi（日）,
+--   races.going_code / weather_code / grade_code / condition_code / weight_type_code
+--   race_entries.jockey_id, race_results.abnormal_code
+CREATE TABLE IF NOT EXISTS codes (
+  category TEXT NOT NULL, code TEXT NOT NULL, label TEXT NOT NULL,
+  source TEXT, PRIMARY KEY (category, code));
+CREATE TABLE IF NOT EXISTS jockeys (
+  jockey_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL UNIQUE, jrdb_code TEXT, affiliation TEXT,
+  starts INTEGER, wins INTEGER, win_rate REAL, place_rate REAL,
+  verified_at TEXT, source_url TEXT, note TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at TEXT NOT NULL DEFAULT (datetime('now')));
+CREATE TABLE IF NOT EXISTS trainers (
+  trainer_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL UNIQUE, jrdb_code TEXT, affiliation TEXT,
+  starts INTEGER, wins INTEGER, win_rate REAL, place_rate REAL,
+  verified_at TEXT, source_url TEXT, note TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at TEXT NOT NULL DEFAULT (datetime('now')));
+-- 前日情報（指数・調教・展開予想）。事実表とは分離し、取得日時で時点を区別する
+CREATE TABLE IF NOT EXISTS race_horse_forecast (
+  forecast_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  race_id INTEGER NOT NULL REFERENCES races(race_id),
+  horse_id INTEGER NOT NULL REFERENCES horses(horse_id),
+  captured_at TEXT NOT NULL,
+  idm REAL, jockey_index REAL, info_index REAL, total_index REAL,
+  training_index REAL, stable_index REAL, gekisou_index REAL,
+  base_odds REAL, base_popularity INTEGER,
+  running_style_code TEXT, distance_aptitude_code TEXT, trend_code TEXT,
+  training_arrow_code TEXT, stable_eval_code TEXT, hoof_code TEXT,
+  heavy_aptitude_code TEXT, class_code TEXT,
+  pace_forecast TEXT,
+  ten_index REAL, pace_index REAL, agari_index REAL, position_index REAL,
+  mid_position INTEGER, mid_diff REAL, mid_course_code TEXT,
+  last3f_position INTEGER, last3f_diff REAL, last3f_course_code TEXT,
+  goal_position INTEGER, goal_diff REAL, goal_course_code TEXT,
+  transport_type TEXT, rest_reason_code TEXT, stable_rank TEXT,
+  author TEXT, source_url TEXT, note TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (race_id, horse_id, captured_at));

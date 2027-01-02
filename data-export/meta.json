@@ -1,5 +1,5 @@
 {
- "exported_at": "2027-01-01T17:48:29+09:00",
+ "exported_at": "2027-01-02T12:12:19+09:00",
  "counts": {
   "horses": 1193,
   "horses_history": 2736,
@@ -12,7 +12,11 @@
   "horse_profiles": 1193,
   "horse_race_notes": 21580,
   "pedigree": 1237,
-  "race_profiles": 377
+  "race_profiles": 377,
+  "codes": 142,
+  "jockeys": 1082,
+  "trainers": 617,
+  "race_horse_forecast": 0
  },
  "note": "一次情報＋分析側（horse_profiles/horse_race_notes、Pages公開許可済み）。"
 }

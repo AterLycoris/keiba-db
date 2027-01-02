@@ -1,0 +1,854 @@
+[
+ {
+  "category": "running_style",
+  "code": "1",
+  "label": "逃げ",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "running_style",
+  "code": "2",
+  "label": "先行",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "running_style",
+  "code": "3",
+  "label": "差し",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "running_style",
+  "code": "4",
+  "label": "追込",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "running_style",
+  "code": "5",
+  "label": "好位差し",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "running_style",
+  "code": "6",
+  "label": "自在",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "distance_aptitude",
+  "code": "1",
+  "label": "短距離",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "distance_aptitude",
+  "code": "2",
+  "label": "中距離",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "distance_aptitude",
+  "code": "3",
+  "label": "長距離",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "distance_aptitude",
+  "code": "5",
+  "label": "マイル",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "distance_aptitude",
+  "code": "6",
+  "label": "万能",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "trend",
+  "code": "1",
+  "label": "AA",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "trend",
+  "code": "2",
+  "label": "A",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "trend",
+  "code": "3",
+  "label": "B",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "trend",
+  "code": "4",
+  "label": "C",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "trend",
+  "code": "5",
+  "label": "?",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "training_arrow",
+  "code": "1",
+  "label": "デキ抜群",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "training_arrow",
+  "code": "2",
+  "label": "上昇",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "training_arrow",
+  "code": "3",
+  "label": "平行線",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "training_arrow",
+  "code": "4",
+  "label": "やや下降気味",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "training_arrow",
+  "code": "5",
+  "label": "デキ落ち",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "stable_eval",
+  "code": "1",
+  "label": "超強気",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "stable_eval",
+  "code": "2",
+  "label": "強気",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "stable_eval",
+  "code": "3",
+  "label": "現状維持",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "stable_eval",
+  "code": "4",
+  "label": "弱気",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "heavy_aptitude",
+  "code": "1",
+  "label": "得意",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "heavy_aptitude",
+  "code": "2",
+  "label": "普通",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "heavy_aptitude",
+  "code": "3",
+  "label": "苦手",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "10",
+  "label": "良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "11",
+  "label": "速良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "12",
+  "label": "遅良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "20",
+  "label": "稍重",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "21",
+  "label": "速稍重",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "22",
+  "label": "遅稍重",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "30",
+  "label": "重",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "31",
+  "label": "速重",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "32",
+  "label": "遅重",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "40",
+  "label": "不良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "41",
+  "label": "速不良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "going",
+  "code": "42",
+  "label": "遅不良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weather",
+  "code": "1",
+  "label": "晴",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weather",
+  "code": "2",
+  "label": "曇",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weather",
+  "code": "3",
+  "label": "小雨",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weather",
+  "code": "4",
+  "label": "雨",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weather",
+  "code": "5",
+  "label": "小雪",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weather",
+  "code": "6",
+  "label": "雪",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "grade",
+  "code": "1",
+  "label": "GⅠ",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "grade",
+  "code": "2",
+  "label": "GⅡ",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "grade",
+  "code": "3",
+  "label": "GⅢ",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "grade",
+  "code": "4",
+  "label": "重賞",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "grade",
+  "code": "5",
+  "label": "特別",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "grade",
+  "code": "6",
+  "label": "L",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "condition",
+  "code": "04",
+  "label": "1勝クラス",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "condition",
+  "code": "08",
+  "label": "2勝クラス",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "condition",
+  "code": "15",
+  "label": "3勝クラス",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "condition",
+  "code": "A1",
+  "label": "新馬",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "condition",
+  "code": "A2",
+  "label": "未出走",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "condition",
+  "code": "A3",
+  "label": "未勝利",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "condition",
+  "code": "OP",
+  "label": "オープン",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weight_type",
+  "code": "1",
+  "label": "ハンデ",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weight_type",
+  "code": "2",
+  "label": "別定",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weight_type",
+  "code": "3",
+  "label": "馬齢",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "weight_type",
+  "code": "4",
+  "label": "定量",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "abnormal",
+  "code": "0",
+  "label": "異常なし",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "abnormal",
+  "code": "1",
+  "label": "取消",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "abnormal",
+  "code": "2",
+  "label": "除外",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "abnormal",
+  "code": "3",
+  "label": "中止",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "abnormal",
+  "code": "4",
+  "label": "失格",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "abnormal",
+  "code": "5",
+  "label": "降着",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "abnormal",
+  "code": "6",
+  "label": "再騎乗",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "course_position",
+  "code": "1",
+  "label": "最内",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "course_position",
+  "code": "2",
+  "label": "内",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "course_position",
+  "code": "3",
+  "label": "中",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "course_position",
+  "code": "4",
+  "label": "外",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "course_position",
+  "code": "5",
+  "label": "大外",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "body_condition",
+  "code": "1",
+  "label": "太い",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "body_condition",
+  "code": "2",
+  "label": "余裕",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "body_condition",
+  "code": "3",
+  "label": "良い",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "body_condition",
+  "code": "4",
+  "label": "普通",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "body_condition",
+  "code": "5",
+  "label": "細い",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "body_condition",
+  "code": "6",
+  "label": "張り",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "body_condition",
+  "code": "7",
+  "label": "緩い",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "1",
+  "label": "状態良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "2",
+  "label": "平凡",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "3",
+  "label": "不安定",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "4",
+  "label": "イレ込",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "5",
+  "label": "気合良",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "6",
+  "label": "気不足",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "7",
+  "label": "チャカ",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "temperament",
+  "code": "8",
+  "label": "イレチ",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "sex",
+  "code": "1",
+  "label": "牡",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "sex",
+  "code": "2",
+  "label": "牝",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "sex",
+  "code": "3",
+  "label": "せん",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "01",
+  "label": "栗毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "02",
+  "label": "栃栗毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "03",
+  "label": "鹿毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "04",
+  "label": "黒鹿毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "05",
+  "label": "青鹿毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "06",
+  "label": "青毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "07",
+  "label": "芦毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "08",
+  "label": "栗粕毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "09",
+  "label": "鹿粕毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "10",
+  "label": "青粕毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "coat_color",
+  "code": "11",
+  "label": "白毛",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "01",
+  "label": "放牧",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "02",
+  "label": "放牧(故障・骨折等)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "03",
+  "label": "放牧(不安・ソエ等)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "04",
+  "label": "放牧(病気)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "05",
+  "label": "放牧(再審査)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "06",
+  "label": "放牧(出走停止)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "07",
+  "label": "放牧(手術)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "11",
+  "label": "調整",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "12",
+  "label": "調整(故障・骨折等)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "13",
+  "label": "調整(不安・ソエ等)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "14",
+  "label": "調整(病気)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "15",
+  "label": "調整(再審査)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "16",
+  "label": "調整(出走停止)",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "rest_reason",
+  "code": "21",
+  "label": "その他",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "01",
+  "label": "札幌",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "02",
+  "label": "函館",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "03",
+  "label": "福島",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "04",
+  "label": "新潟",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "05",
+  "label": "東京",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "06",
+  "label": "中山",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "07",
+  "label": "中京",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "08",
+  "label": "京都",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "09",
+  "label": "阪神",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "10",
+  "label": "小倉",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "23",
+  "label": "門別",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "25",
+  "label": "盛岡",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "26",
+  "label": "水沢",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "33",
+  "label": "浦和",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "34",
+  "label": "船橋",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "35",
+  "label": "大井",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "36",
+  "label": "川崎",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "37",
+  "label": "金沢",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "38",
+  "label": "笠松",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "39",
+  "label": "名古屋",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "41",
+  "label": "園田",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "42",
+  "label": "姫路",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "45",
+  "label": "高知",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ },
+ {
+  "category": "racecourse",
+  "code": "46",
+  "label": "佐賀",
+  "source": "JRDBデータコード表 https://jrdb.com/data_introduction/jrdb_code.html"
+ }
+]
