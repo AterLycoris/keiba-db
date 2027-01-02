@@ -109988,5 +109988,85 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11000,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605040820261115/AA",
+  "title": "2026-11-15 東京8R 3歳上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 東京 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11001,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1003202603040520261115/95",
+  "title": "2026-11-15 福島5R 障害3歳上未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 福島 障害3歳上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11002,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605040420261115/B4",
+  "title": "2026-11-15 京都4R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11003,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605040220261115/6C",
+  "title": "2026-11-15 東京2R 2歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 東京 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11004,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605031220261114/8E",
+  "title": "2026-11-14 東京12R 3歳上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 東京 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11005,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605031120261114/D9",
+  "title": "2026-11-14 東京11R 武蔵野ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 東京 武蔵野ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11006,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605031020261114/02",
+  "title": "2026-11-14 京都10R アンドロメダS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 京都 アンドロメダS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11007,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605031020261114/24",
+  "title": "2026-11-14 東京10R 奥多摩ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-14 東京 奥多摩ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
