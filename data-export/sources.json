@@ -115998,5 +115998,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11601,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601081120260315/17",
+  "title": "2026-03-15 阪神11R 米子城S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-15 阪神 米子城S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11602,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602061120260315/84",
+  "title": "2026-03-15 中山11R スプリングS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-15 中山 スプリングS",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11603,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601021120260315/D1",
+  "title": "2026-03-15 中京11R 金鯱賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-15 中京 金鯱賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
