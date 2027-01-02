@@ -89548,5 +89548,235 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8956,
+  "url": "https://umadan.jp/jra/2026-07-26/chukyo/6r",
+  "title": "2026-07-26 中京6R 木曽川特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 中京 木曽川特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8957,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607020206",
+  "title": "2026-07-26 中京6R 木曽川特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 中京 木曽川特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8958,
+  "url": "https://umadan.jp/jra/2026-07-26/chukyo/11r",
+  "title": "2026-07-26 中京11R 3歳上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 中京 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8959,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607020211",
+  "title": "2026-07-26 中京11R 3歳上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 中京 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8960,
+  "url": "https://umadan.jp/jra/2026-07-26/niigata/1r",
+  "title": "2026-07-26 新潟1R 2歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8961,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2604020201",
+  "title": "2026-07-26 新潟1R 2歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8962,
+  "url": "https://umadan.jp/jra/2026-07-26/niigata/2r",
+  "title": "2026-07-26 新潟2R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8963,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2604020202",
+  "title": "2026-07-26 新潟2R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8964,
+  "url": "https://umadan.jp/jra/2026-07-26/niigata/7r",
+  "title": "2026-07-26 新潟7R 関屋記念 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 関屋記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8965,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2604020207",
+  "title": "2026-07-26 新潟7R 関屋記念 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 関屋記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8966,
+  "url": "https://umadan.jp/jra/2026-07-26/niigata/8r",
+  "title": "2026-07-26 新潟8R 麒麟山特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 麒麟山特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8967,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2604020208",
+  "title": "2026-07-26 新潟8R 麒麟山特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 新潟 麒麟山特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8968,
+  "url": "https://umadan.jp/jra/2026-07-26/sapporo/5r",
+  "title": "2026-07-26 札幌5R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 札幌 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8969,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2601010205",
+  "title": "2026-07-26 札幌5R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 札幌 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8970,
+  "url": "https://umadan.jp/jra/2026-07-26/sapporo/10r",
+  "title": "2026-07-26 札幌10R 羊ヶ丘特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 札幌 羊ヶ丘特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8971,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2601010210",
+  "title": "2026-07-26 札幌10R 羊ヶ丘特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 札幌 羊ヶ丘特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8972,
+  "url": "https://umadan.jp/jra/2026-07-26/sapporo/11r",
+  "title": "2026-07-26 札幌11R 札幌日経賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 札幌 札幌日経賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8973,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2601010211",
+  "title": "2026-07-26 札幌11R 札幌日経賞 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-26 札幌 札幌日経賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8974,
+  "url": "https://umadan.jp/jra/2026-07-25/chukyo/2r",
+  "title": "2026-07-25 中京2R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-25 中京 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8975,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607020102",
+  "title": "2026-07-25 中京2R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-25 中京 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8976,
+  "url": "https://umadan.jp/jra/2026-07-25/chukyo/6r",
+  "title": "2026-07-25 中京6R 四日市特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-25 中京 四日市特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8977,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607020106",
+  "title": "2026-07-25 中京6R 四日市特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-07-25 中京 四日市特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8978,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/07/26&k_raceNo=7&k_babaCode=10",
+  "title": "2026-07-26 盛岡7R 3歳B1 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-26 盛岡 3歳B1",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（盛岡k_babaCode=10）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
