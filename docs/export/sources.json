@@ -116218,5 +116218,15 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11623,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601061120260308/0E",
+  "title": "2026-03-08 阪神11R 大阪城S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 阪神 大阪城S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
