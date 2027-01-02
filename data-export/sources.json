@@ -108978,5 +108978,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10899,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/096.html",
+  "title": "2026-10-18 東京9R 東京ハイジャンプ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-18 東京 東京ハイジャンプ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10900,
+  "url": "https://jra.jp/datafile/seiseki/replay/2026/086.html",
+  "title": "2026-09-19 阪神4R 阪神ジャンプS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-19 阪神 阪神ジャンプS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10901,
+  "url": "https://jra.jp/datafile/seiseki/g1/ngj/result/ngj2026.html",
+  "title": "2026-04-18 中山11R 中山グランドジャンプ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-18 中山 中山グランドジャンプ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。race_profiles分析（出典のある事実のみ）の出典。"
  }
 ]
