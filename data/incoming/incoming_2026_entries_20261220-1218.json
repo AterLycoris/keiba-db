@@ -1,0 +1,263 @@
+{
+ "entries": [
+  {
+   "race_date": "2026-12-19",
+   "racecourse": "中京",
+   "race_name": "尾頭橋ステークス",
+   "horse_name": "タガノアバンドーネ",
+   "bracket": 5,
+   "horse_number": 6,
+   "jockey": "吉原寛人",
+   "weight_kg": 57.0,
+   "body_weight_kg": 494,
+   "body_weight_diff": 4,
+   "popularity": 1,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604051120261219/6F"
+  }
+ ],
+ "results": [
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "中京",
+   "race_name": "尾張特別",
+   "horse_name": "セルズパワー",
+   "finish": 10,
+   "time_text": "1:23.4",
+   "margin_text": "1/2",
+   "last3f": 35.1,
+   "passing_text": "17-15",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604061220261220/2B"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "中京",
+   "race_name": "寒椿賞",
+   "horse_name": "コンテミュール",
+   "finish": 6,
+   "time_text": "1:26.0",
+   "margin_text": "アタマ",
+   "last3f": 37.6,
+   "passing_text": "13-13",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604060920261220/CC"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "中山",
+   "race_name": "北総S",
+   "horse_name": "プレシャスデイ",
+   "finish": 6,
+   "time_text": "1:51.1",
+   "margin_text": "クビ",
+   "last3f": 36.7,
+   "passing_text": "8-8-8-8",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605061020261220/A8"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "中山",
+   "race_name": "チバテレ杯",
+   "horse_name": "ミツカネベネラ",
+   "finish": 12,
+   "time_text": "2:08.7",
+   "margin_text": "1 1/2",
+   "last3f": 42.2,
+   "passing_text": "2-2-2-5",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605060920261220/B3"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "阪神",
+   "race_name": "六甲アイランドS",
+   "horse_name": "レッドキングリー",
+   "finish": 17,
+   "time_text": "1:23.6",
+   "margin_text": "クビ",
+   "last3f": 35.4,
+   "passing_text": "10-6",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605061220261220/F0"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "阪神",
+   "race_name": "3歳以上2勝クラス",
+   "horse_name": "セイントエルモズ",
+   "finish": 13,
+   "time_text": "1:56.8",
+   "margin_text": "7",
+   "last3f": 40.0,
+   "passing_text": "4-4-5-6",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605060820261220/DC"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "水沢",
+   "race_name": "白鳥特別Ａ一組",
+   "horse_name": "ギャラクシーナイト",
+   "finish": 8,
+   "time_text": "1:42.6",
+   "margin_text": "2",
+   "last3f": 38.8,
+   "passing_text": "6-8-6-8",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/20&k_raceNo=12&k_babaCode=11"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "高知",
+   "race_name": "12/24は兵庫GT特別A-2",
+   "horse_name": "ニクソンテソーロ",
+   "finish": 6,
+   "time_text": "1:29.9",
+   "margin_text": "3/4",
+   "last3f": 38.9,
+   "passing_text": "5-5-5-5",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/20&k_raceNo=5&k_babaCode=31"
+  },
+  {
+   "race_date": "2026-12-20",
+   "racecourse": "高知",
+   "race_name": "えひめまどんな特別Ｃ３－１４",
+   "horse_name": "ロジルーラー",
+   "finish": 2,
+   "time_text": "1:31.0",
+   "margin_text": "1",
+   "last3f": 39.9,
+   "passing_text": "2-2-2-1",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/20&k_raceNo=4&k_babaCode=31"
+  },
+  {
+   "race_date": "2026-12-19",
+   "racecourse": "中京",
+   "race_name": "尾頭橋ステークス",
+   "horse_name": "タガノアバンドーネ",
+   "finish": 4,
+   "time_text": "1:52.4",
+   "margin_text": "3",
+   "last3f": 38.2,
+   "passing_text": "6-6-3-5",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604051120261219/6F"
+  },
+  {
+   "race_date": "2026-12-19",
+   "racecourse": "中京",
+   "race_name": "ヤングJSFR中京1",
+   "horse_name": "アドミラルシップ",
+   "finish": 6,
+   "time_text": "2:01.0",
+   "margin_text": "クビ",
+   "last3f": 34.4,
+   "passing_text": "7-8-8-8",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050820261219/10"
+  },
+  {
+   "race_date": "2026-12-18",
+   "racecourse": "川崎",
+   "race_name": "今まで応援ありがとうございました！賞",
+   "horse_name": "バスクレヒオン",
+   "finish": 9,
+   "time_text": "1:49.1",
+   "margin_text": "クビ",
+   "last3f": 43.1,
+   "passing_text": "8-8-8-9",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/18&k_raceNo=9&k_babaCode=21"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604061220261220/2B",
+   "title": "2026-12-20 中京12R 尾張特別 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-20 中京 尾張特別",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604060920261220/CC",
+   "title": "2026-12-20 中京9R 寒椿賞 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-20 中京 寒椿賞",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605061020261220/A8",
+   "title": "2026-12-20 中山10R 北総S 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-20 中山 北総S",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605060920261220/B3",
+   "title": "2026-12-20 中山9R チバテレ杯 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-20 中山 チバテレ杯",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605061220261220/F0",
+   "title": "2026-12-20 阪神12R 六甲アイランドS 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-20 阪神 六甲アイランドS",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605060820261220/DC",
+   "title": "2026-12-20 阪神8R 3歳以上2勝クラス 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-20 阪神 3歳以上2勝クラス",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604051120261219/6F",
+   "title": "2026-12-19 中京11R 尾頭橋ステークス 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-19 中京 尾頭橋ステークス",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050820261219/10",
+   "title": "2026-12-19 中京8R ヤングJSFR中京1 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-12-19 中京 ヤングJSFR中京1",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  }
+ ]
+}

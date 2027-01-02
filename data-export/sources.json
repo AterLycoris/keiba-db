@@ -109188,5 +109188,85 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10920,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604061220261220/2B",
+  "title": "2026-12-20 中京12R 尾張特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中京 尾張特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10921,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604060920261220/CC",
+  "title": "2026-12-20 中京9R 寒椿賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中京 寒椿賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10922,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605061020261220/A8",
+  "title": "2026-12-20 中山10R 北総S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 北総S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10923,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605060920261220/B3",
+  "title": "2026-12-20 中山9R チバテレ杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 チバテレ杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10924,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605061220261220/F0",
+  "title": "2026-12-20 阪神12R 六甲アイランドS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 六甲アイランドS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10925,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605060820261220/DC",
+  "title": "2026-12-20 阪神8R 3歳以上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 3歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10926,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604051120261219/6F",
+  "title": "2026-12-19 中京11R 尾頭橋ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中京 尾頭橋ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10927,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050820261219/10",
+  "title": "2026-12-19 中京8R ヤングJSFR中京1 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中京 ヤングJSFR中京1",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
