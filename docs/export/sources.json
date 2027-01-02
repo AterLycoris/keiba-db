@@ -109888,5 +109888,105 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10990,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605041220261115/9C",
+  "title": "2026-11-15 京都12R ドンカスターC 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 京都 ドンカスターC",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10991,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605041220261115/BE",
+  "title": "2026-11-15 東京12R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 東京 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10992,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605041120261115/E7",
+  "title": "2026-11-15 京都11R エリザベス女王杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 京都 エリザベス女王杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10993,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605041120261115/09",
+  "title": "2026-11-15 東京11R オーロC 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 東京 オーロC",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10994,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1003202603041120261115/13",
+  "title": "2026-11-15 福島11R 福島民友C 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 福島 福島民友C",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10995,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605041020261115/54",
+  "title": "2026-11-15 東京10R ユートピアS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 東京 ユートピアS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10996,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1003202603041020261115/5E",
+  "title": "2026-11-15 福島10R 三陸特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 福島 三陸特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10997,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605041020261115/32",
+  "title": "2026-11-15 京都10R 花背特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 京都 花背特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10998,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1008202605040920261115/3D",
+  "title": "2026-11-15 京都9R 黄菊賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 京都 黄菊賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10999,
+  "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1005202605040920261115/5F",
+  "title": "2026-11-15 東京9R 銀嶺ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-15 東京 銀嶺ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
