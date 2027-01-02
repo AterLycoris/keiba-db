@@ -87988,5 +87988,165 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（盛岡k_babaCode=10）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8800,
+  "url": "https://umadan.jp/jra/2026-08-15/sapporo/2r",
+  "title": "2026-08-15 札幌2R 2歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8801,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2601010702",
+  "title": "2026-08-15 札幌2R 2歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8802,
+  "url": "https://umadan.jp/jra/2026-08-15/sapporo/5r",
+  "title": "2026-08-15 札幌5R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8803,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2601010705",
+  "title": "2026-08-15 札幌5R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8804,
+  "url": "https://umadan.jp/jra/2026-08-15/sapporo/9r",
+  "title": "2026-08-15 札幌9R コスモス賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 コスモス賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8805,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2601010709",
+  "title": "2026-08-15 札幌9R コスモス賞 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 コスモス賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8806,
+  "url": "https://umadan.jp/jra/2026-08-15/sapporo/12r",
+  "title": "2026-08-15 札幌12R 積丹特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 積丹特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8807,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2601010712",
+  "title": "2026-08-15 札幌12R 積丹特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-08-15 札幌 積丹特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8808,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/14&k_raceNo=11&k_babaCode=27",
+  "title": "2026-08-14 園田11R 摂津盃 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-14 園田 摂津盃",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8809,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/14&k_raceNo=12&k_babaCode=27",
+  "title": "2026-08-14 園田12R 虎のレジェンド！掛布雅之記B2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-14 園田 虎のレジェンド！掛布雅之記B2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8810,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/14&k_raceNo=9&k_babaCode=20",
+  "title": "2026-08-14 大井9R 東京記念トライアル3歳上オープン特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-14 大井 東京記念トライアル3歳上オープン特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8811,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/13&k_raceNo=3&k_babaCode=27",
+  "title": "2026-08-13 園田3R New Beginning 2歳 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-13 園田 New Beginning 2歳",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8812,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/13&k_raceNo=9&k_babaCode=27",
+  "title": "2026-08-13 園田9R B1B2 3歳以上特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-13 園田 B1B2 3歳以上特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8813,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/13&k_raceNo=7&k_babaCode=20",
+  "title": "2026-08-13 大井7R ペルセウス座特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-13 大井 ペルセウス座特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8814,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/13&k_raceNo=9&k_babaCode=20",
+  "title": "2026-08-13 大井9R 黒潮盃3歳選定馬重賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-13 大井 黒潮盃3歳選定馬重賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8815,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/08/13&k_raceNo=5&k_babaCode=36",
+  "title": "2026-08-13 門別5R アタックチャレンジ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-13 門別 アタックチャレンジ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
