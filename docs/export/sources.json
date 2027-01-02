@@ -115168,5 +115168,15 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11518,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603081220260419/BF",
+  "title": "2026-04-19 中山12R サンシャインS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-19 中山 サンシャインS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
