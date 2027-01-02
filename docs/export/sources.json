@@ -114278,5 +114278,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11429,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602101220260524/E0",
+  "title": "2026-05-24 東京12R 丹沢ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-24 東京 丹沢ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11430,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202603101220260524/EF",
+  "title": "2026-05-24 京都12R 4歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-24 京都 4歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11431,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202602101120260524/2B",
+  "title": "2026-05-24 東京11R オークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-24 東京 オークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
