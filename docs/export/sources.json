@@ -92118,5 +92118,185 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9213,
+  "url": "https://umadan.jp/jra/2026-06-28/hakodate/7r",
+  "title": "2026-06-28 函館7R 3歳上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 函館 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9214,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602010607",
+  "title": "2026-06-28 函館7R 3歳上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-28 函館 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9215,
+  "url": "https://umadan.jp/jra/2026-06-28/hakodate/9r",
+  "title": "2026-06-28 函館9R 臥牛山特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 函館 臥牛山特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9216,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602010609",
+  "title": "2026-06-28 函館9R 臥牛山特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-28 函館 臥牛山特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9217,
+  "url": "https://umadan.jp/jra/2026-06-28/fukushima/1r",
+  "title": "2026-06-28 福島1R 障害3歳上未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 福島 障害3歳上未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9218,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2603020201",
+  "title": "2026-06-28 福島1R 障害3歳上未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-28 福島 障害3歳上未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9219,
+  "url": "https://umadan.jp/jra/2026-06-27/hakodate/4r",
+  "title": "2026-06-27 函館4R 3歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9220,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602010504",
+  "title": "2026-06-27 函館4R 3歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9221,
+  "url": "https://umadan.jp/jra/2026-06-27/hakodate/5r",
+  "title": "2026-06-27 函館5R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9222,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602010505",
+  "title": "2026-06-27 函館5R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9223,
+  "url": "https://umadan.jp/jra/2026-06-27/hakodate/11r",
+  "title": "2026-06-27 函館11R 青函ステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 青函ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9224,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2602010511",
+  "title": "2026-06-27 函館11R 青函ステークス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-06-27 函館 青函ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9225,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/28&k_raceNo=5&k_babaCode=10",
+  "title": "2026-06-28 盛岡5R 3歳B1 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 盛岡 3歳B1",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（盛岡k_babaCode=10）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9226,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/28&k_raceNo=3&k_babaCode=19",
+  "title": "2026-06-28 船橋3R 3歳303.5P未満選抜馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 船橋 3歳303.5P未満選抜馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9227,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/28&k_raceNo=10&k_babaCode=22",
+  "title": "2026-06-28 金沢10R 金沢サマーカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 金沢 金沢サマーカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（金沢k_babaCode=22）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9228,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/28&k_raceNo=1&k_babaCode=31",
+  "title": "2026-06-28 高知1R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 高知 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9229,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/28&k_raceNo=10&k_babaCode=31",
+  "title": "2026-06-28 高知10R 菖蒲洞特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-28 高知 菖蒲洞特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9230,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/27&k_raceNo=4&k_babaCode=32",
+  "title": "2026-06-27 佐賀4R 小岱山賞A1・A2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-27 佐賀 小岱山賞A1・A2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
