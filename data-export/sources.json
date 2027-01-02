@@ -105028,5 +105028,245 @@
   "is_primary": 0,
   "captured_at": "2027-01-02",
   "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10504,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/23&k_raceNo=4&k_babaCode=19",
+  "title": "2026-01-23 船橋4R 3歳八 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-23 船橋 3歳八",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10505,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601231914100504",
+  "title": "2026-01-23 船橋4R 3歳八 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-23 船橋 3歳八",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10506,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/23&k_raceNo=11&k_babaCode=19",
+  "title": "2026-01-23 船橋11R 鯛ノ浦特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-23 船橋 鯛ノ浦特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10507,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601231914100511",
+  "title": "2026-01-23 船橋11R 鯛ノ浦特別 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-23 船橋 鯛ノ浦特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10508,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/23&k_raceNo=12&k_babaCode=19",
+  "title": "2026-01-23 船橋12R ガーネット2200B2B3選抜 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-23 船橋 ガーネット2200B2B3選抜",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10509,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601231914100512",
+  "title": "2026-01-23 船橋12R ガーネット2200B2B3選抜 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-23 船橋 ガーネット2200B2B3選抜",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10510,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/22&k_raceNo=10&k_babaCode=28",
+  "title": "2026-01-22 姫路10R JRA交流 書写山特別3歳登録馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-22 姫路 JRA交流 書写山特別3歳登録馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（姫路k_babaCode=28）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10511,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601222826010310",
+  "title": "2026-01-22 姫路10R JRA交流 書写山特別3歳登録馬 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-22 姫路 JRA交流 書写山特別3歳登録馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10512,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/22&k_raceNo=10&k_babaCode=23",
+  "title": "2026-01-22 笠松10R 白銀争覇4歳以上オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-22 笠松 白銀争覇4歳以上オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（笠松k_babaCode=23）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10513,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601222320170310",
+  "title": "2026-01-22 笠松10R 白銀争覇4歳以上オープン 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-22 笠松 白銀争覇4歳以上オープン",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10514,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/22&k_raceNo=11&k_babaCode=19",
+  "title": "2026-01-22 船橋11R 報知グランプリカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-22 船橋 報知グランプリカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10515,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601221914100411",
+  "title": "2026-01-22 船橋11R 報知グランプリカップ 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-22 船橋 報知グランプリカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10516,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/21&k_raceNo=8&k_babaCode=19",
+  "title": "2026-01-21 船橋8R 笑門来福賞B3二 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-21 船橋 笑門来福賞B3二",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10517,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601211914100308",
+  "title": "2026-01-21 船橋8R 笑門来福賞B3二 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-21 船橋 笑門来福賞B3二",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10518,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/20&k_raceNo=6&k_babaCode=19",
+  "title": "2026-01-20 船橋6R インテリパワー・メモリアル 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-20 船橋 インテリパワー・メモリアル",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10519,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601201914100206",
+  "title": "2026-01-20 船橋6R インテリパワー・メモリアル 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-20 船橋 インテリパワー・メモリアル",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10520,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/20&k_raceNo=10&k_babaCode=19",
+  "title": "2026-01-20 船橋10R 船橋の名伯楽記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-20 船橋 船橋の名伯楽記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10521,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601201914100210",
+  "title": "2026-01-20 船橋10R 船橋の名伯楽記念 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-20 船橋 船橋の名伯楽記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10522,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/20&k_raceNo=11&k_babaCode=19",
+  "title": "2026-01-20 船橋11R 白富士特別Ｂ１二Ｂ２一 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-20 船橋 白富士特別Ｂ１二Ｂ２一",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10523,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601201914100211",
+  "title": "2026-01-20 船橋11R 白富士特別Ｂ１二Ｂ２一 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-20 船橋 白富士特別Ｂ１二Ｂ２一",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10524,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/20&k_raceNo=7&k_babaCode=31",
+  "title": "2026-01-20 高知7R Ｂ－２ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-20 高知 Ｂ－２",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10525,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601203129140207",
+  "title": "2026-01-20 高知7R Ｂ－２ 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-20 高知 Ｂ－２",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
+ },
+ {
+  "source_id": 10526,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/01/19&k_raceNo=12&k_babaCode=24",
+  "title": "2026-01-19 名古屋12R ガーネット特別Ａ１ａ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-19 名古屋 ガーネット特別Ａ１ａ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種の出典。公式成績表の単勝オッズ欄は空欄のため、最終単勝オッズは楽天競馬で補完し公式人気と全頭一致を確認した。"
+ },
+ {
+  "source_id": 10527,
+  "url": "https://keiba.rakuten.co.jp/race_card/list/RACEID/202601192433210512",
+  "title": "2026-01-19 名古屋12R ガーネット特別Ａ１ａ 最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-01-19 名古屋 ガーネット特別Ａ１ａ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "楽天競馬出馬表の単勝オッズ。公式成績表の人気と全頭一致し、勝ち馬オッズ×100＝単勝払戻を確認した。二次情報として記録。"
  }
 ]
