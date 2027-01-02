@@ -111108,5 +111108,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11112,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604091220260927/AA",
+  "title": "2026-09-27 中山12R 外房S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-27 中山 外房S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11113,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604091220260927/88",
+  "title": "2026-09-27 阪神12R 3歳以上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-27 阪神 3歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11114,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604091120260927/F5",
+  "title": "2026-09-27 中山11R スプリンターズS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-27 中山 スプリンターズS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11115,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604091020260927/40",
+  "title": "2026-09-27 中山10R 茨城新聞杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-27 中山 茨城新聞杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11116,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604091020260927/1E",
+  "title": "2026-09-27 阪神10R 堺ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-27 阪神 堺ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11117,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604090920260927/4B",
+  "title": "2026-09-27 中山9R サフラン賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-27 中山 サフラン賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11118,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604090820260927/74",
+  "title": "2026-09-27 阪神8R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-09-27 阪神 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
