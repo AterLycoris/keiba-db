@@ -101338,5 +101338,165 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（笠松k_babaCode=23）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10135,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606020207",
+  "title": "2026-03-01 中山7R 3歳1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 中山 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10136,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606020207",
+  "title": "2026-03-01 中山7R 3歳1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-01 中山 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10137,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606020209",
+  "title": "2026-03-01 中山9R 富里特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 中山 富里特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10138,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606020209",
+  "title": "2026-03-01 中山9R 富里特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-01 中山 富里特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10139,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2606020211",
+  "title": "2026-03-01 中山11R 中山記念 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 中山 中山記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10140,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606020211",
+  "title": "2026-03-01 中山11R 中山記念 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-01 中山 中山記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10141,
+  "url": "https://sports.yahoo.co.jp/keiba/race/result/2610011211",
+  "title": "2026-03-01 小倉11R 関門橋S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 小倉 関門橋S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ結果・払戻表。払戻全券種の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10142,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2610011211",
+  "title": "2026-03-01 小倉11R 関門橋S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-01 小倉 関門橋S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANは当該日ページが404のため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10143,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/05&k_raceNo=11&k_babaCode=21",
+  "title": "2026-03-05 川崎11R 椿賞３歳１オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-05 川崎 椿賞３歳１オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10144,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/04&k_raceNo=8&k_babaCode=21",
+  "title": "2026-03-04 川崎8R J交マーチフラワー賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-04 川崎 J交マーチフラワー賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10145,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/04&k_raceNo=9&k_babaCode=21",
+  "title": "2026-03-04 川崎9R 千変万化賞B3選定馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-04 川崎 千変万化賞B3選定馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10146,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/04&k_raceNo=11&k_babaCode=21",
+  "title": "2026-03-04 川崎11R スプリングヒロインカップＡ１下 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-04 川崎 スプリングヒロインカップＡ１下",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10147,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/03&k_raceNo=6&k_babaCode=23",
+  "title": "2026-03-03 笠松6R Ｂ３組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-03 笠松 Ｂ３組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（笠松k_babaCode=23）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10148,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/02&k_raceNo=6&k_babaCode=21",
+  "title": "2026-03-02 川崎6R 花天月地賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-02 川崎 花天月地賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10149,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/02&k_raceNo=11&k_babaCode=21",
+  "title": "2026-03-02 川崎11R 日吉OP 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-02 川崎 日吉OP",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10150,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/01&k_raceNo=6&k_babaCode=32",
+  "title": "2026-03-01 佐賀6R 鏡山特別オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-01 佐賀 鏡山特別オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
