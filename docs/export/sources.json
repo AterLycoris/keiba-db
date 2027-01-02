@@ -117408,5 +117408,35 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11742,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202601010920260131/EA",
+  "title": "2026-01-31 東京9R 白嶺ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-31 東京 白嶺ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11743,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602010420260131/70",
+  "title": "2026-01-31 京都4R 3歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-31 京都 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11744,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202602011220260131/58",
+  "title": "2026-01-31 京都12R 4歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-31 京都 4歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
