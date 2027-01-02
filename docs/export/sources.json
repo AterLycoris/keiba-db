@@ -109608,5 +109608,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10962,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605081120261129/01",
+  "title": "2026-11-29 京都11R オータムリーフステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-29 京都 オータムリーフステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10963,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605080320261129/19",
+  "title": "2026-11-29 京都3R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-29 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10964,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605071020261128/1C",
+  "title": "2026-11-28 京都10R 東山S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-28 京都 東山S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10965,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605070920261128/27",
+  "title": "2026-11-28 京都9R 栂尾特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-28 京都 栂尾特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10966,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202605070720261128/DF",
+  "title": "2026-11-28 東京7R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-28 東京 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10967,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605070520261128/53",
+  "title": "2026-11-28 京都5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-28 京都 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10968,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202605070120261128/7F",
+  "title": "2026-11-28 京都1R 2歳未勝利（ダート1400m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-28 京都 2歳未勝利（ダート1400m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
