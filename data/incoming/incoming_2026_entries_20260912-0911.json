@@ -1,0 +1,217 @@
+{
+ "entries": [
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "高知",
+   "race_name": "Ｂ－２",
+   "horse_name": "カルテメトレス",
+   "bracket": 4,
+   "horse_number": 4,
+   "jockey": "赤岡修次",
+   "weight_kg": 55.0,
+   "body_weight_kg": 472,
+   "body_weight_diff": 8,
+   "popularity": 2,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/12&k_raceNo=10&k_babaCode=31"
+  },
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "中山",
+   "race_name": "2歳新馬",
+   "horse_name": "サトノハクマイ",
+   "bracket": 7,
+   "horse_number": 8,
+   "jockey": "斎藤新",
+   "weight_kg": 55.0,
+   "body_weight_kg": 454,
+   "body_weight_diff": null,
+   "popularity": 1,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604030520260912/BA"
+  }
+ ],
+ "results": [
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "中山",
+   "race_name": "ラジオ日本賞",
+   "horse_name": "ジョーローリット",
+   "finish": 2,
+   "time_text": "1:09.2",
+   "margin_text": "1 1/4",
+   "last3f": 36.1,
+   "passing_text": "1-1",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604031120260912/38"
+  },
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "中山",
+   "race_name": "ラジオ日本賞",
+   "horse_name": "ブレーザー",
+   "finish": 6,
+   "time_text": "1:09.4",
+   "margin_text": "1",
+   "last3f": 35.7,
+   "passing_text": "8-8",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604031120260912/38"
+  },
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "阪神",
+   "race_name": "竹田城S",
+   "horse_name": "パシアンジャン",
+   "finish": 1,
+   "time_text": "1:51.3",
+   "margin_text": null,
+   "last3f": 36.8,
+   "passing_text": "1-1-1-1",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604031020260912/61"
+  },
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "高知",
+   "race_name": "Ｂ－２",
+   "horse_name": "カルテメトレス",
+   "finish": 1,
+   "time_text": "1:44.6",
+   "margin_text": null,
+   "last3f": 40.2,
+   "passing_text": "5-3-3-1",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/12&k_raceNo=10&k_babaCode=31"
+  },
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "阪神",
+   "race_name": "瀬戸内海特別",
+   "horse_name": "プレセピオ",
+   "finish": 8,
+   "time_text": "1:21.1",
+   "margin_text": "アタマ",
+   "last3f": 34.3,
+   "passing_text": "8-9",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030920260912/6C"
+  },
+  {
+   "race_date": "2026-09-12",
+   "racecourse": "阪神",
+   "race_name": "障害3歳以上未勝利",
+   "horse_name": "ホルトバージ",
+   "finish": 6,
+   "time_text": "3:33.2",
+   "margin_text": "大差",
+   "last3f": 14.4,
+   "passing_text": "6-6-6-6",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030120260912/C4"
+  },
+  {
+   "race_date": "2026-09-11",
+   "racecourse": "園田",
+   "race_name": "TEL杯",
+   "horse_name": "シアージスト",
+   "finish": 3,
+   "time_text": "1:20.4",
+   "margin_text": "5",
+   "last3f": 38.7,
+   "passing_text": "1-1-1-1",
+   "note": null,
+   "verified_at": "2027-01-02",
+   "source_url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/09/11&k_raceNo=11&k_babaCode=27"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604031120260912/38",
+   "title": "2026-09-12 中山11R ラジオ日本賞 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 中山 ラジオ日本賞",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604031020260912/83",
+   "title": "2026-09-12 中山10R レインボーS 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 中山 レインボーS",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604031020260912/61",
+   "title": "2026-09-12 阪神10R 竹田城S 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 阪神 竹田城S",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030920260912/6C",
+   "title": "2026-09-12 阪神9R 瀬戸内海特別 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 阪神 瀬戸内海特別",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030820260912/B7",
+   "title": "2026-09-12 阪神8R 3歳上1勝クラス 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 阪神 3歳上1勝クラス",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202604030520260912/BA",
+   "title": "2026-09-12 中山5R 2歳新馬 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 中山 2歳新馬",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030520260912/98",
+   "title": "2026-09-12 阪神5R 2歳新馬 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 阪神 2歳新馬",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030220260912/79",
+   "title": "2026-09-12 阪神2R 2歳未勝利 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 阪神 2歳未勝利",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  },
+  {
+   "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202604030120260912/C4",
+   "title": "2026-09-12 阪神1R 障害3歳以上未勝利 競走成績・払戻",
+   "target_type": "race",
+   "target_ref": "2026-09-12 阪神 障害3歳以上未勝利",
+   "is_primary": 1,
+   "captured_at": "2027-01-02",
+   "note": "JRA公式競走成績。entries/results null補充の出典。"
+  }
+ ]
+}
