@@ -115278,5 +115278,45 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11529,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603071120260418/DA",
+  "title": "2026-04-18 中山11R 中山グランドジャンプ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-18 中山 中山グランドジャンプ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11530,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202601030920260418/24",
+  "title": "2026-04-18 福島9R ひめさゆり賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-18 福島 ひめさゆり賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11531,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602070620260418/BE",
+  "title": "2026-04-18 阪神6R 3歳1勝クラス（ダート1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-18 阪神 3歳1勝クラス（ダート1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11532,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602070420260418/54",
+  "title": "2026-04-18 阪神4R 3歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-18 阪神 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
