@@ -80728,5 +80728,205 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8074,
+  "url": "https://umadan.jp/jra/2026-11-01/kyoto/4r",
+  "title": "2026-11-01 京都4R 障害3歳上未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 障害3歳上未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8075,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608041104",
+  "title": "2026-11-01 京都4R 障害3歳上未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 障害3歳上未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8076,
+  "url": "https://umadan.jp/jra/2026-11-01/kyoto/8r",
+  "title": "2026-11-01 京都8R 3歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 3歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8077,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608041108",
+  "title": "2026-11-01 京都8R 3歳以上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 3歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8078,
+  "url": "https://umadan.jp/jra/2026-11-01/kyoto/9r",
+  "title": "2026-11-01 京都9R 愛宕特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 愛宕特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8079,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608041109",
+  "title": "2026-11-01 京都9R 愛宕特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 愛宕特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8080,
+  "url": "https://umadan.jp/jra/2026-11-01/kyoto/10r",
+  "title": "2026-11-01 京都10R 古都S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 古都S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8081,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608041110",
+  "title": "2026-11-01 京都10R 古都S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 古都S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8082,
+  "url": "https://umadan.jp/jra/2026-11-01/kyoto/11r",
+  "title": "2026-11-01 京都11R まほろばS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 まほろばS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8083,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2608041111",
+  "title": "2026-11-01 京都11R まほろばS 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 京都 まほろばS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8084,
+  "url": "https://umadan.jp/jra/2026-11-01/tokyo/5r",
+  "title": "2026-11-01 東京5R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 東京 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8085,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605041105",
+  "title": "2026-11-01 東京5R 2歳新馬 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 東京 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8086,
+  "url": "https://umadan.jp/jra/2026-11-01/tokyo/9r",
+  "title": "2026-11-01 東京9R 紅葉S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 東京 紅葉S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8087,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605041109",
+  "title": "2026-11-01 東京9R 紅葉S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 東京 紅葉S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8088,
+  "url": "https://umadan.jp/jra/2026-11-01/tokyo/12r",
+  "title": "2026-11-01 東京12R 清里特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 東京 清里特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8089,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605041112",
+  "title": "2026-11-01 東京12R 清里特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-01 東京 清里特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 8090,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/02&k_raceNo=12&k_babaCode=10",
+  "title": "2026-11-02 盛岡12R ひいらぎ賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-02 盛岡 ひいらぎ賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8091,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/01&k_raceNo=7&k_babaCode=32",
+  "title": "2026-11-01 佐賀7R 九州大賞典オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 佐賀 九州大賞典オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8092,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/01&k_raceNo=11&k_babaCode=32",
+  "title": "2026-11-01 佐賀11R SAGAリベンジャーズ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 佐賀 SAGAリベンジャーズ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 8093,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/01&k_raceNo=11&k_babaCode=10",
+  "title": "2026-11-01 盛岡11R B1 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-01 盛岡 B1",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
