@@ -110708,5 +110708,65 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11072,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604051020261012/E4",
+  "title": "2026-10-12 東京10R 昇仙峡S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-12 東京 昇仙峡S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11073,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604050920261012/CD",
+  "title": "2026-10-12 京都9R 蹴上特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-12 京都 蹴上特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11074,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604050920261012/EF",
+  "title": "2026-10-12 東京9R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-12 東京 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11075,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604050820261012/3A",
+  "title": "2026-10-12 東京8R プラタナス賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-12 東京 プラタナス賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11076,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202604050420261012/44",
+  "title": "2026-10-12 京都4R 2歳新馬（ダート1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-12 京都 2歳新馬（ダート1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11077,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202604050420261012/66",
+  "title": "2026-10-12 東京4R 障害3歳以上未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-10-12 東京 障害3歳以上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
