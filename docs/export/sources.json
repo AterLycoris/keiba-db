@@ -113118,5 +113118,105 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11313,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202602060520260712/DD",
+  "title": "2026-07-12 福島5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-12 福島 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11314,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602060720260712/92",
+  "title": "2026-07-12 小倉7R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-12 小倉 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11315,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601091120260711/7C",
+  "title": "2026-07-11 函館11R 五稜郭ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 函館 五稜郭ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11316,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202602050920260711/81",
+  "title": "2026-07-11 福島9R 信夫山特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 福島 信夫山特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11317,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602050920260711/CC",
+  "title": "2026-07-11 小倉9R 英彦山特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 小倉 英彦山特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11318,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601090920260711/D2",
+  "title": "2026-07-11 函館9R 北斗特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 函館 北斗特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11319,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1002202601090720260711/68",
+  "title": "2026-07-11 函館7R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 函館 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11320,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202602050320260711/43",
+  "title": "2026-07-11 福島3R 2歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 福島 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11321,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1010202602050120260711/24",
+  "title": "2026-07-11 小倉1R 2歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 小倉 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11322,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1003202602050720260711/17",
+  "title": "2026-07-11 福島7R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-07-11 福島 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
