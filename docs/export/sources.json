@@ -108648,5 +108648,125 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10866,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/12&k_raceNo=11&k_babaCode=24",
+  "title": "2026-03-12 名古屋11R 若草賞土古記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-12 名古屋 若草賞土古記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10867,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/12&k_raceNo=11&k_babaCode=28",
+  "title": "2026-03-12 姫路11R 白鷺賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-12 姫路 白鷺賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（姫路k_babaCode=28）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10868,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/12&k_raceNo=11&k_babaCode=19",
+  "title": "2026-03-12 船橋11R J認ネクストスター東日本3歳 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-12 船橋 J認ネクストスター東日本3歳",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10869,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/10&k_raceNo=11&k_babaCode=20",
+  "title": "2026-03-10 大井11R フジノウェーブ記念4上オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-10 大井 フジノウェーブ記念4上オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10870,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/09&k_raceNo=11&k_babaCode=20",
+  "title": "2026-03-09 大井11R スターバーストカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-09 大井 スターバーストカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（大井k_babaCode=20）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10871,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/08&k_raceNo=4&k_babaCode=31",
+  "title": "2026-03-08 高知4R 土佐春花賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 高知 土佐春花賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10872,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/26&k_raceNo=11&k_babaCode=24",
+  "title": "2026-02-26 名古屋11R スプリングカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-26 名古屋 スプリングカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10873,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/26&k_raceNo=11&k_babaCode=28",
+  "title": "2026-02-26 姫路11R 兵庫若駒賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-26 姫路 兵庫若駒賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（姫路k_babaCode=28）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10874,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/25&k_raceNo=11&k_babaCode=18",
+  "title": "2026-02-25 浦和11R ユングフラウ賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-25 浦和 ユングフラウ賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（浦和k_babaCode=18）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10875,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/22&k_raceNo=4&k_babaCode=31",
+  "title": "2026-02-22 高知4R レジーナディンヴェルノ賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-22 高知 レジーナディンヴェルノ賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（高知k_babaCode=31）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10876,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/19&k_raceNo=11&k_babaCode=28",
+  "title": "2026-02-19 姫路11R 兵庫ユースカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-19 姫路 兵庫ユースカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（姫路k_babaCode=28）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10877,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/02/19&k_raceNo=11&k_babaCode=23",
+  "title": "2026-02-19 笠松11R ブルーリボンマイル 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-02-19 笠松 ブルーリボンマイル",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（笠松k_babaCode=23）。race_profiles分析（出典のある事実のみ）の出典。"
  }
 ]
