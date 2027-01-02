@@ -1,0 +1,20 @@
+{
+  "payouts": [
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "単勝", "combination": "15", "payout_yen": 3200, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "複勝", "combination": "15", "payout_yen": 600, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "複勝", "combination": "13", "payout_yen": 160, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "複勝", "combination": "11", "payout_yen": 380, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "枠連", "combination": "7-8", "payout_yen": 3670, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "馬連", "combination": "13-15", "payout_yen": 5090, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "馬単", "combination": "15-13", "payout_yen": 15480, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "ワイド", "combination": "13-15", "payout_yen": 1500, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "ワイド", "combination": "11-15", "payout_yen": 3930, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "ワイド", "combination": "11-13", "payout_yen": 830, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "三連複", "combination": "11-13-15", "payout_yen": 14010, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"},
+    {"race_date": "2026-12-27", "racecourse": "中山", "race_name": "2026ファイナルステークス", "bet_type": "三連単", "combination": "15-13-11", "payout_yen": 130110, "source_url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "verified_at": "2027-01-02"}
+  ],
+  "sources": [
+    {"url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44", "title": "JRA レース結果 2026年12月27日 中山12R 2026ファイナルステークス", "target_type": "race", "target_ref": "2026-12-27 中山 2026ファイナルステークス", "is_primary": 1, "captured_at": "2027-01-02", "note": "着順・条件の一次情報。払戻額は馬券のミカタ掲載値と照合。"},
+    {"url": "https://www.baken.co.jp/race/202612270612/result.html", "title": "馬券のミカタ 2026ファイナルステークス 結果・払戻", "target_type": "race", "target_ref": "2026-12-27 中山 2026ファイナルステークス", "is_primary": 0, "captured_at": "2027-01-02", "note": "払戻額の照合用。"}
+  ]
+}

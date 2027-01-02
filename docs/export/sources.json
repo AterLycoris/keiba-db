@@ -76378,5 +76378,955 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7639,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605081220261227/44",
+  "title": "JRA レース結果 2026年12月27日 中山12R 2026ファイナルステークス",
+  "target_type": "race",
+  "target_ref": "2026-12-27 中山 2026ファイナルステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "着順・条件の一次情報。払戻額は馬券のミカタ掲載値と照合。"
+ },
+ {
+  "source_id": 7640,
+  "url": "https://www.baken.co.jp/race/202612270612/result.html",
+  "title": "馬券のミカタ 2026ファイナルステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 中山 2026ファイナルステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻額の照合用。"
+ },
+ {
+  "source_id": 7641,
+  "url": "https://regimag.jp/nar/list/?id=244212",
+  "title": "2026-12-30 園田 有馬温泉記念 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-30 園田 有馬温泉記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（上位着順分）の出典。公式でない場合は二次情報として記録。"
+ },
+ {
+  "source_id": 7642,
+  "url": "https://local.race.sanspo.com/?content=result&device=pc&race_id=202612302010",
+  "title": "2026-12-30 大井 東京シンデレラマイル 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-30 大井 東京シンデレラマイル",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（上位着順分）の出典。公式でない場合は二次情報として記録。"
+ },
+ {
+  "source_id": 7643,
+  "url": "https://api.sp.oddspark.com/keiba/SpRaceResultInfo.do?kaisaiBi=20261229&joCd=51&raceNo=11&direct-sp",
+  "title": "2026-12-29 園田 オッズパークウインターカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-29 園田 オッズパークウインターカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（上位着順分）の出典。公式でない場合は二次情報として記録。"
+ },
+ {
+  "source_id": 7644,
+  "url": "https://local.race.sanspo.com/?content=result&device=pc&race_id=202612292710",
+  "title": "2026-12-29 園田 丘みどり来場記念 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-29 園田 丘みどり来場記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（上位着順分）の出典。公式でない場合は二次情報として記録。"
+ },
+ {
+  "source_id": 7645,
+  "url": "https://local.race.sanspo.com/?content=result&device=pc&race_id=202612292007",
+  "title": "2026-12-29 大井 仙台坂賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-29 大井 仙台坂賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（上位着順分）の出典。公式でない場合は二次情報として記録。"
+ },
+ {
+  "source_id": 7646,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/28&k_raceNo=8&k_babaCode=20",
+  "title": "2026-12-28 大井 オープス中郷賞B1一選抜特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-28 大井 オープス中郷賞B1一選抜特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（上位着順分）の出典。公式でない場合は二次情報として記録。"
+ },
+ {
+  "source_id": 7647,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/28&k_raceNo=6&k_babaCode=23",
+  "title": "2026-12-28 笠松 年の瀬特別Ａ５ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-28 笠松 年の瀬特別Ａ５",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（上位着順分）の出典。公式でない場合は二次情報として記録。"
+ },
+ {
+  "source_id": 7648,
+  "url": "https://umatoku.hochi.co.jp/nar/race/2026-12-30_27_11/result",
+  "title": "馬トク 2026-12-30 園田11R 有馬温泉記念 結果",
+  "target_type": "race",
+  "target_ref": "2026-12-30 園田 有馬温泉記念",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻額の照合用。"
+ },
+ {
+  "source_id": 7649,
+  "url": "https://local.race.sanspo.com/?content=result&device=pc&race_id=202612292711",
+  "title": "サンスポZBAT 2026-12-29 園田11R オッズパークウインターカップ 結果",
+  "target_type": "race",
+  "target_ref": "2026-12-29 園田 オッズパークウインターカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻額の照合用。"
+ },
+ {
+  "source_id": 7650,
+  "url": "https://regimag.jp/nar/list/?id=243883",
+  "title": "レジまぐ 2026-12-28 笠松6R 年の瀬特別Ａ５ 結果",
+  "target_type": "race",
+  "target_ref": "2026-12-28 笠松 年の瀬特別Ａ５",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "ワイド払戻額の照合用。"
+ },
+ {
+  "source_id": 7651,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/27&k_raceNo=11&k_babaCode=11",
+  "title": "2026-12-27 水沢 B1 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 水沢 B1",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7652,
+  "url": "https://umadan.jp/jra/2026-12-27/hanshin/11r",
+  "title": "2026-12-27 阪神 ギャラクシーS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 ギャラクシーS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7653,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605081120261227/4C",
+  "title": "2026-12-27 阪神 ギャラクシーS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 ギャラクシーS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7654,
+  "url": "https://regimag.jp/horse_racing/list/?id=243060",
+  "title": "2026-12-27 阪神 ギャラクシーS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 ギャラクシーS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7655,
+  "url": "https://umadan.jp/jra/2026-12-27/hanshin/10r",
+  "title": "2026-12-27 阪神 サンクフルS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 サンクフルS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7656,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605081020261227/B8",
+  "title": "2026-12-27 阪神 サンクフルS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 サンクフルS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7657,
+  "url": "https://umadan.jp/jra/2026-12-27/hanshin/9r",
+  "title": "2026-12-27 阪神 フォーチュンカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 フォーチュンカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7658,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605080920261227/A2",
+  "title": "2026-12-27 阪神 フォーチュンカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 フォーチュンカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7659,
+  "url": "https://shimancyukeiba.com/2026-12-27-hanshin-9r-fortune-cup/",
+  "title": "2026-12-27 阪神 フォーチュンカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 フォーチュンカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7660,
+  "url": "https://umadan.jp/jra/2026-12-27/hanshin/8r",
+  "title": "2026-12-27 阪神 3歳上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 3歳上2勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7661,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605080820261227/0E",
+  "title": "2026-12-27 阪神 3歳上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7662,
+  "url": "https://abumi.net/np/20261227/2026122709050808",
+  "title": "2026-12-27 阪神 3歳上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 3歳上2勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7663,
+  "url": "https://umadan.jp/jra/2026-12-27/nakayama/8r",
+  "title": "2026-12-27 中山 ハッピーエンドカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 中山 ハッピーエンドカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7664,
+  "url": "https://abumi.net/np/20261227/2026122706050808",
+  "title": "2026-12-27 中山 ハッピーエンドカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 中山 ハッピーエンドカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7665,
+  "url": "https://shimancyukeiba.com/2026-12-27-nakayama-8r-happy-end-cup/",
+  "title": "2026-12-27 中山 ハッピーエンドカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 中山 ハッピーエンドカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7666,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/27&k_raceNo=6&k_babaCode=32",
+  "title": "2026-12-27 佐賀 中島記念 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 佐賀 中島記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7667,
+  "url": "https://app.jra.jp/JRADB/accessS.html?CNAME=sw01sde0109202605080520261227/7C",
+  "title": "2026-12-27 阪神 障害3歳以上未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 障害3歳以上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7668,
+  "url": "https://umadan.jp/jra/2026-12-27/hanshin/5r",
+  "title": "2026-12-27 阪神 障害3歳以上未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 阪神 障害3歳以上未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7669,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/27&k_raceNo=4&k_babaCode=32",
+  "title": "2026-12-27 佐賀 オッズパーク杯Ｂ－５組 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 佐賀 オッズパーク杯Ｂ－５組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7670,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/27&k_raceNo=9&k_babaCode=22",
+  "title": "2026-12-27 金沢 金沢ファンセレクトC2026 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-27 金沢 金沢ファンセレクトC2026",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7671,
+  "url": "https://umadan.jp/jra/2026-12-26/nakayama/12r",
+  "title": "2026-12-26 中山 グレイトフルS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 中山 グレイトフルS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7672,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605071220261226/F3",
+  "title": "2026-12-26 中山 グレイトフルS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 中山 グレイトフルS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7673,
+  "url": "https://regimag.jp/horse_racing/list/?id=243036",
+  "title": "2026-12-26 阪神 阪神カップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 阪神カップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7674,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605071120261226/1C",
+  "title": "2026-12-26 阪神 阪神カップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 阪神カップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7675,
+  "url": "https://umadan.jp/jra/2026-12-26/hanshin/11r",
+  "title": "2026-12-26 阪神 阪神カップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 阪神カップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7676,
+  "url": "https://umadan.jp/jra/2026-12-26/hanshin/10r",
+  "title": "2026-12-26 阪神 摩耶S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 摩耶S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7677,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605071020261226/88",
+  "title": "2026-12-26 阪神 摩耶S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 摩耶S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7678,
+  "url": "https://regimag.jp/bo/book_view/detail/book/44109/chapter/7799436/",
+  "title": "2026-12-26 阪神 摩耶S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 摩耶S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7679,
+  "url": "https://regimag.jp/bo/book_view/detail/book/44109/chapter/7799436/",
+  "title": "2026-12-26 阪神 3歳上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 3歳上2勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7680,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070920261226/93",
+  "title": "2026-12-26 阪神 3歳上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 阪神 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7681,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/26&k_raceNo=11&k_babaCode=32",
+  "title": "2026-12-26 佐賀 ガーデンシクラメン賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 佐賀 ガーデンシクラメン賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7682,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/26&k_raceNo=10&k_babaCode=32",
+  "title": "2026-12-26 佐賀 ツワブキ賞Ａ１・Ａ２ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 佐賀 ツワブキ賞Ａ１・Ａ２",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7683,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/26&k_raceNo=5&k_babaCode=32",
+  "title": "2026-12-26 佐賀 有明海特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 佐賀 有明海特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7684,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/26&k_raceNo=5&k_babaCode=31",
+  "title": "2026-12-26 高知 金の鞍賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-26 高知 金の鞍賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "払戻全券種と確認できた最終単勝オッズ（既存分を除く上位着順分）の出典。公式でない場合は二次情報として記録し、可能な範囲で照合した。"
+ },
+ {
+  "source_id": 7685,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/25&k_raceNo=11&k_babaCode=20",
+  "title": "2026-12-25 大井11R 檜坂賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-25 大井 檜坂賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7686,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/25&k_raceNo=10&k_babaCode=20",
+  "title": "2026-12-25 大井10R KRAトロフィー競走 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-25 大井 KRAトロフィー競走",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7687,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=11&k_babaCode=18",
+  "title": "2026-12-24 浦和11R クリスマスイヴ特別A2下 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-24 浦和 クリスマスイヴ特別A2下",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7688,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=10&k_babaCode=20",
+  "title": "2026-12-24 大井10R 金盃トライアル 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-24 大井 金盃トライアル",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7689,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/24&k_raceNo=5&k_babaCode=27",
+  "title": "2026-12-24 園田5R 芦毛だよ！ホワイトクリスマス記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-24 園田 芦毛だよ！ホワイトクリスマス記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7690,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/23&k_raceNo=11&k_babaCode=18",
+  "title": "2026-12-23 浦和11R ゴールドカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-23 浦和 ゴールドカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7691,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/23&k_raceNo=9&k_babaCode=24",
+  "title": "2026-12-23 名古屋9R 大賞典前座昇竜戦Ａ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-23 名古屋 大賞典前座昇竜戦Ａ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7692,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/23&k_raceNo=5&k_babaCode=18",
+  "title": "2026-12-23 浦和5R C2七八 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-23 浦和 C2七八",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7693,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/22&k_raceNo=12&k_babaCode=27",
+  "title": "2026-12-22 園田12R シンビジウム賞C1 3歳以上特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-22 園田 シンビジウム賞C1 3歳以上特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7694,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/22&k_raceNo=10&k_babaCode=18",
+  "title": "2026-12-22 浦和10R 師走特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-22 浦和 師走特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7695,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/22&k_raceNo=12&k_babaCode=18",
+  "title": "2026-12-22 浦和12R 冬の星特別Ｂ２Ｂ３ア選抜馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-22 浦和 冬の星特別Ｂ２Ｂ３ア選抜馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7696,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/21&k_raceNo=11&k_babaCode=11",
+  "title": "2026-12-21 水沢11R 冬至特別A三組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-21 水沢 冬至特別A三組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7697,
+  "url": "https://umadan.jp/jra/2026-12-20/nakayama/11r",
+  "title": "2026-12-20 中山11R ディセンバーS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 ディセンバーS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7698,
+  "url": "https://umadan.jp/jra/2026-12-20/hanshin/10r",
+  "title": "2026-12-20 阪神10R ベテルギウスS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 ベテルギウスS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7699,
+  "url": "https://umadan.jp/jra/2026-12-20/chukyo/11r",
+  "title": "2026-12-20 中京11R コールドムーンステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中京 コールドムーンステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7700,
+  "url": "https://umadan.jp/jra/2026-12-20/nakayama/10r",
+  "title": "2026-12-20 中山10R 北総S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 北総S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7701,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/20&k_raceNo=12&k_babaCode=11",
+  "title": "2026-12-20 水沢12R 白鳥特別Ａ一組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 水沢 白鳥特別Ａ一組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7702,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/20&k_raceNo=4&k_babaCode=31",
+  "title": "2026-12-20 高知4R えひめまどんな特別Ｃ３－１４ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 高知 えひめまどんな特別Ｃ３－１４",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7703,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/20&k_raceNo=5&k_babaCode=31",
+  "title": "2026-12-20 高知5R 12/24は兵庫GT特別A-2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 高知 12/24は兵庫GT特別A-2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7704,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/20&k_raceNo=6&k_babaCode=31",
+  "title": "2026-12-20 高知6R 鏡川特別３歳以上Ｂ級以下 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 高知 鏡川特別３歳以上Ｂ級以下",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7705,
+  "url": "https://umadan.jp/jra/2026-12-20/chukyo/7r",
+  "title": "2026-12-20 中京7R 3歳上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中京 3歳上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7706,
+  "url": "https://umadan.jp/jra/2026-12-20/chukyo/9r",
+  "title": "2026-12-20 中京9R 寒椿賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中京 寒椿賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7707,
+  "url": "https://umadan.jp/jra/2026-12-20/chukyo/12r",
+  "title": "2026-12-20 中京12R 尾張特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中京 尾張特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7708,
+  "url": "https://umadan.jp/jra/2026-12-20/nakayama/4r",
+  "title": "2026-12-20 中山4R 障害3歳上未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 障害3歳上未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7709,
+  "url": "https://umadan.jp/jra/2026-12-20/nakayama/5r",
+  "title": "2026-12-20 中山5R 2歳新馬 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 2歳新馬",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7710,
+  "url": "https://umadan.jp/jra/2026-12-20/nakayama/9r",
+  "title": "2026-12-20 中山9R チバテレ杯 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 チバテレ杯",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7711,
+  "url": "https://umadan.jp/jra/2026-12-20/nakayama/12r",
+  "title": "2026-12-20 中山12R 3歳上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 3歳上2勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7712,
+  "url": "https://umadan.jp/jra/2026-12-20/hanshin/3r",
+  "title": "2026-12-20 阪神3R 2歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7713,
+  "url": "https://umadan.jp/jra/2026-12-20/hanshin/8r",
+  "title": "2026-12-20 阪神8R 3歳以上2勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 3歳以上2勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7714,
+  "url": "https://umadan.jp/jra/2026-12-20/hanshin/12r",
+  "title": "2026-12-20 阪神12R 六甲アイランドS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 六甲アイランドS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7715,
+  "url": "https://umadan.jp/jra/2026-12-19/nakayama/11r",
+  "title": "2026-12-19 中山11R ターコイズS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中山 ターコイズS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7716,
+  "url": "https://umadan.jp/jra/2026-12-19/hanshin/11r",
+  "title": "2026-12-19 阪神11R タンザナイトS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 阪神 タンザナイトS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7717,
+  "url": "https://umadan.jp/jra/2026-12-19/chukyo/11r",
+  "title": "2026-12-19 中京11R 尾頭橋ステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中京 尾頭橋ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7718,
+  "url": "https://umadan.jp/jra/2026-12-19/hanshin/10r",
+  "title": "2026-12-19 阪神10R 境港特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 阪神 境港特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7719,
+  "url": "https://umadan.jp/jra/2026-12-19/chukyo/8r",
+  "title": "2026-12-19 中京8R ヤングJSFR中京1 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中京 ヤングJSFR中京1",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7720,
+  "url": "https://umadan.jp/jra/2026-12-19/nakayama/2r",
+  "title": "2026-12-19 中山2R 2歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中山 2歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7721,
+  "url": "https://umadan.jp/jra/2026-12-19/nakayama/9r",
+  "title": "2026-12-19 中山9R ひいらぎ賞 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中山 ひいらぎ賞",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7722,
+  "url": "https://umadan.jp/jra/2026-12-19/nakayama/10r",
+  "title": "2026-12-19 中山10R 香取特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中山 香取特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7723,
+  "url": "https://umadan.jp/jra/2026-12-19/hanshin/9r",
+  "title": "2026-12-19 阪神9R ポインセチアS 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 阪神 ポインセチアS",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。二次情報として記録。"
+ },
+ {
+  "source_id": 7724,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/19&k_raceNo=2&k_babaCode=32",
+  "title": "2026-12-19 佐賀2R 2歳-2組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 佐賀 2歳-2組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7725,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/19&k_raceNo=10&k_babaCode=31",
+  "title": "2026-12-19 高知10R B-3 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 高知 B-3",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7726,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/19&k_raceNo=11&k_babaCode=31",
+  "title": "2026-12-19 高知11R ヤマガラ特別B-2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 高知 ヤマガラ特別B-2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7727,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/18&k_raceNo=9&k_babaCode=21",
+  "title": "2026-12-18 川崎9R 今まで応援ありがとうございました！賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-18 川崎 今まで応援ありがとうございました！賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7728,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/14&k_raceNo=12&k_babaCode=21",
+  "title": "2026-12-14 川崎12R 雪模様特別Ｂ３選定馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-14 川崎 雪模様特別Ｂ３選定馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7729,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/14&k_raceNo=12&k_babaCode=11",
+  "title": "2026-12-14 水沢12R ゴールデンジョッキーズシリーズ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-14 水沢 ゴールデンジョッキーズシリーズ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7730,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/13&k_raceNo=10&k_babaCode=32",
+  "title": "2026-12-13 佐賀10R 日向灘特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 佐賀 日向灘特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7731,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/13&k_raceNo=9&k_babaCode=32",
+  "title": "2026-12-13 佐賀9R 正月事始め賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 佐賀 正月事始め賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7732,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/13&k_raceNo=8&k_babaCode=32",
+  "title": "2026-12-13 佐賀8R ＳＡＧＡリベンジャーズジョッキーズＢ－５組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 佐賀 ＳＡＧＡリベンジャーズジョッキーズＢ－５組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7733,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/12/13&k_raceNo=8&k_babaCode=22",
+  "title": "2026-12-13 金沢8R 中日杯 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 金沢 中日杯",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
