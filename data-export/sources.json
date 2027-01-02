@@ -114048,5 +114048,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11406,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603021220260607/E5",
+  "title": "2026-06-07 東京12R 小金井特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-07 東京 小金井特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11407,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603021120260607/30",
+  "title": "2026-06-07 東京11R 安田記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-07 東京 安田記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11408,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603020920260607/86",
+  "title": "2026-06-07 東京9R 香港ジョッキークラブトロフィー（2勝クラス） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-07 東京 香港ジョッキークラブトロフィー（2勝クラス）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11409,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603020520260607/DA",
+  "title": "2026-06-07 阪神5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-07 阪神 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11410,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1005202603020520260607/B2",
+  "title": "2026-06-07 東京5R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-07 東京 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11411,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603011220260606/DD",
+  "title": "2026-06-06 阪神12R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-06 阪神 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11412,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202603011120260606/28",
+  "title": "2026-06-06 阪神11R 垂水S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-06 阪神 垂水S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
