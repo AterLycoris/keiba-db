@@ -115698,5 +115698,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11571,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603011020260328/52",
+  "title": "2026-03-28 中山10R 伏竜ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 中山 伏竜ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11572,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601050920260328/11",
+  "title": "2026-03-28 中京9R ロイヤルバンコク賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 中京 ロイヤルバンコク賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11573,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602010920260328/0A",
+  "title": "2026-03-28 阪神9R 君子蘭賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 君子蘭賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11574,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202602010820260328/55",
+  "title": "2026-03-28 阪神8R 三木ホースランドパークジャンプS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 阪神 三木ホースランドパークジャンプS",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11575,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601050820260328/5C",
+  "title": "2026-03-28 中京8R 4歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 中京 4歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11576,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202603010620260328/3E",
+  "title": "2026-03-28 中山6R 3歳1勝クラス（芝1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 中山 3歳1勝クラス（芝1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11577,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202601050520260328/3D",
+  "title": "2026-03-28 中京5R 3歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-28 中京 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
