@@ -98618,5 +98618,145 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9863,
+  "url": "https://umadan.jp/jra/2026-04-11/hanshin/10r",
+  "title": "2026-04-11 阪神10R 大阪ーハンブルクC 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 阪神 大阪ーハンブルクC",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9864,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020510",
+  "title": "2026-04-11 阪神10R 大阪ーハンブルクC 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-11 阪神 大阪ーハンブルクC",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9865,
+  "url": "https://umadan.jp/jra/2026-04-11/hanshin/5r",
+  "title": "2026-04-11 阪神5R 3歳1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-11 阪神 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9866,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609020505",
+  "title": "2026-04-11 阪神5R 3歳1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-04-11 阪神 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 9867,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/09&k_raceNo=11&k_babaCode=24",
+  "title": "2026-04-09 名古屋11R 東海クイーンカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-09 名古屋 東海クイーンカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9868,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/09&k_raceNo=11&k_babaCode=21",
+  "title": "2026-04-09 川崎11R 幸オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-09 川崎 幸オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9869,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=4&k_babaCode=21",
+  "title": "2026-04-08 川崎4R 鶯特別３歳１ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-08 川崎 鶯特別３歳１",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9870,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/08&k_raceNo=8&k_babaCode=21",
+  "title": "2026-04-08 川崎8R 頬白賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-08 川崎 頬白賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9871,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/07&k_raceNo=7&k_babaCode=24",
+  "title": "2026-04-07 名古屋7R 芝桜昇竜戦Ａ特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-07 名古屋 芝桜昇竜戦Ａ特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9872,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/07&k_raceNo=10&k_babaCode=24",
+  "title": "2026-04-07 名古屋10R 東海桜花賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-07 名古屋 東海桜花賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9873,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/07&k_raceNo=11&k_babaCode=27",
+  "title": "2026-04-07 園田11R そのたんお誕生日記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-07 園田 そのたんお誕生日記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9874,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/07&k_raceNo=11&k_babaCode=21",
+  "title": "2026-04-07 川崎11R クラウンカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-07 川崎 クラウンカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9875,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/06&k_raceNo=10&k_babaCode=32",
+  "title": "2026-04-06 佐賀10R 佐賀桜花特別Ｂ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-06 佐賀 佐賀桜花特別Ｂ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 9876,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/04/06&k_raceNo=7&k_babaCode=11",
+  "title": "2026-04-06 水沢7R 3歳B2一組 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-04-06 水沢 3歳B2一組",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（水沢k_babaCode=11）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
