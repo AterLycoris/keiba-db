@@ -117678,5 +117678,95 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11769,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601070920260118/5D",
+  "title": "2026-01-18 中山9R 若潮S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-18 中山 若潮S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11770,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601070720260118/87",
+  "title": "2026-01-18 京都7R 4歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-18 京都 4歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11771,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601070820260118/A8",
+  "title": "2026-01-18 中山8R 4歳上2勝クラス（ダート1800m） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-18 中山 4歳上2勝クラス（ダート1800m）",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11772,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601061120260117/D7",
+  "title": "2026-01-17 中山11R カーバンクルS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-17 中山 カーバンクルS",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11773,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601061020260117/B6",
+  "title": "2026-01-17 京都10R 紅梅ステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-17 京都 紅梅ステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11774,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601061020260117/22",
+  "title": "2026-01-17 中山10R アレキサンドライトステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-17 中山 アレキサンドライトステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11775,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601060920260117/2D",
+  "title": "2026-01-17 中山9R 菜の花賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-17 中山 菜の花賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11776,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601060920260117/C1",
+  "title": "2026-01-17 京都9R 稲荷特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-17 京都 稲荷特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11777,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601060620260117/A2",
+  "title": "2026-01-17 京都6R 3歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-17 京都 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
