@@ -108168,5 +108168,125 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10818,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/21&k_raceNo=6&k_babaCode=32",
+  "title": "2026-06-21 佐賀6R 吉野ヶ里記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-21 佐賀 吉野ヶ里記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10819,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/18&k_raceNo=12&k_babaCode=36",
+  "title": "2026-06-18 門別12R 赤レンガ記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-18 門別 赤レンガ記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10820,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/18&k_raceNo=11&k_babaCode=24",
+  "title": "2026-06-18 名古屋11R トリトン争覇 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-18 名古屋 トリトン争覇",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（名古屋k_babaCode=24）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10821,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/16&k_raceNo=11&k_babaCode=21",
+  "title": "2026-06-16 川崎11R 川崎スパーキングスプリント 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-16 川崎 川崎スパーキングスプリント",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（川崎k_babaCode=21）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10822,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/11&k_raceNo=12&k_babaCode=36",
+  "title": "2026-06-11 門別12R 北海優駿３歳オープン 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-11 門別 北海優駿３歳オープン",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10823,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/07&k_raceNo=12&k_babaCode=11",
+  "title": "2026-06-07 水沢12R 早池峰賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-07 水沢 早池峰賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（水沢k_babaCode=11）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10824,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/04&k_raceNo=12&k_babaCode=36",
+  "title": "2026-06-04 門別12R グランシャリオ門別スプリント（インディチャンプ賞） 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-04 門別 グランシャリオ門別スプリント（インディチャンプ賞）",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10825,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/04&k_raceNo=11&k_babaCode=19",
+  "title": "2026-06-04 船橋11R 若潮スプリント 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-04 船橋 若潮スプリント",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（船橋k_babaCode=19）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10826,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/06/04&k_raceNo=11&k_babaCode=27",
+  "title": "2026-06-04 園田11R 六甲盃 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-06-04 園田 六甲盃",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（園田k_babaCode=27）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10827,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/31&k_raceNo=10&k_babaCode=22",
+  "title": "2026-05-31 金沢10R 百万石賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-31 金沢 百万石賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（金沢k_babaCode=22）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10828,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/31&k_raceNo=6&k_babaCode=32",
+  "title": "2026-05-31 佐賀6R 九州優駿栄城賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-31 佐賀 九州優駿栄城賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。race_profiles分析（出典のある事実のみ）の出典。"
+ },
+ {
+  "source_id": 10829,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/05/28&k_raceNo=11&k_babaCode=36",
+  "title": "2026-05-28 門別11R ヒダカソウカップ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-05-28 門別 ヒダカソウカップ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（門別k_babaCode=36）。race_profiles分析（出典のある事実のみ）の出典。"
  }
 ]
