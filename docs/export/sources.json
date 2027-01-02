@@ -116228,5 +116228,75 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11624,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602041120260308/7B",
+  "title": "2026-03-08 中山11R 報知弥生ディープ記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 中山 報知弥生ディープ記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11625,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602041020260308/C6",
+  "title": "2026-03-08 中山10R 総武S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 中山 総武S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11626,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601060920260308/64",
+  "title": "2026-03-08 阪神9R アルメリア賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 阪神 アルメリア賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11627,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602040920260308/D1",
+  "title": "2026-03-08 中山9R 湾岸S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 中山 湾岸S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11628,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602040820260308/1C",
+  "title": "2026-03-08 中山8R 4歳以上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 中山 4歳以上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11629,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202601060620260308/45",
+  "title": "2026-03-08 阪神6R 4歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 阪神 4歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11630,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202602040520260308/FD",
+  "title": "2026-03-08 中山5R 3歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-08 中山 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
