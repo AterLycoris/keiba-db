@@ -118078,5 +118078,65 @@
   "is_primary": 1,
   "captured_at": "2027-01-03",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11809,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0108202601021120260105/EC",
+  "title": "2026-01-05 京都11R 万葉S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 京都 万葉S",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11810,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601020920260105/21",
+  "title": "2026-01-05 京都9R 逢坂山特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 京都 逢坂山特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11811,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601020920260105/8D",
+  "title": "2026-01-05 中山9R 初茜賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 初茜賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11812,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601020720260105/23",
+  "title": "2026-01-05 中山7R 3歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11813,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202601020620260105/6E",
+  "title": "2026-01-05 中山6R 3歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 中山 3歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11814,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1008202601020420260105/98",
+  "title": "2026-01-05 京都4R 3歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-01-05 京都 3歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-03",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
