@@ -109298,5 +109298,55 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10931,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605041120261213/54",
+  "title": "2026-12-13 中山11R カペラステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 中山 カペラステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10932,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605041120261213/32",
+  "title": "2026-12-13 阪神11R 阪神ジュベナイルフィリーズ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 阪神 阪神ジュベナイルフィリーズ",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10933,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605040920261213/88",
+  "title": "2026-12-13 阪神9R オリオンステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 阪神 オリオンステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10934,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605040720261213/40",
+  "title": "2026-12-13 中山7R 2歳1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 中山 2歳1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10935,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605040420261213/FF",
+  "title": "2026-12-13 阪神4R 2歳未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-13 阪神 2歳未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
