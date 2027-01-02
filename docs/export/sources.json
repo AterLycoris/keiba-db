@@ -112378,5 +112378,105 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11239,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602060620260809/28",
+  "title": "2026-08-09 新潟6R 佐渡S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-09 新潟 佐渡S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11240,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601060320260809/FA",
+  "title": "2026-08-09 札幌3R 3歳以上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-09 札幌 3歳以上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11241,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602060320260809/E7",
+  "title": "2026-08-09 中京3R 2歳新馬 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-09 中京 2歳新馬",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11242,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602051120260808/9F",
+  "title": "2026-08-08 中京11R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 中京 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11243,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1001202601051020260808/FD",
+  "title": "2026-08-08 札幌10R 藻岩山特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 札幌 藻岩山特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11244,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602050820260808/62",
+  "title": "2026-08-08 新潟8R ダリア賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 新潟 ダリア賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11245,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602050720260808/AD",
+  "title": "2026-08-08 新潟7R 関越S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 新潟 関越S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11246,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602050720260808/8B",
+  "title": "2026-08-08 中京7R 三河S 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 中京 三河S",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11247,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1004202602050620260808/F8",
+  "title": "2026-08-08 新潟6R 三面川特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 新潟 三面川特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 11248,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202602050620260808/D6",
+  "title": "2026-08-08 中京6R 納屋橋特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-08-08 中京 納屋橋特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
