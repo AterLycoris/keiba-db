@@ -78588,5 +78588,155 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7860,
+  "url": "https://umadan.jp/jra/2026-11-23/tokyo/9r",
+  "title": "2026-11-23 東京9R レジェンドジョッキーカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-23 東京 レジェンドジョッキーカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7861,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605050609",
+  "title": "2026-11-23 東京9R レジェンドジョッキーカップ 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-23 東京 レジェンドジョッキーカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7862,
+  "url": "https://umadan.jp/jra/2026-11-23/tokyo/10r",
+  "title": "2026-11-23 東京10R レジェンドトレーナーカップ 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-23 東京 レジェンドトレーナーカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7863,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605050610",
+  "title": "2026-11-23 東京10R レジェンドトレーナーカップ 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-23 東京 レジェンドトレーナーカップ",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7864,
+  "url": "https://umadan.jp/jra/2026-11-23/tokyo/11r",
+  "title": "2026-11-23 東京11R 東京スポーツ杯2歳S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-23 東京 東京スポーツ杯2歳S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7865,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2605050611",
+  "title": "2026-11-23 東京11R 東京スポーツ杯2歳S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-11-23 東京 東京スポーツ杯2歳S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 7866,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=6&k_babaCode=27",
+  "title": "2026-11-26 園田6R C2 3歳以上 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-26 園田 C2 3歳以上",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7867,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=11&k_babaCode=18",
+  "title": "2026-11-26 浦和11R サザンスタースプリント 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-26 浦和 サザンスタースプリント",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7868,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/26&k_raceNo=10&k_babaCode=22",
+  "title": "2026-11-26 金沢10R 金沢競馬は楽天競馬で投票A2a 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-26 金沢 金沢競馬は楽天競馬で投票A2a",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7869,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/25&k_raceNo=11&k_babaCode=27",
+  "title": "2026-11-25 園田11R JAみのり播州百日どり賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-25 園田 JAみのり播州百日どり賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7870,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/25&k_raceNo=12&k_babaCode=18",
+  "title": "2026-11-25 浦和12R 近いがうまい埼玉の牛肉賞特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-25 浦和 近いがうまい埼玉の牛肉賞特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7871,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/24&k_raceNo=12&k_babaCode=11",
+  "title": "2026-11-24 水沢12R 初冬特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-24 水沢 初冬特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7872,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/23&k_raceNo=10&k_babaCode=32",
+  "title": "2026-11-23 佐賀10R 勤労感謝の日賞Ａ２ 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-23 佐賀 勤労感謝の日賞Ａ２",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7873,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/23&k_raceNo=11&k_babaCode=11",
+  "title": "2026-11-23 水沢11R ラナンキュラス賞 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-23 水沢 ラナンキュラス賞",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 7874,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/11/23&k_raceNo=12&k_babaCode=11",
+  "title": "2026-11-23 水沢12R トウケイニセイ記念 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-11-23 水沢 トウケイニセイ記念",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
