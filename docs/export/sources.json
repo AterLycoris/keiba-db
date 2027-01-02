@@ -109088,5 +109088,105 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10910,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1007202604060720261220/62",
+  "title": "2026-12-20 中京7R 3歳上1勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中京 3歳上1勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10911,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605061220261220/12",
+  "title": "2026-12-20 中山12R 3歳上2勝クラス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 3歳上2勝クラス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10912,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605061120261220/5D",
+  "title": "2026-12-20 中山11R ディセンバーS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 ディセンバーS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10913,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1006202605060420261220/2A",
+  "title": "2026-12-20 中山4R 障害3歳上未勝利 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 中山 障害3歳上未勝利",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10914,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605061120261220/3B",
+  "title": "2026-12-20 阪神11R 朝日杯フューチュリティステークス 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 朝日杯フューチュリティステークス",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10915,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605061020261220/86",
+  "title": "2026-12-20 阪神10R ベテルギウスS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-20 阪神 ベテルギウスS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10916,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605051120261219/56",
+  "title": "2026-12-19 中山11R ターコイズS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中山 ターコイズS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10917,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0106202605051020261219/A1",
+  "title": "2026-12-19 中山10R 香取特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 中山 香取特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10918,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde0109202605051120261219/34",
+  "title": "2026-12-19 阪神11R タンザナイトS 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 阪神 タンザナイトS",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
+ },
+ {
+  "source_id": 10919,
+  "url": "https://jra.jp/JRADB/accessS.html?CNAME=pw01sde1009202605051020261219/5E",
+  "title": "2026-12-19 阪神10R 境港特別 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-12-19 阪神 境港特別",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "JRA公式競走成績。entries/results null補充の出典。"
  }
 ]
