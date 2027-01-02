@@ -100418,5 +100418,235 @@
   "is_primary": 1,
   "captured_at": "2027-01-02",
   "note": "地方競馬情報サイト公式競走成績（水沢k_babaCode=11）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
+ },
+ {
+  "source_id": 10043,
+  "url": "https://umadan.jp/jra/2026-03-15/hanshin/10r",
+  "title": "2026-03-15 阪神10R 甲南S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-15 阪神 甲南S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10044,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609010810",
+  "title": "2026-03-15 阪神10R 甲南S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-15 阪神 甲南S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10045,
+  "url": "https://umadan.jp/jra/2026-03-15/hanshin/11r",
+  "title": "2026-03-15 阪神11R 米子城S 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-15 阪神 米子城S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10046,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2609010811",
+  "title": "2026-03-15 阪神11R 米子城S 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-15 阪神 米子城S",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10047,
+  "url": "https://umadan.jp/jra/2026-03-14/chukyo/5r",
+  "title": "2026-03-14 中京5R 3歳未勝利 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10048,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607010105",
+  "title": "2026-03-14 中京5R 3歳未勝利 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 3歳未勝利",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10049,
+  "url": "https://umadan.jp/jra/2026-03-14/chukyo/6r",
+  "title": "2026-03-14 中京6R 3歳1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10050,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607010106",
+  "title": "2026-03-14 中京6R 3歳1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10051,
+  "url": "https://umadan.jp/jra/2026-03-14/chukyo/7r",
+  "title": "2026-03-14 中京7R 4歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10052,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607010107",
+  "title": "2026-03-14 中京7R 4歳以上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10053,
+  "url": "https://umadan.jp/jra/2026-03-14/chukyo/10r",
+  "title": "2026-03-14 中京10R 茶臼山高原特別 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 茶臼山高原特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10054,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607010110",
+  "title": "2026-03-14 中京10R 茶臼山高原特別 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 茶臼山高原特別",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10055,
+  "url": "https://umadan.jp/jra/2026-03-14/chukyo/11r",
+  "title": "2026-03-14 中京11R 中京スポーツ杯 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 中京スポーツ杯",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10056,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2607010111",
+  "title": "2026-03-14 中京11R 中京スポーツ杯 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中京 中京スポーツ杯",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10057,
+  "url": "https://umadan.jp/jra/2026-03-14/nakayama/6r",
+  "title": "2026-03-14 中山6R 3歳1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10058,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606020506",
+  "title": "2026-03-14 中山6R 3歳1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 3歳1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10059,
+  "url": "https://umadan.jp/jra/2026-03-14/nakayama/7r",
+  "title": "2026-03-14 中山7R 4歳以上1勝クラス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10060,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606020507",
+  "title": "2026-03-14 中山7R 4歳以上1勝クラス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 4歳以上1勝クラス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10061,
+  "url": "https://umadan.jp/jra/2026-03-14/nakayama/10r",
+  "title": "2026-03-14 中山10R 幕張ステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 幕張ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10062,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606020510",
+  "title": "2026-03-14 中山10R 幕張ステークス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 幕張ステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10063,
+  "url": "https://umadan.jp/jra/2026-03-14/nakayama/11r",
+  "title": "2026-03-14 中山11R アネモネステークス 結果・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 アネモネステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "UMADAN結果・払戻表。払戻全券種の出典。オッズ表は確定値とずれたため最終単勝オッズには使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10064,
+  "url": "https://sports.yahoo.co.jp/keiba/race/odds/tfw/2606020511",
+  "title": "2026-03-14 中山11R アネモネステークス 当日最終単勝オッズ",
+  "target_type": "race",
+  "target_ref": "2026-03-14 中山 アネモネステークス",
+  "is_primary": 0,
+  "captured_at": "2027-01-02",
+  "note": "スポーツナビ当日最終オッズ。最終単勝オッズ（既存登録分を除く全出走馬分）の出典。UMADANオッズ表は確定値とずれたため使っていない。二次情報として記録。"
+ },
+ {
+  "source_id": 10065,
+  "url": "https://www.keiba.go.jp/KeibaWeb/TodayRaceInfo/RaceMarkTable?k_raceDate=2026/03/14&k_raceNo=5&k_babaCode=32",
+  "title": "2026-03-14 佐賀5R 多良岳賞A1・A2 競走成績・払戻",
+  "target_type": "race",
+  "target_ref": "2026-03-14 佐賀 多良岳賞A1・A2",
+  "is_primary": 1,
+  "captured_at": "2027-01-02",
+  "note": "地方競馬情報サイト公式競走成績（佐賀k_babaCode=32）。払戻全券種と最終単勝オッズ（既存登録分を除く全出走馬分）の出典。"
  }
 ]
